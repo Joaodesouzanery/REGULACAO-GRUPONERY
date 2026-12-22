@@ -1,0 +1,767 @@
+{
+ "meta": {
+  "video_id": "bPe_u5a5lP8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:12:57); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2",
+  "data": "2021-02-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Cristiane Gomes",
+   "Alex Campos",
+   "Rômison Mota (diretor substituto)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "2ª Reunião Ordinária Pública da Dicol de 2021, aberta às 14h11 e encerrada às 17h46 de 09/02/2021 (intervalo de cerca de 20 minutos por volta de 1:54).",
+   "Abertura com fala do Presidente sobre as autorizações de uso emergencial de vacinas e homenagem aos servidores.",
+   "Item 3.1.2.1 mantido em pauta pelo Presidente; Alex Campos pediu mais prazo em processo de vista.",
+   "Rômison Mota (substituto) votou em todos os itens deliberados, exceto no 2.5.1."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.2.1",
+   "ts": "0:20:22",
+   "interessado": "empresa não identificada (recurso)",
+   "assunto": "Item mantido em pauta pelo Diretor-Presidente: argumentos da empresa levaram a ampliar a busca de informações; sem retorno, o item foi mantido. Sem deliberação registrada na sessão (citado de novo em 3:02:53).",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "mantido em pauta, sem deliberação no trecho",
+   "resumo_voto": "O Diretor-Presidente decidiu manter o item na pauta por ainda não ter obtido informações conclusivas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "mantém em pauta",
+     "ts": "0:20:26",
+     "justificativa": "argumentos apresentados pela empresa levaram a ampliar a busca por informações mais conclusivas; sem retorno ainda",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "pedido de prazo (vista)",
+   "ts": "0:25:23",
+   "processo": "25351.936443/2019-09 (legenda ambígua)",
+   "interessado": "não identificado",
+   "assunto": "Diretor Alex Campos pede mais prazo (nova vista) em processo cujo número a secretária-geral registrou; compromete-se a trazer na próxima reunião.",
+   "tema": [
+    "pedido de vista",
+    "recursos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista; retorna na próxima reunião",
+   "resumo_voto": "Alex Campos diz que já fez período de vista mas precisa aprofundar a matéria; pede mais prazo.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "pede vista (mais prazo)",
+     "ts": "0:25:23",
+     "justificativa": "ainda precisa aprofundar o debate; compromete-se a trazer na próxima reunião",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Informe 1/2021",
+   "ts": "0:28:14",
+   "interessado": "2ª Diretoria / GGMED",
+   "assunto": "Informe da diretora Meiruze Freitas sobre a terceira atualização do Guia 42/2020 (requisitos para autorização temporária de uso emergencial de vacinas covid-19): fase 3 preferencialmente no Brasil mas não mais obrigatória; prazo de análise de até 30 dias para pedidos sem estudos clínicos no Brasil; 13 ajustes.",
+   "tema": [
+    "vacinas covid-19",
+    "uso emergencial",
+    "guia regulatório",
+    "informe"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "informe, sem votação",
+   "resumo_voto": "Terceira atualização do Guia 42/2020 e publicação do cenário de autorizações de uso emergencial em 14 países/autoridades.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "apresenta informe",
+     "ts": "0:28:16",
+     "justificativa": "contextualizou histórico de autorizações e alterações do guia (fase 3, compromissos de acompanhamento por um ano, prazo de 30 dias)",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.3",
+   "ts": "0:48:26",
+   "processo": "25351.917591/2020-45 (legenda)",
+   "interessado": "Anvisa / GGIMP (oxigênio medicinal)",
+   "assunto": "Abertura de processo regulatório para alterar a RDC 392/2020 (critérios extraordinários para BPF e controle de qualidade de medicamentos importados na pandemia) e referendo da RDC 461/2021 (excepcionalidade do teor de oxigênio medicinal a 95% em vez de 99%, crise de Manaus).",
+   "tema": [
+    "oxigênio medicinal",
+    "covid-19",
+    "referendo de ato do Diretor-Presidente",
+    "regulação normativa (RDC)",
+    "boas práticas de fabricação",
+    "Manaus"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator submete referendo de RDC publicada monocraticamente em 22/01/2021; dispensa de AIR e consulta pública; parecer favorável da Procuradoria (Parecer 5/2021). Medida preventiva e temporária; produção de O2 a 95% apenas por empresas autorizadas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova abertura e referenda a RDC 461/2021",
+     "ts": "0:49:35",
+     "justificativa": "situação de calamidade em Manaus; oxigênio a 95% não traz risco inaceitável ao paciente (ar misturado de 40 a 60%); ato já em vigor desde janeiro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:00:11",
+     "justificativa": "medida regulatória que favorece o abastecimento de insumo essencial à vida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "0:59:49",
+     "justificativa": "parabeniza o presidente; medida emergencial, excepcional, temporária e preventiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:59:09",
+     "justificativa": "cumprimenta a presidência pela rápida iniciativa; resta referendar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:57:54",
+     "justificativa": "destaca que a RDC foi publicada em sábado no DOU e agradece a equipe",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.4",
+   "ts": "1:01:31",
+   "interessado": "GGALI (alimentos); exportadores de alimentos",
+   "assunto": "Abertura de processo regulatório e RDC para alterar o art. 6º da RDC 258/2018 (certidão de venda livre para exportação de alimentos), atualizando referência ao sistema Sem Barreiras (Decreto 10.098/2019). Dispensa de AIR e de consulta pública.",
+   "tema": [
+    "alimentos",
+    "exportação (certidão de venda livre)",
+    "regulação normativa (RDC)",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Correção de comando obsoleto sobre comunicação de barreiras técnicas às exportações; urgência, baixo impacto, ato hierarquicamente vinculado; dispensa de CP pela Portaria 1741/2018.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:02:11",
+     "justificativa": "correção de dispositivo obsoleto sobre o sistema Sem Barreiras; dispensa de AIR e CP por urgência e baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "1:09:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:09:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o voto da relatora",
+     "ts": "1:09:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:09:47",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 e 2.4.5",
+   "ts": "1:10:00",
+   "processo": "25351.900279/2021 (legenda ambígua)",
+   "interessado": "Ministério da Saúde / Consórcio Covax Facility",
+   "assunto": "Abertura de processo regulatório e RDC que dispensa registro e autorização de uso emergencial das vacinas covid-19 adquiridas pelo Ministério da Saúde no âmbito do Covax Facility e fixa procedimentos de importação e monitoramento (liberação de lotes pelo INCQS em até 48 horas úteis).",
+   "tema": [
+    "vacinas covid-19",
+    "Covax Facility",
+    "dispensa de registro",
+    "importação",
+    "uso emergencial",
+    "regulação normativa (RDC)",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de registro/AUE por confiança na avaliação da OMS (lista de uso emergencial) com participação de técnicos da Anvisa; vacinas só destinadas ao PNI; lotes liberados pelo INCQS; processo construído com 4ª e 5ª Diretorias; dispensa de AIR e CP por urgência.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "1:10:45",
+     "justificativa": "Brasil altamente impactado; Covax é a maior operação de aquisição de vacinas; critérios da OMS equivalentes; regulação extraordinária e temporária",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente (voto escrito 24/2021, 4ª Diretoria)",
+     "ts": "1:37:44",
+     "justificativa": "benefícios superam riscos; INCQS libera cada lote (RDC 73/2008); sem a norma cada lote exigiria deliberação da Dicol",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:46:46",
+     "justificativa": "agências reguladoras existem para acompanhar a velocidade do mundo; solução mantém segurança e qualidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:47:01",
+     "justificativa": "importante chancela da OMS; mais um passo no combate à pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "1:54:20",
+     "justificativa": "parabeniza a relatora; critica o art. 5º da MP em discussão no Congresso que obrigaria a Anvisa a conceder autorização temporária, esvaziando a capacidade analítica da agência",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "2:15:03",
+   "processo": "25351.901888/2020-0? (legenda ambígua)",
+   "interessado": "Coordenação da Farmacopeia Brasileira / GELAS",
+   "assunto": "Consulta pública para revogar a IN 5/2012 e alterar a RDC 63/2012 (Denominação Comum Brasileira, DCB): peticionamento eletrônico via SEI em vez de e-mail; dispensa de AIR.",
+   "tema": [
+    "farmacopeia / denominação comum brasileira",
+    "consulta pública",
+    "regulação normativa (RDC/IN)",
+    "dispensa de AIR",
+    "peticionamento eletrônico"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (consulta pública de 60 dias)",
+   "resumo_voto": "Migração do protocolo de pedidos de DCB para peticionamento eletrônico, ganhando segurança e transparência; condições de deferimento e exigência já constam da RDC 204/2005 e RDC 63/2012; procuradoria alertou para lacuna e sugeriu vigência de 90 dias. Prazo da CP confirmado em 60 dias; sem sorteio por dispensa de AIR.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova consulta pública",
+     "ts": "2:15:32",
+     "justificativa": "simplificar o procedimento e dar rastreabilidade ao peticionamento de DCB",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:27:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "2:28:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "2:28:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:28:13",
+     "justificativa": "confirmou com a relatora o prazo de 60 dias da CP",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "2:29:14",
+   "processo": "25351.93868?/2011? (legenda ambígua)",
+   "interessado": "GGTOX; empresa solicitante (oxicloreto de cobre)",
+   "assunto": "Cancelamento da Consulta Pública 975/2020 (monografia do ingrediente ativo oxicloreto de cobre, C55.2: culturas aveia, centeio, cevada e triticale).",
+   "tema": [
+    "agrotóxicos / monografia de ingrediente ativo",
+    "consulta pública",
+    "cancelamento"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cancelamento proposto pela GGTOX porque empresa solicitou retirada de culturas; texto precisa de ajustes e a monografia será submetida a nova consulta pública.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova cancelamento",
+     "ts": "2:29:42",
+     "justificativa": "empresa solicitou retirada de culturas; necessidade de ajustes e nova CP",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "2:32:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "2:32:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:33:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:33:07",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "2:33:23",
+   "processo": "25351.922288/2019-34 (legenda)",
+   "interessado": "Coordenação da Farmacopeia Brasileira",
+   "assunto": "RDC que institui os colegiados da Farmacopeia Brasileira (comitê gestor e comitês técnicos temáticos) e aprova o regimento interno, após o Decreto 9.759/2019 que extinguiu colegiados.",
+   "tema": [
+    "farmacopeia brasileira",
+    "colegiados / governança",
+    "regulação normativa (RDC)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Recriação dos colegiados após a CP 926/2020 (34 contribuições); maior transparência e composição mais representativa; parecer favorável da Procuradoria (5/2021).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:33:46",
+     "justificativa": "recriar os colegiados para minimizar impactos na revisão e atualização da Farmacopeia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:38:12",
+     "justificativa": "elogia a coordenação da Farmacopeia pelo trabalho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "2:38:46",
+     "justificativa": "restauração dos colegiados é ato de justiça e retomada dos trabalhos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "2:39:07",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:39:15",
+     "justificativa": "Farmacopeia Brasileira é referência técnica de poucos países",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "2:40:23",
+   "interessado": "GGALI (alimentos)",
+   "assunto": "RDC que estabelece os solventes de extração e processamento autorizados como coadjuvantes de tecnologia na produção de alimentos e ingredientes, com limites de resíduos (resultado da CP 882/2020).",
+   "tema": [
+    "alimentos",
+    "coadjuvantes de tecnologia",
+    "solventes de extração",
+    "regulação normativa (RDC)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Preenche lacuna da legislação sanitária sobre solventes, harmoniza com padrões EFSA/Comissão Europeia e remove obstáculos ao comércio sem dano à saúde; parecer favorável da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:40:47",
+     "justificativa": "ampliar rol de substâncias e definir limites de resíduos sem risco à saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:48:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:48:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:48:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:48:28",
+     "justificativa": "cumprimenta a área técnica",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "2:48:44",
+   "processo": "25351.920498/2020 (legenda ambígua)",
+   "interessado": "Senado Federal (PLS 2410/2020, sen. Telmário Mota) / INPI",
+   "assunto": "Manifestação da Anvisa sobre o Projeto de Lei do Senado nº 2410/2020 (prioridade no exame de pedidos de patente de produtos e equipamentos essenciais ao combate a epidemias). Retorno de vistas do Diretor-Presidente e de Alex Campos; relatora original Alessandra Soares havia votado pela não-oposição.",
+   "tema": [
+    "propriedade industrial / patentes",
+    "manifestação sobre projeto de lei",
+    "competência da agência",
+    "retorno de vista",
+    "INPI"
+   ],
+   "relator": "Alessandra Soares (relatora original, já fora da Dicol); Antonio Barra Torres (vista, voto divergente)",
+   "resultado": "aprovado por maioria (Anvisa declara a matéria fora de sua competência)",
+   "resumo_voto": "Torres: o escopo do PLS está fora das competências da Anvisa (que se limita à anuência prévia do art. 229-C da Lei 9.279/96) e o INPI já tem trâmite prioritário por norma infralegal; Alex Campos abre mão do voto-vista e acompanha a divergência; Rômison Mota não vota (art. 9, par. 2 do Regimento); Cristiane acompanha o Presidente; voto de Meiruze Freitas não identificável na legenda.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "voto-vista divergente: matéria fora da competência da Anvisa",
+     "ts": "2:50:32",
+     "justificativa": "PLS não identifica as patentes; competência da Anvisa restringe-se à anuência prévia (art. 229-C); INPI já prioriza exames de interesse do SUS por norma infralegal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "voto-vista: abre mão e acompanha a divergência do Presidente",
+     "ts": "2:59:15",
+     "justificativa": "posicionamento deve circunscrever-se à competência da agência; não contribui ao Congresso opinar fora dela",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o Diretor-Presidente (divergência)",
+     "ts": "3:02:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "voto não identificável na legenda (resultado por maioria sugere possível divergência)",
+     "ts": "3:02:26",
+     "justificativa": "legenda não registra o voto; não inferir",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "não vota (substituto; art. 9, par. 2 do Regimento Interno)",
+     "ts": "3:01:44",
+     "justificativa": "impedimento regimental informado pelo Presidente",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1",
+   "ts": "3:03:12",
+   "processo": "25759.927505/2016-21 (legenda)",
+   "interessado": "Aeroportos Brasil Viracopos S.A.",
+   "assunto": "Recurso administrativo contra multa de R$ 25 mil por auto de infração sanitária (março de 2016) por não corrigir irregularidades que propiciam criadouros do Aedes aegypti.",
+   "tema": [
+    "recurso administrativo",
+    "infração sanitária (aeroporto)",
+    "multa",
+    "dengue / Aedes aegypti",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade (recurso conhecido, provimento negado)",
+   "resumo_voto": "Argumentos reiterados já refutados em instâncias anteriores; recuperação judicial encerrada em 10/12/2020, dosimetria da multa mantida proporcional.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, conhece e nega provimento (mantém multa de R$ 25 mil)",
+     "ts": "3:03:15",
+     "justificativa": "alegações não inéditas; recuperação judicial encerrada, multa proporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "3:07:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "3:07:07",
+     "justificativa": "elogia a clareza dos votos da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "3:07:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:07:25",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1 (numeração conforme legenda)",
+   "ts": "3:07:37",
+   "processo": "25069.45?234/2017-49 (legenda ambígua)",
+   "interessado": "Quality in Tabacos Indústria e Comércio de Cigarros, Importação e Exportação Ltda (marca Off)",
+   "assunto": "Recurso contra indeferimento da renovação do registro de produto fumígeno (marca Off) por alteração impactante da composição (exclusão de aditivos) sem justificativa de ajuste de safra, contrariando o art. 11 da RDC 226/2018.",
+   "tema": [
+    "recurso administrativo",
+    "produtos fumígenos / tabaco",
+    "renovação de registro",
+    "aditivos"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade (recurso conhecido, provimento negado)",
+   "resumo_voto": "Exclusão de aditivos e mudança nos teores de alcatrão, nicotina e CO acima das variações da ISO 8243; alteração não é variação de safra nem troca de fornecedor; exigência técnica é faculdade da área; RDC 421/2020 e IN 72/2020 não socorrem o caso.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "3:08:06",
+     "justificativa": "composição alterada em desacordo com o art. 11 da RDC 226/2018",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "3:19:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "3:19:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "3:19:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:19:48",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1 e 3.4.2",
+   "ts": "3:20:01",
+   "processo": "25000.13074?/2019-22 (legenda ambígua)",
+   "interessado": "Biobel América Ltda (medicamento FDC Vit B12)",
+   "assunto": "Recursos contra indeferimento de petições de renovação de registro e nova apresentação do medicamento FDC Vit B12 porque a fabricante internacional teve indeferido o Certificado de BPF (inspeção de julho/2014).",
+   "tema": [
+    "recurso administrativo",
+    "registro de medicamentos",
+    "boas práticas de fabricação (CBPF)",
+    "vitaminas / suplementos",
+    "isonomia regulatória"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade (provimento negado)",
+   "resumo_voto": "Produto segue enquadrado como medicamento (RDC 243/2018); sem CBPF não há renovação; relatoria manteve o recurso em pauta por duas reuniões e não houve nova inspeção; isonomia com demais empresas.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, nega provimento",
+     "ts": "3:20:27",
+     "justificativa": "ausência de CBPF da fábrica no exterior; produto é medicamento no Brasil; isonomia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:26:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "3:26:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "3:27:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:27:06",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1",
+   "ts": "3:27:16",
+   "processo": "25351.441?/2019 (legenda ambígua)",
+   "interessado": "David Silva de Oliveira (farmácia/drogaria)",
+   "assunto": "Recurso contra indeferimento de autorização de funcionamento (AFE) de farmácia/drogaria por falta de licença sanitária; RDC 275/2019 exige apenas a declaração do Anexo I.",
+   "tema": [
+    "recurso administrativo",
+    "autorização de funcionamento de empresas (AFE)",
+    "farmácias e drogarias",
+    "RDC 275/2019"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (recurso provido)",
+   "resumo_voto": "Primeira instância exigiu licença sanitária indevidamente (com base na RDC 17/2013, revogada); RDC 275/2019 permite AFE só com declaração; licença continua necessária para funcionar localmente.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "3:27:30",
+     "justificativa": "a RDC 275/2019 não exige licença sanitária como documento de instrução; houve confusão da área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:35:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "3:35:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "3:35:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:36:04",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.3.3.1",
+   "ts": "3:36:17",
+   "processo": "25752.358706/2013-92 (legenda)",
+   "interessado": "Companhia Docas do Rio de Janeiro",
+   "assunto": "Pedido de revisão contra decisão da Dicol (8ª RO de 2020) que manteve multa de R$ 5 mil, dobrada por reincidência para R$ 10 mil, por falta de controle e limpeza de reservatórios de água potável.",
+   "tema": [
+    "pedido de revisão",
+    "infração sanitária (porto)",
+    "água potável",
+    "multa",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade (revisão não conhecida; multa mantida)",
+   "resumo_voto": "Não há fato novo; exclusão de um inciso do auto não altera a dosimetria; sem efeito suspensivo; processo transitou em julgado em 27/10/2020; encaminhar à cobrança.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, não conhece o pedido de revisão",
+     "ts": "3:36:31",
+     "justificativa": "exaurimento da esfera administrativa; multa mantida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "3:43:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o voto",
+     "ts": "3:44:00",
+     "justificativa": "alerta para a recorrência de infrações sanitárias em aeroportos e portos durante a pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:46:05",
+     "justificativa": "ressalta a janela de aprimoramento regulatório em portos e aeroportos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:46:51",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: nomes (Meiruze/Miro de Freitas, Robson Mota = Rômison Mota, Cristiane Jordão = Cristiane Gomes), números de processos e de itens estão incertos; números com ponto de interrogação não foram confirmados.",
+  "Presidente da sessão: Antonio Barra Torres, Diretor-Presidente titular desde 05/11/2020 segundo mandatos.json; voto atribuído a ele ao fim de cada item.",
+  "Item 2.5.1: o voto de Meiruze Freitas não aparece na legenda e o resultado foi anunciado como aprovado por maioria; Alessandra Soares aparece só como relatora original em reunião anterior (não votou nesta sessão).",
+  "Item 3.1.2.1 e o pedido de prazo de Alex Campos (processo 25351.936443/2019-09, número ambíguo) não têm relação clara entre si; a numeração de 3.3.7.1 e de 3.4.1/3.4.2 segue a legenda.",
+  "Votos de seguidores têm minuto aproximado; confiança media/baixa quando a legenda é ambígua."
+ ]
+}

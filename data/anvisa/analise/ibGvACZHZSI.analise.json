@@ -1,0 +1,388 @@
+{
+ "meta": {
+  "video_id": "ibGvACZHZSI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados; blocos de recursos agrupados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "21",
+  "data": "2018-10-01",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente, recém-nomeado)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária pública, parte 1; encerrada às 11h01; sessão restrita para itens sigilosos em seguida.",
+   "Primeira reunião com William Dib como presidente (saudado por Fernando Garcia, em exercício da presidência até então).",
+   "Destaques anunciados: 3.2.3, 3.3.2.4, 3.3.6.1 e 3.3.6.2, 3.6.3; retirados de pauta 3.4.6.2 e 3.4.6.4 (números incertos)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo",
+   "ts": "0:04:29",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimentos de sigilo de sustentação oral/julgamento (itens 3.3.4.7, 3.3.5.10, 3.6.1, 3.6.2, 3.6.3): relator nega sigilo nos dois primeiros e acata nos demais",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Posição do relator sobre sigilo seguida pelos demais; sigilo do item 3.4.6.3 (relatoria Alessandra Soares) mantido, pois a sustentação oral já ocorrera na reunião anterior.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, nega sigilo em 3.3.4.7 e 3.3.5.10 e acata nos demais",
+     "ts": "0:04:29",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:05:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:05:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:06:32",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Prorrogação de prazo por 30 dias das consultas públicas sobre monografias de ingredientes ativos de agrotóxicos (acefato e Bacillus amyloliquefaciens), a pedido do governo do Equador",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agrotóxicos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação de 30 dias, totalizando 60 dias, compatível com a recomendação da OMC.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova prorrogação",
+     "ts": "0:06:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:07:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "0:08:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:08:31",
+   "processo": "25351.176101/2013",
+   "interessado": "",
+   "assunto": "Arquivamento da proposta de RDC sobre liberação de lotes de hemoderivados para consumo e exportação (revisão da RDC 58/2010)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "hemoderivados",
+    "arquivamento"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (arquivamento)",
+   "resumo_voto": "Perda de objeto após a RDC 208/2018, que retirou a Anvisa da coleta e envio de amostras ao INCQS.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova arquivamento",
+     "ts": "0:08:44",
+     "confianca": "alta",
+     "justificativa": "perda de objeto pela RDC 208/2018"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:12:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:12:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos-Dib",
+   "ts": "0:13:57",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos administrativos sem destaque, relatoria do Diretor-Presidente William Dib (itens 3.2.1, 3.2.2, 3.3.4.x, 3.3.5.x, 3.3.7.x): conhece e nega provimento, ou não conhece por intempestividade, acompanhando a área técnica",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Votos acompanham a área técnica em todos os recursos do bloco.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento / não conhece por intempestividade",
+     "ts": "0:13:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:16:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:16:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos-Fernando",
+   "ts": "0:16:10",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos administrativos de relatoria de Fernando Garcia (GGTPS 3.1.4, GGFIS 3.1.5, GGPAF 3.1.7), incluindo multa de R$ 4.000 dobrada para R$ 8.000 por reincidência",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece e nega provimento; multa mantida e dobrada por reincidência.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:16:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:17:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:17:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos-Alessandra",
+   "ts": "0:17:29",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recursos administrativos de relatoria de Alessandra Soares (3.4.1 a 3.4.9), conhecendo e negando provimento na maioria; um provido; multas de R$ 12 mil e R$ 16 mil (reincidência) mantidas",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Um recurso conhecido e provido (3.4.5.3); demais negados, um não conhecido por intempestividade e um extinto por perda de objeto.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "0:17:29",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:19:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "0:19:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2/3.3.3",
+   "ts": "0:20:11",
+   "processo": "",
+   "interessado": "Sandet Química Ltda.",
+   "assunto": "Recursos da empresa Sandet Química: indeferimento de revalidação de registro de produtos de risco 2 por pedido fora do prazo (art. 12 da Lei 6.360/76 e art. 8 do Decreto 8.077/2013)",
+   "tema": [
+    "registro de produtos",
+    "recursos administrativos",
+    "prazo de revalidação"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Prazo conta-se por dia, mês e ano da publicação no DOU; o site que mostrava só mês e ano não afasta a intempestividade.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:20:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:24:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.4.7",
+   "ts": "0:25:26",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso contra indeferimento de cadastro de material de uso médico (Vial Adapter 20mm), por ausência do formulário de petição da RDC 40/2015; com sustentação oral",
+   "tema": [
+    "registro de produtos",
+    "produtos para saúde",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Formulário da RDC 40/2015 é obrigatório e mais completo que o eletrônico de peticionamento; ausência enseja indeferimento sumário (art. 4 par. 2 da RDC 40/2015). Parecer 228/2018 CRPS/GGTPS.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:25:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:30:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:30:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.5.10",
+   "ts": "0:30:47",
+   "processo": "",
+   "interessado": "Nova Green (empresa em recuperação judicial; nome da empresa incerto na legenda)",
+   "assunto": "Recurso contra multa de R$ 20 mil por não garantir qualidade e segurança de Nova Green Dipirona Sódica 500 mg/ml, lote 508 (laudo Funed); com sustentação oral da empresa (dupla autuação, duração de 12 anos, recuperação judicial)",
+   "tema": [
+    "fiscalização e sanções",
+    "medicamentos",
+    "recursos administrativos",
+    "sustentação oral",
+    "multa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (provimento parcial)",
+   "resumo_voto": "Prescrição e atenuante afastadas; multa reduzida de R$ 20.000 para R$ 4.000 pela capacidade econômica (art. 2 par. 3 da Lei 6.437/77), pois a empresa era de pequeno porte e estava em recuperação judicial.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento parcial (multa a R$ 4.000)",
+     "ts": "0:40:00",
+     "confianca": "alta",
+     "justificativa": "redução pela capacidade econômica do infrator"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.2",
+   "ts": "0:45:36",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso contra indeferimento de quota suplementar de importação de 66 kg de hemitartarato de zolpidem (RDC 11/2013); recorrente ausente na sustentação oral",
+   "tema": [
+    "controlados",
+    "importação",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Estoque somado às autorizações pendentes superava a projeção de consumo até julho/2019; mesmo com o período pedido pela empresa não há razão para a quota.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "0:45:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:48:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "0:48:05",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "Itens 3.4.6.x retirados de pauta (números ditos de forma ininteligível pela legenda)"
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruidosa: numeração de itens e nomes de empresas incertos; ids de itens agrupados.",
+  "Presidente não nomeado na legenda: voto de William Dib atribuído por mandatos.json (Diretor-Presidente desde out/2018) e pela fala de relatoria; confiança media.",
+  "A legenda cita «Fernando Mendes», mapeado para Fernando Garcia (Fernando Mendes Garcia Neto) da lista canônica.",
+  "A transcrição fala em «presença dos diretores» sem nomear o terceiro com clareza; o cabeçalho inferiu Renato Porto, não confirmado e não incluído.",
+  "Itens sigilosos (parte 2, sessão restrita) não cobertos.",
+  "Minutos de votos de seguidores são aproximados."
+ ]
+}

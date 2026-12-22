@@ -1,0 +1,878 @@
+{
+ "meta": {
+  "video_id": "37L-EbaIbYg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts calculados a partir da transcrição (aproximados)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23ª Reunião Ordinária Pública (tarde)",
+  "data": "2020-12-15",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente); Alessandra Soares conduziu a sessão a partir de 0:40:22",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Retomada às 0:22 do vídeo (após a sessão solene da manhã); intervalo de almoço de 13h às 15h; reaberta em 16/12/2020 às 9h30.",
+   "Registrados 17 itens (15 matérias de pauta, pareadas, mais suspensão da reunião e sigilo), todos por unanimidade.",
+   "Pedido de vista conjunto de Alessandra Soares e Meiruze Freitas levou à retirada do item 2.4.3 (SNCM)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-1",
+   "ts": "0:23:20",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Proposta do Diretor-Presidente de suspender a reunião às 18h se a pauta não se esgotar e reabri-la em 16/12/2020 às 9h30 por videoconferência",
+   "tema": [
+    "institucional",
+    "procedimento da reunião"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dada a extensão da pauta, suspensão às 18h e retomada no dia seguinte.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "proponente",
+     "ts": "0:23:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "0:24:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "0:24:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "0:24:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a proposta",
+     "ts": "0:24:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo-3.2.11",
+   "ts": "0:39:01",
+   "processo": "",
+   "interessado": "não informado",
+   "assunto": "Requerimento de sigilo do item 3.2.11 (apreciação em sessão reservada), relatora Alessandra Soares",
+   "tema": [
+    "sigilo",
+    "institucional"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "sigilo deferido por unanimidade; item apreciado em sessão reservada",
+   "resumo_voto": "Relatora acata o pedido de sigilo; demais diretores e o Presidente acompanham.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, acata o pedido de sigilo",
+     "ts": "0:39:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "apoia o pedido de sigilo",
+     "ts": "0:39:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "0:40:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 / 2.4.1",
+   "ts": "0:42:15",
+   "processo": "25351.93x.xxx/2020-37 (legenda parcial)",
+   "interessado": "Anvisa (terapias avançadas)",
+   "assunto": "Abertura de processo regulatório e RDC que altera a RDC 260/2018 (ensaios clínicos com produto de terapia avançada investigacional), classe 1, com prazo de 30 dias e início automático, no contexto da covid-19",
+   "tema": [
+    "ensaios clínicos",
+    "terapia avançada",
+    "covid-19",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração mínima para esclarecer fluxo de avaliação de produtos classe 1 e harmonizar a comunicação especial; prazo de 30 dias para a Anvisa, com início automático se não houver manifestação.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:42:40",
+     "confianca": "alta",
+     "justificativa": "urgência da pandemia e necessidade de segurança jurídica para ensaios com terapias celulares"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "0:46:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "0:46:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "0:46:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente (presidia a sessão)",
+     "ts": "0:46:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 / 2.4.5",
+   "ts": "0:47:07",
+   "processo": "25351.94x.282/20 (legenda parcial)",
+   "interessado": "Anvisa (COMEP)",
+   "assunto": "Abertura de processo regulatório e RDC sobre enquadramento sanitário de lágrimas artificiais e lubrificantes oculares (produto para a saúde classe 3, ou medicamento se houver substância farmacologicamente ativa)",
+   "tema": [
+    "enquadramento sanitário",
+    "produtos para saúde",
+    "medicamentos",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe o parecer 5/2020 da COMEP: enquadra como produto para a saúde (classe 3) quando sem ativo farmacológico; medicamento caso contrário. Retorno do pedido de vista da diretora Meiruze Freitas (RO 16/2020) e do encaminhamento da RO 20/2020.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:47:30",
+     "confianca": "alta",
+     "justificativa": "mecanismo de ação define o enquadramento (meio físico vs. farmacológico); pareceres COMEP e PF/Anvisa favoráveis"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:01:50",
+     "confianca": "media",
+     "justificativa": "destaca a precisão técnica e as medidas acauteladoras"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:02:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:02:50",
+     "confianca": "media",
+     "justificativa": "processo mostrou a importância do aprimoramento regulatório e da visão de toda a cadeia produtiva"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:03:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 / 2.4.7",
+   "ts": "1:04:46",
+   "processo": "25351.93x.7136/2020-70 (legenda parcial)",
+   "interessado": "Anvisa (pesquisa clínica)",
+   "assunto": "Abertura de processo regulatório e RDC que altera a RDC 9/2015 (ensaios clínicos com medicamentos): comprovante de registro do ensaio apresentado depois e inspeções de boas práticas clínicas também remotas; dispensa de AIR e consulta pública",
+   "tema": [
+    "ensaios clínicos",
+    "covid-19",
+    "inspeção remota",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alterações pontuais e urgentes na RDC 9/2015 por causa da pandemia; revoga a alínea d do inciso 8 do art. 38 e permite inspeção remota (art. 71).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "1:05:30",
+     "confianca": "alta",
+     "justificativa": "urgência e fatos públicos e notórios da pandemia; baixo impacto sanitário; PF sem óbice"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:16:20",
+     "confianca": "media",
+     "justificativa": "harmoniza procedimentos com autoridades sanitárias internacionais"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "1:16:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha, com ressalva",
+     "ts": "1:17:13",
+     "confianca": "media",
+     "justificativa": "pede avaliar mudança análoga na RDC 10 (produtos para saúde) e estender a inspeção virtual à fiscalização de fármacos"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:18:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 / 2.4.8",
+   "ts": "1:19:02",
+   "processo": "25351.9382.04/2020-18 (legenda parcial)",
+   "interessado": "ABIAD (pleito do setor)",
+   "assunto": "Abertura de processo regulatório e IN que altera a IN 60/2019 (padrões microbiológicos) concedendo 12 meses de adequação às fórmulas para nutrição enteral",
+   "tema": [
+    "alimentos",
+    "padrões microbiológicos",
+    "nutrição enteral",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prazo de 12 meses apenas para fórmulas enterais em pó (Enterobacteriaceae e Salmonella), por impactos da pandemia e para evitar desabastecimento; norma entraria em vigor em 25/12/2020.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "1:19:15",
+     "confianca": "alta",
+     "justificativa": "pleito da ABIAD, risco de desabastecimento, urgência"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:24:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "1:24:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "1:24:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:24:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 / 2.4.13",
+   "ts": "1:24:41",
+   "processo": "25351.93x.8181/2020-41 (legenda parcial)",
+   "interessado": "Philip Morris Brasil (sustentação oral); setor fumígeno",
+   "assunto": "Abertura de processo regulatório e RDC que altera a RDC 226/2018 (registro de produtos fumígenos derivados do tabaco): dilação de 6 meses nos prazos das análises laboratoriais; revoga a RDC 299/2019; dispensa de AIR e consulta pública",
+   "tema": [
+    "produtos fumígenos / tabaco",
+    "registro",
+    "prazos de adequação",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorrogação por mais 6 meses das análises (corrente primária, secundária e tabaco total) por impacto da pandemia e dependência de poucos laboratórios; GGTAB deve pedir cronograma ao setor. Manifestação oral da Philip Morris (Beatriz Gagliardo) pediu dilação para os 136 compostos e para a acreditação.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "1:27:00",
+     "confianca": "alta",
+     "justificativa": "impossibilidade prática de cumprir o cronograma; sem prorrogação todos os registros seriam indeferidos"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "1:41:19",
+     "confianca": "media",
+     "justificativa": "dilação é medida razoável"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:41:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "1:41:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:42:10",
+     "confianca": "media",
+     "justificativa": "pede interromper a sessão em seguida por demanda urgente"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6 / 2.4.15",
+   "ts": "3:59:15",
+   "processo": "25351.93x.37368/2020-28 (legenda parcial)",
+   "interessado": "GGTPS / Anvisa",
+   "assunto": "Abertura de processo regulatório e RDC extraordinária e temporária sobre fabricação, importação e comercialização de EPIs prioritários para serviços de saúde (covid-19); reedita parte da RDC 356/2020; esgotamento de estoque de 120 dias; dispensa de AIR e consulta pública",
+   "tema": [
+    "covid-19",
+    "equipamentos de proteção individual",
+    "produtos para saúde",
+    "importação",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Escopo restrito a EPIs (máscaras, N95/PFF2, óculos, protetores faciais, aventais, etc.); dispensa de notificação com licença sanitária e AFE em 30 dias; importação de produtos regularizados em membros do IMDRF por empresas com AFE; inclui parágrafo da GGPAF.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "4:00:00",
+     "confianca": "alta",
+     "justificativa": "risco de desabastecimento diante de nova onda; lições da RDC 356/2020; PF/Anvisa favorável com ajustes"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "4:21:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:21:40",
+     "confianca": "media",
+     "justificativa": "medida mais restritiva, sem desabastecimento de kits e ventiladores"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "4:22:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha (presidia a sessão)",
+     "ts": "4:22:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.8 / 2.1.9 / 2.3.6 / 2.3.7",
+   "ts": "4:23:22",
+   "processo": "25351.93x.7185/2020-11 (legenda parcial)",
+   "interessado": "ABIHPEC (sustentação oral); setor de cosméticos",
+   "assunto": "Abertura de processo regulatório e consultas públicas de 30 dias: alteração/revogação da RDC 15/2013 (acetato de chumbo, pirogalol, formaldeído) e atualização da IN 64/2020 (lista de ativos permitidos em alisantes e ondulantes capilares), incluindo o pirogalol; dispensa de AIR",
+   "tema": [
+    "cosméticos",
+    "alisantes capilares",
+    "consulta pública",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Reavaliação do pirogalol concluída; duas consultas públicas de 30 dias (RDC e IN). A ABIHPEC pediu rito mais célere para atualizar a IN sem consulta; a relatora informou que a GGREG avalia incluí-la no fluxo de atualizações periódicas. Relatoria sorteada: Cristiane Gomes.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "4:24:00",
+     "confianca": "alta",
+     "justificativa": "baixo impacto regulatório; consulta pública necessária para a sociedade"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "4:34:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "4:34:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "4:34:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "4:36:18",
+   "processo": "25351.xxxx/2020 (legenda parcial; ref. 10.5 da agenda)",
+   "interessado": "GSTCO",
+   "assunto": "Consulta pública de 45 dias para revisão da RDC 23/2011 (boas práticas em células e tecidos germinativos e embriões humanos para uso terapêutico)",
+   "tema": [
+    "células germinativas e embriões",
+    "reprodução humana assistida",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias)",
+   "resumo_voto": "Aprimora o marco regulatório da reprodução assistida e o SisEmbrio. Relatoria sorteada: Cristiane Gomes.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "4:36:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "4:42:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "4:42:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "4:42:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "4:44:11",
+   "processo": "25351.9058.10/2019-13 (legenda parcial)",
+   "interessado": "GSTCO",
+   "assunto": "Consulta pública de 45 dias para alterar a RDC 55/2015 (boas práticas em tecidos humanos), incluindo triagem laboratorial de doadores de órgãos e tecidos",
+   "tema": [
+    "tecidos e órgãos humanos",
+    "transplantes",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias)",
+   "resumo_voto": "Define testes mínimos de marcadores infecciosos em doadores vivos e falecidos, reduzindo intervalos; relatoria sorteada: Antonio Barra Torres.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "4:44:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "4:49:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "4:50:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:50:20",
+     "confianca": "media",
+     "justificativa": "avalia depois se 45 dias bastam por ser fim de ano"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "4:52:06",
+   "processo": "25351.93x.8333/2020-14 (legenda parcial)",
+   "interessado": "GGTOX",
+   "assunto": "Consulta pública de 90 dias sobre diretrizes de avaliação do risco da exposição de operadores, trabalhadores, residentes e transeuntes a agrotóxicos",
+   "tema": [
+    "agrotóxicos",
+    "toxicologia",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública de 90 dias)",
+   "resumo_voto": "Primeira regulamentação de avaliação de risco ocupacional e de residentes, com guia; sugere programas de educação para usuários. Sem sorteio de relatoria (desmembramento de processo já distribuído).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "4:52:30",
+     "confianca": "alta",
+     "justificativa": "proteger populações vulneráveis expostas; proposta inovadora da GGTOX"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "5:09:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "5:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:10:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:10:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.4",
+   "ts": "5:11:06",
+   "processo": "25351.9056.75/2020-40 (legenda parcial)",
+   "interessado": "ABIMIP (sustentação oral); FURP citada",
+   "assunto": "Consulta pública de 45 dias para alterar a RDC 47/2009 (bulas de medicamentos): redução de 50% das bulas de medicamentos de uso contínuo em unidades públicas e meios eletrônicos atualizados",
+   "tema": [
+    "bulas",
+    "medicamentos",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública de 45 dias)",
+   "resumo_voto": "Prazo de 45 dias seguindo a Portaria 1741/2018 (a área sugeriu 30). Relatoria sorteada: Meiruze Freitas.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "5:12:00",
+     "confianca": "alta",
+     "justificativa": "estudos mostram descarte de 50 a 70% das bulas; sem prejuízo ao paciente"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "5:22:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha",
+     "ts": "5:22:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:22:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "5:23:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.5",
+   "ts": "5:26:33",
+   "processo": "25351.9221.31/2020-31 e outros 3 (legenda parcial)",
+   "interessado": "GGTOX",
+   "assunto": "14 consultas públicas de 60 dias para alterar monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (RDC 165/2003)",
+   "tema": [
+    "agrotóxicos",
+    "toxicologia",
+    "monografias",
+    "consulta pública"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade (60 dias)",
+   "resumo_voto": "Inclui entre outros bixafen, deltametrina, fosfina, clotianidina e tiofanato metílico.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "5:27:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "5:30:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:30:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "5:30:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "5:30:56",
+   "processo": "25351.9115.1/2020-22 (legenda parcial)",
+   "interessado": "GGREG",
+   "assunto": "RDC de revogação de normas obsoletas (guilhotina regulatória, Decreto 10.139/2019): normas da CTA, CNNPA, CNS, SNVS, SVS e da própria Anvisa",
+   "tema": [
+    "guilhotina regulatória",
+    "consolidação normativa",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública teve 13 respondentes e 29 contribuições, com 9 modificações; PF favorável (parecer 100/2020). Apresentação da GGREG (Gabriele Troncoso).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "5:31:30",
+     "confianca": "alta",
+     "justificativa": "desburocratização e consolidação do estoque regulatório"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "5:43:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "5:44:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "5:44:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (presidia a sessão)",
+     "ts": "5:44:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "6:05:07",
+   "processo": "25351.9191.6144/2020-82 (legenda parcial)",
+   "interessado": "GGALI",
+   "assunto": "RDC que atualiza as listas de polímeros sintéticos para goma base de gomas de mascar e de espécies vegetais para chás",
+   "tema": [
+    "alimentos",
+    "aditivos",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública teve 11 contribuições (6 aceitas) sem questões graves; sugere simplificar o rito de atualização da lista por serem produtos de baixíssimo risco.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "6:05:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "6:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha a relatora",
+     "ts": "6:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "6:07:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "6:07:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.6",
+   "ts": "6:08:02",
+   "processo": "25351.3691.40/2575 (legenda parcial)",
+   "interessado": "GGALI; mães e famílias de pacientes",
+   "assunto": "RDC com requisitos sanitários de fórmulas dietoterápicas para erros inatos do metabolismo",
+   "tema": [
+    "alimentos",
+    "fórmulas dietoterápicas",
+    "erros inatos do metabolismo",
+    "doenças raras",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cria regulamentação sanitária para fórmulas hoje regularizadas em categoria dispensada de registro, após demanda das famílias desde 2017. Apresentação da GGALI (Talita Antonin).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "6:09:00",
+     "confianca": "alta",
+     "justificativa": "proteção a pacientes vulneráveis; produto de grande importância terapêutica"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "6:44:48",
+     "confianca": "media",
+     "justificativa": "matéria de grande sentido social e sensibilidade da relatora"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente",
+     "ts": "6:47:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "6:49:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente (último a votar)",
+     "ts": "6:52:00",
+     "confianca": "media",
+     "justificativa": "a mesma agência de 20 anos defendendo a saúde do cidadão"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.1.2 P1",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta pelo Diretor-Presidente",
+   "ts": "0:24:31"
+  },
+  {
+   "item": "2.4.3 - Sistema Nacional de Controle de Medicamentos / rastreabilidade (RDC)",
+   "relator": "não identificado",
+   "motivo": "retirado de pauta após pedido de vista conjunto das diretoras Alessandra Soares e Meiruze Freitas; entendimento de que o escopo é maior que o discutido e exige debate mais aprofundado",
+   "ts": "0:24:54"
+  },
+  {
+   "item": "3.4.12, 3.1.3 e 3.4.14",
+   "relator": "não identificado",
+   "motivo": "retirados de pauta pela diretora Cristiane Gomes",
+   "ts": "0:33:30"
+  },
+  {
+   "item": "2.4.17, 3.2.1.4, 3.2.1 P5, 3.5.11, 3.5.12, 3.5.5.1 e 3.5.5 P2 (numeração incerta na legenda)",
+   "relator": "não identificado",
+   "motivo": "retirados de pauta pelo diretor Alex Campos; ele também levantou questão de ordem sobre a participação da quinta diretoria no debate do SNCM",
+   "ts": "0:34:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processo e números de itens parciais ou distorcidos (marcados 'legenda parcial').",
+  "Sem marcadores de tempo no .md: ts calculados por busca de frases na transcrição JSON; ts de relatores e de quem só acompanha são aproximados (confiança media/baixa).",
+  "Reunião da tarde de 15/12/2020 (retomada após sessão solene da manhã); a sessão foi suspensa às 18h e reaberta em 16/12/2020, fora deste vídeo. Os itens 3.x (processos de segunda instância e outros) foram retirados ou não chegaram a ser apreciados neste vídeo; apenas itens 2.x foram deliberados.",
+  "A diretora Alessandra Soares conduziu a sessão a convite do Diretor-Presidente após o requerimento de sigilo; o Diretor-Presidente Antonio Barra Torres votou por último e foi relator dos itens 2.1.1, 2.3.1, 2.3.2 e 2.4.2. Quando presidia, Alessandra Soares só aparece votando onde a legenda registra; ausência de voto dela não significa abstenção.",
+  "Meiruze Freitas assumiu a segunda diretoria acumulando a quarta (decisão da Dicol); Alessandra Soares encerrava o mandato na sexta-feira seguinte. A legenda grafa Cristiane Gomes como Jordan/Jordão e Alex Campos às vezes como Alex Machado.",
+  "Item 3.2.11 teve sigilo deferido e foi apreciado em sessão reservada, sem conteúdo no vídeo; o item 3.5.13 já tivera sigilo deferido na RO 20/2020.",
+  "Numeração dos itens retirados pelo diretor Alex Campos está confusa na legenda; item 2.1.7 não aparece na legenda deste vídeo.",
+  "Sustentações orais com vídeo: Philip Morris Brasil (2.1.5), ABIHPEC (2.1.8), ABIMIP (2.3.4). Itens 2.1.8/2.1.9/2.3.6/2.3.7 e demais pareados (2.1.x com 2.4.x) foram agrupados em um único item."
+ ]
+}

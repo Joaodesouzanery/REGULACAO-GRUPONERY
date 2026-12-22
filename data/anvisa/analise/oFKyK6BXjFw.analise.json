@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "oFKyK6BXjFw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5ª Reunião Extraordinária Pública de 2022",
+  "data": "2022-02-24",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Meiruze Freitas (Diretora substituta, no exercício da presidência)",
+  "diretores_presentes": [
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão aberta às 10h41 e encerrada ao meio-dia e 9 minutos de 24/02/2022; item único, aprovado por unanimidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.5.1",
+   "ts": "0:03:55",
+   "processo": "25351.935086/2021-71 (número ruidoso na legenda)",
+   "interessado": "AstraZeneca do Brasil Ltda.",
+   "assunto": "Avaliação da solicitação de autorização temporária de uso emergencial, em caráter excepcional, do medicamento Evusheld (tixagevimabe + cilgavimabe), anticorpos monoclonais, para profilaxia pré-exposição da covid-19 em imunocomprometidos",
+   "tema": [
+    "autorização de uso emergencial",
+    "covid-19",
+    "medicamento biológico / anticorpos monoclonais",
+    "profilaxia pré-exposição",
+    "farmacovigilância",
+    "boas práticas de fabricação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Após apresentações das áreas técnicas (medicamentos e biológicos, inspeção e fiscalização, farmacovigilância), a relatora votou pela aprovação do uso emergencial para adultos e pediátricos a partir de 12 anos e 40 kg com comprometimento imunológico ou impossibilitados de vacinação, com condições de monitoramento, bula no site da empresa e rotulagem em inglês; benefícios superam riscos. Não substitui vacinação nem serve para tratamento ou profilaxia pós-exposição.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova a autorização de uso emergencial",
+     "ts": "0:53:20",
+     "justificativa": "benefícios conhecidos e potenciais superam os riscos; atende requisitos mínimos de qualidade, segurança e eficácia; lacuna para quem não responde à vacina; exige monitoramento, farmacovigilância e relatórios da empresa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:01:54",
+     "justificativa": "documentação de qualidade satisfatória, BPF certificadas, perfil de segurança com eventos leves a moderados, benefício-risco positivo; destaca que não substitui a vacinação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:21:33",
+     "justificativa": "preenche lacuna para imunocomprometidos e quem não pode se vacinar; sustentação técnica das áreas; farmacovigilância acompanhará efeitos adversos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:23:20",
+     "justificativa": "mais uma estratégia profilática para população específica; evidências de eficácia e perfil de segurança bom; reforça que vacinação segue essencial",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda muito ruidosa: nome do medicamento (Evusheld), nº do processo e nomes de servidores aparecem deturpados; número do processo reconstruído de forma aproximada.",
+  "A diretora Cristiane aparece na legenda como «Cristiane Jordão»; mapeada para «Cristiane Gomes» (lista do config).",
+  "Mencionados na legenda como falantes inferidos Marcus Aurelio Araújo, Marcelo Moreira e Thiago Campos: não votaram (provavelmente servidores/ruído).",
+  "Meiruze Freitas presidiu como substituta e votou como relatora; ts do voto aproximado (início do voto ~0:50:00 a 0:56:00 no vídeo).",
+  "Ts do voto de Cristiane Gomes aproximado (~1:23:20)."
+ ]
+}

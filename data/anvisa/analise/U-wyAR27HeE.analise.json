@@ -1,0 +1,554 @@
+{
+ "meta": {
+  "video_id": "U-wyAR27HeE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12",
+  "data": "2023-08-16",
+  "formato": "presencial/transmissão ao vivo (YouTube)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "12ª Reunião Ordinária Pública da Dicol 2023, aberta às 10h45 de 16/08/2023 e encerrada às 17h25; almoço e café intercalados.",
+   "Alex Campos esteve na manhã e não voltou do almoço por motivo superveniente (pessoal); nos itens da tarde votaram quatro diretores.",
+   "Retirados: 2.1.3 e 2.4.1 (Meiruze Freitas), 2.1.8 e 2.4.4 (Alex Campos, pomadas e produtos para fixar cabelo), 3.5.9.1 e 3.5.9.2 (Daniel Meirelles); recursos de Alex Campos retirados.",
+   "Extrapauta: efeito suspensivo da Bio Essenciale (cosméticos), a ser julgado em circuito deliberativo.",
+   "Sorteios de relatoria na sessão: 2.1.1 e 2.3.1 para Daniel Meirelles, 2.1.2 e 2.3.2 para Alex Campos, 2.1.9 e 2.3.5 para Meiruze Freitas, 2.1.10 para Daniel Meirelles."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Alteracoes de pauta",
+   "ts": "0:33:00",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da pauta com alterações: inclusão do retorno de vista sobre a RDC 204/2017, inclusão da consulta pública da revisão da RDC 511/2021 (farmacopeias estrangeiras), inclusão extrapauta de efeito suspensivo (Bio Essenciale, cosméticos) e retirada dos itens 2.1.3, 2.4.1, 2.1.8, 2.4.4, 3.5.9.1 e 3.5.9.2",
+   "tema": [
+    "institucional",
+    "pauta",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Barra Torres inclui o retorno de vista da RDC 204; Meiruze Freitas retira 2.1.3 e 2.4.1 e propõe o efeito suspensivo da Bio Essenciale como extrapauta no circuito deliberativo; Alex Campos retira 2.1.8 e 2.4.4 (condições temporárias para produtos de fixar e modelar cabelo, as pomadas); Rômison Mota inclui a consulta pública da RDC 511/2021; Daniel Meirelles retira 3.5.9.1 e 3.5.9.2.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "de acordo",
+     "ts": "0:42:25",
+     "justificativa": "Concorda com as alterações de pauta.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "0:42:35",
+     "justificativa": "Concorda com as alterações de pauta.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "de acordo",
+     "ts": "0:42:40",
+     "justificativa": "Concorda com as alterações de pauta.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova",
+     "ts": "0:42:48",
+     "justificativa": "Aprova as alterações propostas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova (declara unanimidade)",
+     "ts": "0:43:00",
+     "justificativa": "Declara aprovadas por unanimidade as alterações de pauta.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.2 (retorno de vista da RO 6/2023)",
+   "ts": "0:34:21",
+   "processo": "25351.940635/2018-20 (revisão da RDC 204/2017; número conforme a legenda)",
+   "interessado": "Anvisa (Segunda Diretoria, GGMED/GESEF); caso das empresas MS S.A. (medicamentos à base de liraglutida) citado como exemplo",
+   "assunto": "Harmonização de entendimento e ampliação do escopo da revisão da RDC 204/2017 (priorização de petições de registro, pós-registro e anuência prévia de pesquisa clínica); retorno do pedido de vista do Diretor-Presidente sobre o voto 109/2023 da Segunda Diretoria",
+   "tema": [
+    "regulação normativa",
+    "priorização de análise de registro de medicamentos",
+    "RDC 204/2017",
+    "voto-vista",
+    "registro de medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por maioria o voto do retorno de vista (não ampliar o escopo; ampliação em novo processo regulatório)",
+   "resumo_voto": "Meiruze Freitas (relatora original) propunha ampliar o escopo da revisão da RDC 204 (arts. 3 e 11). Barra Torres, em voto-vista divergente, defende que o processo em curso (relatoria de Daniel Meirelles) tem objeto restrito: excluir o indeferimento da petição quando a priorização é negada (parágrafo único do art. 11); a ampliação exige novo processo regulatório; segundo a Procuradoria (parecer 056/2023) o art. 3 é taxativo e os indeferimentos dos casos citados seguem a norma vigente.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "voto-vista: diverge da relatora",
+     "ts": "0:34:21",
+     "justificativa": "Entende que o art. 3 da RDC 204 é taxativo, que o processo regulatório em curso tem objeto específico e que a ampliação do escopo deve ocorrer em novo processo; indeferimentos seguem o parágrafo único do art. 11 enquanto vigente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora original (voto 109/2023); vencida",
+     "ts": "1:39:00",
+     "justificativa": "Esclarece que os casos eram só exemplos do problema e que o pedido era ampliar o debate; manifestação final de voto não aparece na legenda, vencida inferida pelo resultado por maioria e pelos demais votos.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o voto-vista (divergência)",
+     "ts": "1:43:00",
+     "justificativa": "Acompanha o voto do Presidente: o problema regulatório do processo é o indeferimento da petição quando a priorização é negada; alteração normativa é consequência, não o problema; relatoria do processo é sua.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto-vista (divergência)",
+     "ts": "1:46:19",
+     "justificativa": "Acompanha o voto do Diretor-Presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o voto-vista (divergência)",
+     "ts": "1:47:30",
+     "justificativa": "Acompanha a divergência: a ampliação não cabe no processo em curso por questão formal; o debate trazido pela relatora deve seguir em processo próprio.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.3.1",
+   "ts": "4:14:08",
+   "processo": "",
+   "interessado": "GGALI (Gerência-Geral de Alimentos); setor de aditivos alimentares",
+   "assunto": "Abertura de processo regulatório e consulta pública (45 dias) para alterar a RDC 778/2023 (aditivos alimentares e coadjuvantes), fixando limite máximo de resíduo de óxido de etileno de 0,01 mg/kg, com dispensa de AIR",
+   "tema": [
+    "regulação normativa",
+    "alimentos",
+    "aditivos alimentares",
+    "óxido de etileno",
+    "consulta pública",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente; CP de 45 dias)",
+   "resumo_voto": "Limite de 0,01 mg/kg para óxido de etileno em aditivos (substância cancerígena e genotóxica sem limite seguro), já praticado nas importações desde 2021; sem risco de desabastecimento; AIR dispensada por baixo impacto; CP de 45 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "4:14:30",
+     "justificativa": "Vota pela abertura do processo, CP de 45 dias e dispensa de AIR; limite de 0,01 mg/kg alinhado ao controle já adotado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "4:33:14",
+     "justificativa": "Segue na íntegra o voto da relatora, elogiando clareza e a equipe da GGALI.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:34:07",
+     "justificativa": "Acompanha integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "4:36:00",
+     "justificativa": "Acompanha na íntegra e declara aprovado por unanimidade; destaca a escassez de servidores da área de alimentos.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.3.2",
+   "ts": "4:36:56",
+   "processo": "",
+   "interessado": "GGALI; setor de óleos e gorduras vegetais",
+   "assunto": "Abertura de processo regulatório e consulta pública (15 dias) para alterar a RDC 481/2021 (óleos e gorduras vegetais): definição de óleo virgem (inclui azeite de oliva virgem), óleos compostos e modificados, hidrogenados e expressão de venda; prazo de até 2 anos para adequação de rótulos",
+   "tema": [
+    "regulação normativa",
+    "alimentos",
+    "óleos e gorduras vegetais",
+    "rotulagem",
+    "consulta pública",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente; CP de 15 dias)",
+   "resumo_voto": "Corrige lacunas e inconsistências da RDC 481 (alinhamento com norma do MAPA e Codex); AIR dispensada por baixo impacto; CP expedita de 15 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "4:37:00",
+     "justificativa": "Vota pela abertura, CP de 15 dias e dispensa de AIR.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "4:50:01",
+     "justificativa": "Segue na íntegra; ressalta a correção de lacunas e a segurança jurídica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:51:12",
+     "justificativa": "Acompanha; informa que a GGALI subiu à Quarta Diretoria o processo do novo marco regulatório de alimentos e embalagens.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "4:52:40",
+     "justificativa": "Acompanha a relatoria e declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 e 2.4.2",
+   "ts": "4:53:41",
+   "processo": "25351.917596/2023-24 (recursos administrativos do relator, retirados); minuta SEI 2529280 (número conforme a legenda)",
+   "interessado": "GGTPS (Gerência-Geral de Tecnologia de Produtos para a Saúde), GGPAF; setor importador de dispositivos médicos",
+   "assunto": "Abertura de processo regulatório e RDC alterando a RDC 751/2022 para admitir a importação de dispositivos médicos regularizados com data de fabricação anterior à regularização (limite de 5 anos, com declaração do detentor); dispensa de AIR, CP e M&ARR; voto do diretor Alex Campos avocado pelo Presidente",
+   "tema": [
+    "regulação normativa",
+    "dispositivos médicos",
+    "importação",
+    "RDC 751/2022",
+    "dispensa de AIR e consulta pública",
+    "urgência"
+   ],
+   "relator": "Antonio Barra Torres (avocou; relatoria original de Alex Campos)",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente)",
+   "resumo_voto": "Produtos fabricados antes do registro, com as mesmas especificações, têm risco sanitário equivalente; a vedação nova gerou cancelamento de cirurgias e risco de desabastecimento; aceita lapso de até 5 anos entre fabricação e regularização, com declaração a cada importação e regra de transição de 90 dias.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator por avocação (voto de Alex Campos), aprova",
+     "ts": "4:54:00",
+     "justificativa": "Avoca o item a pedido do relator original e lê o voto resumido: aprova abertura com dispensas e a minuta de RDC.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:16:43",
+     "justificativa": "Parabeniza o trabalho e segue na íntegra; destaca ganho de competitividade e segurança jurídica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "5:18:30",
+     "justificativa": "Acompanha; destaca o papel da Procuradoria e da Dicol para pacificar interpretação sobre a Lei 6.360/1976.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "5:21:00",
+     "justificativa": "Vota integralmente; produto deve chegar ao Brasil dentro das especificações do registro e das boas práticas.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.9 e 2.3.5",
+   "ts": "5:24:00",
+   "processo": "",
+   "interessado": "COAF (Coordenação de Autorização de Funcionamento de Empresas)",
+   "assunto": "Abertura de processo regulatório e consulta pública (15 dias) para alterar pontualmente a RDC 16/2014 (peticionamento de AFE e AE) e a RDC 275/2019 (AFE e AE de farmácias e drogarias), com dispensa de AIR",
+   "tema": [
+    "regulação normativa",
+    "autorização de funcionamento (AFE/AE)",
+    "farmácias e drogarias",
+    "consulta pública",
+    "dispensa de AIR",
+    "auditoria interna"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente; CP de 15 dias)",
+   "resumo_voto": "Simplifica requisitos para reduzir filas e indeferimentos e atende recomendações do relatório de auditoria 1/2022; CP de 15 dias em vez da dispensa pedida pela área.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "5:24:30",
+     "justificativa": "Vota por abertura, dispensa de AIR e CP de 15 dias, apesar da dispensa proposta pela área.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:33:00",
+     "justificativa": "Elogia a liderança do relator e a conciliação com a auditoria e a Quinta Diretoria.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "5:38:00",
+     "justificativa": "Contextualiza a norma emergencial das filas e vota integralmente com o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "5:44:30",
+     "justificativa": "Acompanha e declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.10 e CP incluída (RDC 511/2021)",
+   "ts": "6:11:09",
+   "processo": "",
+   "interessado": "COIFAR (Coordenação da Farmacopeia)",
+   "assunto": "Abertura de processo regulatório e consulta pública (60 dias) para revisar a RDC 511/2021 (admissibilidade de farmacopeias estrangeiras), incluindo a Farmacopeia do Mercosul, com dispensa de AIR",
+   "tema": [
+    "regulação normativa",
+    "farmacopeia",
+    "medicamentos",
+    "consulta pública",
+    "dispensa de AIR",
+    "Mercosul"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente; CP de 60 dias)",
+   "resumo_voto": "Esclarece quando se usa a Farmacopeia Brasileira e quando as estrangeiras, atualiza a lista de compêndios e usa a norma para internalizar textos do Mercosul; AIR dispensada por baixo impacto.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "6:11:30",
+     "justificativa": "Vota pela abertura com dispensa de AIR e CP de 60 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "6:21:25",
+     "justificativa": "Cumprimenta e segue na íntegra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:21:38",
+     "justificativa": "Acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:21:48",
+     "justificativa": "Acompanha na íntegra e declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.11 e 2.1.12",
+   "ts": "6:22:30",
+   "processo": "",
+   "interessado": "COIFAR; Farmacopeia Brasileira, 6ª edição (CTTs)",
+   "assunto": "Abertura única de processo regulatório para atualização dos compêndios da 6ª edição da Farmacopeia Brasileira (com CP, sem AIR) e abertura única para aprovação de erratas (sem AIR e sem CP)",
+   "tema": [
+    "regulação normativa",
+    "farmacopeia",
+    "atualização periódica",
+    "dispensa de AIR",
+    "medicamentos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente)",
+   "resumo_voto": "Atualizações periódicas fluem pelos comitês técnicos temáticos; um processo único reduz custo administrativo; erratas só corrigem erros menores.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "6:22:50",
+     "justificativa": "Vota pelas duas aberturas únicas conforme descrito.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "6:31:42",
+     "justificativa": "Segue na íntegra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:31:55",
+     "justificativa": "Acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:32:05",
+     "justificativa": "Também acompanha e declara aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.13 e 2.4.7",
+   "ts": "6:32:15",
+   "processo": "25351.923623/2023-06 (conforme a legenda)",
+   "interessado": "GGMED/GCF; Mylan Laboratórios (registro de delamanida); GPCON",
+   "assunto": "Abertura única e instrução normativa para incluir a delamanida na lista de substâncias antimicrobianas de uso sob prescrição da RDC 471/2021, com dispensa de AIR e CP",
+   "tema": [
+    "regulação normativa",
+    "antimicrobianos",
+    "controle de medicamentos",
+    "tuberculose multirresistente",
+    "atualização periódica"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente)",
+   "resumo_voto": "Atualização técnica da lista após registro de medicamento novo indicado para tuberculose multirresistente; controles já existentes; AIR e CP dispensadas.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "6:32:30",
+     "justificativa": "Vota pela abertura única e pela minuta de IN com dispensas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:41:05",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:42:00",
+     "justificativa": "Destaca a importância de ampliar opções para tuberculose resistente e acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:43:22",
+     "justificativa": "Acompanha na íntegra e declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.6",
+   "ts": "6:43:35",
+   "processo": "25351.940635/2018-20 (conforme a legenda)",
+   "interessado": "GGMED, COPEC; associações do setor (genéricos e outras)",
+   "assunto": "Proposta de RDC alterando as RDC 204/2017 e 205/2017 (priorização e doenças raras): indeferimento da petição não priorizada passa a ocorrer em até 45 dias com motivação publicada, ou a petição segue para a fila ordinária pela data de protocolo",
+   "tema": [
+    "regulação normativa",
+    "priorização de análise de registro",
+    "doenças raras",
+    "RDC 204/2017",
+    "RDC 205/2017",
+    "medicamentos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (Alex Campos ausente)",
+   "resumo_voto": "Mantém o indeferimento da petição que não cumpre critérios, mas com motivação divulgada e prazo máximo de 45 dias, após o qual passa à fila ordinária; revisão ampla dos critérios fica para processo próprio (voto 145/2023).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "6:44:20",
+     "justificativa": "Vota pela proposta de RDC como intervenção mínima ao problema regulatório; PGF (parecer 151/2023) não vê óbice.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:58:00",
+     "justificativa": "Acompanha: dá previsibilidade e segurança jurídica ao regulado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:00:00",
+     "justificativa": "Acompanha na íntegra, ressalvando a necessidade de revisão mais ampla da 204 e da 205 e pedindo manter prazos curtos de 20 a 30 dias para pesquisa clínica de doenças raras.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:12:20",
+     "justificativa": "Acompanha o voto e declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1.3 e 2.4.1",
+   "motivo": "Retirados de pauta por Meiruze Freitas.",
+   "ts": "0:33:00"
+  },
+  {
+   "id": "2.1.8 e 2.4.4",
+   "motivo": "Condições temporárias para regularização de produtos de fixar e modelar cabelos (pomadas); retirados por Alex Campos para ajuste da proposta com o setor.",
+   "ts": "0:33:00"
+  },
+  {
+   "id": "3.5.9.1 e 3.5.9.2",
+   "motivo": "Retirados de pauta por Daniel Meirelles.",
+   "ts": "0:33:00"
+  },
+  {
+   "id": "Extrapauta efeito suspensivo Bio Essenciale",
+   "motivo": "Julgamento do mérito do efeito suspensivo remetido ao circuito deliberativo (processos 25351.134434/2022-77 e 25351.145935/2022-89, conforme a legenda).",
+   "ts": "0:33:00"
+  },
+  {
+   "id": "Recursos do relator Alex Campos",
+   "motivo": "Retirados por motivo superveniente de caráter pessoal.",
+   "ts": "4:53:41"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de processos e itens podem estar errados; Rômison Mota aparece como «Robson Rodrigues Mota», Daniel Meirelles como «Daniel Pereira», Meiruze Freitas como «Meirus/Meruzzi».",
+  "O marcador de falantes {..} do .md é inexato e foi ignorado; o texto só tem um marcador de tempo, os ts foram obtidos em data/anvisa/transcricoes/U-wyAR27HeE.json.",
+  "ts de votos de quem só acompanha o relator são aproximados; confiança media.",
+  "No item do retorno de vista, o voto de Meiruze Freitas (vencida) é inferido: ela esclarece sua posição mas a legenda não registra manifestação final.",
+  "Alex Campos votou só nos itens da manhã; sua votação em item 2.1.8/2.4.4 e demais retiradas não ocorreu.",
+  "Os ts de itens com horário da tarde incluem intervalo longo entre 1:53 e 4:14 (almoço e pausas); sessões sigilosas não são tratadas.",
+  "Presidente identificado pelo nome na abertura (Antonio Barra Torres, Diretor-Presidente por mandatos.json)."
+ ]
+}

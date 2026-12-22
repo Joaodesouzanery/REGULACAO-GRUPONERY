@@ -1,0 +1,934 @@
+{
+ "meta": {
+  "video_id": "rWWtldnF42g",
+  "fonte": "legenda automática do YouTube em um único bloco (marcadores internos ausentes); falantes pouco identificados; ts reconstruídos de data/anvisa/transcricoes/rWWtldnF42g.json; ts de quem acompanha o relator são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª Reunião Ordinária Pública (2020)",
+  "data": "2020-02-18",
+  "formato": "presencial, transmitida pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Abertura às 10h14 (legenda inicia em 0:19:59); intervalo para almoço entre ≈3:25:12 e 5:14:30; encerramento às 17h49 (≈7:55:54 do vídeo), seguido de sessão reservada.",
+   "Colegiado reduzido a três diretores; Fernando Mendes Garcia Neto aparece como «Fernando Mendes» na legenda.",
+   "Alterações de pauta aprovadas por unanimidade: retirados 3.2.1.1 e 3.3.2.3; mantidos 2.4.3 a 2.4.7 (para ouvir manifestação oral), 3.2.7.1, 3.3.2.4 e 3.3.2.7.",
+   "Manifestações orais nos itens 2.4.1 (seis entidades), 2.4.2 (quatro), 2.4.3 a 2.4.7 (Abimed) e 2.4.8 (Sociedade Brasileira de Retina e Vítreo); sustentação do recorrente em 3.2.1.2."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.1.1 (requerimento de sigilo)",
+   "ts": "0:24:01",
+   "processo": "",
+   "interessado": "Requerente do sigilo (não identificado na legenda)",
+   "assunto": "Requerimento de apreciação em sigilo do item 3.1.1.1 (recurso); sigilo acatado",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "sigilo acatado por unanimidade",
+   "resumo_voto": "Relator posiciona-se por acatar o requerimento de sigilo; item apreciado em sessão reservada.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:24:12",
+     "confianca": "media",
+     "justificativa": "propõe acatar o requerimento de sigilo"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:24:19",
+     "confianca": "baixa",
+     "justificativa": "vota com o relator (fala quase inaudível na legenda)"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:30",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.2 (requerimento de sigilo)",
+   "ts": "0:24:42",
+   "processo": "",
+   "interessado": "Requerente do sigilo (não identificado na legenda)",
+   "assunto": "Requerimento de apreciação em sigilo do item 3.1.1.2 (recurso); sigilo acatado",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "sigilo acatado por unanimidade",
+   "resumo_voto": "Relator posiciona-se por acatar o requerimento de sigilo.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, acata o sigilo",
+     "ts": "0:24:45",
+     "confianca": "media",
+     "justificativa": "propõe acatar o requerimento de sigilo"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:24:52",
+     "confianca": "baixa",
+     "justificativa": "complementa a presidência/acompanha (fala pouco clara)"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:57",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.2 (requerimento de sigilo)",
+   "ts": "0:25:14",
+   "processo": "25000.005706/88-86 (processo do recurso Belphar, ver item 3.2.1.2)",
+   "interessado": "Belphar (recorrente do item 3.2.1.2)",
+   "assunto": "Requerimento de apreciação em sigilo do item 3.2.1.2; sigilo rejeitado",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "resumo_voto": "Relator consulta os colegas sobre o sigilo; o requerimento foi rejeitado e o recurso foi julgado em sessão pública (item 3.2.1.2).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, rejeita o sigilo",
+     "ts": "0:25:24",
+     "confianca": "baixa",
+     "justificativa": "posição do relator inferida do resultado (fala pouco audível)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:25:35",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:25:40",
+     "confianca": "media",
+     "justificativa": "acompanha, rejeição por unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.5.1",
+   "ts": "0:27:06",
+   "processo": "25351.944182/2019-91 (legenda: «25 35 1.94 418 2/2019 traço 91»)",
+   "interessado": "Anvisa / GGREG (Gabriele Trancoso, gerente-geral); Decreto 10.139/2019",
+   "assunto": "Abertura de processo regulatório para revisão e consolidação dos atos normativos da Anvisa (Decreto 10.139/2019) e apresentação dos resultados do GT com proposta de portaria sobre competências e procedimentos; voto 006/2020",
+   "tema": [
+    "revisão e consolidação de atos normativos",
+    "Decreto 10.139/2019",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública",
+    "institucional"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova abertura de processo geral para revisão de ~2 mil normas (923 da Anvisa), relatório final do GT e minuta de portaria; dispensa AIR e consulta pública por urgência dos prazos do decreto (primeira etapa até maio/2020, última até maio/2021); relatoria mantida com o relator, sem sorteio.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:50:07",
+     "confianca": "alta",
+     "justificativa": "urgência dos prazos do Decreto 10.139/2019; revisão sem alteração de mérito justifica dispensa de AIR e CP"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (fala quase inaudível)",
+     "ts": "0:51:42",
+     "confianca": "baixa",
+     "justificativa": "registrou antes elogio à equipe e ao alinhamento com a nova proposta do governo"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:51:50",
+     "confianca": "alta",
+     "justificativa": "elogia a equipe de regulamentação; acompanha relatório e voto"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2",
+   "ts": "0:52:08",
+   "processo": "25351.230253/2016-11 (legenda)",
+   "interessado": "Assessoria do SNVS (SNVS/Anvisa); CGSIM; Lei 13.874/2019 e Decreto 10.178/2019",
+   "assunto": "Abertura de processo regulatório para revisão da RDC 153/2017 (grau de risco das atividades econômicas para licenciamento sanitário) e da IN 16/2017 (CNAE por risco); voto 32/2020",
+   "tema": [
+    "classificação de risco de atividades econômicas",
+    "licenciamento sanitário",
+    "liberdade econômica",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova abertura do processo e dispensa de AIR por urgência (prazo do Decreto 10.178 até 1/7/2020), mas exige consulta pública, ainda que com prazo reduzido; relatoria vai a Alessandra Soares (diretoria supervisora), sem sorteio.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova (com consulta pública)",
+     "ts": "1:12:15",
+     "confianca": "alta",
+     "justificativa": "adequação à Lei 13.874/2019 e Decreto 10.178; CP indispensável pelo alcance sobre saúde e economia"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:12:30",
+     "confianca": "alta",
+     "justificativa": "acompanha; celebra tema transversal e ganho de força de trabalho"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:12:58",
+     "confianca": "media",
+     "justificativa": "acompanha o relator (declara unanimidade)"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1 e 2.3.2",
+   "ts": "1:13:55",
+   "processo": "25351.901270/2020-32 e 25351.901277/2020-54 (legenda)",
+   "interessado": "GGTOX (Gerência-Geral de Toxicologia)",
+   "assunto": "Propostas de consulta pública para alteração de monografias de ingredientes ativos de agrotóxicos (2.3.1: abamectina, clorotalonil, prohexadiona cálcica) e domissanitários/preservantes de madeira (2.3.2: lista de ingredientes ativos, nomes incertos na legenda, entre eles folpete); votos 28/2020",
+   "tema": [
+    "agrotóxicos",
+    "monografias de ingredientes ativos",
+    "consulta pública",
+    "toxicologia",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (consultas públicas de 60 dias)",
+   "resumo_voto": "Submete as propostas de CP à deliberação, com prazo de 60 dias para manifestação da sociedade.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova CPs de 60 dias",
+     "ts": "1:16:12",
+     "confianca": "alta",
+     "justificativa": "propostas da GGTOX de atualização das monografias (RDC 165/2003)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:17:04",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:17:08",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:17:22",
+   "processo": "25351.787359/2011-34 (legenda)",
+   "interessado": "GELAS/Anvisa (gerência de laboratórios, Nélio César de Aquino); Rede Brasileira de Laboratórios Analíticos em Saúde (Reblas); setor produtivo",
+   "assunto": "Proposta de RDC sobre funcionamento, habilitação na Reblas e credenciamento de laboratórios analíticos que realizam análises de produtos sujeitos à vigilância sanitária (CP 632/2019; 83 respondentes, 1.055 contribuições)",
+   "tema": [
+    "laboratórios analíticos",
+    "Reblas",
+    "pós-mercado",
+    "análise fiscal",
+    "regulação normativa",
+    "vista"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "pedido de vista da diretora Alessandra Soares",
+   "resumo_voto": "Relator vota pela aprovação da RDC (habilitação obrigatória só para laboratórios prestadores de serviço; transmissão de dados sob demanda por IN; vigência 4 anos); manifestações orais de Sindusfarma, Abifisa, Abihpec, Abiquifi/genéricos (nome incerto), Alanac e USP, a maioria pedindo mais prazo/nova CP; Alessandra pede vista.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova a RDC",
+     "ts": "2:31:35",
+     "confianca": "alta",
+     "justificativa": "pós-mercado precisa ser fortalecido em contrapartida à desburocratização do pré-mercado; proposta flexibilizada após CP"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "2:32:05",
+     "confianca": "alta",
+     "justificativa": "dúvidas após apresentação e manifestações do setor (minuta só disponibilizada em 13/2)"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "não registrado (item em vista)",
+     "ts": "2:32:23",
+     "confianca": "baixa",
+     "justificativa": "sem manifestação na legenda; vista concedida"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "2:32:31",
+   "processo": "25351.494647/2015-91 (legenda)",
+   "interessado": "GGSTO/Anvisa (João Batista Júnior, gerente); Sindusfarma, UFRGS, Casa Hunter, Apollo Sampaio Advogados (manifestações orais)",
+   "assunto": "Proposta de RDC sobre registro de produtos de terapias avançadas de origem humana (terapia celular, gênica e engenharia tecidual)",
+   "tema": [
+    "terapias avançadas",
+    "registro de medicamentos",
+    "terapia gênica",
+    "doenças raras",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Marco regulatório do registro de terapias avançadas (classe 1 e 2, registro sob termo de compromisso, categoria prioritária, revisão da norma em 2 anos); relator emocionado cita pacientes com doenças raras.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "3:15:23",
+     "confianca": "alta",
+     "justificativa": "convergência com agências internacionais; acesso a terapias para doenças raras e lacuna regulatória"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:16:00",
+     "confianca": "alta",
+     "justificativa": "acompanha integralmente; parabeniza a gerência (competência, mérito e forma)"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:22:00",
+     "confianca": "media",
+     "justificativa": "acompanha completamente; declara aprovação por unanimidade (menciona resposta à crise do coronavírus)"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3 a 2.4.7",
+   "ts": "5:14:30",
+   "processo": "",
+   "interessado": "Abimed (Angélica Garuti Marques, manifestação oral); GGTPS",
+   "assunto": "Consultas públicas 709, 710, 735 e 736 (avaliação da conformidade de seringas, agulhas e equipos de infusão; simplificação de alterações pós-registro de produtos para saúde); itens mantidos em pauta a pedido do relator para ouvir a manifestação oral",
+   "tema": [
+    "produtos para saúde",
+    "avaliação da conformidade",
+    "seringas e agulhas",
+    "pós-registro",
+    "manifestação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "sem deliberação registrada na transcrição (apenas manifestação oral)",
+   "resumo_voto": "Abimed pede que as propostas sejam aprovadas hoje, para garantir o abastecimento e evitar impacto na avaliação de conformidade pelo Inmetro.",
+   "votos": []
+  },
+  {
+   "id": "2.4.8",
+   "ts": "5:17:37",
+   "processo": "25351.912474/2019-65 (legenda)",
+   "interessado": "Ministério da Saúde (Conitec/Decit); Roche; Bayer; Sociedade Brasileira de Retina e Vítreo (manifestação oral)",
+   "assunto": "Prorrogação do prazo da RDC 111/2016 (uso do bevacizumabe/Avastin off-label no SUS para degeneração macular relacionada à idade, DMRI); voto-vista de Fernando Garcia (vista concedida na ROP 22/2019, 8/10/2019); relatoria original de William Dib, depois do Diretor-Presidente",
+   "tema": [
+    "bevacizumabe",
+    "DMRI",
+    "uso excepcional no SUS",
+    "farmacovigilância",
+    "medicamentos",
+    "voto-vista"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "prorrogação reprovada por maioria; RDC 111/2016 extinta pelo decurso do prazo",
+   "resumo_voto": "Voto-vista de Fernando Garcia diverge do relator: sem dados de acompanhamento do uso, pedido intempestivo, notas técnicas contrárias da GPBIO e GFARM e alternativa registrada (aflibercepte); a prorrogação não é concedida.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "voto-vista: diverge do relator, nega a prorrogação",
+     "ts": "5:31:42",
+     "confianca": "alta",
+     "justificativa": "ausência de dados de eficácia, segurança e qualidade da fração; pedido fora do prazo; notas técnicas contrárias"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o voto-vista (diverge do relator)",
+     "ts": "5:32:13",
+     "confianca": "alta",
+     "justificativa": "acompanha o diretor Fernando"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, vencido (voto pela prorrogação)",
+     "ts": "5:32:18",
+     "confianca": "baixa",
+     "justificativa": "voto 10/2019 pela prorrogação por 3 anos; legenda registra «eu também acompanho», mas o resultado foi «por maioria»: inferido vencido"
+    }
+   ]
+  },
+  {
+   "id": "2.4.9",
+   "ts": "5:32:29",
+   "processo": "25351.937065/2016-42",
+   "interessado": "GGMON/GEMOB (Leonardo Leitão, gerente de biovigilância); SNVS",
+   "assunto": "Proposta de RDC que institui o Sistema Nacional de Biovigilância (células, tecidos e órgãos humanos); CP 501/2018; voto 9/2020",
+   "tema": [
+    "biovigilância",
+    "células tecidos e órgãos",
+    "eventos adversos",
+    "segurança do paciente",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Primeiro marco regulatório de biovigilância: notificação obrigatória, evento adverso grave em 24 h, responsável de biovigilância nos serviços; prazo de adequação até 1/7/2020.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "6:03:43",
+     "confianca": "alta",
+     "justificativa": "estabelece responsabilidades, prazos e fluxos; aumento das notificações reduz riscos e custos ao SUS"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "6:04:35",
+     "confianca": "alta",
+     "justificativa": "parabeniza a área e acompanha"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:04:47",
+     "confianca": "media",
+     "justificativa": "acompanha; declara unanimidade"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.1",
+   "ts": "6:05:06",
+   "processo": "25351.942824/2019-18 (legenda)",
+   "interessado": "Laboratórios Osório de Morais Ltda (recorrente)",
+   "assunto": "Recurso administrativo: efeito suspensivo contra cancelamento dos certificados de BPF de medicamentos (Resolução RE 2.832/2019) após inspeção da Visa/MG",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "boas práticas de fabricação",
+    "fiscalização e sanções",
+    "medicamentos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "retirada do efeito suspensivo, aprovada por unanimidade",
+   "resumo_voto": "Retira o efeito suspensivo do recurso, pelo risco sanitário (não conformidades em água, produção, validação e controle de qualidade; correções ainda em curso).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, retira o efeito suspensivo",
+     "ts": "6:12:49",
+     "confianca": "alta",
+     "justificativa": "risco sanitário e não conformidades ainda em correção (art. 17, §1º, RDC 266/2019)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:13:23",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "6:13:28",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.2",
+   "ts": "6:13:47",
+   "processo": "25000.005706/88-86 (legenda; incerto)",
+   "interessado": "Belphar Ltda (recorrente; sustentação oral desistida/breve)",
+   "assunto": "Recurso contra indeferimento da renovação de registro do similar Plabel (cloridrato de metoclopramida) por falta do relatório periódico de farmacovigilância (RPF); voto 12/2020",
+   "tema": [
+    "recursos administrativos",
+    "renovação de registro",
+    "medicamentos similares",
+    "farmacovigilância",
+    "RDC 60/2014"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso provido, aprovado por unanimidade",
+   "resumo_voto": "Dá provimento: a exigência do RPF na renovação foi suprimida pela RDC 317/2019 e a diretoria já afastara indeferimentos sumários; a empresa pede súmula da Dicol para orientar os técnicos.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, dá provimento",
+     "ts": "6:21:37",
+     "confianca": "alta",
+     "justificativa": "alinha-se a deliberações anteriores e à revogação do único artigo que exigia o RPF"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:22:45",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:22:50",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1.3",
+   "ts": "6:23:03",
+   "processo": "25351.470562/2014-37 (legenda)",
+   "interessado": "Prati-Donaduzzi e Cia Ltda (recorrente)",
+   "assunto": "Recurso contra indeferimento do registro do genérico atorvastatina cálcica comprimido revestido (falhas de controle de qualidade, dissolução e validação); voto 12/2020",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamento genérico",
+    "controle de qualidade",
+    "atorvastatina"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso não provido, aprovado por unanimidade",
+   "resumo_voto": "Nega provimento: ausência de controle de benzeno no IFA, especificação de dissolução inadequada, falta de controle de solvente residual e validação incompleta do método; não cabia exigência (art. 2º, RDC 204/2005).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega provimento",
+     "ts": "6:32:20",
+     "confianca": "alta",
+     "justificativa": "falhas incontestáveis de qualidade que não cabem em exigência"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:32:26",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:32:32",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.2.1",
+   "ts": "6:32:46",
+   "processo": "25351.430952/2010-31 (legenda)",
+   "interessado": "Sanofi Medley Farmacêutica Ltda (recorrente)",
+   "assunto": "Recurso contra multa por propaganda de sibutramina (material de revisão científica sem caráter exclusivamente técnico); GGREC não conheceu por intempestividade e reduziu a multa de R$ 150 mil para R$ 75 mil; voto 06/2020",
+   "tema": [
+    "recursos administrativos",
+    "propaganda de medicamentos",
+    "multa",
+    "prescrição intercorrente",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso não provido, aprovado por unanimidade (com proposta de IN)",
+   "resumo_voto": "Mantém a multa de R$ 75 mil, afasta prescrição intercorrente; propõe instrução normativa listando temas que a GGREC deve submeter à Dicol (art. 25 da RDC 266/2019), começando por extinção/redução de multa e decisões não unânimes.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega provimento e propõe IN",
+     "ts": "6:43:21",
+     "confianca": "alta",
+     "justificativa": "atos de apuração interromperam a prescrição; dosimetria correta (infração leve, empresa de grande porte)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:43:44",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator, inclusive a proposta da IN"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator, inclusive a IN",
+     "ts": "6:43:50",
+     "confianca": "media",
+     "justificativa": "acompanha o voto e a proposta normativa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1",
+   "ts": "6:44:01",
+   "processo": "25758.204278/2011-20 (legenda)",
+   "interessado": "Infraero (recorrente)",
+   "assunto": "Recurso contra multa de R$ 18 mil dobrada para R$ 36 mil (reincidência) por resíduos sólidos no terminal de cargas do aeroporto de Campinas (Teca); alegação de prescrição; voto 23/2020",
+   "tema": [
+    "recursos administrativos",
+    "resíduos sólidos",
+    "aeroportos",
+    "prescrição",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso não provido, aprovado por unanimidade",
+   "resumo_voto": "Rejeita prescrição (atos interromperam o prazo) e mantém a multa de R$ 36 mil.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega provimento",
+     "ts": "6:53:05",
+     "confianca": "alta",
+     "justificativa": "materialidade e autoria comprovadas; sem prescrição"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:53:30",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:53:38",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.2",
+   "ts": "6:53:49",
+   "processo": "25751.073136/2009-11 (legenda)",
+   "interessado": "América Latina Logística / Rumo Malha Sul (recorrente)",
+   "assunto": "Recurso contra multa por contratar empresa de limpeza sem autorização de funcionamento (AFE) em terminal ferroviário/portuário (RDC 345/2002); alegação de prescrição",
+   "tema": [
+    "recursos administrativos",
+    "autorização de funcionamento de empresa",
+    "fiscalização e sanções",
+    "transporte ferroviário",
+    "prescrição"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso não provido, aprovado por unanimidade",
+   "resumo_voto": "Mantém multa (valor lido «6 mil reais», incerto): responsabilidade de quem contrata empresa irregular (art. 3º, Lei 6.437/77); sem prescrição.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega provimento",
+     "ts": "7:01:30",
+     "confianca": "alta",
+     "justificativa": "responsabilidade por contratar empresa sem AFE; infração leve; sem prescrição"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:01:47",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:01:53",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.3",
+   "ts": "7:02:11",
+   "processo": "25749.514361/2010-81 (legenda)",
+   "interessado": "Funcional Prestadora de Serviços Técnicos Ltda (recorrente)",
+   "assunto": "Recurso contra multa por não apresentar AFE de empresa prestadora de serviços em aeroporto (contratada pela TAM, Campo Grande); alegação de prescrição intercorrente",
+   "tema": [
+    "recursos administrativos",
+    "autorização de funcionamento de empresa",
+    "aeroportos",
+    "multa",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso parcialmente provido, aprovado por unanimidade; autos encaminhados à Procuradoria por dúvida sobre ponto da fundamentação",
+   "resumo_voto": "Reduz a multa para R$ 12 mil (porte médio, grupo 3, conforme nota da PF); a procuradora pede esclarecimento sobre responsabilização da TAM e os autos seguem à Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, parcial provimento (multa a R$ 12 mil)",
+     "ts": "7:12:10",
+     "confianca": "alta",
+     "justificativa": "ajuste ao real porte econômico da empresa; sem prescrição"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:12:24",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:12:26",
+     "confianca": "media",
+     "justificativa": "acompanha o relator; encaminha autos à Procuradoria"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.4",
+   "ts": "7:16:08",
+   "processo": "25759.432381/2010-24 (legenda)",
+   "interessado": "Irmandade da Santa Casa de Misericórdia de São Paulo (recorrente)",
+   "assunto": "Recurso contra multa por importação de produto não regularizado (Helix SF-20, reagente para citometria de fluxo, RDC 81/2008); voto 11/2020",
+   "tema": [
+    "recursos administrativos",
+    "importação",
+    "produtos para diagnóstico in vitro",
+    "multa",
+    "fiscalização e sanções"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso parcialmente provido, aprovado por unanimidade",
+   "resumo_voto": "Parcial retratação: multa reduzida a R$ 2 mil, dobrada para R$ 4 mil pela reincidência, considerando a natureza filantrópica da instituição.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, parcial retratação (multa a R$ 4 mil)",
+     "ts": "7:23:10",
+     "confianca": "alta",
+     "justificativa": "capacidade econômica deve considerar função social de entidade beneficente"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:23:24",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:23:28",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.2.10.1",
+   "ts": "7:23:53",
+   "processo": "25351.614088/2015-75 (legenda)",
+   "interessado": "Empresa de central de atendimento (nome incerto na legenda, «Centro de Contato»/«Telemática e Marketing») contratada pela Anvisa",
+   "assunto": "Recurso contra sanção contratual (contrato 01/2014, central de atendimento da Anvisa): ausência de analista dedicado por 62 dias e indisponibilidade de sistema; voto 21/2020",
+   "tema": [
+    "recursos administrativos",
+    "contratos administrativos",
+    "sanção contratual",
+    "multa",
+    "institucional"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "recurso não provido, aprovado por unanimidade",
+   "resumo_voto": "Mantém a multa (cerca de R$ 24 mil, valor exato incerto): culpa da contratada, inadimplemento incontroverso e dosimetria conforme o contrato.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega provimento",
+     "ts": "7:35:21",
+     "confianca": "alta",
+     "justificativa": "inadimplemento contratual não contestado; falha evitável"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:35:34",
+     "confianca": "alta",
+     "justificativa": "acompanha o relator"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:35:42",
+     "confianca": "media",
+     "justificativa": "acompanha o relator"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.6",
+   "ts": "7:35:53",
+   "processo": "25351.946431/2019-83 (legenda)",
+   "interessado": "RCC Indústria e Comércio de Cosméticos Eireli (recorrente); Visa estadual/municipal",
+   "assunto": "Pedido de retirada do efeito suspensivo de recurso contra recolhimento do shampoo Ecoplus (rótulo com notificação cancelada); voto 13/2020",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "cosméticos",
+    "recolhimento de produto",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "efeito suspensivo mantido, aprovado por unanimidade",
+   "resumo_voto": "Relatora mantém o efeito suspensivo: o parecer técnico não demonstrou risco sanitário (suspeita de formaldeído não confirmada; produto liberado pela Visa local; fórmula nova sem ingredientes alergênicos); mérito será julgado depois.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, mantém o efeito suspensivo",
+     "ts": "7:46:30",
+     "confianca": "alta",
+     "justificativa": "art. 17 da RDC 266/2019: retirada exige risco sanitário evidenciado"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "7:47:40",
+     "confianca": "alta",
+     "justificativa": "acompanha a relatora"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:47:45",
+     "confianca": "media",
+     "justificativa": "acompanha a relatora"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta: CP 775/2020 (RDC 203/2017)",
+   "ts": "7:48:30",
+   "processo": "25351.312879/2016-74 (legenda)",
+   "interessado": "Ministério da Saúde (Ofício 220/2020); importação excepcional de produtos sem registro",
+   "assunto": "Inclusão em pauta e prorrogação por 15 dias da CP 775/2020 (revisão da RDC 203/2017, importação em caráter excepcional de produtos sem registro)",
+   "tema": [
+    "extrapauta",
+    "consulta pública",
+    "importação excepcional",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "inclusão e prorrogação aprovadas por unanimidade (prazo total de 30 dias)",
+   "resumo_voto": "A pedido do Ministério da Saúde (elaborando contribuições), prorroga o prazo em 15 dias.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, propõe prorrogação",
+     "ts": "7:52:06",
+     "confianca": "alta",
+     "justificativa": "pedido do Ministério da Saúde, que prepara contribuição"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "concorda com a inclusão e a prorrogação",
+     "ts": "7:52:57",
+     "confianca": "alta",
+     "justificativa": "concorda com a extensão do prazo"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "concorda com a inclusão e a prorrogação",
+     "ts": "7:53:05",
+     "confianca": "media",
+     "justificativa": "apoia a proposta"
+    }
+   ]
+  },
+  {
+   "id": "Questão de ordem (expediente 33.6171/19-7)",
+   "ts": "7:53:39",
+   "processo": "expediente 33.6171/19-7",
+   "interessado": "Empresa não identificada na legenda",
+   "assunto": "Questão de ordem de Fernando Garcia: confirmar a retirada do efeito suspensivo do recurso do expediente 33.6171/19-7 (item 3.2.2.3 da ROP 01/2020), pois não havia decisão judicial sobre o caso",
+   "tema": [
+    "recursos administrativos",
+    "efeito suspensivo",
+    "questão de ordem"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "observação acolhida e registrada em ata",
+   "resumo_voto": "Esclarece que a decisão judicial citada à época pelo procurador substituto não se referia a esse processo; a Dicol não retoma o mérito.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "suscita a questão de ordem",
+     "ts": "7:53:50",
+     "confianca": "media",
+     "justificativa": "pede confirmação da retirada do efeito suspensivo; não há decisão judicial"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acolhe a observação",
+     "ts": "7:54:20",
+     "confianca": "media",
+     "justificativa": "observação constará em ata"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.2.1.1",
+   "motivo": "retirado de pauta por Fernando Garcia (problemas no sistema interno)",
+   "ts": "0:22:40"
+  },
+  {
+   "id": "3.3.2.3",
+   "motivo": "retirado de pauta por Antonio Barra Torres (aguarda diligências)",
+   "ts": "0:21:30"
+  },
+  {
+   "id": "item não identificado após 3.1.1.2",
+   "motivo": "anunciado como retirado ao fim dos requerimentos de sigilo",
+   "ts": "0:25:08"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática em bloco único: nomes, números de processo e valores de multa podem estar errados; números de processo conferidos só pela leitura da legenda.",
+  "Diretor-Presidente não nomeado na legenda: quem preside e vota por último é Antonio Barra Torres (Presidente Substituto de 19/12/2019 a 04/11/2020, conforme mandatos.json); votos dele em itens de seguidor têm confiança media.",
+  "Item 2.4.8: legenda registra Barra Torres dizendo «eu também acompanho», mas o resultado anunciado foi «por maioria»; o voto de Barra Torres foi inferido como vencido (confiança baixa).",
+  "Itens 2.4.3 a 2.4.7: não há deliberação registrada na transcrição, só manifestação da Abimed.",
+  "Item 3.2.3.3: após a votação, a Procuradoria pediu esclarecimento e os autos foram encaminhados a ela; não está claro se a decisão foi suspensa.",
+  "Votos de Alessandra Soares nos itens 2.1.1 e de sigilo têm fala quase inaudível na legenda; item 2.4.1 ficou em vista (voto de Fernando Garcia não registrado).",
+  "Itens de sigilo 3.1.1.1 e 3.1.1.2 e a sessão reservada final não foram transmitidos; recorrentes e processos desses itens não constam.",
+  "Nomes de entidades dos oradores do item 2.4.1 (Abifisa, associação de genéricos) incertos na legenda."
+ ]
+}

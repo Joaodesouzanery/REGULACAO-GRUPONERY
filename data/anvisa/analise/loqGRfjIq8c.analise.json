@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "loqGRfjIq8c", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª reunião extraordinária pública (2021)", "data": "2021-04-26", "formato": "presencial/transmissão ao vivo (canais da Anvisa e EBC)",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente; não nomeado na legenda, inferido por mandatos.json)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Cristiane Gomes", "Alex Campos", "Rômison Mota"],
+    "ausentes": [],
+    "observacoes": ["Título do vídeo indica 2021-04-27; a fala de abertura informa 26 de abril de 2021, 18h04, e o encerramento ocorre às 23h02 (vídeo publicado/arquivado em 27/04).", "Pauta com item único: 2.5.1, análise de 10 pedidos de autorização excepcional e temporária de importação e distribuição da vacina Sputnik V (Lei 14.124/2021, RDC 476/2021).", "Apresentações técnicas de Gustavo Mendes (GGMED), Ana Carolina Moreira (GGFIS, inspeção na Rússia) e Susy Marri Gomes (GGMON, farmacovigilância), todas com recomendação de não autorizar.", "Após o voto do relator, Cristiane Gomes propôs fase de debate antes dos votos e Meiruze Freitas propôs que a discussão começasse pela 2ª Diretoria; aprovado pela mesa.", "Rômison Mota citou decisão do ministro Ricardo Lewandowski (STF) do mesmo dia sobre os prazos dos pedidos."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1", "ts": "0:03:33",
+      "processo": "(10 pedidos de importação excepcional; números não legíveis na legenda)", "interessado": "Estados importadores: Bahia, Acre, Rio Grande do Norte, Maranhão, Mato Grosso, Piauí, Ceará, Sergipe, Pernambuco e Rondônia (lista da legenda, com trecho incerto)",
+      "assunto": "Análise de pedidos de autorização excepcional e temporária para importação e distribuição da vacina Sputnik V (Lei 14.124/2021 e RDC 476/2021); vacina de vetor adenoviral (Ad26 e Ad5), cerca de 29,6 milhões de doses",
+      "tema": ["registro_medicamentos", "vacina covid-19 / Sputnik V", "importação excepcional e temporária", "regulamentação", "boas práticas de fabricação / inspeção", "farmacovigilância"],
+      "relator": "Alex Campos", "resultado": "aprovado por unanimidade o voto do relator: não autorizar, neste momento, a importação e distribuição da Sputnik V solicitada pelos estados",
+      "resumo_voto": "Sem o relatório técnico da autoridade estrangeira exigido pelo art. 16 da Lei 14.124/2021 e sem substituto suficiente, e com base nas três áreas técnicas, o relator vota pela não autorização: adenovírus replicantes detectados em todos os lotes do componente 2, falta de estudos de biodistribuição e toxicidade reprodutiva, falhas de desenho do estudo de fase 3, caracterização e controle de qualidade insuficientes, escala laboratorial (5 L) versus comercial (1.000 L) sem comparabilidade, inspeção na Rússia sem acesso ao Instituto Gamaleya, validação de filtração esterilizante pendente e risco de erro de aplicação por rotulagem em cirílico. Ressalva que é retrato do momento e novos pedidos/dados podem ser analisados; processos remanescentes (Amapá, Tocantins, Maricá, Niterói) seguem em prazo.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, não autoriza a importação neste momento", "ts": "2:44:55", "justificativa": "ausência do relatório técnico (art. 16 §3º da Lei 14.124/2021 e RDC 476/2021); incertezas de qualidade, segurança e eficácia; adenovírus replicantes; princípio da precaução; análise não pode ser meramente cartorial", "tom": "firme, com apelo ao acesso e à precaução", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "5:00:25", "justificativa": "no debate (a partir de 2:51:49) detalhou o marco legal (Lei 14.124, RDC 475 e 476), a falta de dados de qualidade, eficácia e segurança, os riscos da replicação do adenovírus e a ausência de estudo de toxicidade reprodutiva; ressalvou que novos dados podem permitir nova análise", "tom": "técnico e detalhado", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o voto do relator", "ts": "5:00:15", "justificativa": "propôs o debate prévio (2:48:00); no debate (3:53:36) destacou segurança, replicação adenoviral e dados insuficientes; defende cumprir a Lei 14.124 e a missão de proteger a saúde", "tom": "cauteloso, favorável a mais imunizantes desde que seguros", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o voto do relator", "ts": "5:00:06", "justificativa": "no debate (4:05:50) disse que a Anvisa não pode abrir mão de sua competência; citou a decisão de Lewandowski (STF) e apontou adenovírus replicante e falta de demonstração de representatividade da escala comercial como evidências da própria empresa; voto de acordo com as três áreas técnicas", "tom": "objetivo", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente o voto do relator", "ts": "5:00:28", "justificativa": "no debate (4:12:44) invocou a missão institucional de proteger a saúde, os requisitos mínimos da RDC 476, as três recomendações técnicas contrárias, a ausência do relatório técnico, a não inspeção do Instituto Gamaleya e os adenovírus replicantes; nomeado na legenda apenas como diretor-presidente, atribuição por mandatos.json", "tom": "firme", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muito ruído (nomes, números e palavras trocados); trechos citados são paráfrases fiéis ao sentido.",
+    "Presidente da sessão não nomeado na legenda (fala como «diretor-presidente»): atribuído a Antonio Barra Torres por mandatos.json (Diretor-Presidente titular desde 05/11/2020); confiança media.",
+    "Nomes de diretores corrigidos para a lista canônica: «Cristiane Rose Jordão Gomes» = Cristiane Gomes; «Meruzzi/Miro de Souza Freitas» = Meiruze Freitas; «Robson Mota» = Rômison Mota; «Alex Machado Campos» = Alex Campos.",
+    "Os rótulos de falante da legenda listam Marcus Aurelio Araújo, Marcelo Moreira, Daniela Marreco e Thiago Campos, mas não houve voto deles: Daniela é citada como ouvidora substituta ou assessora de gabinete e os demais são ruído do inferidor de falantes; não incluídos como votantes.",
+    "Lista de estados do voto está truncada na legenda («Mato Grosso Do Piauí»): possível Mato Grosso e Piauí, ou Mato Grosso do Sul; não confirmado. Números dos processos não legíveis.",
+    "Rômison Mota consta em mandatos.json como Diretor Substituto até 08/11/2020 e Diretor (4ª Diretoria) desde 20/07/2021; em abr/2021 atua como membro da Dicol (provável substituto/interino da 4ª Diretoria), situação funcional não confirmada.",
+    "Minutos dos votos finais (5:00:06 a 5:00:28) são exatos da sequência de votação; a fala de cada diretor no debate está citada pelo minuto de início aproximado."
+  ]
+}

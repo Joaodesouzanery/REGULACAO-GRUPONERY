@@ -1,0 +1,986 @@
+{
+ "meta": {
+  "video_id": "dhQ1Z1Qa2iE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; apenas um marcador de tempo no .md, ts obtidos da transcrição bruta e aproximados para quem só acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "18",
+  "data": "2018-09-03",
+  "formato": "presencial (parte 1 de 2; sessão suspensa para almoço, retorno às 14h30)",
+  "presidente_da_sessao": "Fernando Garcia (Diretor-Presidente Substituto, inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Fernando Garcia",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 1 da 18ª Reunião Ordinária Pública da Dicol; abertura às 10h35; sessão suspensa por volta de 2h51 de vídeo para almoço, retomada às 14h30 (segunda parte em outro vídeo).",
+   "Quatro diretores em exercício; cargo de Jarbas Barbosa vago (redistribuição dos processos em 2.4.1).",
+   "Presentes também a procuradora-chefe Regina Oliveira e o ouvidor substituto André Magela.",
+   "Nesta parte há centenas de recursos votados em bloco; os itens abaixo agrupam os blocos sem destaque e detalham os destacados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Q.O.-SO",
+   "ts": "0:02:30",
+   "processo": "",
+   "interessado": "vários recorrentes (itens 3.3.10.1, 3.3.10.2 e outro de numeração ilegível)",
+   "assunto": "Questão de ordem: pedidos de sustentação oral apresentados fora do prazo regimental; mantidas as sustentações já autorizadas em reunião anterior",
+   "tema": [
+    "recursos administrativos",
+    "sustentação oral",
+    "institucional"
+   ],
+   "relator": "Fernando Garcia (condução)",
+   "resultado": "mantidas as sustentações orais dos três casos (excepcionalidade)",
+   "resumo_voto": "Regimento: pedidos intempestivos de sustentação oral não são conhecidos; nos três casos a sustentação já havia sido aprovada na reunião anterior (Rop 17) e o novo pedido foi só reiteração, então prevaleceu a excepcionalidade. Também foi lembrada a inscrição do IDEC para o item 2.4.1.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "mantém a sustentação oral dos três casos",
+     "ts": "0:04:27",
+     "confianca": "media",
+     "justificativa": "ineditismo/excepcionalidade: sustentação já aprovada antes; o diretor relator tem autonomia"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.2 (sigilo)",
+   "ts": "0:04:48",
+   "processo": "",
+   "interessado": "recorrente do item 3.3.2.2 (nome ilegível na legenda)",
+   "assunto": "Requerimento de apreciação em sigilo do recurso 3.3.2.2",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "sigilo negado; aprovado por unanimidade",
+   "resumo_voto": "Dib não acata o pedido de sigilo; os demais acompanham.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, não acata o sigilo",
+     "ts": "0:05:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:05:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:05:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:05:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.2 (sigilo)",
+   "ts": "0:05:30",
+   "processo": "",
+   "interessado": "recorrentes do item 3.3.7.2 (dois peticionários; legenda ilegível)",
+   "assunto": "Dois requerimentos de sigilo (um tempestivo e outro intempestivo, de representantes distintos) no recurso 3.3.7.2",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (acolhido o sigilo do requerimento tempestivo, pelo que se entende da fala)",
+   "resumo_voto": "Dib acata o sigilo pelo ineditismo da discussão; fala confusa na legenda, decisão exata sobre o requerimento intempestivo incerta.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, acata o sigilo (tempestivo)",
+     "ts": "0:06:11",
+     "confianca": "baixa",
+     "justificativa": "ineditismo da discussão"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:06:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:06:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:06:51",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.2 e 3.4.7.7 (sigilo)",
+   "ts": "0:07:10",
+   "processo": "",
+   "interessado": "FURP (3.4.7.2) e recorrente do 3.4.7.7 (legenda ilegível)",
+   "assunto": "Requerimentos de sigilo dos recursos 3.4.7.2 e 3.4.7.7",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "posição da relatora registrada; sem votação nesse momento (sistemática dos sigilos intempestivos tratada em seguida)",
+   "resumo_voto": "Alessandra declara posição sobre o sigilo; a legenda não permite saber qual dos dois acolheu. Fernando comenta que se inaugura sistemática diferente para sigilos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, posição sobre o sigilo (um acolhido e outros negados; ilegível)",
+     "ts": "0:07:36",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.5.2 (sigilo intempestivo)",
+   "ts": "0:08:19",
+   "processo": "",
+   "interessado": "recorrente do 3.1.5.2 (legenda ilegível)",
+   "assunto": "Requerimento de sigilo intempestivo (chegou às 10h de 10/08; prazo terminou 23h59 de 09/08)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (sigilo negado)",
+   "resumo_voto": "Nega: pedido intempestivo, sem segredo industrial e comercial a proteger, e a questão da validade do registro já foi objeto de decisão judicial.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega o sigilo",
+     "ts": "0:08:32",
+     "confianca": "alta",
+     "justificativa": "intempestividade; ausência de segredo industrial; decisão judicial prévia"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:08:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:08:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:09:01",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.3 e 3.4.7.5 (sigilo intempestivo)",
+   "ts": "0:09:10",
+   "processo": "",
+   "interessado": "recorrentes dos itens 3.4.7.3 e 3.4.7.5",
+   "assunto": "Requerimentos de sigilo intempestivos (10/08, prazo encerrado em 09/08)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (sigilo negado nos dois)",
+   "resumo_voto": "A relatora não acolhe o sigilo em nenhum dos dois casos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, nega o sigilo nos dois",
+     "ts": "0:09:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "0:09:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "0:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:09:52",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.8.48 (retirada de pauta/sigilo)",
+   "ts": "0:10:06",
+   "processo": "",
+   "interessado": "Biogen Brasil Produtos Farmacêuticos (3.2.8.48)",
+   "assunto": "Pedido intempestivo de retirada de pauta ou, subsidiariamente, de sigilo",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral",
+    "medicamentos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (negados retirada e sigilo)",
+   "resumo_voto": "Renato não acata: intempestividade, retirada de pauta é atribuição do diretor e o processo será julgado em bloco, sem detalhamento técnico a proteger.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega retirada e sigilo",
+     "ts": "0:10:40",
+     "confianca": "alta",
+     "justificativa": "intempestivo; julgamento em bloco; sem matéria técnica detalhada"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:11:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:11:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:11:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1 (desistência de sigilo e sustentação)",
+   "ts": "0:11:47",
+   "processo": "",
+   "interessado": "recorrente do 3.1.7.1 (legenda ilegível)",
+   "assunto": "Retirada do requerimento de sigilo e da inscrição para sustentação oral",
+   "tema": [
+    "recursos administrativos",
+    "sigilo / sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (acolhida a desistência)",
+   "resumo_voto": "O recorrente do 3.1.7.1 (retirado de pauta em reunião anterior) desistiu do sigilo e da sustentação oral; Fernando acata e julga em bloco.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, acata a desistência",
+     "ts": "0:12:15",
+     "confianca": "alta",
+     "justificativa": "julgará o recurso em bloco"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:12:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:12:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.3.4",
+   "ts": "0:12:44",
+   "processo": "",
+   "interessado": "Ministério da Agricultura (MAPA) solicitou reavaliação; Anvisa/GGPAF/GGALI",
+   "assunto": "Iniciativa regulatória (2.1.1) e proposta de RDC (2.3.4) para revogar a RDC 59/2012, que condiciona a importação de alimentos da província de Fukushima (Japão)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "importação de alimentos",
+    "segurança de alimentos",
+    "agenda regulatória"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revogação por obsolescência: dados de monitoramento japonês mostram níveis de radionuclídeos decrescentes, vários países retiraram restrições e as áreas técnicas (GGALI, GGPAF) concluíram pela desnecessidade; iniciativa em regime especial, fora da guilhotina regulatória; votados em conjunto por economia processual.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova a iniciativa e a proposta de RDC de revogação",
+     "ts": "0:12:46",
+     "confianca": "alta",
+     "justificativa": "evidências técnicas, tempo decorrido (7 anos) e economia processual"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator nos dois itens",
+     "ts": "0:27:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator nos dois itens",
+     "ts": "0:27:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:27:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:27:34",
+   "processo": "",
+   "interessado": "GGALI / Mercosul",
+   "assunto": "Proposta de RDC sobre aditivos alimentares e coadjuvantes de tecnologia autorizados em leite em pó (internalização de resolução Mercosul; restrição de aditivos com alumínio)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "aditivos alimentares",
+    "leite em pó",
+    "Mercosul"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Internaliza o Mercosul, restringe aditivos com alumínio para reduzir exposição, lista aditivos (anexo 1) e coadjuvantes (anexo 2); consulta pública 397/2017; alinhado com o MAPA; agenda regulatória 2017/2020 item 4.4.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova a RDC",
+     "ts": "0:27:34",
+     "confianca": "alta",
+     "justificativa": "harmonização Mercosul e redução da exposição ao alumínio"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:30:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:31:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:31:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2 e 2.3.3",
+   "ts": "0:31:26",
+   "processo": "",
+   "interessado": "CPCON/GGMON (controle de substâncias)",
+   "assunto": "Proposta de RDC que inclui no anexo 1 da Portaria SVS/MS 344/98 substâncias votadas na 61ª reunião da Comissão de Entorpecentes da ONU e o cloridrato de vilazodona (registro do medicamento novo concedido em 2017/2018)",
+   "tema": [
+    "regulação normativa (resolução)",
+    "substâncias controladas / Portaria 344",
+    "medicamentos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Harmoniza a lista nacional com as convenções internacionais (1961, 1971, 1988); inclusão nominal de substâncias como fentanilas e canabinoides sintéticos já cobertos de forma genérica; vilazodona na lista C1.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:31:26",
+     "confianca": "alta",
+     "justificativa": "harmonização com controles internacionais"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:37:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:37:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:37:56",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:38:23",
+   "processo": "",
+   "interessado": "Anvisa / DIREG (GGREG); sustentação oral do IDEC (Igor)",
+   "assunto": "Redistribuição, por sorteio, dos processos regulatórios que estavam sob a relatoria do ex-diretor Jarbas Barbosa (vacância), transição para novo modelo de sorteio de relatoria após a fase de estudos, e sorteio dos temas de atualização periódica",
+   "tema": [
+    "institucional / governança",
+    "regulação normativa (processo de regulamentação)",
+    "melhoria da qualidade regulatória",
+    "agenda regulatória",
+    "rotulagem nutricional",
+    "agrotóxicos (glifosato)"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (inclui oitavo processo: reavaliação do glifosato, para Alessandra Soares)",
+   "resumo_voto": "Seis processos em fase avançada vão para Alessandra Soares (carga menor); sorteio entre Dib, Porto e Alessandra dos dois temas de atualização periódica (talidomida: Alessandra; fármacos candidatos a bioisenção: Renato Porto); demais processos seguem sob supervisão do gerente-geral até a fase de estudos; Fernando propôs incluir o glifosato na carteira de Alessandra, aprovado em separado. O IDEC, em sustentação, defendeu a continuidade do processo da rotulagem nutricional frontal; Renato disse que 3,7 mil participantes e cerca de 20 mil contribuições foram recebidos.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova redistribuição e transição",
+     "ts": "0:38:23",
+     "confianca": "alta",
+     "justificativa": "vacância; compensar a carga de Alessandra; separar o papel técnico e o decisório; evitar captura"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator e a inclusão do glifosato",
+     "ts": "1:07:52",
+     "confianca": "alta",
+     "justificativa": "elogio ao trabalho da GGREG e comentário sobre comunicação da agência"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:08:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "propõe incluir o glifosato; vota com o relator",
+     "ts": "1:08:25",
+     "confianca": "alta",
+     "justificativa": "reavaliação em fase final e com problema judicial"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:09:56",
+   "processo": "25351.xxx/2012-15 (parcial; arquivamento do processo 2535.15984/2012-15, número exato incerto)",
+   "interessado": "Anvisa / GGREG",
+   "assunto": "Minuta de portaria com diretrizes e procedimentos gerais para a melhoria da qualidade regulatória (voto-vista de Fernando Garcia)",
+   "tema": [
+    "regulação normativa (portaria)",
+    "melhoria da qualidade regulatória",
+    "AIR",
+    "institucional / governança"
+   ],
+   "relator": "Renato Porto (voto-vista: Fernando Garcia)",
+   "resultado": "retorna ao gabinete do relator para consolidar a minuta; sem votação final nesta sessão",
+   "resumo_voto": "Fernando devolve a vista (pedida em 21/05/2018) com ajustes de redação e conteúdo (convergência, publicização do documento orientador, prazo de 2 anos no art. 51, consulta pública, procuradoria), propõe consulta interna de 30 dias, plano de implementação e arquivamento de processo anterior. Renato aceita todas as contribuições dos gabinetes; Alessandra observa que sem texto consolidado não há como votar; fica acordado que a GGREG consolida uma nova minuta.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "voto-vista com alterações; propõe consulta interna e plano de implementação",
+     "ts": "1:09:56",
+     "confianca": "alta",
+     "justificativa": "qualidade e participação interna na regulação"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, acolhe todas as contribuições e consolida nova minuta",
+     "ts": "1:20:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "entende que não dá para votar sem texto consolidado; concorda com a consolidação",
+     "ts": "1:22:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "concorda com o encaminhamento (plano de implementação, proposto por ele antes)",
+     "ts": "1:22:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.x (bloco Fernando Garcia)",
+   "ts": "1:23:22",
+   "processo": "",
+   "interessado": "vários recorrentes (GGALI, GGTPS, GGMED, GGPAF)",
+   "assunto": "Recursos administrativos sem destaque de relatoria de Fernando Garcia (itens 3.1.1.1 a 3.1.9.x)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, propaganda irregular)",
+    "alimentos",
+    "produtos para saúde",
+    "medicamentos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Maioria: conhece e nega provimento conforme pareceres das coordenações de recursos; 3.1.3.1 extinto por perda de objeto; 3.1.4.3 a 3.1.4.5 já julgados e retirados por inclusão equivocada; 3.1.5.1x e 3.1.5.13-3.1.5.15 provimento parcial com redução de multas (50 mil, 15 mil e 10 mil reais) mantida a proibição da propaganda; 3.1.8.x com provimento, conversão de multa em advertência e multa dobrada por reincidência (4 mil para 8 mil); 3.1.9.1 e 3.1.11.1 não conhecidos por intempestividade. O item 3.1.5.12 tinha sustentação oral e foi tratado à parte. Detalhe item a item sujeito a erros da legenda.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, vota conforme os pareceres",
+     "ts": "1:23:30",
+     "confianca": "media",
+     "justificativa": "acata pareceres das coordenações de recursos"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:32:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:32:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:32:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.x (bloco Renato Porto)",
+   "ts": "1:33:02",
+   "processo": "",
+   "interessado": "vários recorrentes (GGPAF, GGMED, GGALI, GGTPS)",
+   "assunto": "Recursos administrativos sem destaque de relatoria de Renato Porto (3.2.1 a 3.2.8.x), com retificação de voto no item 3.2.5.6 (de negar para dar provimento, parecer 135/2018)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "produtos para saúde",
+    "medicamentos",
+    "alimentos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Maioria negou provimento acompanhando pareceres; houve extinção por perda de objeto, não conhecimento por intempestividade ou exaurimento, provimentos parciais (multa reduzida a 20 mil reais) e dois casos de revisão da decisão da Dicol: 3.2.8.48 (Biogen, interdição de medicamento, laudos de estabilidade conformes à RDC 52/2011) e 3.2.8.53 (prescrição da pretensão punitiva).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, vota conforme pareceres; retifica voto do 3.2.5.6",
+     "ts": "1:33:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:40:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:40:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:40:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x (bloco Dib, em destaque)",
+   "ts": "1:40:34",
+   "processo": "",
+   "interessado": "vários recorrentes (GGTPS, GGMED, GGPAF)",
+   "assunto": "Recursos administrativos de relatoria de William Dib (3.3.1.1 a 3.3.11.1)",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "medicamentos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Maioria conhece e nega provimento acompanhando a área técnica; dá provimento (3.3.5.7, 3.3.8.6, 3.3.8.7) e provimento parcial (3.3.5.8); extingue 3.3.1 por perda de objeto; não conhece alguns por ilegitimidade (3.3.4.2, 3.3.4.6 a 3.3.4.8), intempestividade (3.3.8.1) e órgão incompetente (3.3.10.3); 3.3.8.5 não conhecido com revisão de ofício.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conforme as áreas técnicas e coordenações",
+     "ts": "1:40:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:43:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:43:44",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:43:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1, 3.1.7.3, 3.1.7.5 e 3.1.7.6",
+   "ts": "1:44:01",
+   "processo": "",
+   "interessado": "vários recorrentes (GGMED)",
+   "assunto": "Recursos de relatoria de Fernando Garcia omitidos na primeira leitura, votados em seguida",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece e nega provimento, acatando os pareceres da CORE.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:44:01",
+     "confianca": "alta",
+     "justificativa": "pareceres da coordenação de recursos"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:44:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:44:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:44:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.x (bloco Alessandra Soares, sem destaque)",
+   "ts": "1:44:40",
+   "processo": "",
+   "interessado": "vários recorrentes (GGMED e outros)",
+   "assunto": "Recursos administrativos sem destaque de relatoria de Alessandra Soares (3.4.1.3, 3.4.4.x, 3.4.5.x, 3.4.7.x, itens 3.4.7.3, 3.4.7.4 e 3.4.7.5)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções (multa, propaganda irregular)",
+    "medicamentos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Conhece e nega provimento nos termos dos pareceres; 3.4.1.3 não conhecido por exaurimento da esfera administrativa; 3.4.5.4 não conhecido por intempestividade mantidas multa de 5 mil reais e a proibição da propaganda; 3.4.5.5 mantém multa de 8 mil reais.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conforme pareceres",
+     "ts": "1:44:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:47:11",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.8.1 (a 3.2.8.45)",
+   "ts": "1:47:34",
+   "processo": "",
+   "interessado": "Nuvasive do Brasil Comércio Ltda. (grafia incerta); GGTPS / CVPAF Betim",
+   "assunto": "45 recursos contra indeferimento de licenças de importação de instrumentos cirúrgicos recondicionados/reprocessados (RDC 25/2001 x RDC 156/2006)",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "importação",
+    "produtos reprocessados / recondicionados",
+    "regulação normativa (conflito entre normas)"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Nega provimento: instrumentos reprocessados têm comercialização vedada pela RDC 156/2006 e a identificação de novos x reprocessados é inviável; recomenda revisão imediata das RDC 25/2001 e 156/2006 e que a GGTPS esclareça como diferenciar instrumentos novos de recondicionados. Alessandra pede acompanhamento do retorno da GGTPS.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento e recomenda revisão normativa",
+     "ts": "1:47:34",
+     "confianca": "alta",
+     "justificativa": "vedação da RDC 156/2006; ambiguidade entre as normas"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator; cobra a releitura das duas normas",
+     "ts": "1:58:30",
+     "confianca": "alta",
+     "justificativa": "confusão entre as normas e gravidade do caso"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:59:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator, com ponderação sobre o último parágrafo do voto",
+     "ts": "2:01:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1",
+   "ts": "2:02:09",
+   "processo": "",
+   "interessado": "empresa com petição de registro de genérico desloratadina comprimido revestido (nome ilegível)",
+   "assunto": "Recurso contra indeferimento de registro de medicamento genérico (desloratadina)",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos genéricos",
+    "registro de medicamento",
+    "dissolução / equivalência"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (provimento com retorno à área técnica)",
+   "resumo_voto": "Conhece e dá provimento: a documentação de controle de qualidade e rota sintética do insumo não era exigida no protocolo; fotoestabilidade e perfil de dissolução não foram a motivação original do indeferimento (cerceamento de defesa); estudo de bioequivalência apresentado; recomendação não é obrigação; retorna à área técnica para reanálise (sem risco, produto não está no mercado).",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, dá provimento e devolve à área técnica",
+     "ts": "2:02:19",
+     "confianca": "alta",
+     "justificativa": "razoabilidade; exigência não prevista em norma"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator, critica uso de recomendação como base de indeferimento",
+     "ts": "2:16:50",
+     "confianca": "alta",
+     "justificativa": "falta de previsibilidade regulatória"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:16:40",
+     "confianca": "media",
+     "justificativa": "indeferimento sumário sobrecarrega a área"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:19:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.4 e 3.3.7.5",
+   "ts": "2:19:34",
+   "processo": "",
+   "interessado": "Grifols Brasil Ltda.",
+   "assunto": "Recursos contra indeferimento de inclusão de nova concentração e nova apresentação comercial do produto biológico (fator VIII/fator de von Willebrand)",
+   "tema": [
+    "recursos administrativos",
+    "produtos biológicos",
+    "registro pós-registro"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (provimento, retorno à área técnica)",
+   "resumo_voto": "Indeferimento por falta de relatório de estudos clínicos no protocolo, mas os dados clínicos constavam do dossiê de registro inicial e a GGMED não os avaliou; conhece, dá provimento e devolve para análise.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, dá provimento e devolve",
+     "ts": "2:19:45",
+     "confianca": "alta",
+     "justificativa": "dados clínicos já submetidos no registro"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:22:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:22:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:22:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.2",
+   "ts": "2:27:16",
+   "processo": "25351.0xx/2012-88 (número incerto)",
+   "interessado": "Fundação para o Remédio Popular (FURP)",
+   "assunto": "Recurso contra indeferimento de alteração de local de fabricação do insumo (pirazinamida, tratamento da tuberculose) por ausência de perfil de dissolução comparativo",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "pós-registro",
+    "desabastecimento / SUS",
+    "tuberculose"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (provimento, análise das demais provas)",
+   "resumo_voto": "Dá provimento: dispensa o perfil de dissolução neste caso concreto (alta solubilidade, granulação úmida, risco mitigado), determina análise das demais provas e encaminha à GGFIS a avaliação de sanções pelo descumprimento da RDC 48/2009 (fabricante não aprovado usado desde 2007). Fundamenta no risco de desabastecimento (80 por cento do que o SUS dispensa) e nos princípios da razoabilidade e proporcionalidade, e avisa que a razão não vale como regra geral.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, dá provimento e determina análise das demais provas",
+     "ts": "2:27:16",
+     "confianca": "alta",
+     "justificativa": "risco de desabastecimento de medicamento essencial; razoabilidade e proporcionalidade"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha, ressalvando que a área técnica deve buscar exaustivamente as provas de segurança e eficácia",
+     "ts": "2:36:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora, com ressalva de igual teor",
+     "ts": "2:44:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "2:46:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.6",
+   "ts": "2:46:46",
+   "processo": "",
+   "interessado": "Laboratório Hepacholan (legenda; grafia incerta)",
+   "assunto": "Recurso contra publicação de aresto de 2015 que não conheceu recurso de 2013 por intempestividade (cancelamento de registro)",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "renovação de registro",
+    "exaurimento da esfera administrativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (não conhecido por exaurimento da esfera administrativa)",
+   "resumo_voto": "Contra parecer da CORE/GGMED, que opinava por conhecer e prover, a relatora não conhece o recurso porque a decisão recorrida é da própria Diretoria Colegiada (última instância; art. 15 §2º da Lei 9.782/99); erro administrativo da renovação posterior não gera direito; mantém o cancelamento do registro.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, não conhece (contra o parecer da área)",
+     "ts": "2:47:00",
+     "confianca": "alta",
+     "justificativa": "exaurimento da esfera administrativa e segurança jurídica"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "2:50:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "2:50:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "2:50:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.1.x (recorrente Syngenta)",
+   "assunto": "Item da relatoria de Fernando Garcia retirado de pauta por ele, para verificações adicionais (numeração ilegível na legenda)"
+  },
+  {
+   "id": "3.1.4.3 a 3.1.4.5",
+   "assunto": "Recursos incluídos equivocadamente na pauta, já julgados e com acórdãos publicados"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de empresas, números de processo, parecer e itens podem estar errados; numeração dos recursos em bloco é aproximada.",
+  "Só há um marcador de tempo no .md; os ts foram buscados na transcrição bruta e são aproximados, sobretudo para votos de quem apenas acompanha o relator.",
+  "O header da legenda lista Jarbas Barbosa nos falantes, mas ele não estava presente (cargo vago desde jul/2018); presentes: Fernando Garcia, William Dib, Renato Porto, Alessandra Soares.",
+  "Presidência da sessão atribuída a Fernando Garcia (Diretor-Presidente Substituto, jul-out/2018, conforme mandatos.json) com confiança média; o presidente vota por último.",
+  "Recursos em bloco (3.1.x, 3.2.x, 3.3.x, 3.4.x) não foram detalhados item a item; a lista completa de pareceres e resultados exige a ata/pauta.",
+  "Sigilos 3.3.7.2 e 3.4.7.2/3.4.7.7: fala confusa, decisões exatas incertas.",
+  "Item 2.4.2: número de processo e quem pediu a vista (Fernando Garcia, 21/05/2018) deduzidos da fala; resultado final foi retorno para consolidar a minuta.",
+  "A reunião continua na parte 2 (outro vídeo), fora desta análise."
+ ]
+}

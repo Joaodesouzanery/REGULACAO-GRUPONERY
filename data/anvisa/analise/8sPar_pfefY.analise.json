@@ -1,0 +1,306 @@
+{
+ "meta": {
+  "video_id": "8sPar_pfefY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:22:43); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª extraordinária",
+  "data": "2022-03-30",
+  "formato": "não identificado (apresentações por compartilhamento de tela)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 14h29 (atraso por dificuldades técnicas) e encerrada às 17h31 com pauta interrompida; o presidente convida os pares a continuar em novo link após intervalo de 5 minutos (continuação fora deste vídeo).",
+   "5 itens/blocos deliberados, todos por unanimidade: 2.5.2 (AUE do Paxlovid, antecipado), radiofármacos, imunoglobulina, 30 propostas de consolidação normativa e relatório do Decreto 10.139.",
+   "Também presentes: procurador-chefe Fabrício Braga, ouvidor substituto André e secretária-geral Lilian Pimentel."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.5.2",
+   "ts": "0:25:48",
+   "processo": "não legível na legenda",
+   "interessado": "Wyeth Indústria Farmacêutica Ltda. (legenda: «White»; Pfizer)",
+   "assunto": "Autorização temporária de uso emergencial, em caráter experimental, do medicamento Paxlovid (nirmatrelvir + ritonavir) para tratamento de covid-19 em adultos sem necessidade de oxigênio suplementar e com risco de progressão para forma grave; item antecipado a pedido da relatora",
+   "tema": [
+    "registro de medicamentos",
+    "autorização de uso emergencial (AUE)",
+    "covid-19 / antiviral oral",
+    "farmacovigilância",
+    "boas práticas de fabricação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (5 votos); autorização condicionada a termo de compromisso",
+   "resumo_voto": "Apresentações técnicas de farmacovigilância, da GGMED e da GGFIS (5 sítios fabricantes com requisitos do item 10 do Guia 49/2021 cumpridos). Relatora: benefícios superam riscos, redução relativa de 89,1% em hospitalização ou morte no estudo pivotal; uso sob prescrição e retenção de receita não adotada; não indicado como profilaxia nem para menores de 18 anos; interações medicamentosas e carta aos profissionais de saúde; ofício ao CFM e ao SNVS; validade informada de 11 a 12 meses.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova a autorização de uso emergencial",
+     "ts": "1:00:35",
+     "justificativa": "benefício-risco favorável, evidências da totalidade do dossiê, decisões de FDA e EMA, pandemia ainda em curso com variante ômicron; pede cumprimento do termo de compromisso e notificação de eventos adversos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:31:16",
+     "justificativa": "nova opção terapêutica oral domiciliar; lembra que não é profilático; pareceres das áreas técnicas favoráveis",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "1:43:37",
+     "justificativa": "ênfase na farmacovigilância e no monitoramento pós-comercialização (eructação e disgeusia), comunicação de risco e notificação ao CFM; medicamento não substitui a vacina",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "1:50:43",
+     "justificativa": "benefício supera riscos; sugere condicionar a AUE à apresentação de termo de compromisso pela empresa; alerta contra automedicação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o voto da relatora",
+     "ts": "2:08:17",
+     "justificativa": "reforça que a Anvisa só faz análise técnica e não disponibiliza o produto (importação e incorporação ao SUS são de outros atores); termos de compromisso devem ser cumpridos, com sanções se descumpridos; critica campanhas de desinformação contra a agência",
+     "tom": "firme",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.31",
+   "ts": "2:09:18",
+   "processo": "não legível na legenda",
+   "interessado": "Radiofármacos industrializados (IPEN e serviços de medicina nuclear; SBMN consultada)",
+   "assunto": "Abertura de processo regulatório com dispensa de AIR, consulta pública e monitoramento, e RDC que prorroga a vigência da RDC 567/2021 (importação excepcional e temporária de radiofármacos constantes da IN 81/2020, por risco de desabastecimento), que vencia em 31/03/2022",
+   "tema": [
+    "radiofármacos",
+    "desabastecimento de medicamentos",
+    "importação excepcional de produto sem registro",
+    "regulação normativa (prorrogação de RDC)",
+    "medicina nuclear"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "IPEN suspendeu em set/2021 a produção de 18 radiofármacos; kits para marcação com tecnécio só devem voltar a ser produzidos a partir de julho/2022. Prorroga-se a RDC 567 com disposição transitória para processos de importação protocolados até 31/07 e pendentes de decisão (sugestão da Procuradoria). Relator alerta que a norma é temporária e não substitui a regularização dos produtos.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova a prorrogação",
+     "ts": "2:09:18",
+     "justificativa": "risco de desabastecimento persistente; apoio da SBMN; medida temporária baseada em risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:20:32",
+     "justificativa": "norma atingiu seu objetivo e o desabastecimento ainda não foi superado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:21:33",
+     "justificativa": "importância de manter o mercado abastecido para exames diagnósticos e terapias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:22:00",
+     "justificativa": "lamenta autorizar produto sem registro, mas a medida é baseada em risco diante do desabastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha inteiramente o relator",
+     "ts": "2:22:35",
+     "justificativa": "busca do melhor possível diante do cenário",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.32",
+   "ts": "2:23:38",
+   "processo": "não legível na legenda",
+   "interessado": "Imunoglobulina humana (Ministério da Saúde, CONASS, ANAHP e hospitais privados ouvidos)",
+   "assunto": "Abertura de processo regulatório com dispensas e RDC que prorroga por 90 dias a RDC 563/2021 (importação e uso excepcionais de imunoglobulina humana sem registro, por risco de desabastecimento), com vencimento em 31/03/2022",
+   "tema": [
+    "imunoglobulina / hemoderivados",
+    "desabastecimento de medicamentos",
+    "importação excepcional de produto sem registro",
+    "regulação normativa (prorrogação de RDC)",
+    "preço de medicamentos / CMED"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ministério da Saúde informa dificuldade de aquisição desde 2018 e preços acima da CMED; ANAHP aponta 64% dos hospitais com escassez; importações via RDC 563 mais que dobraram (228.525 unidades contra 184.338 pela via regular, valores da legenda); sem sinal de diferença no perfil de segurança; lotes só liberados após análise do INCQS. Inclui disposição transitória para processos protocolados até 30/07.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova a prorrogação por 90 dias",
+     "ts": "2:23:38",
+     "justificativa": "posição do Ministério da Saúde é central; dados de importação mostram a norma em uso complementar; medida excepcional, com critérios de qualidade e segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:45:12",
+     "justificativa": "destaca o papel do INCQS na liberação dos lotes importados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "2:47:15",
+     "justificativa": "esforço para conter o desabastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente, com ressalvas sobre preço e registro",
+     "ts": "2:47:50",
+     "justificativa": "desabastecimento ligado também à política de preços; reajuste e reavaliação de registro devem ser discutidos; questiona até quando se fará liberação excepcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "2:52:22",
+     "justificativa": "espera que no ano seguinte o tema não precise voltar à pauta; lembra situação idêntica em 2019",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1 a 2.4.30",
+   "ts": "2:54:25",
+   "processo": "não legível na legenda (30 processos, números não ditos)",
+   "interessado": "Anvisa (GGREG/GPRO e áreas técnicas)",
+   "assunto": "Bloco de 30 propostas de RDC e instruções normativas de revisão e consolidação do estoque regulatório (Decreto 10.139/2019): boas práticas de fabricação de medicamentos e complementares (biológicos, gases, fitoterápicos, hemoderivados, sistemas computacionais, radiação ionizante, amostras de referência), controle especial, importação de derivados de cannabis por pessoa física, portos e aeroportos, propaganda de AAS ligada à dengue, medicamentos importados, entre outras",
+   "tema": [
+    "consolidação normativa (Decreto 10.139)",
+    "boas práticas de fabricação",
+    "regulação normativa",
+    "controle especial",
+    "cannabis",
+    "portos aeroportos e fronteiras"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Propostas com amparo jurídico e adequadas conforme pareceres da Procuradoria Federal; análise curta, voto extenso por listar as 30 propostas.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:54:25",
+     "justificativa": "cumprimento do Decreto 10.139/2019 e Portaria 488/2021 com pareceres da procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "3:01:39",
+     "justificativa": "reconhece o trabalho hercúleo das equipes durante a pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:02:42",
+     "justificativa": "trabalho monumental e de excelência feito em paralelo à pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:03:43",
+     "justificativa": "parabeniza a relatoria e as áreas técnicas envolvidas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:04:00",
+     "justificativa": "reforça os elogios ao presidente e às equipes",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "3:04:45",
+   "processo": "não legível na legenda",
+   "interessado": "Anvisa (GGREG, estoque regulatório)",
+   "assunto": "Relatório das entregas de revisão e consolidação dos atos normativos inferiores a decreto do estoque regulatório da Anvisa (Quinta Etapa), para atender ao Decreto 10.139/2019",
+   "tema": [
+    "consolidação normativa (Decreto 10.139)",
+    "regulação normativa",
+    "qualidade regulatória"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Na quinta etapa foram triados 781 atos (58 mantidos; 152 tratados na data); 301 atos exigem revisão aprofundada com AIR e consulta pública até 01/08/2022; estoque de cerca de 2 mil atos, mais de 700 revogados (revogaço); decisão administrativa com lista de atos de revisão aprofundada; números da legenda sujeitos a erro.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova o relatório",
+     "ts": "3:04:45",
+     "justificativa": "cumprimento do cronograma do Decreto; alerta para quadro reduzido de servidores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "3:19:13",
+     "justificativa": "missão dada, missão cumprida; parabeniza as áreas técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:20:16",
+     "justificativa": "o destinatário é o cidadão e o setor regulado; previsibilidade e transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o voto do presidente",
+     "ts": "3:21:17",
+     "justificativa": "parabeniza o relator e as áreas técnicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:22:18",
+     "justificativa": "entrega à sociedade; ressalta necessidade de recursos humanos",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros: nomes de diretores aparecem distorcidos (Robson Rodrigues Mota = Rômison Mota; Mary Lucy/Miro/Meiruse = Meiruze Freitas; Cristiane Rose Jordão = Cristiane Gomes; Alex Machado Campos = Alex Campos).",
+  "Números de processo, valores e percentuais não confiáveis na legenda; processos deixados sem número. Empresa «White» interpretada como Wyeth (Pfizer) por contexto.",
+  "Votos de seguidores têm ts aproximado (início da fala do diretor).",
+  "Presidente da sessão e relator do bloco de consolidação identificados pelo texto («diretor-presidente Dr. Antônio Torres») e por mandatos.json.",
+  "Itens restantes da pauta foram para a continuação da reunião em outro link, não analisada aqui; os dois destaques de Torres sobre linguagem e tom são inferência da legenda."
+ ]
+}

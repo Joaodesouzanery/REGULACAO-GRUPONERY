@@ -1,0 +1,357 @@
+{
+ "meta": {
+  "video_id": "esYu1A3ufsU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2/2018 (parte 2)",
+  "data": "2019-02-20",
+  "formato": "presencial",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares",
+   "Fernando Garcia"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2: julgamento de recursos sem sigilo com sustentação oral. Encerrada às 16h39.",
+   "A data 2019-02-20 vem do upload do vídeo; o conteúdo (2ª ROP de 2018, prazo até março de 2018 como futuro, OP 001/2018 em 16/01) indica fevereiro de 2018."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.3.5.6",
+   "ts": "0:01:04",
+   "processo": "não identificado na legenda",
+   "interessado": "Importadora e distribuidora de medicamentos (nome ininteligível na legenda)",
+   "assunto": "Recurso contra indeferimento de autorização de funcionamento (AFE) de importadora de medicamentos e insumos farmacêuticos, por relatório de inspeção sem informação sobre laboratório próprio de controle de qualidade (RDC 25/2007)",
+   "tema": [
+    "recursos administrativos",
+    "vigilância sanitária",
+    "autorização de funcionamento (AFE)",
+    "importadora de medicamentos",
+    "terceirização de controle de qualidade"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: provido, retorno à área técnica",
+   "resumo_voto": "Relator conhece e dá provimento para retornar à área técnica reavaliar a existência de laboratório próprio e a notificação de terceirização (art. 35 da RDC 25/2007). Empresa fez sustentação oral curta, concordando com o voto.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento; retorna à área técnica",
+     "ts": "0:02:00",
+     "justificativa": "dúvida sobre laboratório próprio e ausência de referência ao expediente de notificação de terceirização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:10:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:10:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido do «por unanimidade»)",
+     "ts": "0:10:44",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.4",
+   "ts": "0:11:02",
+   "processo": "não identificado",
+   "interessado": "Biolab Sanus Farmacêutica Ltda.",
+   "assunto": "Recurso contra indeferimento da renovação de registro do medicamento similar Livolon (tibolona) comprimido, por falta de estudo de biodisponibilidade relativa e de estudos de estabilidade",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "renovação de registro",
+    "medicamento similar",
+    "biodisponibilidade/bioequivalência"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: recurso conhecido, provimento negado, registro cancelado",
+   "resumo_voto": "Obrigatoriedade do estudo vem da RDC 134/2003; quase sete anos para providenciá-lo e aditamento só em 2016; não aplicável o §2 do art. 7º. Empresa sustentou que os documentos já constam do processo.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento; cancela o registro",
+     "ts": "0:21:40",
+     "justificativa": "estudo de biodisponibilidade exigido desde a RDC 134/2003 e não apresentado a tempo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:23:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:23:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido do «por unanimidade»)",
+     "ts": "0:23:29",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.6",
+   "ts": "0:23:45",
+   "processo": "não identificado",
+   "interessado": "União Química Farmacêutica Nacional",
+   "assunto": "Recurso contra indeferimento da renovação de registro do medicamento similar (biperideno comprimido), por ausência de estudo de bioequivalência",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "renovação de registro",
+    "bioequivalência",
+    "medicamento similar"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: provimento negado, registro cancelado",
+   "resumo_voto": "Estudo apresentado só em 2015, com formulação diferente da usada na segunda renovação; não cabe a RDC 5/2014 para juntada em fase recursal. Empresa citou decisões judiciais favoráveis à juntada em fase recursal.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento; cancela o registro",
+     "ts": "0:31:40",
+     "justificativa": "estudo apresentado muito depois da segunda renovação; sem justificativa nos termos da RDC 5/2014",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:34:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:34:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido do «por unanimidade»)",
+     "ts": "0:34:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.7 (numeração incerta)",
+   "ts": "0:35:50",
+   "processo": "não identificado",
+   "interessado": "Brainfarma Indústria Química e Farmacêutica (medicamento clone) e Uniquem Farmacêutica do Brasil (medicamento matriz)",
+   "assunto": "Recursos contra indeferimento de registro de medicamento genérico clone e matriz de cloridrato de memantina comprimido revestido, por ausência de CBPF válido do fabricante",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "medicamento genérico",
+    "certificação de boas práticas (CBPF)",
+    "pedido de sigilo"
+   ],
+   "relator": "William Dib",
+   "resultado": "retirado de pauta / mantido em pauta para novo voto do relator",
+   "resumo_voto": "Após sustentações orais das duas empresas, o relator pediu para manter o recurso em pauta e retrabalhar o voto. Sustentação de uma das empresas questionou a conveniência do julgamento sigiloso em sessão pública.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, mantém o recurso em pauta para retrabalhar o voto",
+     "ts": "0:47:46",
+     "justificativa": "pedido de ajuste do voto após as sustentações orais",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.8",
+   "ts": "0:48:04",
+   "processo": "não identificado",
+   "interessado": "Medley Farmacêutica",
+   "assunto": "Recurso administrativo de empresa Medley relativo a medicamento Colantyl gel (nome incerto na legenda)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Representante da empresa não compareceu à sustentação oral. Relator conhece e nega provimento.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:48:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:49:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:49:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido do «por unanimidade»)",
+     "ts": "0:49:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.9 a 3.3.7.33",
+   "ts": "0:49:45",
+   "processo": "vários (30 processos de pós-registro)",
+   "interessado": "MS, Germed, Legrand e demais empresas do mesmo grupo (grupo EMS, nome grafado pela legenda como MS/NC Farma)",
+   "assunto": "Recursos contra indeferimento de petições de pós-registro (local de fabricação do fármaco, alteração de excipiente, mudança de método analítico) de amoxicilina + clavulanato de potássio pó para suspensão oral e clones",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "pós-registro",
+    "amoxicilina",
+    "tamanho de partícula",
+    "estabilidade"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: provido, retorno à área técnica",
+   "resumo_voto": "Relator dá provimento com retorno à área técnica; determina à Gerência levantamento dos medicamentos com amoxicilina do mesmo fornecedor para harmonizar entendimento. Alessandra Soares e Renato Porto criticaram a burocracia e a falta de banco de dados sobre excipientes. Dib retificou depois a numeração dos itens.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento; retorna à área técnica",
+     "ts": "1:05:50",
+     "justificativa": "decisões divergentes para o mesmo fabricante; empresa tinha estudo pronto; três anos entre petição e exigência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:07:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator, com críticas à burocracia documental",
+     "ts": "1:10:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido do «por unanimidade»)",
+     "ts": "1:10:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.2",
+   "ts": "1:12:49",
+   "processo": "não identificado",
+   "interessado": "Valeant Farmacêutica do Brasil Ltda.",
+   "assunto": "Retorno de vista: recurso contra declaração de caducidade do registro do medicamento similar Ilosone, por pedido de renovação protocolado fora do prazo (contagem do primeiro semestre do último ano de validade, Lei 6.360/76, RDC 250/2004, Decreto 8.077/2013)",
+   "tema": [
+    "recursos administrativos",
+    "caducidade de registro",
+    "renovação de registro",
+    "contagem de prazos",
+    "parecer da procuradoria"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "novo pedido de vista (Fernando Garcia); julgamento não concluído",
+   "resumo_voto": "Jarbas (relator original, ausente na leitura) votara por negar provimento. Renato Porto, no retorno de vista, leu o parecer 138/2017 da Procuradoria e manteve a posição da Anvisa de contagem em meses; empresa fez sustentação oral invocando a RDC 212/2018 como fato novo. Em seguida foi pedida nova vista.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto-vista: mantém a caducidade (nega provimento), com base no parecer 138/2017 da Procuradoria",
+     "ts": "1:13:00",
+     "justificativa": "prazo de reavaliação é material e a contagem em meses é clara pela Lei 6.360, Decreto 8.077/2013 e RDC 250/2004",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "pede vista",
+     "ts": "1:35:38",
+     "justificativa": "pedido antes da sustentação oral; a empresa preferiu falar mesmo assim",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.4.3",
+   "ts": "1:47:58",
+   "processo": "não identificado",
+   "interessado": "Biocod Biotecnologia S.A.",
+   "assunto": "Recurso contra indeferimento de petição de reavaliação (renovação) de registro de produto para saúde (stent coronário), protocolada fora do prazo por divergência de porte econômico e taxa de fiscalização",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "renovação de registro",
+    "taxa de fiscalização sanitária",
+    "porte econômico"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Prazo final de 14/08/2017; empresa não atualizou o porte econômico e a taxa complementar foi exigida após o prazo. Relator acompanha parecer da área técnica.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:55:00",
+     "justificativa": "renovação protocolada fora do prazo; empresa responsável por manter o cadastro de porte atualizado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:02:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:02:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator (presidente da sessão; voto inferido do «por unanimidade»)",
+     "ts": "2:02:43",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "3.3.7.7 (memantina matriz e clone): relator pediu para manter em pauta e retrabalhar o voto"
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; numeração de itens e nomes de empresas incertos.",
+  "Presidente não nomeado na legenda: Jarbas Barbosa era Diretor-Presidente em fev/2018 (mandatos.json, até 19/07/2018); voto atribuído por inferência (confiança media).",
+  "Fernando Garcia só aparece no pedido de vista do item 3.1.7.2; presença inferida.",
+  "Renato Porto no 3.1.7.2: resultado do voto-vista inferido do conteúdo.",
+  "Itens de numeração pouco clara: 3.3.7.7 e 3.3.7.9 a 3.3.7.33."
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "video_id": "CJ5fMMYOU8Q",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:00); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14",
+  "data": "2019-07-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente); Renato Porto assume a presidência a partir de ~3:27 (inferido)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "14ª Reunião Ordinária Pública da Dicol de 2019, iniciada às 10:09 e encerrada às 13:53 (≈3h45).",
+   "Pauta destacada: UTI (RDC 7/2010), consultas públicas sobre cultivo e registro de medicamentos de cannabis (cerca de 30 inscritos para manifestação oral), enquadramento de solução salina nasal e dois recursos.",
+   "William Dib avocou a relatoria dos itens de cannabis (sem sorteio) e pediu a Renato Porto que assumisse a presidência; não aparece votando nos itens seguintes.",
+   "Pausa de cerca de 5 minutos na suspensão (~3:29 a 3:31).",
+   "Fernando Garcia aparece na legenda como «Fernando Mendes» (Fernando Mendes Garcia Neto)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1",
+   "ts": "0:02:50",
+   "interessado": "GGTES (Gerência-Geral de Tecnologia em Serviços de Saúde)",
+   "assunto": "Proposta de abertura de processo administrativo de regulação para alterar a RDC 7/2010 (requisitos mínimos de funcionamento de UTI), quanto a responsabilidade técnica, dimensionamento e especialidade dos profissionais",
+   "tema": [
+    "regulação normativa",
+    "abertura de processo regulatório",
+    "UTI / serviços de saúde",
+    "análise de impacto regulatório",
+    "consulta pública",
+    "exercício profissional / conselhos de classe"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (abertura do processo e inclusão na agenda regulatória; sem dispensa de AIR e de consulta pública)",
+   "resumo_voto": "Relator aprova a abertura do processo e a inclusão na agenda regulatória, mas não acata o pedido da área técnica de dispensar AIR e consulta pública: a norma é sensível, a alteração de 2017 (RDC 137/2017) não resolveu o problema, há conflito com normas do Ministério da Saúde (Portaria 895/2017) e dos conselhos, e o tema exige articulação e transparência.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova abertura mas diverge da área técnica quanto à dispensa de AIR e consulta pública",
+     "ts": "0:03:20",
+     "categoria": "relator",
+     "confianca": "media",
+     "justificativa": "Defende AIR e consulta pública por causa do conflito de normas, do impacto assistencial nas UTIs e da competência limitada da Anvisa sobre exercício profissional."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:45",
+     "categoria": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:15:55",
+     "categoria": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:16:00",
+     "categoria": "acompanha",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:16:15",
+   "interessado": "GGTOX (Gerência-Geral de Toxicologia)",
+   "assunto": "Proposta de consulta pública para alterar a monografia de ingrediente ativo de agrotóxico (proexadiona cálcica, grafada «prohexadiona cáustica» na legenda), por 60 dias",
+   "tema": [
+    "agrotóxicos / monografia de ingrediente ativo",
+    "consulta pública",
+    "regulação normativa",
+    "toxicologia"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova submeter a alteração da monografia à consulta pública por 60 dias, conforme análise da área técnica.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova consulta pública por 60 dias",
+     "ts": "0:17:25",
+     "categoria": "relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:17:45",
+     "categoria": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:17:52",
+     "categoria": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:17:58",
+     "categoria": "acompanha",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:18:05",
+   "processo": "mesmo processo do 2.3.3 (número truncado/duvidoso na legenda)",
+   "interessado": "GGMED/GGCON e áreas técnicas da Anvisa (proposta apresentada por Fernanda e Daniela, equipe técnica)",
+   "assunto": "Proposta de consulta pública (60 dias) de RDC sobre requisitos técnicos e administrativos para o cultivo da planta Cannabis sp. para fins medicinais e científicos (autorização especial a pessoas jurídicas, cultivo em ambiente fechado)",
+   "tema": [
+    "cannabis medicinal",
+    "cultivo de cannabis",
+    "consulta pública",
+    "regulação normativa",
+    "controlados / convenções de drogas",
+    "manifestações orais (cerca de 30 inscritos)"
+   ],
+   "relator": "William Dib (Diretor-Presidente avocou a relatoria; sem sorteio)",
+   "resultado": "aprovado por unanimidade (consulta pública de 60 dias, com audiência pública e consultas dirigidas)",
+   "resumo_voto": "Presidente fala como porta-voz da agência: a Anvisa regula apenas uso medicinal e científico, dentro da lei de drogas e das convenções internacionais; não libera plantio doméstico nem tem competência para isso. Vota pela consulta pública por 60 dias para colher contribuições. Manifestações orais de associações de pacientes, médicos, pesquisadores, indústria e advogados pediram cultivo associativo, autocultivo, outras vias de administração e menos barreiras; a indústria pediu tempo de consulta e regras proporcionais.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova consulta pública por 60 dias",
+     "ts": "2:56:30",
+     "categoria": "relator",
+     "confianca": "alta",
+     "justificativa": "Competência legal da Anvisa limitada a medicamentos e ao uso medicinal/científico; consulta pública para qualificar o debate e ampliar acesso com segurança, qualidade e eficácia."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator, aprova consulta pública",
+     "ts": "2:58:20",
+     "categoria": "acompanha",
+     "confianca": "alta",
+     "justificativa": "Honrada com o momento; agência atua sobre pleitos de fabricantes de medicamentos; consulta pública abre a discussão à sociedade e a norma deve ser robusta porém dinâmica."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "aprova a consulta pública, com ressalvas",
+     "ts": "3:04:50",
+     "categoria": "acompanha",
+     "confianca": "alta",
+     "justificativa": "Tema controverso e sem aprovação majoritária garantida; consulta pública é instrumento adequado; defende articulação com polícias e Ministério da Justiça e admite reformulação total ou cancelamento conforme as contribuições."
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator (nas duas propostas), com ponderação",
+     "ts": "3:13:40",
+     "categoria": "acompanha",
+     "confianca": "alta",
+     "justificativa": "Consulta pública é etapa do processo e não decide o mérito; é preciso ponderar valores (acesso, custo, disponibilidade) com dados e evidências; pede uso máximo dos instrumentos de participação."
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "0:18:05",
+   "processo": "mesmo processo do 2.3.2",
+   "interessado": "GGMED e áreas técnicas da Anvisa",
+   "assunto": "Proposta de consulta pública (60 dias) de RDC sobre procedimento específico para registro e monitoramento de medicamentos à base de Cannabis sp., derivados e análogos sintéticos (formas orais, registro inicial de 3 anos, termo de compromisso, farmacovigilância)",
+   "tema": [
+    "cannabis medicinal",
+    "registro de medicamentos",
+    "consulta pública",
+    "regulação normativa",
+    "farmacovigilância",
+    "manifestações orais (cerca de 30 inscritos)"
+   ],
+   "relator": "William Dib (Diretor-Presidente avocou a relatoria; sem sorteio)",
+   "resultado": "aprovado por unanimidade (consulta pública de 60 dias)",
+   "resumo_voto": "Presidente vota pela consulta pública por 60 dias da norma de registro. Proposta restringe a doenças graves ou sem alternativa, formas orais (exclui fumígenos), permite complementação de dados após o registro por termo de compromisso e registro inicial de 3 anos. Fernando Garcia vê o registro como desvinculado do plantio e análogo ao regime de doenças raras; ouvidora pediu reforço da área de controlados.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova consulta pública por 60 dias",
+     "ts": "2:56:30",
+     "categoria": "relator",
+     "confianca": "alta",
+     "justificativa": "Papel da Anvisa é dar acesso a medicamentos com segurança, qualidade e eficácia comprovadas, prescritos por médico."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator, aprova consulta pública",
+     "ts": "2:58:20",
+     "categoria": "acompanha",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "aprova a consulta pública, com ressalvas",
+     "ts": "3:09:10",
+     "categoria": "acompanha",
+     "confianca": "alta",
+     "justificativa": "Registro não depende do plantio nacional; regulamentação específica incentiva pesquisa clínica e se assemelha à de doenças raras; sem simplificar etapas de segurança e eficácia."
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "3:13:40",
+     "categoria": "acompanha",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "3:28:20",
+   "interessado": "Instituto Terapêutico Delta Ltda (consulta de enquadramento); manifestação oral de representante da NT Tecnologia (empresa australiana)",
+   "assunto": "Enquadramento sanitário de soluções salinas para lavagem da cavidade nasal: produto com solução é medicamento (notificação simplificada) e frasco vazio é produto para saúde classe I",
+   "tema": [
+    "enquadramento de produto",
+    "medicamento x produto para saúde",
+    "solução salina nasal",
+    "registro de medicamentos",
+    "produtos para saúde"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator concorda com o entendimento da Comissão de Enquadramento (COMEPI): soluções salinas de cloreto de sódio para lavagem nasal são medicamentos (RDC 107/2016, alterada pela RDC 180/2017, baixo risco, notificação simplificada) e os dispositivos vazios para administração nasal são produtos para saúde classe I (regra 1 da RDC 185/2001). A empresa NT Tecnologia argumentou que o sistema de lavagem de alto volume é produto de risco I em agências estrangeiras.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova o enquadramento",
+     "ts": "3:39:20",
+     "categoria": "relator",
+     "confianca": "alta",
+     "justificativa": "Segue a COMEPI apesar da manifestação contrária da gerência-geral de medicamentos; mecanismo de ação e outras apresentações de cloreto de sódio já são medicamentos de notificação simplificada."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator, com ressalva de que a agência precisa entender melhor o tema",
+     "ts": "3:39:40",
+     "categoria": "acompanha",
+     "confianca": "baixa",
+     "justificativa": "Falante da ressalva inferido pela sequência; acompanha mas pede que a agência aprofunde o assunto."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:39:55",
+     "categoria": "acompanha",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1",
+   "ts": "3:40:00",
+   "interessado": "empresa importadora não identificada",
+   "assunto": "Recurso administrativo contra multa por importação de produto sem licença adequada; mercadoria apreendida e reincidência (processo sem sustentação oral). Número do item incerto na legenda (3231 / «2310»)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "importação",
+    "multa",
+    "reincidência"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso não provido, por unanimidade; multa de R$ 75 mil dobrada para R$ 150 mil por reincidência",
+   "resumo_voto": "Empresa já tivera pedido anterior indeferido, não devolveu a mercadoria ao exterior e usou meio irregular na declaração do Siscomex para internalizar o produto; configura infração sanitária com agravante de reincidência.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento ao recurso",
+     "ts": "3:41:30",
+     "categoria": "relator",
+     "confianca": "alta",
+     "justificativa": "Não se trata de mero erro de preenchimento; empresa tinha ciência do indeferimento anterior e burlou a fiscalização sanitária."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:41:40",
+     "categoria": "acompanha",
+     "confianca": "baixa",
+     "justificativa": "Legenda truncada na vez da diretora; inferida pela unanimidade proclamada."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:41:50",
+     "categoria": "acompanha",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7.1",
+   "ts": "3:42:20",
+   "interessado": "fabricante de cigarro (marca de cigarro de cravo, kretek, segundo a legenda)",
+   "assunto": "Recurso administrativo contra o cancelamento do registro de produto fumígeno derivado do tabaco por adição de aditivos não permitidos (RDC 14/2012, arts. 6º e 7º; açúcar branco sem declaração de perdas). Número do item incerto na legenda (3271)",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos / tabaco",
+    "aditivos",
+    "cancelamento de registro",
+    "regulação normativa (RDC 14/2012)"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso não provido (cancelamento do registro mantido)",
+   "resumo_voto": "Motivação do cancelamento é o descumprimento da RDC 14/2012 e não da RDC 90/2007: foram declarados 29 aditivos, alguns vedados, e o açúcar exigia declaração de perdas e necessidade de reposição; ação do sindicato da indústria do tabaco que impedia a avaliação dos aditivos foi julgada improcedente.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:43:30",
+     "categoria": "relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:43:50",
+     "categoria": "acompanha",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator (inferido)",
+     "ts": "3:44:00",
+     "categoria": "acompanha",
+     "confianca": "baixa",
+     "justificativa": "Fala inaudível na legenda; registrada como acompanha por inferência."
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.5.2",
+   "assunto": "Item relativo a audiência pública, mantido em pauta a pedido de diretora (reunião na semana seguinte); número da legenda: 252",
+   "motivo": "mantido em pauta"
+  },
+  {
+   "id": "3.3.1",
+   "assunto": "Item de destaque com três processos (número da legenda: 3313/331), mantido em pauta ao final da sessão; sem deliberação",
+   "motivo": "mantido em pauta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática e muito ruidosa; números de processos e de itens (3231, 3271, 252, 3313) incertos, por isso processos foram omitidos.",
+  "Presidente não nomeado: William Dib é o Diretor-Presidente em 2019-07-24 segundo mandatos.json e preside a sessão; votos de Dib atribuídos por inferência com confiança media nos itens de simples acompanhamento.",
+  "Barra Torres só tomou posse em 25/07/2019, portanto não participa.",
+  "Relator do item 2.1 inferido como Renato Porto a partir de «relatoria do diretor por» (confiança media).",
+  "Quem fala cada ressalva no item 2.5.1 e a vez de Alessandra no recurso 3.2.3.1 e de Fernando no 3.2.7.1 estão incertas.",
+  "Nome do ingrediente do 2.3.1 incerto na legenda (proexadiona cálcica provável).",
+  "Itens sigilosos e sessão reservada posterior não constam do vídeo."
+ ]
+}

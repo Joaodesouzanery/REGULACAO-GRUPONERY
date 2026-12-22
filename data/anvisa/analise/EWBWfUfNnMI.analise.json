@@ -1,0 +1,1055 @@
+{
+ "meta": {
+  "video_id": "EWBWfUfNnMI",
+  "fonte": "legenda automatica do YouTube (sem marcadores de tempo no .md; ts localizados em data/transcricoes/EWBWfUfNnMI.json); falantes inferidos; ts de quem so acompanha sao aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22",
+  "data": "2019-10-10",
+  "formato": "presencial, reuniao ordinaria publica (RO 22/2019)",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Antonio Barra Torres"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta 10:12; pausa para almoco 12:13 e retomada 14:10; encerrada 15:52.",
+   "Retirado de pauta (cannabis, consultas publicas): consolidacoes de ultimo momento nao puderam ser analisadas; tema mantido para a proxima reuniao. Incluida a prorrogacao da RDC 111/2016 (bevacizumabe).",
+   "Sustentacao oral: Renata Amaral (ABIHPEC) no item 2.4.4.",
+   "Ausencia de marcadores [h:mm:ss] no .md: os ts desta analise foram obtidos pela busca de frases no JSON da transcricao; ts de votos de seguidores sao aproximados.",
+   "Renato Porto manifestou que seria uma de suas ultimas reunioes (mandato ate dez/2019)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.7",
+   "ts": "0:02:59",
+   "processo": "25351.932599/2019-10 (numero lido pela legenda, incerto)",
+   "interessado": "COFAR (Coordenacao da Farmacopeia)",
+   "assunto": "Alteracao do art. 6 da RDC 63/2012 (Denominacoes Comuns Brasileiras - DCB) apos extincao do CTT-DCB pelo Decreto 9.759/2019; dispensa de AIR e consulta publica; Dicol pode aprovar DCB sem parecer do comite",
+   "tema": [
+    "regulacao normativa",
+    "denominacoes comuns brasileiras (DCB)",
+    "farmacopeia",
+    "dispensa de AIR e consulta publica",
+    "Decreto 9.759/2019"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Excepcionalidade enquanto os CTT nao forem recriados: Dicol pode estabelecer DCB sem parecer do comite; 29 protocolos represados; parecer favoravel da procuradoria com sugestoes acatadas (exceto item 28, arts. 28 e 29 mantidos).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:03:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:10:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:10:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:03:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:11:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:11:25",
+   "processo": null,
+   "interessado": "GGTOX (Gerencia-Geral de Toxicologia)",
+   "assunto": "Consulta publica (60 dias) sobre manutencao do ingrediente ativo abamectina entre os agrotoxicos, com medidas de mitigacao de risco e alteracao de registros, monografia e bulas (reavaliacao toxicologica, tema 3.9 da agenda regulatoria)",
+   "tema": [
+    "agrotoxicos",
+    "reavaliacao toxicologica",
+    "consulta publica",
+    "abamectina",
+    "saude do trabalhador"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (consulta publica por 60 dias); sorteado relator da regulamentacao: Antonio Barra Torres",
+   "resumo_voto": "Reavaliacao iniciada em 2008; nao se enquadra em criterios proibitivos da Lei 7.802/89 (nao mutagenica, carcinogenica nem desreguladora endocrina); classificada como suspeita de toxicidade reprodutiva e na lactacao; medidas: proibicao de aplicacao costal em varias culturas, cabine fechada, intervalos de reentrada, borda de 5 m, cancelamento do registro para tratamento de sementes. Renato destacou que as doses de referencia brasileiras sao as menores do mundo.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova consulta publica",
+     "ts": "0:31:40",
+     "confianca": "alta",
+     "justificativa": "manifestacao baseada em oito pareceres tecnicos da propria Anvisa; doses de referencia entre as mais restritivas do mundo"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:32:10",
+     "confianca": "alta",
+     "justificativa": "consulta publica permite respostas a quesitos; atencao a equipe de tres pessoas na aplicacao terrestre"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:32:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:33:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:33:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2, 2.3.3 e 2.3.4",
+   "ts": "0:34:27",
+   "processo": null,
+   "interessado": "GGTOX",
+   "assunto": "Consultas publicas (60 dias) para inclusao e alteracao de monografias de ingredientes ativos de agrotoxicos, domissanitarios e preservantes de madeira (1 inclusao e 10 alteracoes; ex.: enxofre, bifentrina)",
+   "tema": [
+    "agrotoxicos",
+    "monografias de ingredientes ativos",
+    "consulta publica",
+    "domissanitarios"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (consulta publica por 60 dias)",
+   "resumo_voto": "Atualizacao periodica das monografias resultante de avaliacao e reavaliacao toxicologica.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:35:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:35:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:36:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:36:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:36:12",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.5",
+   "ts": "0:36:19",
+   "processo": null,
+   "interessado": "GGTPS (tecnologia de produtos para a saude)",
+   "assunto": "Consulta publica (60 dias) para atualizar a RDC 185/2001 (classificacao de risco, registro e rotulagem de dispositivos medicos): novas regras de risco alinhadas ao MDR europeu e ao GMC Mercosul, software e nanomateriais como definicoes",
+   "tema": [
+    "dispositivos medicos",
+    "classificacao de risco",
+    "consulta publica",
+    "Mercosul",
+    "regulacao normativa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (consulta publica por 60 dias); sorteado relator da regulamentacao: Antonio Barra Torres",
+   "resumo_voto": "Convergencia internacional da classificacao de risco sem criar novas obrigacoes; indeferimento sumario por documentacao incompleta, esgotamento de estoque, apostilamento no lugar de consularizacao.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:40:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:40:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:40:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:40:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:40:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "0:41:23",
+   "processo": null,
+   "interessado": "Coordenacao de pesquisa clinica (COPEC) / GGMED",
+   "assunto": "Nova apreciacao da alteracao da RDC 38/2013 (acesso expandido, uso compassivo e fornecimento de medicamento pos-estudo); nova minuta apos suspensao da publicacao",
+   "tema": [
+    "pesquisa clinica",
+    "acesso expandido e uso compassivo",
+    "medicamento pos-estudo",
+    "regulacao normativa",
+    "Conselho Nacional de Saude"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Deixa criterios e prazos de fornecimento pos-estudo para as resolucoes do CNS (inclusive 5 anos para doencas ultrarraras) e retira a restricao do fornecimento a doencas cronicas; texto previamente aprovado na RO 26/2018 foi devolvido e corrigido.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:48:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:48:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:48:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:49:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:49:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4 e 2.4.5",
+   "ts": "0:49:18",
+   "processo": null,
+   "interessado": "GHCOS (cosmeticos e saneantes); sustentacao oral de Renata Amaral (ABIHPEC)",
+   "assunto": "Ampliacao do prazo de validade da regularizacao (registro) de produtos de higiene pessoal, perfumes, cosmeticos e saneantes de 5 para 10 anos; produtos isentos de registro dependem de manifestacao de interesse a cada 10 anos (temas 5.1 e 9.1 da agenda)",
+   "tema": [
+    "cosmeticos e saneantes",
+    "renovacao de registro",
+    "simplificacao / reducao de carga administrativa",
+    "sustentacao oral",
+    "Lei 13.097/2015",
+    "regulacao normativa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por maioria (Antonio Barra Torres divergiu)",
+   "resumo_voto": "Renovacao e atividade meramente administrativa, sem analise de risco; AIR e CPs 639 e 640/2019 favoraveis; ajuste de sistema ate novembro e vigencia em 90 dias; ABIHPEC pediu mecanismo simples para a comunicacao de interesse.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:04:00",
+     "confianca": "alta",
+     "justificativa": "burocracia sem ganho sanitario; libera forca de trabalho para atividades de maior risco; ja feito para produtos para saude e proxima etapa medicamentos"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "diverge do relator quanto ao prazo",
+     "ts": "1:04:26",
+     "confianca": "alta",
+     "justificativa": "concorda com a reducao de burocracia e uso racional dos recursos humanos, mas considera dez anos prazo longo demais (dobrar o prazo)"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:05:20",
+     "confianca": "alta",
+     "justificativa": "elogio ao trabalho da area tecnica"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:05:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:05:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.6",
+   "ts": "1:06:05",
+   "processo": null,
+   "interessado": "GPCON/GGMON",
+   "assunto": "Atualizacao periodica do anexo da Portaria 344/98 (controlados): inclusao de 12 substancias adicionadas pela CND/ONU na 62 sessao (ex.: canabinoides sinteticos, fentanil e analogos, precursores), sem AIR nem consulta publica",
+   "tema": [
+    "substancias controladas",
+    "Portaria 344/98",
+    "convencoes internacionais",
+    "regulacao normativa"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cumprimento das convencoes internacionais de drogas; Grupo de Trabalho com Policia Federal e Senad ouvido; atualizacao periodica com dispensa de AIR e CP (OS 60/2019).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:09:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:10:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:10:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:10:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:10:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (RDC 111/2016)",
+   "ts": "1:11:00",
+   "processo": "bevacizumabe / DGITS (Ministerio da Saude) / CONITEC",
+   "interessado": "DGITS e CONITEC",
+   "assunto": "Pedido de prorrogacao por 3 anos da autorizacao de uso, no SUS, do bevacizumabe (Avastin) para degeneracao macular relacionada a idade (RDC 111/2016, art. 21 do Decreto 8.077/2013), uso off-label",
+   "tema": [
+    "uso off-label",
+    "medicamentos / SUS",
+    "CONITEC",
+    "farmacovigilancia",
+    "degeneracao macular (DMRI)",
+    "pedido de vista"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedido de vista (Fernando Garcia); sem deliberacao na reuniao",
+   "resumo_voto": "O relatorio e voto leitos defendem a prorrogacao: areas tecnicas contrarias (formulacao intravenosa, fracionamento, riscos de infeccao ocular e eventos sistemicos), mas sem novos dados que alterem o perfil de seguranca, PCDT publicado so em nov/2018, alternativa cerca de 40 vezes mais cara e Anvisa tem voto na CONITEC. Um diretor (voz nao atribuida) disse nao ver motivo para nao manter a prorrogacao; Fernando Garcia pediu vista.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "pede vista",
+     "ts": "2:00:23",
+     "confianca": "alta",
+     "justificativa": "pedido regimental feito pela ordem ao presidente"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1",
+   "ts": "2:02:07",
+   "processo": "clotrimazol creme (Clotren) - registro",
+   "interessado": "Laboratorio Teuto Brasileiro S.A.",
+   "assunto": "Recurso contra indeferimento de renovacao de registro do medicamento similar Clotren por problemas com o fabricante do insumo (IFA clotrimazol); proposta de fluxo de suspensao de fabricacao e comercializacao ate aprovacao de novo fabricante de IFA",
+   "tema": [
+    "recurso administrativo",
+    "medicamentos similares",
+    "renovacao de registro",
+    "insumo farmaceutico ativo (IFA)",
+    "suspensao de fabricacao e comercializacao"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "provido; aprovado por unanimidade (mantida suspensao de comercializacao e aprovado o fluxo)",
+   "resumo_voto": "Em vez de indeferir, inverter o onus: suspender fabricacao e comercializacao ate a empresa peticionar novo fabricante de IFA, com cancelamento possivel se nada for apresentado; Renato discordou de parte das ressalvas das areas tecnicas (risco sanitario deve nortear, desabastecimento tratado a parte).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e da provimento",
+     "ts": "2:13:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:14:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:15:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:15:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:15:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1",
+   "ts": "2:15:12",
+   "processo": null,
+   "interessado": "Governo do Estado de Roraima",
+   "assunto": "Recurso contra multa de R$ 42 mil por irregularidades sanitarias (hangar do Governo); recurso intempestivo",
+   "tema": [
+    "recurso administrativo",
+    "infracao sanitaria",
+    "multa",
+    "intempestividade"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido por intempestividade, mantida a multa de R$ 42 mil; unanimidade (retificado ao fim: conhecer e negar provimento, mantida a multa)",
+   "resumo_voto": "Sem possibilidade de converter em advertencia; todos os recursos foram intempestivos. Retificacao formal no encerramento (3:43:07).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece (intempestivo)",
+     "ts": "2:17:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:17:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:17:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:17:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:17:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.2",
+   "ts": "2:18:04",
+   "processo": null,
+   "interessado": "empresa autuada (nao identificada)",
+   "assunto": "Recurso contra auto de infracao sanitaria; discussao sobre tempestividade e aviso de recebimento (possivel fraude de data)",
+   "tema": [
+    "recurso administrativo",
+    "infracao sanitaria",
+    "multa",
+    "intempestividade"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido; multa de R$ 10 mil dobrada para R$ 20 mil mantida; unanimidade",
+   "resumo_voto": "Intempestividade; indicios de percepcao inadequada de data.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece",
+     "ts": "2:18:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:18:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:18:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:18:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:18:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.3",
+   "ts": "2:18:19",
+   "processo": null,
+   "interessado": "empresa autuada (nao identificada)",
+   "assunto": "Recurso contra auto de infracao: nova peca recursal, alegacao de cerceamento de defesa por falta de acesso aos autos; intempestividade",
+   "tema": [
+    "recurso administrativo",
+    "infracao sanitaria",
+    "multa",
+    "reincidencia",
+    "intempestividade"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido; multa de R$ 2 mil dobrada para R$ 4 mil pela reincidencia; unanimidade",
+   "resumo_voto": "Recurso protocolado fora do prazo contado do aviso de recebimento.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece",
+     "ts": "2:20:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:20:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:20:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:20:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:20:13",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.2",
+   "ts": "2:20:19",
+   "processo": null,
+   "interessado": "Quality In Tabacos (Quality in Tabacos Ind. e Com. de Cigarros)",
+   "assunto": "Recurso contra enquadramento indevido como microempresa e cobranca de taxa de fiscalizacao a menor (debito atualizado cerca de R$ 4,38 milhoes)",
+   "tema": [
+    "recurso administrativo",
+    "taxa de fiscalizacao sanitaria",
+    "tabaco / cigarros",
+    "porte da empresa (microempresa)"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso conhecido e negado; unanimidade",
+   "resumo_voto": "Empresa tinha pessoa juridica como socia e nao poderia ser microempresa; ofícios previos; valor nao e penalidade; cobranca limitada a periodo posterior a 21/03/2014 conforme ajuste de Alessandra.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:22:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:23:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:23:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:23:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:23:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.3",
+   "ts": "2:23:38",
+   "processo": "registro clopivix (renovacao)",
+   "interessado": "empresa recorrente (nao identificada)",
+   "assunto": "Recurso sobre o prazo para protocolar renovacao de registro de medicamento: contagem por dia, mes e ano da publicacao ou por mes e ano do vencimento (RDC 212/2018 e RDC 250/2004; Decreto 8.077/2013)",
+   "tema": [
+    "recurso administrativo",
+    "renovacao de registro de medicamento",
+    "contagem de prazo",
+    "decadencia",
+    "seguranca juridica",
+    "pedido de vista (retorno)"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por maioria (Fernando Garcia, Alessandra Soares, Antonio Barra Torres e William Dib; vencido Renato Porto)",
+   "resumo_voto": "Fernando (relator, ja em RO anterior) defendeu mes/ano e provimento; Renato, com vista, votou por negar provimento e manter a contagem por dia, mes e ano da publicacao (procuradoria e RDC 212/2018), alegando falta de competencia legal; procuradora disse que a matoria ainda sera aprofundada. Discutiram risco sanitario e homogeneidade das decisoes.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e da provimento (conta por mes e ano)",
+     "ts": "2:23:38",
+     "confianca": "media",
+     "justificativa": "nao ha risco sanitario em renovar no dia 8, 9 ou 10 do mesmo mes; criterio gera onus ao regulado e muitos recursos"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto de vista: conhece e nega provimento (mantem dia/mes/ano)",
+     "ts": "2:35:00",
+     "confianca": "alta",
+     "justificativa": "registro vale 5 anos contados da publicacao no DOU; sem competencia legal para flexibilizar; mudar para 1 a 3 casos de 20 mil registros; vencido"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha Fernando Garcia (provimento)",
+     "ts": "3:03:18",
+     "confianca": "alta",
+     "justificativa": "experiencia como area tecnica: dia/mes/ano nao e risco sanitario e gera onus"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha Fernando Garcia",
+     "ts": "3:02:41",
+     "confianca": "alta",
+     "justificativa": "reconhece o apego ao dia, mas a argumentacao de Fernando e Alessandra o convenceu"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha Fernando Garcia (como ja votou no outro caso)",
+     "ts": "3:03:34",
+     "confianca": "media",
+     "justificativa": "busca de decisao homogenea com o caso anterior"
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.1",
+   "ts": "3:03:55",
+   "processo": null,
+   "interessado": "empresa importadora de cabeca modulada 2,2 mm (nao identificada)",
+   "assunto": "Recurso contra multa de R$ 12 mil dobrada para R$ 24 mil por importar produto para saude sem anuencia previa da Anvisa (RDC 350/2005); discussao sobre retroatividade de norma sancionatoria mais benefica, apos parecer 3/2019 da PGF/AGU",
+   "tema": [
+    "recurso administrativo",
+    "infracao sanitaria",
+    "importacao de produtos para saude",
+    "retroatividade de norma sancionatoria",
+    "reincidencia",
+    "pedido de vista (retorno)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por maioria o voto de vista de Renato Porto (parcial provimento: multa reduzida para R$ 6 mil dobrada para R$ 12 mil); vencido Fernando Garcia",
+   "resumo_voto": "Alessandra, relatora, tinha votado pela anulacao do auto por retroatividade; Renato (vista) conheceu e deu parcial provimento so para ajustar a dosimetria; Alessandra reviu o voto apos o parecer da AGU e acompanhou Renato; Fernando divergiu citando acordao do STJ (Min. Regina Helena Costa) sobre retroacao da lei mais benefica no direito sancionador.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora; revisa o voto original e acompanha o voto de vista (parcial provimento)",
+     "ts": "3:20:30",
+     "confianca": "alta",
+     "justificativa": "apos parecer 3/2019 da PGF/AGU, cedo para importar retroatividade; evitar abrir mao de verba publica"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto de vista: conhece e da parcial provimento (dosimetria)",
+     "ts": "3:07:00",
+     "confianca": "alta",
+     "justificativa": "irretroatividade da norma administrativa sancionatoria; falta leve, reduz multa para R$ 6 mil dobrada R$ 12 mil"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o voto de Renato Porto",
+     "ts": "3:23:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "diverge (vencido)",
+     "ts": "3:24:02",
+     "confianca": "media",
+     "justificativa": "se coloca ao lado do STJ: a retroacao da lei mais benefica e principio geral do direito sancionatorio"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o voto de Renato Porto",
+     "ts": "3:24:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.2",
+   "ts": "3:24:24",
+   "processo": null,
+   "interessado": "empresa importadora (nao identificada)",
+   "assunto": "Recurso contra multa de R$ 15 mil dobrada para R$ 30 mil por importar sem anuencia previa; mercadoria devolvida ao exterior, sem internalizacao",
+   "tema": [
+    "recurso administrativo",
+    "infracao sanitaria",
+    "importacao de produtos para saude",
+    "retroatividade de norma sancionatoria",
+    "pedido de vista (retorno)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por maioria o voto de vista de Renato Porto (nega provimento, mantida a multa); vencido Fernando Garcia (manteve o voto pelo provimento)",
+   "resumo_voto": "A devolucao da mercadoria nao descaracteriza a infracao; mesmo fundamento do caso anterior. Alessandra reviu o voto e acompanhou Renato.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora; revisa o voto e acompanha o voto de vista (nega provimento)",
+     "ts": "3:26:50",
+     "confianca": "alta",
+     "justificativa": "mesmo embasamento do item anterior (parecer 3/2019 da AGU)"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto de vista: conhece e nega provimento, mantem multa R$ 15 mil dobrada R$ 30 mil",
+     "ts": "3:25:00",
+     "confianca": "alta",
+     "justificativa": "inexistencia de dano concreto ou internalizacao nao afasta a infracao"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "mantem o voto original (provimento); vencido",
+     "ts": "3:27:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o voto de Renato Porto",
+     "ts": "3:27:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o voto de Renato Porto",
+     "ts": "3:27:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.2.2.1",
+   "ts": "3:27:59",
+   "processo": null,
+   "interessado": "empresa autuada (nao identificada)",
+   "assunto": "Revisao de oficio / pedido de reconsideracao contra decisao da Dicol que deu parcial provimento e depois majorou multa; terceiro recurso sem fatos novos",
+   "tema": [
+    "revisao de ato",
+    "recurso administrativo",
+    "infracao sanitaria",
+    "pedido de reconsideracao"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "improcedencia do pedido de reconsideracao; aprovado por unanimidade",
+   "resumo_voto": "Sem fato novo ou circunstancia relevante (art. 65 da Lei 9.784/99); empresa teve todas as garantias.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, improcedente",
+     "ts": "3:29:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:29:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:29:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:29:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "3:29:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.2.2.2",
+   "ts": "3:29:56",
+   "processo": null,
+   "interessado": "empresa autuada (nao identificada)",
+   "assunto": "Recurso: pedido de reconsideracao contra decisao da Dicol (terceiro recurso)",
+   "tema": [
+    "revisao de ato",
+    "recurso administrativo",
+    "infracao sanitaria"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido; aprovado por unanimidade",
+   "resumo_voto": "Decisao da Dicol e ultima instancia administrativa (art. 15 da Lei 9.782/99) e nao cabe novo recurso; sem vicio de legalidade para revisao de oficio.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece",
+     "ts": "3:31:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:31:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:31:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:31:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "3:31:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.2.3.1",
+   "ts": "3:31:33",
+   "processo": null,
+   "interessado": "Euroart (grafia incerta pela legenda)",
+   "assunto": "Pedido de revisao de ato sobre autuacao de importacao: ausencia de data de validade na embalagem do produto importado; alegacao de nao fornecimento de copia do processo; reuniao RO 11/2018 de 15/05/2018",
+   "tema": [
+    "revisao de ato",
+    "importacao",
+    "rotulagem / data de validade",
+    "infracao sanitaria",
+    "acesso a autos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido; aprovado por unanimidade",
+   "resumo_voto": "Anvisa respondeu sempre as solicitacoes (Portaria 963/2013 para copias); data de validade e obrigatoria na entrada do produto; decisao da Dicol e definitiva.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece",
+     "ts": "3:36:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:36:48",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:36:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:36:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "3:37:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.2.3.2",
+   "ts": "3:37:10",
+   "processo": null,
+   "interessado": "empresa autuada, Alagoas (nao identificada)",
+   "assunto": "Revisao de ato: recurso intempestivo (ciencia em 10/08/2016, carimbo rasurado), multa de R$ 4 mil dobrada para R$ 8 mil por reincidencia",
+   "tema": [
+    "revisao de ato",
+    "intempestividade",
+    "infracao sanitaria",
+    "reincidencia"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido, mantida a multa; aprovado por unanimidade",
+   "resumo_voto": "Prazo de 20 dias terminou em 30/08/2016; atenuante de regularizacao imediata nao procede; determina envio do processo para apurar possivel ilegalidade (carimbo rasurado) da documentacao.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece",
+     "ts": "3:40:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:40:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:40:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "3:40:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.2.4.1",
+   "ts": "3:40:23",
+   "processo": null,
+   "interessado": "empresa requerente (produto Mosquito Trap; nome incerto)",
+   "assunto": "Revisao de ato: extincao por perda de objeto de recurso de monografia/uso de domissanitario; produto passou a estar em conformidade com as monografias",
+   "tema": [
+    "revisao de ato",
+    "domissanitarios",
+    "monografia de ingrediente ativo",
+    "recurso administrativo"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso nao conhecido, com revisao de oficio da extincao por perda de objeto para dar provimento ao outro expediente; aprovado por unanimidade",
+   "resumo_voto": "Fato novo (publicacao das RDEs das monografias) justifica revisao de oficio do ato anterior; um recurso nao conhecido e outro provido de oficio.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nao conhece e revisa de oficio",
+     "ts": "3:42:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "3:43:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:43:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "3:43:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "3:43:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "assunto": "Analise das consultas publicas sobre cannabis (RTC) retirada de pauta e mantida para a proxima reuniao",
+   "motivo": "contribuicoes e sugestoes de ultimo momento nao analisadas pela area tecnica nem pela procuradoria"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automatica sem marcadores de tempo; numeros de processos, nomes de empresas e numeracao dos itens (ex.: 3.2.3.1, 3.4.3.1, 4.2.2.1) foram reconstruidos de leitura da legenda e podem estar errados.",
+  "Presidente da sessao nao e nomeado na legenda; William Dib era Diretor-Presidente em 2019 (mandatos.json, ate 18/12/2019): votos dele atribuidos com confianca media (sempre o ultimo a votar).",
+  "Item extrapauta do bevacizumabe: relator nao identificado com seguranca (provavelmente Renato Porto); o texto dispositivo mostra voto pela prorrogacao, vista de Fernando Garcia; voz nao atribuida disse nao ver motivo para nao prorrogar.",
+  "Item 3.3.1.3: votos de Alessandra Soares, Antonio Barra Torres e William Dib inferidos do contexto; vencido Renato Porto inferido (votou contra o relator); falas de procuradora identificadas apenas como procuradoria.",
+  "Itens 3.4.3.1 e 3.4.3.2: a divergencia de Fernando Garcia foi atribuida pelo contexto (citacao do acordao do STJ).",
+  "Item 4.2.3.2: nao ha registro do voto de Fernando Garcia na legenda; nao incluido.",
+  "Item 2.1.1/2.4.7: o relatorio cita a relatoria de Fernando Mendes para o sorteio da atualizacao periodica, mas a sessao informa relatoria de Alessandra Soares.",
+  "Empresas Teuto Brasileiro, Quality in Tabacos, Euroart: grafia conforme legenda."
+ ]
+}

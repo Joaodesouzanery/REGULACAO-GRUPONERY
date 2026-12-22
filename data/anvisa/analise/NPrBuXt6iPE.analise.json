@@ -1,0 +1,1004 @@
+{
+ "meta": {
+  "video_id": "NPrBuXt6iPE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "5 (ordinária 2018, parte 1)",
+  "data": "2018-03-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente, inferido por mandatos.json e pela abertura)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 1 (manhã) da 5ª Reunião Ordinária Pública de 2018, aberta às 10h15; interrompida às 12h45 para almoço, com retomada às 14h15 (parte 2, vídeo h5ImZ2HK1VE).",
+   "Renato Porto chegou logo após a abertura.",
+   "Itens 3.1.1.7.12 e 3.1.1.7.14 mantidos em pauta; 3.3.4.1/3.3.4.2 e 3.3.7.2/3.3.7.3 mantidos para a próxima reunião (parte 2 cobre vistas e votos vencidos).",
+   "Manifestações orais: Idec e Abia (item 2.1.1), Mário José Estevão (itens 2.2.7 a 2.2.10), Pedro Henrique Martins Ferreira (itens 2.4.2 e 2.4.3)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Requerimentos e pauta",
+   "ts": "0:00:00",
+   "processo": "",
+   "interessado": "Diretoria Colegiada; requerentes diversos (Abia, Idec, Andef, Associação Brasileira de Automação/GS1 Brasil e outros)",
+   "assunto": "Abertura, aprovação da pauta (itens mantidos/retirados) e deliberação sobre requerimentos de manifestação oral, sustentação oral (com ou sem sigilo), informe de inexistência de recurso e requerimentos intempestivos",
+   "tema": [
+    "institucional",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "requerimentos deferidos, em geral por unanimidade; um requerimento intempestivo (item 3.4.7.x, relatoria de Fernando Garcia) indeferido por unanimidade; itens 3.1.7.12 e 3.1.7.14 mantidos em pauta; itens 3.3.4.2, 3.3.7.2 e 3.3.7.3 mantidos para a próxima reunião",
+   "resumo_voto": "Jarbas Barbosa conduz a abertura (10h15), registra presenças, procurador-chefe e ouvidor substituto, aprova a pauta e consulta cada relator sobre os requerimentos; diretores acompanham os relatores. Item extra-pauta de revisão de ato de recurso julgado em 2017 é anunciado.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "0:03:02",
+     "justificativa": "Conduz a votação dos requerimentos e posiciona-se favorável aos que são de sua relatoria; nega sigilo nos itens 3.1.7.2 a 3.1.7.5 por não haver debate de dado protegido.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:04:40",
+     "justificativa": "Acompanha os relatores nos requerimentos; como relator, não acata os dois requerimentos intempestivos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:04:35",
+     "justificativa": "Acompanha os relatores; em um requerimento de sustentação oral (item 3.2.5.10) não acompanha o relator, segundo a legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:04:50",
+     "justificativa": "Acompanha os relatores nos requerimentos; como relator, acata o pedido de sustentação oral do item 3.2.5.10 e dos itens de sua relatoria.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:05:30",
+     "justificativa": "Acompanha os relatores; mantém em pauta o item 3.3.4.1 para próxima reunião.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "ts": "0:10:46",
+   "processo": "23590 6891 2017-15 (número aproximado na legenda)",
+   "interessado": "GGALI / Anvisa; sustentações de Idec (Igor Rodrigues Britto) e Abia (Inês Novais de Góis)",
+   "assunto": "Voto 13/2018: abertura de processo regulatório (proposta de iniciativa) sobre requisitos para o uso de gordura trans industrial em alimentos, em regime de tramitação comum",
+   "tema": [
+    "regulação normativa",
+    "abertura de processo regulatório / proposta de iniciativa",
+    "alimentos",
+    "gordura trans industrial",
+    "rotulagem e composição de alimentos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade; sorteio de relator do processo recaiu sobre Renato Porto",
+   "resumo_voto": "Relator aponta evidência de que a gordura trans industrial aumenta o risco cardiovascular, que as medidas voluntárias e de rotulagem foram insuficientes e que a restrição/proibição é mais eficaz, ponderando impactos no mercado e a tramitação do PL 7688/2017; vota pela abertura em regime comum para ouvir todos os atores.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:25:17",
+     "justificativa": "Vota pela aprovação da proposta de iniciativa em regime comum, para viabilizar a participação de todos os atores; destaca a evidência da OMS e a necessidade de avaliar prazos e custos de substituição.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:38:04",
+     "justificativa": "Voto pela iniciativa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:38:11",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:38:14",
+     "justificativa": "Acompanha o relator (identificação do falante incerta).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:38:16",
+     "justificativa": "Voto atribuído por inferência: presidente da sessão, declara aprovação e conduz o sorteio de relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2",
+   "ts": "0:39:04",
+   "processo": "número não identificado na legenda (voto 14/2018)",
+   "interessado": "Anvisa (secretaria da Diretoria Colegiada; gestão de recursos administrativos)",
+   "assunto": "Abertura de processo regulatório para revisar a norma sobre recursos administrativos (RDC 25/2008 e outras), adequando-a à criação de segunda instância decisória; regime de tramitação comum",
+   "tema": [
+    "recursos administrativos",
+    "regulação normativa",
+    "institucional / regimento interno",
+    "segunda instância decisória"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado (abertura em regime comum); relator do processo sorteado: Renato Porto",
+   "resumo_voto": "Relator recapitula três grupos de trabalho sobre fluxo de recursos, a decisão da Dicol por três instâncias e a manifestação da Procuradoria sobre o Regimento Interno e a Lei 9.784; vota pela abertura da iniciativa em regime comum, devendo caminhar junto com a alteração do Regimento Interno.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:53:38",
+     "justificativa": "Vota pela abertura da iniciativa com regime de tramitação comum, em conjunto com a alteração do Regimento Interno.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:53:46",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:53:51",
+     "justificativa": "Acompanha o relator; destaca que a segunda instância melhora o direito de defesa e reduz a carga de recursos da Dicol.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:53:55",
+     "justificativa": "Acompanha o relator (fala sobre segunda instância atribuída por inferência).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:54:40",
+     "justificativa": "Voto atribuído por inferência; declara a proposta aprovada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:55:03",
+   "processo": "não identificado na legenda",
+   "interessado": "GGTES / Anvisa (biovigilância)",
+   "assunto": "Proposta de consulta pública sobre implantação do sistema de biovigilância (células, tecidos e órgãos humanos) no SNVS; prazo de 30 dias; relator propõe reduzir de 72 para 24 horas a notificação de evento adverso com óbito, e revisar a RDC 36/2013",
+   "tema": [
+    "consulta pública",
+    "biovigilância",
+    "células, tecidos e órgãos humanos / transplantes",
+    "notificação de evento adverso",
+    "segurança do paciente"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovada por unanimidade, consulta pública de 30 dias",
+   "resumo_voto": "Relator considera 72 horas excessivo para evento adverso que evolui a óbito e propõe 24 horas (e revisão da RDC 36/2013); vota pela consulta pública de 30 dias.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "1:01:23",
+     "justificativa": "Vota pela aprovação da consulta pública com 30 dias e prazo de 24 h para notificação de óbito; justifica pela gravidade e para evitar danos a outras pessoas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:01:34",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:01:45",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:02:00",
+     "justificativa": "Acompanha integralmente a proposta do relator, inclusive a revisão da RDC; defende prazo de 24 h (atribuição incerta entre Dib e Renato).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:02:30",
+     "justificativa": "Sugere guia para definir bem o óbito decorrente e uso do meio de comunicação mais rápido disponível (atribuição incerta).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.2",
+   "ts": "1:03:28",
+   "processo": "não identificado na legenda (voto 22/2018)",
+   "interessado": "Anvisa; internalização de norma do Mercosul (SGT 11)",
+   "assunto": "Proposta de consulta pública sobre produtos saneantes à base de hipocloritos aditivados (alvejantes), internalização de resolução do Mercosul; prazo de 30 dias",
+   "tema": [
+    "consulta pública",
+    "saneantes",
+    "Mercosul",
+    "produtos à base de hipoclorito"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovada, consulta pública de 30 dias",
+   "resumo_voto": "Relator destaca a necessidade de atualizar o regulamento técnico e a manifestação favorável da Procuradoria, com sugestões incorporadas.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:05:33",
+     "justificativa": "Vota pela aprovação da consulta pública de 30 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:05:50",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:05:52",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:05:59",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:06:02",
+     "justificativa": "Declara aprovada a consulta pública.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.3 a 2.2.6",
+   "ts": "1:06:07",
+   "processo": "não identificado (voto 24/2018)",
+   "interessado": "GGTOX / Anvisa",
+   "assunto": "Consultas públicas para alteração e inclusão de monografias de ingredientes ativos de agrotóxicos na lista da RE 165/2003 (quatro ingredientes, incluídos nomes aproximados na legenda); prazo de 30 dias",
+   "tema": [
+    "consulta pública",
+    "agrotóxicos",
+    "monografias de ingredientes ativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovadas, consultas públicas de 30 dias",
+   "resumo_voto": "Relator propõe alterar monografias de ingredientes ativos (classe de uso, limite máximo de resíduo, intervalo de segurança) e abrir 30 dias para manifestação.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:08:07",
+     "justificativa": "Vota pela aprovação das consultas públicas por 30 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:08:34",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:08:40",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:08:44",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:08:50",
+     "justificativa": "Declara aprovadas.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.7 a 2.2.10",
+   "ts": "1:08:55",
+   "processo": "não identificado na legenda",
+   "interessado": "GGTOX / Anvisa; manifestação oral de Mário José Estevão (nome incerto); setor de agrotóxicos (Unifito, Sindiveg, Andef, Abrapa)",
+   "assunto": "Consultas públicas (30 dias) para revisão da Portaria 3/1992: três minutas de RDC (avaliação e classificação toxicológica; informações toxicológicas em rótulos e bulas; critérios de avaliação do risco dietético e ocupacional) e uma instrução normativa (lista de componentes não ativos e não autorizados)",
+   "tema": [
+    "consulta pública",
+    "agrotóxicos",
+    "classificação toxicológica (GHS)",
+    "avaliação de risco dietético e ocupacional",
+    "agenda regulatória"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovadas por unanimidade, consultas públicas de 30 dias",
+   "resumo_voto": "Relator mantém em pauta as normas para análise conjunta com a de risco dietético/ocupacional, como pediu o setor, e propõe 30 dias porque três das normas já passaram por consultas públicas; Renato Porto ponderou o prazo curto e a necessidade de tradução, mas concorda.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "1:19:26",
+     "justificativa": "Vota pela aprovação das minutas em consulta pública por 30 dias; diz que o prazo pode ser prorrogado se houver informação substancial; atribuição do relator incerta (Jarbas ou Dib).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:19:32",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:19:58",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:20:10",
+     "justificativa": "Acompanha, mas questiona o prazo de 30 dias; prefere ouvir o setor até o fim e prorrogar se necessário; destaca importância de levar as normas juntas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:23:40",
+     "justificativa": "Aprovação por unanimidade declarada; voto não audível separadamente.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:23:51",
+   "processo": "não identificado na legenda",
+   "interessado": "Farmacopeia Brasileira / Anvisa",
+   "assunto": "Proposta de RDC que atualiza o Formulário de Fitoterápicos da Farmacopeia Brasileira (1ª edição) com publicação do primeiro suplemento (40 monografias novas e revisadas)",
+   "tema": [
+    "regulação normativa",
+    "fitoterápicos",
+    "Farmacopeia Brasileira",
+    "notificação simplificada"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator informa o suplemento com 15 revisões e 53 novas monografias, aderente às políticas de plantas medicinais e práticas integrativas, e vota pela aprovação da minuta.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "1:28:49",
+     "justificativa": "Vota pela aprovação da minuta de RDC de atualização do formulário.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:29:03",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:29:05",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:29:08",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:29:12",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:29:21",
+   "processo": "53374 302/2016 71 (aproximado)",
+   "interessado": "Diretoria Colegiada (regulamentação de atualização periódica)",
+   "assunto": "Sorteio de relatoria dos temas de regulamentação de atualização periódica (oito dos dez temas), com rodízio e exclusão do relator atual; lenalidomida e medicamentos de baixo risco ficam para definição posterior",
+   "tema": [
+    "institucional",
+    "atualização periódica",
+    "sorteio de relatoria"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "sorteio realizado; relatores atribuídos a Fernando Garcia, Alessandra Soares, William Dib, Renato Porto e outros conforme a legenda (detalhe por tema não confiável)",
+   "resumo_voto": "Renato Porto propõe novo sorteio, por ter vencido o prazo anual (último em 21/02/2017), com exclusão do relator atual e rodízio entre diretores.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:29:26",
+     "justificativa": "Solicita novo sorteio de relatoria dos oito temas, com exclusão do relator atual para rodízio.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:32:12",
+     "justificativa": "Conduz o sorteio; participa como sorteado em alguns temas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:32:31",
+     "justificativa": "Excluído do primeiro sorteio por ser o relator atual; concorda com o procedimento.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:34:23",
+     "justificativa": "Participa do sorteio e é sorteada em um dos temas.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:35:00",
+     "justificativa": "Sorteado para relatar novos ingredientes e outros temas.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:38:22",
+   "processo": "não identificado na legenda",
+   "interessado": "Comitê de Acompanhamento da Implantação da Fase Experimental do SNCM; manifestação oral de Pedro Henrique Martins Ferreira (Associação Brasileira de Automação, GS1)",
+   "assunto": "Aprovação do Regimento Interno do Comitê de Acompanhamento da Fase Experimental do Sistema Nacional de Controle de Medicamentos; pedido de inclusão da associação de automação no comitê",
+   "tema": [
+    "rastreabilidade de medicamentos",
+    "SNCM",
+    "comitê / regimento interno"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade; pedido de inclusão da associação atendido apenas pela possibilidade de convite (art. 11)",
+   "resumo_voto": "Relator aprova o regimento acatando sugestão de parágrafo permitindo substituição de representantes; comitê é consultivo e reúne-se bimestralmente. Não inclui novos membros para evitar comitê grande, mas prevê convidados e reuniões públicas.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "1:41:32",
+     "justificativa": "Vota pela aprovação do regimento; justifica não ampliar o comitê (experiência com colegiado de 32 membros) e prevê convite e prestação de contas públicas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:41:49",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:42:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:42:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:42:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "1:44:04",
+   "processo": "não identificado na legenda",
+   "interessado": "Empresas voluntárias da fase experimental do SNCM (Profarma, Raia Drogasil, Drogaria Araújo, Hospital Albert Einstein e outras)",
+   "assunto": "Proposta de RDC que define as empresas e instituições participantes da fase experimental do Sistema Nacional de Controle de Medicamentos",
+   "tema": [
+    "rastreabilidade de medicamentos",
+    "SNCM",
+    "regulação normativa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Relator lista as empresas escolhidas por porte e localização e vota pela aprovação da RDC; Jarbas destaca que falta definir o órgão público de apoio ao piloto.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "1:45:59",
+     "justificativa": "Vota pela aprovação da RDC com as empresas participantes.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:46:08",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:46:12",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:46:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:46:29",
+     "justificativa": "Comenta a implantação do piloto e a seleção do órgão público de apoio; aprovação declarada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "1:48:09",
+   "processo": "não identificado na legenda (voto 25/2018)",
+   "interessado": "GGMED / Anvisa; ICH",
+   "assunto": "Proposta de consulta pública regional do guia ICH Q12 (gerenciamento do ciclo de vida do produto e mudanças pós-registro); prazo de 180 dias",
+   "tema": [
+    "consulta pública",
+    "medicamentos",
+    "ICH",
+    "pós-registro / ciclo de vida do produto",
+    "harmonização internacional"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovada por unanimidade, consulta pública regional de 180 dias",
+   "resumo_voto": "Relator informa que o guia chegou ao step 2, otimiza protocolos de gestão de mudanças pós-aprovação, e propõe 180 dias, alinhado a outras agências. Diretores destacam importância e a lentidão do processo internacional.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:52:00",
+     "justificativa": "Vota pela aprovação da consulta regional do guia ICH Q12 por 180 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:52:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:52:24",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:55:50",
+     "justificativa": "Elogia a incorporação de guias ICH, mas observa que seis anos de processo mostram morosidade; aprova.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:56:18",
+     "justificativa": "Reforça o chamamento ao setor produtivo para participar da consulta; aprova.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos 3.1.1.4 a 3.1.1.7.15 (sem destaque, relator Jarbas)",
+   "ts": "1:59:13",
+   "processo": "vários (3.1.1.4.1 a 3.1.1.7.15; numeração aproximada)",
+   "interessado": "Empresas recorrentes (Coari/Corec parecer da área)",
+   "assunto": "Lote de recursos administrativos: conhecer e negar provimento (3.1.1.4.1 a 3.1.1.5.7) e extinguir por perda de objeto (3.1.1.7.6 a 3.1.1.7.15), acatando pareceres da Coari/Corec",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovados por unanimidade; 3.1.1.4 mantidos conforme pareceres",
+   "resumo_voto": "Relator acata os pareceres técnicos; nega provimento e extingue por perda de objeto.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "1:59:13",
+     "justificativa": "Conhece e nega provimento; extingue por perda de objeto, acatando os pareceres.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:00:34",
+     "justificativa": "Não comparece ao ato / declaração da legenda ambígua; aprovação por unanimidade declarada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:00:38",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:00:40",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:00:44",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos 3.2.5.x e 3.2.9.1 (relator Renato Porto)",
+   "ts": "2:00:50",
+   "processo": "vários",
+   "interessado": "GGMED, GGTPS e outras gerências",
+   "assunto": "Lote de recursos: extinção por perda de objeto (3.2.2.2) e conhecer e negar provimento (3.2.7.x, 3.2.5.3 a 3.2.5.8, 3.2.9.1), conforme pareceres da Coari/Corec",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "Relator conhece e nega provimento nos termos dos pareceres da área técnica.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "2:01:18",
+     "justificativa": "Conhece e nega provimento aos recursos, acatando pareceres.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:02:30",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:02:32",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:02:34",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:02:37",
+     "justificativa": "Aprovação por unanimidade declarada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recursos 3.3.8.x (relator William Dib)",
+   "ts": "2:02:47",
+   "processo": "3.3.8.1 a 3.3.8.9, 3.3.5.2, 3.3.3.x (numeração aproximada)",
+   "interessado": "empresas diversas",
+   "assunto": "Lote de recursos: provimento (3.3.8.4), provimento parcial (3.3.8.1) e negativa de provimento (demais), acatando a Coari",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "Relator acata os pareceres: provimento ao 3.3.8.4, provimento parcial ao 3.3.8.1 e nega provimento aos demais.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "2:02:47",
+     "justificativa": "Conhece e dá provimento, provimento parcial ou nega, acatando pareceres.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:04:00",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:04:03",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:04:06",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:04:09",
+     "justificativa": "Aprovação por unanimidade declarada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recursos 3.4.x (relator Fernando Garcia)",
+   "ts": "2:04:10",
+   "processo": "3.4.1.1 a 3.4.8.11 (numeração aproximada)",
+   "interessado": "GGH, GGTPS, GGMED, GGFIS e outras",
+   "assunto": "Lote de recursos: conhecer e negar provimento, provimento, extinção por perda de objeto, e não conhecimento por intempestividade com reforma de ofício (multa reduzida a R$ 4.000; auto de infração tornado insubsistente)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multas e penalidades",
+    "intempestividade"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovados (destaques apreciados em seguida)",
+   "resumo_voto": "Relator acata em geral os pareceres da Coari; em dois casos não conhece por intempestividade mas reforma de ofício.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "2:04:10",
+     "justificativa": "Acata pareceres; reforma de ofício a multa a R$ 4.000 em um caso e torna insubsistente um auto em outro.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:07:42",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:07:46",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:07:50",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:07:55",
+     "justificativa": "Aprovação declarada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.2.1 (destaque)",
+   "ts": "2:08:02",
+   "processo": "voto 10/2002 (numeração incerta; produto dentifrício com flúor)",
+   "interessado": "empresa de cosméticos (nome incerto: «CR Indústria de Cosméticos»)",
+   "assunto": "Recurso contra indeferimento de registro de creme dental; produto isento de registro peticionado em meio físico por suposta instabilidade do sistema eletrônico (SGS); recurso sem comprovação",
+   "tema": [
+    "recursos administrativos",
+    "cosméticos",
+    "registro de produtos",
+    "sistema eletrônico de peticionamento"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: conhecer e negar provimento",
+   "resumo_voto": "Relator afirma não haver prova de instabilidade do sistema no período, nota que a especificação microbiológica e a rotulagem estavam inadequadas, e critica a superficialidade das análises, destacando que o recurso deve ser educativo.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "2:15:16",
+     "justificativa": "Conhece e nega provimento; defende que o recurso administrativo deve ser educativo e critica análise superficial de primeira instância.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:15:24",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:15:27",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:15:29",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:15:31",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.1",
+   "ts": "2:15:43",
+   "processo": "não identificado na legenda",
+   "interessado": "Aché Laboratórios Farmacêuticos (Eritrex, estolato de eritromicina)",
+   "assunto": "Recurso contra indeferimento da renovação de registro do medicamento similar Eritrex (estolato de eritromicina 500 mg) por falta de estudos frente ao medicamento de referência Ilosone",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos similares",
+    "renovação de registro",
+    "bioequivalência"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: processo devolvido à área técnica para reanálise",
+   "resumo_voto": "Relator considera que a empresa teve dificuldade em obter o medicamento de referência e que o Eritrex fora referência anteriormente; propõe devolver à área técnica para reanálise, dar prazo para atualizar a documentação e reavaliar medicamentos que usaram o Eritrex como comparador.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "2:27:56",
+     "justificativa": "Devolve o processo à área técnica para reanálise, com oportunidade de atualização da documentação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:28:13",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:28:17",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:28:20",
+     "justificativa": "Também acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:28:22",
+     "justificativa": "Declara aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.1.1.7.12",
+   "motivo": "mantido em pauta/adiado a pedido do relator para maior esclarecimento com as áreas",
+   "ts": "0:00:40"
+  },
+  {
+   "id": "3.1.1.7.14",
+   "motivo": "mantido em pauta: relator quer levantar votos anteriores sobre o mesmo tema",
+   "ts": "0:01:20"
+  },
+  {
+   "id": "3.3.4.1 / 3.3.4.2 / 3.3.7.2 / 3.3.7.3",
+   "motivo": "mantidos em pauta para a próxima reunião",
+   "ts": "1:58:12"
+  }
+ ],
+ "limites_da_analise": [
+  "DATA INCERTA: o vídeo foi publicado em 2019-03-01 e a legenda não traz a data; 2018-03-21 é a data atribuída à parte 2 da mesma reunião (h5ImZ2HK1VE) e foi aqui replicada; confirmar na ata.",
+  "Legenda muito ruidosa: nomes de empresas, números de processos, numeração de itens e de relatores (por exemplo «Guilherme Dib» = William Dib) são aproximados.",
+  "Os cabeçalhos de falantes no início do .md (inclui Marcus Aurelio Araújo) não são confiáveis; presentes inferidos pelas falas de votação (Jarbas, Fernando, Dib, Renato, Alessandra).",
+  "Relator de vários itens inferido pela fala em primeira pessoa (por exemplo 2.2.1, 2.2.7 a 2.2.10, 2.3.1 e 2.4.2 atribuídos a Jarbas Barbosa); 2.2.7 a 2.2.10 com baixa confiança.",
+  "Votos de quem só acompanha o relator têm minuto aproximado e muitas vezes atribuição por inferência (diretores Dib e Jarbas); o presidente raramente vota de forma audível.",
+  "Lotes de recursos (3.1.x a 3.4.x) agrupados por relator: o detalhe processo a processo é preservado só na síntese.",
+  "Sessão sigilosa e itens após o almoço estão em h5ImZ2HK1VE.",
+  "Resultado do sorteio do item 2.4.1 por tema não é confiável na legenda."
+ ]
+}

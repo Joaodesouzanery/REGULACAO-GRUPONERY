@@ -1,0 +1,503 @@
+{
+ "meta": {
+  "video_id": "43_xk7oKMjQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19ª Reunião Ordinária Pública de 2019 (tarde)",
+  "data": "2019-08-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente), que se ausentou a partir de ~1:14:10; presidência interina por diretor não identificado",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares",
+   "Fernando Garcia",
+   "Antonio Barra Torres"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Gravação da tarde; legenda começa em 0:08:46 e a pauta anterior (item 3.1.7 mantido em pauta) não aparece.",
+   "Encerrada às 16h32 de 21/08/2019.",
+   "William Dib saiu por convocação a reunião de gabinete após abrir os itens 4.1.x e não participou dos itens 3.4.3 (parcial), 3.4.9.1 e extrapauta UFBA.",
+   "Os pedidos de vista/mantidos em pauta (4.1.1, 3.4.3.1 e 3.4.3.2) ficaram sem deliberação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.1",
+   "ts": "0:09:15",
+   "processo": "não identificado (expediente 21417 66/17 citado na legenda)",
+   "interessado": "Indústria farmacêutica recorrente (nome incerto na legenda; Márcio Raposo de Almeida, representante, fez sustentação oral)",
+   "assunto": "Retorno de vista: recurso administrativo contra indeferimento de registro de medicamento genérico (oxalato de escitalopram, comprimido revestido) por reprovação do estudo de bioequivalência, após não cumprimento de exigência supostamente não lida por instabilidade do sistema de peticionamento",
+   "tema": [
+    "registro de medicamentos",
+    "recurso administrativo",
+    "medicamento genérico",
+    "bioequivalência",
+    "sistemas de peticionamento (Datavisa)"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: provimento do recurso, com retorno à área técnica para análise do estudo de bioequivalência e do registro",
+   "resumo_voto": "Relator considera plausível erro/instabilidade do sistema (nota técnica 2017, ofícios do Sindusfarma, reuniões com a empresa) impedindo acesso à exigência; deve ser oportunizado o cumprimento e dada continuidade à análise. Procuradora-chefe alertou para o ônus da prova; relator respondeu que há também falha técnica de indeferir sem dados. Demais diretores acompanham e pedem que a área técnica seja mais criteriosa e que a Dicol cuide da estrutura de TI.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, dá provimento e devolve à área técnica",
+     "ts": "0:31:44",
+     "confianca": "alta",
+     "justificativa": "falha do sistema de peticionamento somada à fragilidade técnica do indeferimento; ônus da prova impossível para a empresa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:38:10",
+     "confianca": "baixa",
+     "justificativa": "concorda com a procuradora quanto ao risco de precedente, mas há outras questões técnicas além do sistema"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator, com observações",
+     "ts": "0:38:31",
+     "confianca": "media",
+     "justificativa": "área técnica precisa ter mais ciência do que decide; tirar o peso do Estado sobre o administrado"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator, com alerta",
+     "ts": "0:41:00",
+     "confianca": "baixa",
+     "justificativa": "preocupação com a estrutura de TI para o registro de insumos (empresas fora do Brasil)"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator (unanimidade declarada)",
+     "ts": "0:43:50",
+     "confianca": "baixa",
+     "justificativa": "voto não individualizado na legenda; unanimidade anunciada às 0:44:00"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9.1",
+   "ts": "0:44:32",
+   "processo": "não identificado",
+   "interessado": "Equiplex Indústria Farmacêutica Ltda.",
+   "assunto": "Recurso administrativo (2ª instância) contra indeferimento de cadastro de família de produtos para saúde (equipo de infusão gravitacional com bureta) por falta da declaração do fabricante original, autorizando importador a representar o produto (art. 4º RDC 40/2015)",
+   "tema": [
+    "produtos para saúde",
+    "cadastro de produto médico",
+    "recurso administrativo",
+    "declaração do fabricante",
+    "importação"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento (mantém indeferimento)",
+   "resumo_voto": "Na petição inicial só constavam o certificado consularizado e a tradução juramentada, sem a declaração do fabricante no idioma original; a nova declaração apresentada em fase recursal não pode ser aceita (RDC 266/2019); documento enviado referia-se a outra empresa e outro produto.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:57:20",
+     "confianca": "alta",
+     "justificativa": "ausência da declaração do fabricante na petição inicial; juntada em recurso não admitida"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:57:55",
+     "confianca": "media",
+     "justificativa": "comenta paralelismo com discussão anterior sobre foco da análise em recursos"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:57:59",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:58:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:58:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.0.1 a 3.3.0.4",
+   "ts": "0:58:22",
+   "processo": "quatro expedientes (números não legíveis na legenda)",
+   "interessado": "AMS (empresa requerente, nome incerto)",
+   "assunto": "Retorno de vista (Alessandra Soares): recursos contra indeferimento de alterações moderadas pós-registro do medicamento genérico gabapentina comprimido revestido (inclusão de local de fabricação do fármaco), por perfil comparativo de impurezas insatisfatório (RDC 48/2009; parecer 1/99 de 2018 da Coordenação)",
+   "tema": [
+    "registro de medicamentos",
+    "pós-registro",
+    "recurso administrativo",
+    "perfil de impurezas",
+    "medicamento genérico"
+   ],
+   "relator": "Fernando Garcia (relator original); voto-vista de Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento aos recursos",
+   "resumo_voto": "Voto-vista acompanha o relator e o parecer técnico: a empresa enviou apenas quadro comparativo de especificações, sem comparação do perfil de impurezas de lotes; documentos novos em recurso não analisados para não transformar a 2ª instância em 1ª (parecer da procuradoria 35/2018); indeferimento não interrompe a produção com o fabricante já aprovado.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: conhece e nega provimento, acompanhando o relator",
+     "ts": "1:00:30",
+     "confianca": "alta",
+     "justificativa": "perfil comparativo de impurezas não atendido; 24 recursos semelhantes já decididos"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator original, mantém: nega provimento",
+     "ts": "1:06:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o voto-vista",
+     "ts": "1:06:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha",
+     "ts": "1:06:56",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (unanimidade declarada)",
+     "ts": "1:07:07",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.1",
+   "ts": "1:07:25",
+   "processo": "expediente 05607612 81/18-0 (legenda; incerto)",
+   "interessado": "GeoLab Indústria Farmacêutica (sustentação oral de Ubirajara Marques)",
+   "assunto": "Recurso contra indeferimento de renovação de registro de medicamento (xaloftal) por ausência do sumário executivo do relatório periódico de farmacovigilância (art. 43, III, e art. 13 da RDC 60/2014)",
+   "tema": [
+    "renovação de registro",
+    "farmacovigilância",
+    "recurso administrativo",
+    "medicamentos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado: provimento parcial, com retorno à área técnica para análise completa da documentação",
+   "resumo_voto": "Mesma linha dos votos 20/2019 (DIRE2) e 13/2019 (DIRE3, Renato Porto): ausência do RPF não prevista no checklist da época não deve ensejar indeferimento. O advogado agradeceu e pediu que a Anvisa edite súmula sobre o tema para não repetir casos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, dá provimento parcial e devolve à área técnica",
+     "ts": "1:10:45",
+     "confianca": "alta",
+     "justificativa": "entendimento já firmado pela Dicol (ROP 29/2017, ROP 7/2019); celeridade"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:13:43",
+     "confianca": "media",
+     "justificativa": "pelo retorno do tema à área técnica"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:13:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4.1.1",
+   "ts": "1:14:25",
+   "processo": "não identificado",
+   "interessado": "Interno (Dicol / procuradoria)",
+   "assunto": "Assunto deliberativo de gestão: critério de distribuição de relatoria dos pedidos de revisão de ato (art. 65 da Lei 9.784/99): prevenção do diretor que relatou o processo sancionador; sorteio em caso de vacância; alteração do regimento interno",
+   "tema": [
+    "institucional / regimento interno",
+    "distribuição de relatoria",
+    "revisão de ato",
+    "processo sancionador"
+   ],
+   "relator": "William Dib",
+   "resultado": "mantido em pauta, sem deliberação (falta de consenso)",
+   "resumo_voto": "Proposta com base no parecer da procuradoria (consulta da 4ª Diretoria): prevenção ao relator do processo sancionador. Fernando Garcia diverge (processo novo deve ser sorteado) e fala em pedir vista; outros diretores questionam a prevenção quando o relator foi vencido; presidente opta por manter em pauta e buscar consenso.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, propõe prevenção; mantém em pauta",
+     "ts": "1:14:25",
+     "confianca": "media",
+     "justificativa": "economicidade e familiaridade do relator anterior"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:22:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "diverge: processo novo deve ser sorteado; fala em pedir vista",
+     "ts": "1:22:09",
+     "confianca": "media",
+     "justificativa": "prevenção é exceção que exige fundamentação jurídica; riscos de discussão desagradável"
+    }
+   ]
+  },
+  {
+   "id": "4.1.2",
+   "ts": "1:30:55",
+   "processo": "SEI 25351.902231/2019 (legenda)",
+   "interessado": "Interno (recursos administrativos)",
+   "assunto": "Referendo: prorrogação por até 90 dias do prazo para publicação de decisão sobre recursos administrativos (art. 15 §§4º e 5º Lei 9.782/99; Lei 13.411/2016)",
+   "tema": [
+    "recursos administrativos",
+    "prazo",
+    "institucional"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Convalidação de despacho que prorrogou o prazo para publicação das decisões de recursos.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, convalida a prorrogação",
+     "ts": "1:32:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:33:15",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:33:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "1:33:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha (fala truncada na legenda)",
+     "ts": "1:33:29",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4.1.3",
+   "ts": "1:33:43",
+   "processo": "SEI 25351.928817/2019-11 (legenda)",
+   "interessado": "Interno (recursos administrativos)",
+   "assunto": "Prorrogação por até 90 dias do prazo para publicação de decisão de outro conjunto de recursos administrativos",
+   "tema": [
+    "recursos administrativos",
+    "prazo",
+    "institucional"
+   ],
+   "relator": "Alessandra Soares (incerto; legenda ambígua entre ela e Dib)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mesma fundamentação do item 4.1.2, com prorrogação de até 90 dias.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, prorroga",
+     "ts": "1:34:39",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:35:03",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "1:35:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.1",
+   "ts": "1:35:30",
+   "processo": "não identificado (auto de infração sanitária CVS Guarulhos, 2008)",
+   "interessado": "Comércio e importação de produtos médicos hospitalares (Prosíntese, nome incerto)",
+   "assunto": "Retorno de vista (Renato Porto): recurso contra auto de infração por importar produtos para saúde sem anuência prévia da Anvisa (RDC 350/2005), com reincidência; debate sobre retroatividade de norma sancionatória mais benéfica",
+   "tema": [
+    "fiscalização e sanções",
+    "importação de produtos para saúde",
+    "auto de infração sanitária",
+    "retroatividade de norma sancionadora"
+   ],
+   "relator": "Alessandra Soares (relatora original); voto-vista de Renato Porto",
+   "resultado": "mantido em pauta (novo pedido de vista; sem deliberação)",
+   "resumo_voto": "Alessandra votara por anular o auto com base na retroatividade (voto de Fernando Garcia na ROP 5/2019); Renato Porto, após novo parecer da AGU/PGF contrário à retroatividade e revisão da decisão da ROP 5, vota por conhecer e dar provimento parcial: afasta a nulidade, mantém a reincidência e reduz a multa de R$ 12 mil/24 mil para R$ 6 mil/12 mil por desproporção. Alessandra declara que seu voto seguia o entendimento então vigente e pede vista para reavaliar; o item é mantido em pauta.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto-vista: conhece, dá provimento parcial (multa reduzida)",
+     "ts": "1:46:51",
+     "confianca": "alta",
+     "justificativa": "irretroatividade de norma sancionatória; reincidência mantida; multa desproporcional ao risco sanitário"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista para rever o próprio voto",
+     "ts": "1:50:50",
+     "confianca": "baixa",
+     "justificativa": "voto anterior seguia o entendimento então vigente sobre retroatividade"
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.2",
+   "ts": "1:51:50",
+   "processo": "não identificado (auto de infração sanitária CVS Guarulhos, 2008)",
+   "interessado": "Comércio e importação de produtos médicos hospitalares (Prosíntese, nome incerto)",
+   "assunto": "Retorno de vista (Renato Porto): recurso contra auto de infração por importar produtos para saúde sem anuência prévia da Anvisa (RDC 350/2005), com reincidência; debate sobre retroatividade de norma sancionatória mais benéfica (item gêmeo do anterior)",
+   "tema": [
+    "fiscalização e sanções",
+    "importação de produtos para saúde",
+    "auto de infração sanitária",
+    "retroatividade de norma sancionadora"
+   ],
+   "relator": "Alessandra Soares (relatora original); Renato Porto (vista), tratado em conjunto com o 3.4.3.1",
+   "resultado": "mantido em pauta (novo pedido de vista; sem deliberação)",
+   "resumo_voto": "Tratado em conjunto com o 3.4.3.1; mantido em pauta.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "voto-vista: mesmo entendimento do 3.4.3.1 (provimento parcial)",
+     "ts": "1:51:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a manutenção em pauta",
+     "ts": "1:51:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.9.1",
+   "ts": "1:52:25",
+   "processo": "não identificado",
+   "interessado": "Enterprise Importação e Comércio de Produtos Médicos e Hospitalares Ltda.",
+   "assunto": "Recurso contra indeferimento de petição de cadastro de molde customizado para cranioplastia (não é produto para saúde, nos termos da RDC 185/2001; lista de produtos não regularizados da GGTPS)",
+   "tema": [
+    "produtos para saúde",
+    "cadastro de produto médico",
+    "produto customizado",
+    "recurso administrativo"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento (Dib ausente)",
+   "resumo_voto": "Molde customizado que não entra em contato com o paciente não é produto para saúde e não é regularizável; adotado integralmente o parecer 350/2018 da CRPS; área técnica já notificou outros processos semelhantes e cancelou registros.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "1:54:20",
+     "confianca": "alta",
+     "justificativa": "produto customizado fora da definição de produto para saúde"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "1:55:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:55:03",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:55:08",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta (voto 31/2019 DIRE5)",
+   "ts": "1:55:35",
+   "processo": "não identificado",
+   "interessado": "Universidade Federal da Bahia (UFBA)",
+   "assunto": "Protocolo de cooperação técnica entre Anvisa e UFBA para estágios curriculares supervisionados em farmacovigilância (sem repasse de recursos; vigência de 5 anos)",
+   "tema": [
+    "cooperação técnica",
+    "farmacovigilância",
+    "institucional"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (Dib ausente)",
+   "resumo_voto": "Parceria acadêmica sem custos; urgência pelo cronograma dos alunos (chegada em setembro); aproxima a agência da academia e forma profissionais em notificação de eventos adversos.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:58:41",
+     "confianca": "alta",
+     "justificativa": "contrapartida de formação em farmacovigilância; urgência do cronograma"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:58:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:58:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator, elogia a iniciativa",
+     "ts": "1:58:58",
+     "confianca": "media",
+     "justificativa": "abre portas da Anvisa aos estudantes brasileiros"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.1.7 (legenda: 3317)",
+   "observacao": "mantido em pauta para consulta aos diretores (0:08:57)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processos, nomes de empresas e numeração dos itens (3291, 3301-3304, 3411, 3431, 3491) são aproximados.",
+  "Quem presidiu após a saída de Dib não foi identificado; atribuições de voto nos itens 3.1.1, 4.1.2 e 3.4.3 são inferidas pela ordem de fala (confiança baixa/média).",
+  "William Dib, Diretor-Presidente em 2019 (mandatos.json), vota por último nos itens em que esteve presente; seu voto é inferido do anúncio de unanimidade.",
+  "Relator dos itens 4.1.1 a 4.1.3 inferido (Dib presidiu e abriu os itens como de sua relatoria; 4.1.3 ambíguo).",
+  "Procuradora-chefe e advogados em sustentação não são diretores e não constam como votos."
+ ]
+}

@@ -1,3 +1,5 @@
+> **SUBSTITUÍDO (18/12/2026):** os valores válidos são as cotas Bronze/Prata/Ouro/Platinum em `docs/PLANOS_E_DOCUMENTOS.md`. Este arquivo fica como histórico.
+
 # Preços: pacotes e tabela por produto (Grupo Nery)
 
 Documento interno de referência (17/11/2026), em reais. Entregamos **inteligência de decisão regulatória**: dados integrados sobre quem decide (votos, falas no minuto, prazos, mandatos, pautas, precedentes), em documentos analíticos feitos para cada cliente. Não é monitoramento de texto nem assinatura de software.

@@ -1,0 +1,1060 @@
+{
+ "meta": {
+  "video_id": "Kvo8KMQiarA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "6ª Reunião Ordinária Pública (ROP 6/2018)",
+  "data": "2018-03-13",
+  "formato": "presencial",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Aberta às 10h20; parte pública encerrada às 12h25 (item 3.5.4 e seguintes, bloco final, interrompido para almoço/saída antecipada de diretor).",
+   "Data inferida do conteúdo (prazo de sexta 9/3, requerimento chegado dia 12, presidente Jarbas Barbosa); o cadastro do vídeo traz 2019-03-01 (data de upload).",
+   "Diretores presentes lidos na abertura: Renato Porto, Fernando Mendes Garcia Neto, Alessandra Soares, William Dib e Jarbas Barbosa Silva Júnior."
+  ]
+ },
+ "itens": [
+  {
+   "id": "retirada-pauta",
+   "ts": "0:00:51",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Retiradas de pauta anunciadas na abertura: 3.4.4.2 (Fernando Garcia, impedimento, novo sorteio), 3.4.7.5 (diligências, depois retirado) e 3.1.7.2 (pedido de retirada por falta de diligências em recurso com sustentação oral aprovada)",
+   "tema": [
+    "institucional",
+    "retirada de pauta",
+    "impedimento",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "retirados de pauta",
+   "resumo_voto": "Fernando Garcia retira 3.4.4.2 por impedimento e 3.4.7.5 por diligências; outro diretor, provavelmente Renato Porto, retira o 3.1.7.2 pela complexidade do caso (medicamento similar).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "retira itens de pauta (3.4.4.2 por impedimento; 3.4.7.5 diligências)",
+     "ts": "0:01:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "retira item 3.1.7.2 de pauta (diligências)",
+     "ts": "0:01:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "conduz; aceita retiradas",
+     "ts": "0:01:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "retificacao-ata",
+   "ts": "0:03:26",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Retificação de voto da reunião anterior em recurso (item 'área pública cinco de 2018'): correto era conhecer e dar provimento, não negar",
+   "tema": [
+    "institucional",
+    "recursos administrativos",
+    "retificação"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "retificação registrada, todos de acordo",
+   "resumo_voto": "Presidente corrige a leitura do voto anterior; demais concordam.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "retifica voto anterior",
+     "ts": "0:03:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "de acordo",
+     "ts": "0:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "de acordo",
+     "ts": "0:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "de acordo",
+     "ts": "0:04:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "de acordo",
+     "ts": "0:04:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "requerimentos-oral",
+   "ts": "0:04:26",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimentos de manifestação oral/sustentação oral: 2.2.1 (Abihpec) e 2.2.2 (Alanac) deferidos; 2.3.1 (Grupo Farma Brasil) intempestivo mas aceito; 3.3.4.5 (União Química) deferido; 3.4.7.x em sigilo; 3.5.1.4.2/3 (Romac, intempestivo) concedido por benefício da dúvida; 3.3.4.6 em sigilo; desistência de recurso 3.3.7.3 aceita",
+   "tema": [
+    "institucional",
+    "sustentação oral",
+    "recursos administrativos",
+    "manifestação oral"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "requerimentos deferidos, aprovados por unanimidade",
+   "resumo_voto": "Relatores acatam os pedidos; Alessandra Soares aceita sustentação intempestiva para manter coerência; Renato Porto indefere por coerência em casos anteriores mas acompanha depois.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator dos requerimentos 2.2.1 e 2.2.2, favorável",
+     "ts": "0:04:26",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "relator de 3.3.4.5/3.3.4.6; acata/não acata conforme caso",
+     "ts": "0:08:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha relatores; acata sustentação intempestiva de 3.5.1.4.2/3",
+     "ts": "0:10:00",
+     "confianca": "baixa",
+     "justificativa": "Registra debate sobre coerência com processos anteriores"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha relatores; acata sustentação oral em sigilo 3.4.7.x",
+     "ts": "0:09:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha; relator do requerimento 2.3.1",
+     "ts": "0:06:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:15:00",
+   "processo": "",
+   "interessado": "Abihpec (representante Renata)",
+   "assunto": "Consulta pública para alterar a RDC 7/2015 e a RDC 15/2015: regularização de produtos de higiene pessoal, cosméticos e perfumes (infantis passam de registro a notificação; exclusão de bloqueadores solares; separar produtos de tingir e alisar cabelos); prazo de 15 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "cosméticos",
+    "produtos de higiene pessoal e perfumes",
+    "notificação"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Diretor-Presidente relata e vota pela aprovação com prazo de 15 dias; sustentação oral da Abihpec favorável ao controle pós-mercado.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "0:24:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:24:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:24:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:24:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:24:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.2",
+   "ts": "0:25:30",
+   "processo": "",
+   "interessado": "Alanac (sustentação oral); área técnica Gemed",
+   "assunto": "Consulta pública: RDC com critérios de equivalência terapêutica para medicamentos nasais e inalatórios orais e instrução normativa de ensaios de desempenho in vitro; prazo 60 dias (proposta inicial 30; Alanac pediu 90)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "medicamentos genéricos",
+    "equivalência terapêutica"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade, prazo de 60 dias",
+   "resumo_voto": "Relator propõe 60 dias com novas reuniões presenciais; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "0:33:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:33:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:33:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:33:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:33:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.3-2.2.4",
+   "ts": "0:33:44",
+   "processo": "",
+   "interessado": "GGTOX",
+   "assunto": "Duas consultas públicas para alterar monografias de ingredientes ativos de agrotóxicos (lista da RDC 165/2003, entre elas clorotalonil e outro ativo); prazo de 30 dias",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agrotóxicos",
+    "toxicologia"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pela aprovação com 30 dias.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:35:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:35:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:35:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:35:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:35:25",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:36:01",
+   "processo": "",
+   "interessado": "Grupo Farma Brasil (Manuela)",
+   "assunto": "Proposta ligada à RDC 25/2007 (suspensão da proibição de terceirização do controle de qualidade, fitoterápicos); relator pede retirada para trazer a revisão completa da RDC 25",
+   "tema": [
+    "regulação normativa",
+    "fitoterápicos",
+    "terceirização de controle de qualidade",
+    "retirado de pauta"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "retirado de pauta (a pedido do relator)",
+   "resumo_voto": "Renato Porto explica que suspender só a proibição não resolve (falta capacidade laboratorial nacional, necessidade de rebulas) e se compromete a trazer a RDC 25 inteira em semanas; Dib concorda, apontando equilíbrio entre escala e auditoria.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, retira de pauta",
+     "ts": "0:36:01",
+     "confianca": "alta",
+     "justificativa": "Matéria mais complexa; revisão completa da RDC 25 em breve"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "concorda com o encaminhamento",
+     "ts": "0:41:00",
+     "confianca": "media",
+     "justificativa": "Equilíbrio entre escala dos laboratórios e auditorias de qualidade"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "conduz; todos concordam",
+     "ts": "0:41:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "concorda",
+     "ts": "0:41:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "concorda",
+     "ts": "0:41:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recursos-bloco-jarbas",
+   "ts": "0:42:28",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos administrativos de relatoria do Diretor-Presidente: 3.1.2.1, 3.1.2.4 a 3.1.2.6, 3.1.4.x, 3.1.5.x, 3.1.1.7.1 (conhecer e negar provimento); 3.1.2.2/3.1.2.3 (não conhecer por intempestividade); 3.1.1.4.2 (ilegitimidade)",
+   "tema": [
+    "recursos administrativos",
+    "vigilância sanitária"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Presidente relata acatando pareceres da CRPF/CRPS.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, conhece e nega provimento (maioria)",
+     "ts": "0:42:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:43:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:43:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:43:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:43:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recursos-bloco-renato",
+   "ts": "0:44:10",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de interesse da GGTPS (3.2.4.1, 3.2.5.1, 3.2.5.2, 3.2.7.1, 3.2.7.2, 3.2.8.1 a 3.2.8.4): negar provimento na maioria, dar provimento nos 3.2.7.1/3.2.7.2 e parcial no 3.2.8.3; 3.2.8.4 arquivamento de auto de infração",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "auto de infração",
+    "produtos para saúde"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator vota pelos pareceres das coordenações; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova (maioria nega provimento, alguns dá provimento)",
+     "ts": "0:44:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:45:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:45:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha / presidente",
+     "ts": "0:45:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recursos-bloco-dib",
+   "ts": "0:46:14",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de relatoria de William Dib (3.3.3.x, 3.3.4.1 a 3.3.4.4, 3.3.7.1, 3.3.4.9.1 e outros): conhecer e negar provimento acompanhando área técnica",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos e produtos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acompanha a área técnica; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "0:46:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:46:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:46:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:47:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:47:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos-bloco-fernando",
+   "ts": "0:47:08",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de Fernando Garcia (3.4.1.1 a 3.4.1.4, 3.4.4.1/3.4.4.3, 3.4.5.1 a 3.4.5.5, 3.4.7.6, 3.4.7.13, 3.4.7.14, 3.4.8.x): negar provimento; 3.4.5.2 provimento parcial reduzindo multa a R$ 8.000 por porte da empresa; 3.4.8.2 mantém multa dobrada a R$ 12 mil por reincidência",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa",
+    "reincidência"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator acata pareceres; reduz multa de empresa de pequeno porte e mantém multa dobrada por reincidência.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:47:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:48:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:48:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:49:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:49:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recursos-bloco-alessandra",
+   "ts": "0:49:23",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco de recursos de Alessandra Soares (3.5.1.x, 3.5.1.4.1, 3.5.1.4.4, 3.5.1.8.1/2 conhecer e negar provimento; 3.5.2.1 a 3.5.2.10 não conhecer por intempestividade)",
+   "tema": [
+    "recursos administrativos",
+    "intempestividade"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora acata cartas parecer da CRPS/CRPF.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:49:23",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:50:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:50:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:50:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:50:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.4.5",
+   "ts": "0:51:12",
+   "processo": "",
+   "interessado": "empresa fabricante de produto médico (nome não identificado)",
+   "assunto": "Revisão de ato: recurso de revalidação de registro de família de produto médico indeferido por intempestividade; reformar decisão anterior (contagem equivocada do prazo; marco é a data de publicação da concessão originária) e negar provimento ao recurso",
+   "tema": [
+    "recursos administrativos",
+    "revisão de ato",
+    "produtos para saúde",
+    "revalidação de registro",
+    "prazo"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade (revisão de ofício)",
+   "resumo_voto": "Relator propõe revisão de ofício da decisão da ROP 004/2017 e nega provimento, acatando parecer da CRPF e nota da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "0:57:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:57:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:57:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:57:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:57:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.5.3",
+   "ts": "0:57:20",
+   "processo": "",
+   "interessado": "Drogaria Ultra Popular (Rodrigo Pereira Gonçalves)",
+   "assunto": "Revisão de ato: pedido de autorização de funcionamento de farmácia/drogaria (Drogaria Ultra Popular, MG) indeferido por ausência de relatório de inspeção; aditamento da empresa foi tratado como novo recurso e arquivado; relator propõe prover o recurso e retornar à área técnica para conceder a autorização",
+   "tema": [
+    "recursos administrativos",
+    "revisão de ato",
+    "farmácias e drogarias",
+    "autorização de funcionamento",
+    "princípio da eficiência"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator critica a análise superficial pelo código de assunto e dá provimento, com sugestão de revisão dos procedimentos de atendimento.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, aprova",
+     "ts": "1:05:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:05:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:05:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:05:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:05:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.2.5.3",
+   "ts": "1:05:40",
+   "processo": "",
+   "interessado": "Franco e Silva Drogaria Ltda",
+   "assunto": "Recurso de Franco e Silva Drogaria Ltda (microempresa): indeferimento de autorização de funcionamento por licença sanitária incompleta; área técnica sugeriu provimento parcial; relator vota por provimento integral (drogaria só dispensa em embalagem original, isenta de autorização especial, Portaria 344/98)",
+   "tema": [
+    "recursos administrativos",
+    "farmácias e drogarias",
+    "autorização de funcionamento",
+    "medicamentos controlados"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator discorda do provimento parcial e propõe provimento integral.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:05:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:09:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:09:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:09:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:09:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7.2",
+   "ts": "1:09:27",
+   "processo": "",
+   "interessado": "Cristália Produtos Químicos Farmacêuticos",
+   "assunto": "Recurso da Cristália contra indeferimento da renovação de registro do similar Longactil (cloridrato de clorpromazina) por reprovação de estudo de bioequivalência; relator retorna o processo à área técnica para análise conjunta com o registro de genérico da empresa",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "bioequivalência",
+    "medicamento similar",
+    "renovação de registro"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade (provimento, retorno à área técnica)",
+   "resumo_voto": "Relator vê erros de transcrição que não invalidam dados brutos e falta de avaliação do POP citado pela empresa; invoca razoabilidade e economia processual.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "1:09:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:16:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:16:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:16:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:16:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1.7.3",
+   "ts": "1:17:38",
+   "processo": "",
+   "interessado": "empresa MS / ML (não identificada)",
+   "assunto": "Recurso de empresa contra indeferimento da renovação de registro do genérico amoxicilina + clavulanato por falta do sumário executivo do RPF (checklist omitia o documento); relator vota por negar provimento e pede revisão do checklist; Fernando Garcia pede vista",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "medicamentos genéricos",
+    "farmacovigilância",
+    "checklist"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "vista concedida a Fernando Garcia (julgamento adiado)",
+   "resumo_voto": "Relator vota para conhecer e negar provimento (RDC 60/2014 exige RPF; checklist errado não dispensa conhecimento da norma), determina revisão imediata do checklist e abertura de procedimento para apurar responsabilidade pela portaria 208/2017; Fernando pediu vista para debate.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, nega provimento; determina revisão do checklist",
+     "ts": "1:22:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "pede vista",
+     "ts": "1:21:00",
+     "confianca": "alta",
+     "justificativa": "Quer aprofundar o debate entre diretores"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "aguarda vista",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "aguarda vista",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "aguarda vista",
+     "ts": "1:35:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.4.5",
+   "ts": "1:35:37",
+   "processo": "",
+   "interessado": "União Química Farmacêutica Nacional",
+   "assunto": "Recurso da União Química Farmacêutica Nacional: inclusão de Anovis Industrial Farmacêutica como fabricante de produto médico (alteração em cadastro); relator dá provimento e retorna à área técnica, pois as empresas são do mesmo grupo fabril",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "cadastro",
+    "fabricante legal"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator verifica que a alteração contratual comprova o mesmo grupo fabril.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "1:35:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:42:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:42:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:42:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:42:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.4.6",
+   "ts": "1:42:50",
+   "processo": "",
+   "interessado": "importador (nome não identificado)",
+   "assunto": "Recurso de importador de produto médico (Bionexia): cadastro indeferido por falta de consularização da declaração do fabricante; relator dá provimento e retorna à área técnica, pois a tradução juramentada atesta o reconhecimento consular",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "importação",
+    "consularização"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator considera a descrição da tradutora pública suficiente.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "1:42:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:47:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:47:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:47:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:47:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.7-3.4.7.15",
+   "ts": "1:48:30",
+   "processo": "",
+   "interessado": "Le Grand; Nova Química Farmacêutica; MS; Sigma Pharma; Germed",
+   "assunto": "Seis recursos de amoxicilina (3.4.7.7 a 3.4.7.11 e 3.4.7.15; Le Grand, Nova Química, MS, Sigma Pharma, Germed) contra indeferimento de modificações pós-registro; relator dá provimento e retorna à análise técnica, por coerência com 45 recursos análogos",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "pós-registro",
+    "amoxicilina"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fernando Garcia reconhece que a área técnica avaliou com precisão, mas por coerência com votos de ROPs anteriores dá provimento e retorna à análise.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:48:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:52:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:52:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:53:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:53:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.4.2-3.5.4.3",
+   "ts": "1:53:33",
+   "processo": "",
+   "interessado": "Mack Comércio de Material Médico",
+   "assunto": "Recursos da Mack Comércio de Material Médico: fios-guia (Poseidon e Aquatik) cadastrados e indeferidos por exigirem registro (regra 7, classe de risco 4, uso em sistema circulatório central); relatora conhece e nega provimento",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "classificação de risco",
+    "registro x cadastro"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora distingue os fios-guia de uso vascular dos produtos urológicos citados pela empresa como precedentes.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "1:53:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "2:02:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:02:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:02:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "2:02:55",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.4.4.2",
+   "relator": "Fernando Garcia",
+   "motivo": "impedimento do relator; novo sorteio",
+   "ts": "0:00:51"
+  },
+  {
+   "item": "3.4.7.5",
+   "relator": "Fernando Garcia",
+   "motivo": "diligências; recurso retirado de pauta, sem apreciação",
+   "ts": "0:00:51"
+  },
+  {
+   "item": "3.1.7.2",
+   "relator": "não identificado (possivelmente Renato Porto)",
+   "motivo": "diligências pendentes em recurso complexo com sustentação oral aprovada",
+   "ts": "0:01:50"
+  },
+  {
+   "item": "2.3.1",
+   "relator": "Renato Porto",
+   "motivo": "retirado a pedido do relator para trazer revisão completa da RDC 25/2007",
+   "ts": "0:36:01"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muito ruído: números de item, empresas e valores incertos; ts dos votos de quem só acompanha o relator são aproximados.",
+  "Itens em blocos de recursos são agrupados; numeração dos subitens dos blocos aproximada.",
+  "Relator dos blocos 3.1.4.5 e 3.1.1.5.3 e da retirada 3.1.7.2 inferido pela sequência de falas (Jarbas Barbosa e Renato Porto, confiança media/baixa).",
+  "Pedido de vista em 3.1.1.7.3 atribuído a Fernando Garcia pelo texto 'o diretor Fernando... registrado o pedido de vista dele'.",
+  "Presidente da sessão é Jarbas Barbosa, citado como Diretor-Presidente na fala da Abihpec.",
+  "Sessão encerrada às 12h25 com parte da pauta não apreciada; sustentações e itens sigilosos (3.4.7.2 a 3.4.7.4, 3.4.7.12, 3.3.4.6) tratados em sessão com sigilo."
+ ]
+}

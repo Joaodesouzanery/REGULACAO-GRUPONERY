@@ -1,0 +1,68 @@
+{
+  "meta": {"video_id": "2Tqr3Sr2A8E", "fonte": "legenda automática do YouTube, de qualidade muito baixa (texto em grande parte ininteligível); ts = tempo do vídeo; sem data no título", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "12", "data": "2013-09-12", "formato": "presencial/transmitida (Dicol 12)",
+    "presidente_da_sessao": "não identificado",
+    "diretores_presentes": ["não identificado"],
+    "ausentes": [],
+    "observacoes": ["Data inferida do conteúdo (12ª reunião; estatística de agosto/2013; missões de 5 a 9 de setembro; prazo de 21 de novembro de 2013); dia exato não confirmado.", "Sessão de ≈ 2h33. Antes das deliberações há informes: classificação Capes da revista Vigilância Sanitária em Debate, relatório da Ouvidoria, ação da CNI no STF, missões internacionais, agenda regulatória 2014 e consulta pública do acefato (reavaliação toxicológica).", "Os diretores de 2013 não constam da lista do config da agência (só aparece Renato Porto, cujo mandato em mandatos.json é de 2016 a 2019); os rótulos de falante do .md são inferência errada, por isso os votos ficam como não identificado."]
+  },
+  "itens": [
+    {
+      "id": "0.1", "ts": "0:02:36",
+      "processo": "", "interessado": "Nature Life Indústria e Comércio de Alimentos e outras empresas",
+      "assunto": "Pedidos de julgamento em sessão fechada (sigilo) de recursos e de sustentação oral; a Diretoria aprova por unanimidade os pedidos de sigilo e as sustentações orais inscritas",
+      "tema": ["fiscalização e sanções", "recursos administrativos", "sigilo"],
+      "relator": "não identificado", "resultado": "pedidos de sigilo e de sustentação oral aprovados por unanimidade",
+      "resumo_voto": "Três processos solicitados em sigilo e duas manifestações orais aprovadas; legenda não permite numerar os processos.",
+      "votos": [{"diretor": "não identificado", "voto": "aprova", "ts": "0:04:22", "justificativa": "Aprovação por unanimidade dos pedidos de sigilo e de sustentação oral (legenda confusa).", "confianca": "baixa"}]
+    },
+    {
+      "id": "R1", "ts": "1:53:25",
+      "processo": "", "interessado": "empresa importadora/exportadora de produtos médicos e farmacêuticos (nome ininteligível)",
+      "assunto": "Recurso contra indeferimento de renovação de registro de medicamento similar (oxaliplatina pó liófilo); discussão sobre pedido de renovação protocolado em prazo e renovação automática",
+      "tema": ["registro de medicamentos", "renovação de registro", "recursos administrativos"],
+      "relator": "Jaime (sobrenome não identificado)", "resultado": "não identificado",
+      "resumo_voto": "Debate sobre o prazo de pedido de renovação (anterior ao vencimento) e a renovação automática; resultado não legível.",
+      "votos": [{"diretor": "não identificado", "voto": "não identificado", "ts": "1:53:25", "justificativa": "Legenda ininteligível.", "confianca": "baixa"}]
+    },
+    {
+      "id": "R2", "ts": "2:05:47",
+      "processo": "", "interessado": "empresa de medicamento biológico (marca ininteligível)",
+      "assunto": "Recurso contra indeferimento de renovação de registro de medicamento biológico; certificação de boas práticas de fabricação já resolvida",
+      "tema": ["registro de medicamentos", "medicamento biológico", "recursos administrativos"],
+      "relator": "não identificado", "resultado": "provimento parcial: renovação possível numa apresentação, cancelada a apresentação sem comprovação de estabilidade",
+      "resumo_voto": "Parecer indica provimento parcial: renova o registro na apresentação comprovada; estudos não sustentam a validade na outra embalagem (tamanho, área de contato, acondicionamento).",
+      "votos": [{"diretor": "não identificado", "voto": "acompanha o relator (provimento parcial)", "ts": "2:08:00", "justificativa": "Provimento parcial independente por apresentação.", "confianca": "baixa"}]
+    },
+    {
+      "id": "R3", "ts": "2:09:39",
+      "processo": "", "interessado": "empresa de medicamento (indicado para depressão/cefaleias; nome ininteligível)",
+      "assunto": "Recurso contra indeferimento de registro; discussão sobre limites de composição e resolução aplicável",
+      "tema": ["registro de medicamentos", "recursos administrativos"],
+      "relator": "não identificado", "resultado": "provável manutenção do indeferimento (acompanham o relator); incerto",
+      "resumo_voto": "Relator vota e os demais acompanham; fundamento ininteligível.",
+      "votos": [{"diretor": "não identificado", "voto": "acompanha o relator", "ts": "2:12:00", "justificativa": "Legenda ininteligível.", "confianca": "baixa"}]
+    },
+    {
+      "id": "R4", "ts": "2:13:13",
+      "processo": "", "interessado": "empresa de suplemento com L-carnitina (cobertura de chocolate)",
+      "assunto": "Recurso com sustentação oral: indeferimento de registro de alimento com L-carnitina, enquadrado como suplemento para atletas; RDC 18/2010 não permite adição de L-carnitina e produto não atinge 50% do valor calórico em proteína",
+      "tema": ["alimentos", "suplementos para atletas", "recursos administrativos", "sustentação oral"],
+      "relator": "não identificado", "resultado": "não identificado (provável manutenção do indeferimento)",
+      "resumo_voto": "Empresa alegou que o produto não é suplemento proteico; área técnica sustentou enquadramento como suplemento para atletas; resultado final ilegível.",
+      "votos": [{"diretor": "não identificado", "voto": "não identificado", "ts": "2:19:34", "justificativa": "Legenda ininteligível.", "confianca": "baixa"}]
+    },
+    {
+      "id": "R5", "ts": "2:24:19",
+      "processo": "", "interessado": "empresa de óleo de peixe ômega 3 (marcas)",
+      "assunto": "Recursos sobre indeferimento de registro/marcas de alimentos (óleo de peixe ômega 3) por alegações de informação nutricional complementar; julgamento conjunto de processos da mesma empresa",
+      "tema": ["alimentos", "rotulagem", "recursos administrativos"],
+      "relator": "não identificado", "resultado": "provável negativa de provimento ao recurso; incerto",
+      "resumo_voto": "Debate sobre julgar processos em conjunto; relator propõe negar provimento e demais acompanham; legenda confusa.",
+      "votos": [{"diretor": "não identificado", "voto": "acompanha o relator", "ts": "2:30:00", "justificativa": "Legenda ininteligível.", "confianca": "baixa"}]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": ["Legenda automática quase ininteligível; processos, relatores e resultados são parciais e incertos.", "Diretores de 2013 não constam da lista do config; nenhum voto foi atribuído a diretor canônico. O rótulo Renato Porto do .md é inferência da ferramenta e anacrônico (mandato em mandatos.json: 2016 a 2019).", "Presidente da sessão não identificado; data inferida (setembro/2013).", "Os ts de votos são aproximados."]
+}

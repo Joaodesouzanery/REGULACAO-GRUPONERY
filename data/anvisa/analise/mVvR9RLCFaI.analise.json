@@ -1,0 +1,736 @@
+{
+ "meta": {
+  "video_id": "mVvR9RLCFaI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "21",
+  "data": "2019-10-01",
+  "formato": "presencial (transmissão YouTube)",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Antonio Barra Torres"
+  ],
+  "ausentes": [
+   "Renato Porto (missão internacional)"
+  ],
+  "observacoes": [
+   "21ª Reunião Ordinária Pública de 2019, iniciada às 10:10 e encerrada às 12:55; seguiu sessão sigilosa (itens 4.1 a 4.3 e outros) sem transcrição.",
+   "Extrapautas: canabidiol (Portal Único) e prorrogação de prazo de recursos.",
+   "Sustentações orais inscritas para recursos (item 3.4.1.1 retirado de pauta)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo-FG",
+   "ts": "0:03:35",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimentos de sigilo dos itens 3.3.1.3 e 3.3.1.2 (relatoria Fernando Garcia); numeração parcialmente ilegível na legenda",
+   "tema": [
+    "sigilo",
+    "questão de ordem"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Sigilo aprovado para os itens do relator.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, requer sigilo",
+     "ts": "0:03:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "0:03:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o voto do relator",
+     "ts": "0:03:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:04:00",
+     "justificativa": "apuração: unanimidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo-WD",
+   "ts": "0:04:05",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo dos itens 4.1, 4.2 e 4.3 (relatoria William Dib)",
+   "tema": [
+    "sigilo",
+    "questão de ordem"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Itens apreciados em sessão sigilosa.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, requer sigilo",
+     "ts": "0:04:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "de acordo",
+     "ts": "0:04:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:04:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "0:04:30",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2/2.4.3",
+   "ts": "0:06:00",
+   "processo": "25351.xxxx/2019 (parcial na legenda)",
+   "interessado": "Anvisa / Mercosul (GMC 26/15)",
+   "assunto": "Proposta de RDC que internaliza a Resolução GMC 26/15: requisitos mínimos para planos de contingência para emergências de saúde pública de importância internacional em pontos de entrada (RSI 2005)",
+   "tema": [
+    "regulação normativa",
+    "harmonização Mercosul",
+    "portos, aeroportos e fronteiras",
+    "emergência em saúde pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a RDC sem consulta pública, sem nova obrigação de licença nem impacto de força de trabalho além de capacitação; harmoniza planos no Mercosul.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova RDC",
+     "ts": "0:06:36",
+     "justificativa": "internalização do GMC 26/15; contexto epidemiológico (sarampo, ebola); sem novas obrigações",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:08:50",
+     "justificativa": "parabeniza pela rapidez",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:09:15",
+     "justificativa": "parabeniza a equipe técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:09:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:09:42",
+   "processo": "",
+   "interessado": "Anvisa / SGT 11 Mercosul",
+   "assunto": "Abertura de consulta pública (60 dias) do projeto de resolução Mercosul sobre boas práticas de obtenção, processamento, distribuição e uso de plasma sanguíneo excedente em bancos de sangue fornecedores para produção de hemoderivados",
+   "tema": [
+    "consulta pública",
+    "hemoderivados / sangue",
+    "harmonização Mercosul",
+    "regulação normativa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Consulta pública de 60 dias; norma compatível com a RDC 34/2014, sem impacto para o setor regulado ou o SNVS.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova abertura de consulta pública",
+     "ts": "0:18:00",
+     "justificativa": "fortalece produção nacional de hemoderivados; suprir déficit normativo de países do bloco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:18:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:19:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:19:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:19:07",
+   "processo": "25351.xxxx/2019",
+   "interessado": "Gerência de laboratórios de saúde pública (GGLAS) / INCQS",
+   "assunto": "Revogação da RDC 22/2009 (obrigatoriedade de solicitar à Anvisa a cepa Mycobacterium abscessus depositada no INCQS); dispensa de AIR e de consulta pública",
+   "tema": [
+    "regulação normativa",
+    "revogação de norma",
+    "simplificação administrativa",
+    "laboratório de saúde pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (voto do relator)",
+   "resumo_voto": "Revogação por baixo impacto; pedidos de cepa podem ir direto ao INCQS; simplificação sem perda de segurança.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova revogação",
+     "ts": "0:22:25",
+     "justificativa": "simplificação e eliminação de regra que gera custo administrativo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:23:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:23:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:23:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-canabidiol",
+   "ts": "0:23:37",
+   "processo": "25351.xxxx/2014 (parcial)",
+   "interessado": "GGMON / Gerência de produtos controlados",
+   "assunto": "Abertura de processo regulatório e RDC que revoga incisos II e III do §2º do art. 7º, o art. 18 e o Anexo I da RDC 17/2015, para migrar ao Portal Único (gov.br) as solicitações de autorização excepcional de importação de produtos à base de canabidiol",
+   "tema": [
+    "canabidiol / cannabis medicinal",
+    "importação excepcional",
+    "regulação normativa",
+    "governo digital (Portal Único)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa de AIR e consulta pública; revoga anexo de produtos listados (58% das 11.798 autorizações) para igualar trâmite; backlog de mais de 1.000 pedidos; urgência.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:33:00",
+     "justificativa": "demanda +700% desde 2015; trâmite diferenciado atrasa até 2 semanas; anexo induz falsa ideia de validação pela Anvisa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:37:00",
+     "justificativa": "alinha com governo que facilita a vida do cidadão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:37:40",
+     "justificativa": "pede monitoramento para que a facilidade não complique o acesso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:41:00",
+     "justificativa": "destaca parceria com o Ministério da Economia e a equipe técnica",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-prazo-recursos",
+   "ts": "0:43:32",
+   "processo": "25351.xxxx/2019",
+   "interessado": "Anvisa",
+   "assunto": "Prorrogação por até 90 dias do prazo de publicação de decisão de recursos administrativos do processo SEI 25351.xxxx/2019; autorização para deliberar novos casos por circuito deliberativo",
+   "tema": [
+    "recursos administrativos",
+    "prazo processual",
+    "circuito deliberativo"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorroga prazo (Lei 13.411/2016) e autoriza circuito deliberativo para casos análogos.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "0:43:32",
+     "justificativa": "cumprimento da Lei 13.411/2016 e transparência aos recorrentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "0:45:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:45:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:45:50",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.x radiofármaco",
+   "ts": "0:46:26",
+   "processo": "",
+   "interessado": "Comissão Nacional de Energia Nuclear / IPEN",
+   "assunto": "Recurso contra indeferimento do registro do radiofármaco FDG (fludesoxiglicose 18F) por falta de autorização de funcionamento, CBPF para solução parenteral de pequeno volume e validações",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamento",
+    "radiofármacos",
+    "BPF"
+   ],
+   "relator": "William Dib",
+   "resultado": "negado provimento (conhecido), por unanimidade",
+   "resumo_voto": "Empresa sem AFE/CBPF; validações sanadas, mas demais motivos persistem; há outros produtos no mercado.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:46:26",
+     "justificativa": "ausência de CBPF e licença CNEN; existência de alternativas no mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:50:30",
+     "justificativa": "regras claras dão segurança ao paciente e previsibilidade ao mercado; sem excepcionalidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:52:00",
+     "justificativa": "assunto recorrente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:52:05",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1",
+   "ts": "0:53:17",
+   "processo": "25351.xxxx/2018 (parcial)",
+   "interessado": "Planalto Indústria e Comércio de Cigarros Ltda",
+   "assunto": "Recurso contra indeferimento da renovação do registro do produto fumígeno Gudang Garam por aditivos proibidos (art. 6º da RDC 14/2012)",
+   "tema": [
+    "produtos fumígenos / tabaco",
+    "recursos administrativos",
+    "registro",
+    "aditivos proibidos"
+   ],
+   "relator": "William Dib",
+   "resultado": "negado provimento (voto do relator)",
+   "resumo_voto": "Decisão judicial não beneficia a recorrente (sem prova de filiação ao Sinditabaco); RDC 14/2012 voltou a valer após decisão do STF.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:53:44",
+     "justificativa": "art. 6º RDC 14/2012 em vigor; pedido de 03/07/2018; sem comprovação de filiação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:03:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (não explícito na legenda)",
+     "ts": "1:03:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator (não explícito na legenda)",
+     "ts": "1:03:55",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1",
+   "ts": "1:04:04",
+   "processo": "",
+   "interessado": "Merck S.A.",
+   "assunto": "Recursos contra indeferimento do registro do genérico indapamida (liberação prolongada) e do similar clone",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamento",
+    "genérico/similar",
+    "estudo de estabilidade"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "provido; retorno à área técnica para exigências",
+   "resumo_voto": "Normas citadas não vigentes à época; razoabilidade (análise de 2011 a 2018); exigências técnicas para sanar embalagem primária.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:04:17",
+     "justificativa": "falta de normas vigentes no protocolo; razoabilidade; falhas sanáveis por exigência técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:14:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:14:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:14:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.3/3.3.1.4/3.4.1.2",
+   "ts": "1:16:26",
+   "processo": "",
+   "interessado": "GeoLab Indústria Farmacêutica S.A.",
+   "assunto": "Quatro recursos conexos (vistas de Alessandra Soares) sobre prazo de validade dos clones de candesartana+hidroclorotiazida e cancelamento dos registros dos clones; sustentação oral inscrita (Ubirajara Marques, GeoLab)",
+   "tema": [
+    "recursos administrativos",
+    "medicamento clone (similar/genérico)",
+    "prazo de validade",
+    "cancelamento de registro",
+    "autotutela"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Não conhece dois recursos (intempestivos), mas por autotutela anula decisão e concede mesmos 24 meses ao clone; conhece e dá provimento aos de cancelamento. Fernando Garcia faz voto complementar convergente.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, não conhece (intempestivos) mas anula de ofício; dá provimento aos recursos de cancelamento",
+     "ts": "1:17:26",
+     "justificativa": "assimetria injustificada entre matriz e clones; efeito suspensivo do recurso ao colegiado; conexão (art. 55 §3º CPC)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "complemento de voto convergente; provê os de cancelamento",
+     "ts": "1:36:44",
+     "justificativa": "mantém não conhecimento por intempestividade, mas revisão de ofício e regularidade dos clones (RDC 31/2014)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora e o complemento",
+     "ts": "1:41:00",
+     "justificativa": "art. 19 RDC 31/2014 deve garantir decisão igual para matriz e clone",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora e o complemento",
+     "ts": "1:42:30",
+     "justificativa": "pede convergência dos votos antes de liberar a tribuna",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.3.1",
+   "ts": "1:43:14",
+   "processo": "",
+   "interessado": "Varig Linhas Aéreas S.A. (sucessão: Gol)",
+   "assunto": "Pedido de revisão de decisão da Dicol de 2011 que mantinha multa de R$ 8.000 por não exigir certificado de febre amarela no desembarque (auto de 2005)",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração sanitária",
+    "portos, aeroportos e fronteiras",
+    "nulidade"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Reconhece inexistência da decisão inicial e nulidade dos atos subsequentes (notificação à empresa errada); envio à primeira instância respeitando prescrição (Lei 9.873/99).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, anula atos subsequentes",
+     "ts": "1:43:14",
+     "justificativa": "notificação equivocada de sucessora errada (Varig x Gol)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:45:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:45:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "1:45:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.0",
+   "ts": "1:46:45",
+   "processo": "",
+   "interessado": "Damovo do Brasil S.A.",
+   "assunto": "Recurso contra multa de R$ 500 por descumprimento contratual (remuneração de funcionário terceirizado abaixo do piso e anotação em carteira) em contrato da Anvisa",
+   "tema": [
+    "fiscalização e sanções",
+    "contratos administrativos",
+    "multa",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "conhecido, mantida a multa (voto do relator)",
+   "resumo_voto": "Princípio da vinculação ao edital; sanção proporcional (Lei 10.520/2002).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e mantém a multa",
+     "ts": "1:46:45",
+     "justificativa": "conduta tipificada independe de dano; vinculação ao edital",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:52:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:52:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (não explícito na legenda)",
+     "ts": "1:53:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.3",
+   "ts": "1:55:18",
+   "processo": "",
+   "interessado": "Android do Brasil Indústria Farmacêutica (grafia incerta)",
+   "assunto": "Recurso contra cancelamento do registro do clone Vibradoxin (doxiciclina) por não protocolar as quatro modificações pós-registro (art. 17 §2º RDC 31/2014)",
+   "tema": [
+    "recursos administrativos",
+    "medicamento clone (similar)",
+    "cancelamento de registro",
+    "pedido de vista"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "vista concedida a Fernando Garcia",
+   "resumo_voto": "Relatora dá provimento condicionado: empresa protocola as quatro petições e paga as taxas em 30 dias. Fernando Garcia pede vista.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, dá provimento condicionado",
+     "ts": "1:55:18",
+     "justificativa": "Anvisa orientou (perguntas e respostas 3.10) que exigência no matriz contemplaria o clone; cancelamento sumário desarrazoado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "questiona condicionamento do provimento",
+     "ts": "2:08:00",
+     "justificativa": "pergunta se a análise final não deveria ocorrer após o cumprimento dos 30 dias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "pede vista",
+     "ts": "2:09:37",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.5",
+   "ts": "2:10:17",
+   "processo": "",
+   "interessado": "Fundação para o Remédio Popular (FURP)",
+   "assunto": "Reavaliação do recurso sobre indeferimento da renovação do registro do Propranolol (bioequivalência) e cancelamento do registro; sustentação oral da FURP",
+   "tema": [
+    "recursos administrativos",
+    "renovação de registro",
+    "bioequivalência",
+    "revisão de ofício",
+    "sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (voto-vista de Fernando Garcia, mais abrangente)",
+   "resumo_voto": "Revisão de ofício do cancelamento; arquiva o recurso de 2013 e aproveita a documentação no pedido de renovação 2018/2023 para análise técnica.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "voto-vista: revisão de ofício e aproveitamento no pedido 2018/2023",
+     "ts": "2:10:26",
+     "justificativa": "efeito suspensivo manteve o registro de 2013 a 2019 por morosidade da Anvisa; economicidade processual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, reconhece erro e acompanha o voto-vista (mais abrangente)",
+     "ts": "2:30:30",
+     "justificativa": "justificativa de cronograma estava no processo e não foi verificada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "convergente com o voto do Fernando",
+     "ts": "2:36:00",
+     "justificativa": "encerrar processo de 2013/2018 e passar à renovação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o voto-vista",
+     "ts": "2:37:09",
+     "justificativa": "faz ressalvas terminológicas sobre revisão de ato e renovação tácita",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.9.1",
+   "ts": "2:39:15",
+   "processo": "",
+   "interessado": "Laboratório Bebral (grafia incerta)",
+   "assunto": "Recurso contra indeferimento do registro de família de cateteres venosos centrais monolumen com dispositivo de segurança (RDC 185/2001)",
+   "tema": [
+    "recursos administrativos",
+    "registro de produto para saúde",
+    "dispositivo médico"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "negado provimento por unanimidade",
+   "resumo_voto": "Relatório técnico retificado não é aceito em fase recursal; fluxograma sem descrição de etapas e controles.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "2:39:27",
+     "justificativa": "documento requisito do pleito inicial não pode ser suprido em recurso (Parecer 105/2013 PF)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:43:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "2:43:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha (aprovado por unanimidade)",
+     "ts": "2:43:54",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.4.1.1 (retirado de pauta por pedido de Alessandra Soares; numeração incerta na legenda)",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado de pauta na abertura",
+   "ts": "0:01:30"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, ids de item e nomes (ex.: Android/São Jorge, Bebral, GeoLab) distorcidos; ids de itens são aproximados.",
+  "Presidente não nomeado na legenda: voto de William Dib (Diretor-Presidente em 2019 segundo mandatos.json) inferido por conduzir a sessão e votar por último; confianca media.",
+  "Votos de acompanhamento (Barra Torres, Soares, Garcia) têm ts aproximados; em fumígenos (Gudang Garam) a legenda não registra o resultado explícito.",
+  "No item 3.4.9.1 a legenda diz que a relatora deu provimento, mas o voto lido conhece e nega provimento; adotado o texto do voto.",
+  "Meiruze Freitas aparece na lista de falantes inferidos mas não participou (Renato Porto ausente em missão).",
+  "Sessão sigilosa posterior (itens 4.1 a 4.3 e outros) sem transcrição."
+ ]
+}

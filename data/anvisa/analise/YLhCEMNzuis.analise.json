@@ -1,0 +1,50 @@
+{
+  "meta": {"video_id": "YLhCEMNzuis", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:02); ts do voto formal de cada diretor", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "9ª reunião extraordinária pública de 2021", "data": "2021-06-04", "formato": "extraordinária pública, transmitida ao vivo (YouTube Anvisa e EBC)",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Alex Campos", "Cristiane Gomes"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 14h11 de 04/06/2021 (remarcada das 10h) e encerrada às 21h19; o título do vídeo traz 2021-06-05, mas a abertura e o encerramento indicam 04/06/2021.", "Pauta única: item 2.5.1, pedidos de autorização excepcional e temporária de importação e distribuição das vacinas Covaxin (Ministério da Saúde, 20 milhões de doses) e Sputnik V (consórcio de estados do Nordeste), com relator Alex Campos; ambos já haviam sido negados em reuniões anteriores e voltaram com novos documentos.", "Ordem: apresentações das áreas técnicas (GGMED, GGFIS, GGMON), voto do relator, considerações de cada diretor e votações separadas (Covaxin, depois Sputnik V).", "Os dois pedidos foram aprovados por maioria, com condicionantes e termo de compromisso; a diretora Cristiane Gomes votou contra nos dois."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1-A", "ts": "0:07:27",
+      "processo": "(não identificado na legenda)", "interessado": "Ministério da Saúde (importador); Precisa Comercialização de Medicamentos / Bharat Biotech (fabricante)",
+      "assunto": "Autorização excepcional e temporária de importação e distribuição da vacina Covaxin (Bharat Biotech), 20 milhões de doses pedidas pelo Ministério da Saúde, Lei 14.124/2021 e RDC 476/2021",
+      "tema": ["vacinas covid-19", "importação excepcional de vacina", "Lei 14.124/2021", "boas práticas de fabricação", "farmacovigilância", "termo de compromisso"],
+      "relator": "Alex Campos", "resultado": "aprovado por maioria, com condicionantes e termo de compromisso entre Ministério da Saúde e Diretoria Colegiada; Cristiane Gomes vencida",
+      "resumo_voto": "Relator aprova a importação em condições controladas, limitada a 1% da população nacional (cerca de 4 milhões de doses, correção feita pelo relator) na primeira etapa, com monitoramento intensivo, liberação de lotes pelo INCQS, lotes fabricados após as adequações de BPF, uso restrito a adultos de 18 a 59 anos saudáveis, bula em português e suspensão imediata se a Anvisa negar o uso emergencial. Áreas técnicas (GGMED, GGFIS, GGMON) apontaram incertezas: fase 3 inconcluída, acompanhamento menor que dois meses, adjuvante novo, falta de estabilidade em uso; GGFIS considerou superadas as não conformidades de BPF.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, aprova com condicionantes", "ts": "3:42:00", "justificativa": "cumpre a Lei 9.782 e a Lei 14.124 ao autorizar importação em condições controladas, restrita (1% da população) e monitorada, com termo de compromisso e possibilidade de suspensão a qualquer momento", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator, aprova", "ts": "7:03:47", "justificativa": "acompanha as ponderações e condições do relator; aprova importação para distribuição e uso em condições controladas", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "diverge, não aprova (vencida)", "ts": "7:04:49", "justificativa": "a Lei 14.124 não dispensa avaliação da Anvisa de segurança, eficácia e qualidade; estudo de fase 3 inconcluído e dados preliminares; princípio da precaução; condicionantes dependem de ações nunca realizadas pelo Ministério da Saúde", "tom": "cauteloso", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator, aprova com condicionantes", "ts": "7:05:49", "justificativa": "aprovação condicional diante do cenário da pandemia, desde que atendidos os condicionantes das áreas técnicas e assinado o termo de compromisso; Anvisa pode suspender a qualquer momento", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "aprova (inferido: sinaliza aceitar a proposta do relator; voto formal não captado na legenda)", "ts": "6:51:36", "justificativa": "o pedido é de importação excepcional e não de registro; população de 213 milhões, risco de terceira onda e responsabilidades do importador fazem os benefícios poderem superar os riscos; adota as condicionantes", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "2.5.1-B", "ts": "0:07:27",
+      "processo": "(não identificado na legenda)", "interessado": "Consórcio Nordeste e estados da BA, MA, SE, CE, PE, PI (outros estados citados no voto de Cristiane Gomes); Instituto Gamaleya / Rússia",
+      "assunto": "Autorização excepcional e temporária de importação e distribuição da vacina Sputnik V (Instituto Gamaleya) pedida por estados e consórcio do Nordeste, a partir do relatório da autoridade russa de 21/05/2021",
+      "tema": ["vacinas covid-19", "importação excepcional de vacina", "Lei 14.124/2021", "boas práticas de fabricação", "adenovírus replicante", "termo de compromisso"],
+      "relator": "Alex Campos", "resultado": "aprovado por maioria, com condicionantes e termo de compromisso entre governadores/secretários de saúde e Diretoria Colegiada; Cristiane Gomes vencida",
+      "resumo_voto": "Relator aprova importação em condições controladas limitada a 1% da população de cada estado (BA 300 mil, MA 141 mil, SE 46 mil, CE 183 mil, PE 192 mil, PI 66 mil doses), com estudo de efetividade, liberação pelo INCQS com ausência de adenovírus replicantes, restrições e contraindicações, bula em português e prevenção de troca dos dois componentes. A GGMED apontou lacunas (especificação de adenovírus replicantes, comparabilidade de escala, validação de métodos) e a GGFIS manteve não conformidades de BPF (esterilidade, filtração esterilizante, validação do IFA); a Anvisa faz recomendação de condicionantes sem atestar qualidade, segurança e eficácia.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, aprova com condicionantes", "ts": "3:33:49", "justificativa": "atesta qualidade, segurança e eficácia por autoridade russa conforme a Lei 14.124 e protege a saúde pública por controle sanitário e uso controlado; cota de 1% da população por estado permite monitorar e fundamentar novas decisões", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator, aprova", "ts": "7:08:57", "justificativa": "acompanha ponderações e condicionantes do relator, inclusive a assinatura dos termos de compromisso; importação excepcional para uso em condições controladas", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "diverge, não aprova (vencida)", "ts": "7:09:58", "justificativa": "o relatório técnico do Ministério da Saúde russo não sanou satisfatoriamente os pontos anteriormente apontados; restam pendências e a vacina não tem avaliação da Anvisa quanto a qualidade, eficácia e segurança", "tom": "cauteloso", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator, aprova com condicionantes", "ts": "7:11:00", "justificativa": "autoriza desde que atendidos integralmente os condicionantes das áreas técnicas, com termo de compromisso dos governadores e secretários de saúde e estudo de efetividade com boas práticas clínicas", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "aprova (inferido: sinaliza aceitar a proposta do relator; voto formal não captado na legenda)", "ts": "6:51:36", "justificativa": "mesma linha do voto sobre a Covaxin: importação excepcional, não registro; benefícios podem superar riscos com condicionantes e responsabilidade do importador", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "O voto formal do Diretor-Presidente Antonio Barra Torres, que vota por último, não aparece na legenda nos dois pedidos; o voto dele foi inferido pelo resultado «aprovado por maioria» (Cristiane Gomes vencida) e pela análise dele a partir de 6:33:16 (aceita a proposta do relator); confiança baixa. Não foi possível conferir o placar exato.",
+    "Números de processo não estão legíveis na legenda; campo processo marcado como não identificado.",
+    "A legenda é automática e erra nomes e números: Mary Rose de Souza Freitas = Meiruze Freitas; Cristiane Rose Jordão/Jourdan = Cristiane Gomes; Robson Mota = Rômison Mota; Alex Machado Campos = Alex Campos. O cabeçalho do .md lista também Marcus Aurelio Araújo, Marcelo Moreira e Thiago Campos como diretores, mas são funcionários/procuradoria presentes (não votaram).",
+    "Os minutos dos votos de Mota, Cristiane Gomes e Meiruze Freitas referem-se à votação formal (7:03 a 7:12); suas análises detalhadas estão em 3:45:03 (Mota), 4:02:34 (Cristiane Gomes) e 5:17:18 (Meiruze Freitas).",
+    "A justificativa de Cristiane Gomes para a Sputnik V foi tomada da fala de votação; seu voto escrito é mais longo e não foi lido integralmente."
+  ]
+}

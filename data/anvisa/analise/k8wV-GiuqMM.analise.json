@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "video_id": "k8wV-GiuqMM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:26); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4",
+  "data": "2024-04-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Danitza Buvinich",
+   "Daniel Meirelles",
+   "Rômison Mota"
+  ],
+  "ausentes": [
+   "Meiruze Freitas"
+  ],
+  "observacoes": [
+   "4ª Reunião Ordinária Pública da Dicol 2024, aberta às 10h e encerrada às 11h47 de 03/04/2024; 84 pessoas acompanhando online.",
+   "Cancelada a ROP de 04/04/2024 (item do ICH retirado; ausência de Meiruze Freitas em missão oficial); recursos passam ao circuito deliberativo.",
+   "Itens de pauta 2.1 a 2.6 (exceto 2.5) e 5.1.2 P1 deliberados; demais julgamentos por circuito deliberativo.",
+   "Item 4.4.2 P1 já teve sigilo aprovado na ROPE 3/2024; sessão reservada seguiu depois."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1 (extrapauta)",
+   "ts": "0:21:39",
+   "processo": "",
+   "interessado": "recorrente (não identificada)",
+   "assunto": "Requerimento de sigilo do item 3.4.11 (recurso), solicitado pela recorrente",
+   "tema": [
+    "sigilo",
+    "recurso administrativo"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (apreciação em sigilo)",
+   "resumo_voto": "Diretor Daniel se manifesta pelo acatamento do requerimento de sigilo do item 3.4.11 (que depois foi retirado de pauta); demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "0:21:45",
+     "justificativa": "Vota pelo acatamento do requerimento de sigilo solicitado pela recorrente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "0:22:09",
+     "justificativa": "Acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:22:12",
+     "justificativa": "Acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:22:18",
+     "justificativa": "Acompanha; declara aprovada por unanimidade a apreciação do item em sigilo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:23:44",
+   "processo": "",
+   "interessado": "GGTPS (Gerência-Geral de Tecnologia de Produtos para a Saúde)",
+   "assunto": "Proposta de instrução normativa que estabelece procedimento otimizado para análise e decisão de petições de registro de dispositivos médicos (classes de risco 3 e 4) por aproveitamento de análises de autoridade reguladora estrangeira equivalente (reliance)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "dispositivos médicos",
+    "reliance / confiança regulatória",
+    "registro de dispositivos médicos",
+    "GGTPS"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a IN: procedimento otimizado para classes 3 e 4 com base em autoridade equivalente (IMDRF), mantendo ordem cronológica da fila, requisitos nacionais de rotulagem e parecer favorável da Procuradoria; consulta pública teve 40 respondentes. Destaca falta de servidores (50 de 120 vagas autorizadas).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:35:26",
+     "justificativa": "Vota pela aprovação da IN; ressalta que a confiança regulatória só ocorre entre autoridades equivalentes e agradece parecer da Procuradoria (Parecer 035/2024).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "0:37:10",
+     "justificativa": "Parabeniza relatoria e GGTPS; cita que cerca de 25% dos processos passariam a contar com a ferramenta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:40:24",
+     "justificativa": "Acompanha na íntegra; espera redução de fila de pelo menos 30% (607 petições na fila) sem renunciar a requisitos regulatórios.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:42:00",
+     "justificativa": "Acompanha; explica que otimizar a análise beneficia toda a fila, inclusive produtos nacionais, e que caminha-se para reconhecimento mútuo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "0:42:44",
+   "processo": "",
+   "interessado": "ASREG / Gabinete do Diretor-Presidente",
+   "assunto": "Proposta de consulta pública (45 dias) para revogação de normas inferiores a decreto editadas pela Anvisa, ciclo 2023/2024 de revisão e consolidação de atos normativos (guilhotina regulatória; Portaria 863/2023 e Decreto 10.139/2019)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "guilhotina regulatória / revisão e consolidação de atos",
+    "revogação de normas"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator propõe consulta pública de 45 dias sobre 77 normas passíveis de revogação expressa (72 classificadas mais 3 reclassificadas e 2 identificadas depois).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:45:00",
+     "justificativa": "Vota pela aprovação da consulta pública por 45 dias; defende a consulta como ferramenta de participação social.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "0:54:31",
+     "justificativa": "Parabeniza a relatoria e a ASREG; destaca o trabalho constante de qualificação do estoque regulatório; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "0:55:13",
+     "justificativa": "Destaca a importância da guilhotina e da consulta pública; acompanha na íntegra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:56:40",
+     "justificativa": "Lembra que consulta pública não é votação e serve para confirmar com a sociedade que as normas não produzem mais efeitos; acompanha integralmente.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:00:27",
+   "processo": "",
+   "interessado": "GGALI (Gerência-Geral de Alimentos)",
+   "assunto": "Proposta de RDC sobre requisitos sanitários aplicáveis a embalagens, revestimentos, utensílios, tampas e equipamentos metálicos em contato com alimentos (internaliza Resolução Mercosul GMC 48/2023; revoga RDC 20/2007 e RDC 498/2021)",
+   "tema": [
+    "regulação normativa (RDC)",
+    "alimentos",
+    "materiais em contato com alimentos",
+    "Mercosul / harmonização",
+    "GGALI"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a RDC: inclui novas ligas de aço inoxidável, cádmio na lista de impurezas, extensão do uso de aço carbono para cacau e derivados; consulta pública 1134/2022 teve 36 contribuições de 19 respondentes.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:00:40",
+     "justificativa": "Vota pela aprovação da RDC por causa da harmonização no Mercosul e da atualização do marco regulatório de materiais metálicos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "1:11:25",
+     "justificativa": "Destaca os alinhamentos internacionais e a harmonização; acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:11:40",
+     "justificativa": "Ressalta a importância da harmonização e da inclusão de novas ligas e do cádmio; acompanha na íntegra.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:12:02",
+     "justificativa": "Acompanha integralmente; declara aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "1:12:12",
+   "processo": "",
+   "interessado": "GGTOX",
+   "assunto": "Proposta de instrução normativa para incluir a monografia do ingrediente ativo T83 (Trichoderma afroharzianum/harzianum, grafado «amatum» na legenda) na relação de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira (IN 103/2021)",
+   "tema": [
+    "regulação normativa (instrução normativa)",
+    "agrotóxicos",
+    "monografia de ingrediente ativo",
+    "consulta pública"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a inclusão da monografia; CP 1221/2023 (60 dias) não recebeu contribuições; assunto técnico dispensado de análise da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "1:14:00",
+     "justificativa": "Vota pela aprovação da IN; monografias dão publicidade aos parâmetros e autorizações de uso de ingredientes ativos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "1:16:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:16:15",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:16:19",
+     "justificativa": "Acompanha integralmente; declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "1:16:37",
+   "processo": "",
+   "interessado": "Quinta Diretoria (DIRE5)",
+   "assunto": "Proposta de relatório de avaliação de resultado regulatório (ARR) da RDC 488/2021, sobre importação de produtos sujeitos à vigilância sanitária por unidade de saúde para uso exclusivo",
+   "tema": [
+    "avaliação de resultado regulatório",
+    "importação excepcional",
+    "medicamentos",
+    "regulação normativa"
+   ],
+   "relator": "Danitza Buvinich",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatora aprova o ARR: mediana de 20 dias no rito monocrático contra 43 dias por circuito deliberativo (redução de 46%) e 63,4% de decisões monocráticas, ambos satisfatórios; aponta padronização de documentos e revisão da IN 1/2014 (dactinomicina).",
+   "votos": [
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "relator, aprova",
+     "ts": "1:17:35",
+     "justificativa": "Vota pela aprovação do relatório de ARR da RDC 488/2021 por ter produzido os efeitos esperados; propõe melhorias pontuais.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:30:00",
+     "justificativa": "Parabeniza a relatoria; defende ampliar a decisão monocrática a outros processos recorrentes e cita proposta de revisão da RDC 488 da subcomissão de crise em saúde.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:35:39",
+     "justificativa": "Lembra a origem da RDC 488 na RDC 383/2020 (pandemia) e destaca o resultado satisfatório; acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:38:09",
+     "justificativa": "Acompanha integralmente; declara aprovado por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.1.2 P1",
+   "ts": "1:38:51",
+   "processo": "",
+   "interessado": "Laboratório de Manipulação Biometil Ltda.",
+   "assunto": "Pedido de revisão de ato (recurso) do Laboratório de Manipulação Biometil Ltda. contra decisão da Dicol que negou provimento a recurso e manteve a medida preventiva (RE 3007/2023) que proibiu manipulação, distribuição e propaganda de preenchedores intradérmicos injetáveis sem autorização de funcionamento",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "farmácia de manipulação",
+    "dispositivos médicos estéreis / preenchedores"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (pedido de revisão julgado improcedente)",
+   "resumo_voto": "Relator julga improcedente o pedido de revisão: sem fatos novos, ilegalidade ou erro; mantida a retirada do efeito suspensivo por risco sanitário; esgotada a esfera administrativa. Representante da recorrente ausente na sustentação oral.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, nega provimento",
+     "ts": "1:43:20",
+     "justificativa": "Julga improcedente o pedido de revisão por ausência de fatos novos ou ilegalidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Danitza Buvinich",
+     "voto": "acompanha o relator",
+     "ts": "1:46:48",
+     "justificativa": "Acompanha integralmente o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "1:47:00",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:47:10",
+     "justificativa": "Acompanha pelas mesmas motivações do seu voto anterior que retirou o efeito suspensivo.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.5",
+   "motivo": "Retirado de pauta pelo diretor Daniel Meirelles.",
+   "ts": "0:08:04"
+  },
+  {
+   "id": "3.4.3 P2",
+   "motivo": "Retirado de pauta pelo diretor Daniel Meirelles.",
+   "ts": "0:08:04"
+  },
+  {
+   "id": "3.4.11 P1",
+   "motivo": "Retirado de pauta pelo diretor Daniel Meirelles (havia requerimento de sigilo aprovado).",
+   "ts": "0:08:04"
+  },
+  {
+   "id": "5.4.1 P1",
+   "motivo": "Retirado de pauta pelo diretor Daniel Meirelles (grafado 5.4.11 na legenda).",
+   "ts": "0:08:04"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números e itens podem estar errados; o diretor Daniel Meirelles aparece como «Daniel Pereira» e Danitza Buvinich como «Danit/Danitsa Buves»; mapeados aos nomes canônicos do config.",
+  "O marcador de falantes {..} do .md é inexato e foi ignorado.",
+  "Ts de votos de quem só acompanha o relator são aproximados (confiança media onde indicado).",
+  "Item de sigilo (requerimento do item 3.4.11) tratado como item extrapauta; o próprio 3.4.11 foi retirado.",
+  "Itens sigilosos e demais itens da sessão reservada e do circuito deliberativo não constam da transmissão.",
+  "Nome do ingrediente ativo T83 provavelmente é Trichoderma (legenda: «amatum»); não confirmado.",
+  "Votos de 2.1: ts do voto de Danitza e Rômison estimados por posição no texto."
+ ]
+}

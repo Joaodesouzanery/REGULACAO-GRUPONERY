@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "rtASIzK3C6I", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Reunião Extraordinária Pública de 2022", "data": "2022-01-19", "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Alex Campos", "Cristiane Gomes"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 15h08 e encerrada às 16h20 de 19/01/2022.", "Item único: autotestes de antígeno para Covid-19 (itens 2.1.1 e 2.4.1 tratados em conjunto). A relatora propôs abrir o processo regulatório; a maioria (4 a 1) converteu a deliberação em diligência ao Ministério da Saúde, em até 15 dias (arts. 28 e 29 do Regimento Interno, RDC 585/2021)."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 / 2.4.1", "ts": "0:07:14",
+      "processo": "25351.900749/2022-21", "interessado": "GGTPS / GGTES (área técnica da Anvisa)",
+      "assunto": "Proposta de abertura de processo regulatório e de RDC, em caráter temporário e excepcional, sobre requisitos para registro, utilização e comercialização de dispositivos de diagnóstico in vitro para uso leigo (autoteste) de detecção de antígeno do SARS-CoV-2",
+      "tema": ["diagnóstico in vitro", "autoteste Covid-19", "regulação normativa", "dispensa de AIR e consulta pública", "política pública do Ministério da Saúde"],
+      "relator": "Cristiane Gomes", "resultado": "Diligência junto ao Ministério da Saúde (prazo de até 15 dias) aprovada por 4 votos a 1; voto da relatora vencido",
+      "resumo_voto": "A relatora propôs abrir o processo e editar RDC excepcional (sensibilidade mínima de 80% e especificidade mínima de 97%; venda em farmácias e estabelecimentos licenciados; notificação no Notivisa; dispensa de AIR e consulta pública por urgência), afastando o parágrafo único do art. 15 da RDC 36/2015 mesmo sem política pública formalizada pelo Ministério da Saúde, apesar da ressalva da Procuradoria (Parecer 13). Rômison Mota propôs converter em diligência ao Ministério da Saúde para formalizar a política pública e esclarecer dúvidas; foi seguido pelos demais.",
+      "votos": [
+        {"diretor": "Cristiane Gomes", "voto": "relator, propõe abrir o processo regulatório e aprovar a RDC excepcional; vencida", "ts": "0:08:30", "justificativa": "urgência da variante ômicron e ampliação do acesso à testagem; Anvisa pode afastar temporariamente requisito do próprio normativo por motivação técnica; ressalva de que a norma deveria estar alinhada à política pública do Ministério da Saúde", "tom": "urgência técnica", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "diverge do relator; propõe diligência ao Ministério da Saúde em até 15 dias (arts. 28 e 29 do Regimento)", "ts": "0:38:50", "justificativa": "a formalização de política pública pelo Ministério é condição do art. 15 da RDC 36/2015, apontada pela Procuradoria; a Anvisa deve cumprir seus próprios regulamentos; documentação do Ministério carece de informações", "tom": "cauteloso", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha Rômison Mota (diligência)", "ts": "0:49:05", "justificativa": "evitar imprecisão e dúvida normativa; a solução condicionada a política que ainda virá não é papel da agência; adiar para decidir com segurança", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha Rômison Mota (diligência), sugerindo prazo menor que 15 dias", "ts": "0:57:00", "justificativa": "elogia a relatora, mas a nota técnica do Ministério chegou sem os elementos de política pública; autoteste exige requisitos regulatórios fortes", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha Rômison Mota (diligência); proclama maioria de 4 a 1", "ts": "1:02:40", "justificativa": "não foi possível usar decisão ad referendum: o documento do Ministério não formaliza política de autoteste; preocupações com notificação, fluxo do paciente positivo e campanha de informação", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa; nomes e números podem estar errados (número do processo 25351.900749/2022-21 reconstruído da fala; confira).",
+    "A lista de falantes inferidos inclui Thiago Campos no início, mas ele não aparece na chamada nem vota; considerado ruído.",
+    "Rômison Mota aparece na legenda como Robson Rodrigues Mota / Romerson; Cristiane Gomes como Cristiane Jordão; Alex Campos como Alex Machado Campos.",
+    "Ts dos votos de Alex Campos, Meiruze Freitas e Antonio Barra Torres são aproximados.",
+    "Presidente da sessão identificado pela fala de abertura (Dr. Antonio Barra Torres, Diretor-Presidente)."
+  ]
+}

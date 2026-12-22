@@ -1,0 +1,284 @@
+{
+ "meta": {
+  "video_id": "bd8VrgGy0pA",
+  "fonte": "legenda automática do YouTube; sem marcadores de tempo no .md, ts conferidos em transcricoes/bd8VrgGy0pA.json; falantes inferidos; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Reunião Ordinária Pública 2024",
+  "data": "2024-06-12",
+  "formato": "presencial, transmitida no YouTube",
+  "presidente_da_sessao": "Rômison Mota (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rômison Mota",
+   "Meiruze Freitas",
+   "Daniel Meirelles",
+   "Frederico Fernandes"
+  ],
+  "ausentes": [
+   "Antonio Barra Torres (missão internacional na OPAS, Washington)"
+  ],
+  "observacoes": [
+   "Início às 9h45 de 12/06/2024; encerrada às 11h38.",
+   "Posse de Frederico Fernandes como diretor substituto (em exercício desde 28/05/2024).",
+   "Abertura com manifestos da diretoria pela valorização das carreiras de regulação e recomposição do quadro de servidores.",
+   "Recursos administrativos julgados por circuito deliberativo (5 dias úteis)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo-3.4.12",
+   "ts": "0:36:18",
+   "processo": "",
+   "interessado": "recorrente (não nomeado)",
+   "assunto": "Requerimento de sigilo para apreciação do recurso do item 3.4.12 (legenda diz 3.4.1)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo processual"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade (apreciação em sigilo)",
+   "resumo_voto": "Acatado o pedido da recorrente: item apreciado em sigilo.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, acata o requerimento de sigilo",
+     "ts": "0:36:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha o relator",
+     "ts": "0:36:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:36:44",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "0:37:29",
+   "processo": "",
+   "interessado": "GGB / 2ª Diretoria (vacinas covid-19)",
+   "assunto": "Abertura de processo administrativo de regulação, consulta pública de RDC sobre a composição das vacinas covid-19 e consulta pública de IN sobre a atualização da composição, com dispensa de AIR, 45 dias",
+   "tema": [
+    "vacinas covid-19",
+    "regulação normativa",
+    "consulta pública",
+    "convergência regulatória",
+    "dispensa de AIR"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade; consulta pública de 45 dias; matéria sorteada para relatoria de Meiruze Freitas",
+   "resumo_voto": "Rito simplificado com dispensa de AIR por convergência com padrões internacionais (OMS/ICMRA/EMA); prazo de 3 meses para submeter atualização de cepa e uso de estoque por até 6 meses; lacuna regulatória sobre atualização de vacinas covid.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova abertura e consulta pública de 45 dias",
+     "ts": "1:02:39",
+     "confianca": "alta",
+     "justificativa": "falta arcabouço específico para atualização de vacinas covid-19; convergência com OMS/ICMRA justifica dispensa de AIR e priorização automática"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatoria",
+     "ts": "1:04:04",
+     "confianca": "alta",
+     "justificativa": "alerta para o prazo de uso das vacinas com a cepa anterior, que exige discussão com o Ministério da Saúde/PNI"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra o voto da relatora",
+     "ts": "1:05:23",
+     "confianca": "alta",
+     "justificativa": "tema vai a sorteio e retornará à diretoria; sem ressalvas"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatora",
+     "ts": "1:05:36",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "1:06:27",
+   "processo": "",
+   "interessado": "Anvisa (protocolo de documentos)",
+   "assunto": "Proposta de consulta pública de RDC sobre o procedimento de protocolo de documentos no âmbito da Anvisa (agenda regulatória, revogação de normas obsoletas)",
+   "tema": [
+    "protocolo eletrônico",
+    "regulação normativa",
+    "consulta pública",
+    "assinatura eletrônica"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade; consulta pública de 45 dias",
+   "resumo_voto": "Atualiza as normas de protocolo (RDC 208/2005, 25/2011, 470/2021) com ênfase em documentos eletrônicos e assinatura eletrônica; 99% dos documentos já são protocolados eletronicamente.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova consulta pública de 45 dias",
+     "ts": "1:06:35",
+     "confianca": "alta",
+     "justificativa": "ganhos de eficiência e redução de custos com a digitalização; norma atualiza orientações sobre assinatura eletrônica"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha a relatora",
+     "ts": "1:13:09",
+     "confianca": "alta",
+     "justificativa": "sugere encaminhar a consulta às áreas técnicas internas impactadas; destaca uso de IA a partir de dados digitais"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:14:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatoria",
+     "ts": "1:14:33",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "1:14:45",
+   "processo": "",
+   "interessado": "GGMED; manifestação oral de Thiago de Moraes Vicente (Pró Genéricos)",
+   "assunto": "Relatório de AIR e consulta pública para revisão da RDC 35/2012 sobre critérios de indicação, inclusão e exclusão de medicamentos na lista de medicamentos de referência",
+   "tema": [
+    "medicamentos de referência",
+    "medicamentos genéricos",
+    "análise de impacto regulatório",
+    "consulta pública",
+    "sustentação oral"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade; consulta pública de 60 dias; relatoria da matéria seguinte sorteada para Antonio Barra Torres",
+   "resumo_voto": "Aprova AIR e minuta de CP (com inclusões propostas no voto) para manter lista de referência sustentável e não fechar a porta ao registro de genéricos e similares.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova AIR e consulta pública de 60 dias",
+     "ts": "1:34:54",
+     "confianca": "alta",
+     "justificativa": "lista de referência é essencial para o desenvolvimento de genéricos e similares e para reduzir vulnerabilidades terapêuticas"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "1:36:12",
+     "confianca": "alta",
+     "justificativa": "papel do regulador é evitar reflexos de reserva de mercado; defende maior interface entre áreas para antecipar a identificação de referência"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra a relatoria",
+     "ts": "1:37:38",
+     "confianca": "alta",
+     "justificativa": "destaca que o colegiado vota com frequência exceções de referência estrangeira, o que atrasa genéricos"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:38:16",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "1:48:49",
+   "processo": "",
+   "interessado": "GGMED; manifestação oral de Olívia Pinheiro (Alanac)",
+   "assunto": "Proposta de RDC sobre critérios e procedimentos para enquadramento de medicamentos como isentos de prescrição (MIP) e reenquadramento como sob prescrição (revisão da RDC 98/2016)",
+   "tema": [
+    "medicamentos isentos de prescrição",
+    "regulação normativa",
+    "sustentação oral",
+    "segurança jurídica"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a RDC após consulta pública; critérios alinhados a EMA e FDA, possibilidade de comprovar segurança e eficácia por literatura ou relatórios de autoridades equivalentes; pedido não acatado de enquadrar genérico e similar direto no registro; parecer 112/2023 da PF/Anvisa pela juridicidade.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova",
+     "ts": "2:06:43",
+     "confianca": "alta",
+     "justificativa": "melhora a eficiência normativa sem criar novas obrigações; lista de MIP gera efeitos a todos os produtos com mesmo IFA"
+    },
+    {
+     "diretor": "Frederico Fernandes",
+     "voto": "acompanha na íntegra",
+     "ts": "2:07:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:07:45",
+     "confianca": "alta",
+     "justificativa": "destaca segurança jurídica e previsibilidade; diz que o modelo brasileiro de MIP ainda é desafio para a agência"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:08:52",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.4 (retirado a pedido da GGFIS)",
+   "relator": "",
+   "motivo": "retirada de pauta solicitada pelo gerente-geral da GGFIS e anunciada pelo presidente substituto",
+   "ts": "0:21:57"
+  },
+  {
+   "item": "2.6",
+   "relator": "Daniel Meirelles",
+   "motivo": "retirado por Daniel Meirelles para análise de pedido de existência (legenda; provável pedido de exclusão/sigilo) da requerente",
+   "ts": "0:27:56"
+  },
+  {
+   "item": "3.4.11 P1 (recurso)",
+   "relator": "",
+   "motivo": "retirado por Daniel Meirelles para análise de pedido da requerente",
+   "ts": "0:27:56"
+  },
+  {
+   "item": "3.4.7 P1 (recurso)",
+   "relator": "",
+   "motivo": "retirado por Daniel Meirelles para análise de pedido da requerente",
+   "ts": "0:27:56"
+  },
+  {
+   "item": "3.4.4 P1 (recurso)",
+   "relator": "",
+   "motivo": "será deliberado na próxima reunião ordinária pública, a pedido da recorrente",
+   "ts": "0:37:18"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números e processos distorcidos; números de processo não aparecem na fala.",
+  "Daniel Pereira na legenda foi mapeado para Daniel Meirelles (nome da lista da agência).",
+  "Presidente da sessão é Rômison Mota (Diretor-Presidente substituto), dito na abertura; voto dele no fim de cada item com confiança media.",
+  "Item de sigilo citado como 3.4.1 e 3.4.12 na legenda; assumido 3.4.12; ts dos retirados aproximados (2.6, 3.4.11 e 3.4.7 anunciados na fala de Daniel Meirelles, ~0:27:56).",
+  "Item 2.6 e itens de recurso 3.4.x foram retirados ou adiados; o julgamento de recursos ocorre em circuito deliberativo, fora desta transcrição.",
+  "Item 2.4 sem relator identificado na legenda."
+ ]
+}

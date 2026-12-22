@@ -1,0 +1,424 @@
+{
+ "meta": {
+  "video_id": "1hITeIy1kYo",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts aproximados para quem acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "25",
+  "data": "2021-12-17",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Cristiane Gomes",
+   "Rômison Mota"
+  ],
+  "ausentes": [],
+  "observacoes": "25ª Reunião Ordinária Pública, suspensa após os itens de regulação e retomada em 21/12/2021 às 14:30; recursos administrativos em circuito deliberativo. Abertura com pronunciamentos sobre a aprovação da vacina Pfizer para crianças de 5 a 11 anos (16/12), ameaças e fake news."
+ },
+ "itens": [
+  {
+   "id": "pauta",
+   "ts": "0:35:57",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Alterações da pauta (inclusão de dois itens extrapauta; retiradas de itens a pedido dos diretores Alex Campos, Rômison Mota e Cristiane Gomes e da recorrente) e suspensão da reunião após os itens de regulação, com retomada em 21/12/2021",
+   "tema": [
+    "institucional",
+    "pauta"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprovadas por unanimidade as alterações de pauta; a reunião é suspensa e retomada em 21/12 às 14:30; recursos administrativos vão a circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "0:35:57",
+     "justificativa": "Concordou com as alterações da pauta e pediu retirada do item 2.4.8 e manutenção do 3.5.2.1.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "de acordo",
+     "ts": "0:36:00",
+     "justificativa": "Concordou com as alterações; manteve em pauta 2.1.7 e 2.4.7 e retirou 3.3.5.1 e 3.3.9.1 a 3.3.9.3 (leitura da legenda incerta).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "de acordo",
+     "ts": "0:36:03",
+     "justificativa": "Concordou com as alterações da pauta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:36:10",
+     "justificativa": "Propôs as alterações e a suspensão da reunião; aprovadas por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo-3.2.9.1",
+   "ts": "0:36:20",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo do item 3.2.9.1, de relatoria da diretora Meiruze Freitas",
+   "tema": [
+    "sigilo",
+    "institucional"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "pedido de sigilo acatado; item apreciado em sigilo",
+   "unanime": true,
+   "resumo_voto": "A relatora acatou o pedido de sigilo; Mota, Gomes e Barra Torres acompanharam.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, acata sigilo",
+     "ts": "0:36:25",
+     "justificativa": "Acatou o pedido de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:36:30",
+     "justificativa": "Acompanhou a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:36:40",
+     "justificativa": "Acompanhou a relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:36:45",
+     "justificativa": "Acompanhou a relatora.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo-3.5.1.4",
+   "ts": "0:36:50",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Requerimento de sigilo de item de relatoria do diretor Rômison Mota (deliberado em circuito deliberativo; numeração incerta na legenda)",
+   "tema": [
+    "sigilo",
+    "institucional"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "pedido de sigilo acatado",
+   "unanime": true,
+   "resumo_voto": "O relator acatou o pedido de sigilo; Freitas, Gomes e Barra Torres acompanharam.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, acata sigilo",
+     "ts": "0:36:55",
+     "justificativa": "Acatou o pedido de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:37:00",
+     "justificativa": "Acompanhou.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:37:05",
+     "justificativa": "Acompanhou.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:37:10",
+     "justificativa": "Acompanhou.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1/2.3.1",
+   "ts": "0:38:40",
+   "processo": "25351.913200/2021-16 (número aproximado pela legenda)",
+   "interessado": "Anvisa (GGALI)",
+   "assunto": "Abertura de processo regulatório e consulta pública para atualização das listas de aditivos alimentares e coadjuvantes de tecnologia autorizados para uso em alimentos",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "consulta pública",
+    "regulação normativa",
+    "Mercosul"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Voto pela abertura do processo com dispensa de AIR (baixo impacto) e consulta pública de 45 dias, em convergência com o Mercosul (SGT 3).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:40:00",
+     "justificativa": "Posição técnica favorável da GGALI; harmonização Mercosul; reduz barreiras técnicas sem risco à saúde; dispensa de AIR por baixo impacto; CP de 45 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:41:50",
+     "justificativa": "Voto não claro na legenda; inferido pela aprovação unânime.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:42:07",
+     "justificativa": "Acompanhou o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:42:15",
+     "justificativa": "Inferido; aprovado sem divergência.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "0:42:30",
+   "processo": "25351.911970/2005-41 (número aproximado pela legenda)",
+   "interessado": "Anvisa (GGALI)",
+   "assunto": "Proposta de RDC para autorizar o uso de aditivos alimentares e coadjuvantes de tecnologia em diversas categorias de alimentos",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares",
+    "regulação normativa",
+    "Mercosul",
+    "consulta pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Aprova a RDC; dispositivos sobre crioprotetores/probióticos foram excluídos para tratamento em outro processo; CP 1038 teve 22 participações; PF favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:43:00",
+     "justificativa": "Atualiza a lista positiva, reduz impactos ao setor produtivo e amplia convergência regulatória; PF favorável.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:47:00",
+     "justificativa": "Voto pouco legível na legenda; inferido.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:47:30",
+     "justificativa": "Acompanhou integralmente o relator, destacando a importância da atualização constante da lista positiva.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:47:35",
+     "justificativa": "Inferido; aprovado sem divergência.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "0:47:33",
+   "processo": "25351.929890/2020-02 (número aproximado pela legenda)",
+   "interessado": "Anvisa; delegação do Uruguai (GMC)",
+   "assunto": "Proposta de instrução normativa que altera a IN 88/2021 (internaliza Resolução GMC 18/2021): limite máximo tolerado de arsênio inorgânico em arroz",
+   "tema": [
+    "alimentos",
+    "contaminantes",
+    "Mercosul",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Atualiza o LMT para arsênio inorgânico (e não total) em arroz, conforme Codex Alimentarius; CP 929/2020 sem propostas de alteração de texto; PF favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:48:30",
+     "justificativa": "Fração inorgânica é a de maior implicação à saúde; convergência com o Codex e o Mercosul.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:51:15",
+     "justificativa": "Acompanhou o voto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:51:25",
+     "justificativa": "Acompanhou o voto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:51:35",
+     "justificativa": "Acompanhou o voto.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-1",
+   "ts": "0:50:59",
+   "processo": "25351.932642/2015-25 (número aproximado pela legenda)",
+   "interessado": "Farmácias e drogarias; Gerência de Produtos Controlados (5ª Diretoria, relator original Alex Campos)",
+   "assunto": "Abertura de processo regulatório e proposta de RDC que suspende temporariamente os prazos do art. 10, §§3º e 4º, da RDC 22/2014 (transmissão de dados ao SNGPC) por instabilidade do sistema",
+   "tema": [
+    "medicamentos controlados",
+    "SNGPC",
+    "farmácias e drogarias",
+    "regulação normativa",
+    "vigilância sanitária"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Suspensão dos prazos de transmissão desde 05/10/2021 por instabilidade do SNGPC, mantida a escrituração interna; dispensa de AIR, CP e monitoramento; PF favorável; reunião com visas estaduais em 09/12/2021 (47 representantes). Item de relatoria do diretor Alex Campos, avocado pelo Diretor-Presidente (art. 47, §2º, RDC 255/2018).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "0:51:50",
+     "justificativa": "Instabilidade do sistema impede transmissão sem risco de infração sanitária; o controle não cessa, muda a modalidade (escrituração) enquanto o sistema é ajustado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:00:40",
+     "justificativa": "Acompanhou o voto; reforçou que não se suspende o controle, só o envio de dados.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:01:15",
+     "justificativa": "Acompanhou integralmente; destacou o trabalho da 5ª Diretoria e da gerência de produtos controlados.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:01:30",
+     "justificativa": "Concordou integralmente com o relator; sistema deve ser liberado de forma ágil.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-2",
+   "ts": "1:02:04",
+   "processo": "25351.924852/2021-78 (número aproximado pela legenda)",
+   "interessado": "SNVS / Anvisa",
+   "assunto": "Abertura de processo regulatório e proposta de RDC para prorrogar o prazo do art. 2º da RDC 418/2020 (que altera a RDC 153/2017, classificação de grau de risco das atividades econômicas sujeitas à vigilância sanitária)",
+   "tema": [
+    "grau de risco",
+    "licenciamento",
+    "vigilância sanitária",
+    "regulação normativa",
+    "agenda regulatória"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Prorroga a vigência do modelo atual de classificação de risco até a conclusão da revisão da RDC 153 (em AIR); dispensa de AIR e CP por urgência e baixo impacto; PF favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:03:00",
+     "justificativa": "Prazo de dezembro/2021 não poderá ser cumprido porque a revisão geral está em fase de AIR; urgência e baixo impacto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:07:55",
+     "justificativa": "Voto por 'informática' na legenda, provavelmente Rômison Mota; inferido.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "1:08:10",
+     "justificativa": "Parabenizou e acompanhou integralmente o voto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:08:20",
+     "justificativa": "Aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.5.1.1 e 3.5.2",
+   "motivo": "a pedido do diretor Alex Campos"
+  },
+  {
+   "item": "2.4.8",
+   "motivo": "a pedido do diretor Rômison Mota"
+  },
+  {
+   "item": "3.3.5.1 e 3.3.9.1 a 3.3.9.3",
+   "motivo": "a pedido da diretora Cristiane Gomes (leitura incerta)"
+  },
+  {
+   "item": "3.1.2.1 (numeração incerta)",
+   "motivo": "a pedido da recorrente (art. 16 RDC 255/2018)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; numerações de processo e de itens de pauta são aproximadas.",
+  "Lista de falantes no início do md inclui nomes (Renato Porto, Alex Campos, Thiago Campos) que não participaram da sessão; presentes: Barra Torres, Freitas, Gomes e Mota.",
+  "Rômison Mota aparece como 'Robson Mota' na legenda.",
+  "Votos de Mota e Freitas nos itens 2.1.1/2.3.1 e 2.4.1 e de Freitas em outros foram inferidos da aprovação unânime (confiança baixa).",
+  "Deliberação dos itens 3.x (relatoria dos diretores) ocorrerá após a retomada em 21/12 e não consta deste vídeo.",
+  "Presidente da sessão é o Diretor-Presidente Barra Torres, identificado no vídeo e em mandatos.json."
+ ]
+}

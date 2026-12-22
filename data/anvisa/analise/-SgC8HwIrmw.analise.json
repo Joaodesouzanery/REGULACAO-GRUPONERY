@@ -1,0 +1,817 @@
+{
+ "meta": {
+  "video_id": "-SgC8HwIrmw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:26); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª Reunião Ordinária Pública (2020)",
+  "data": "2020-07-21",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente Substituto; inferido)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Marcus Aurelio Araújo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Encerrada às 13h53 de 21/07/2020 (sessão pública; depois seguiu sessão reservada para recurso administrativo em sigilo).",
+   "Cabeçalho do .md lista diretores errados (inferência de falantes da legenda); presentes conforme as falas: Barra Torres, Alessandra Soares, Meiruze Freitas, Rômison Mota e Marcus Aurelio (a legenda diz Marcos Miranda).",
+   "Alessandra Soares retirou quase todos os seus itens (recursos e revisões de ato), mantendo apenas os itens da pauta dela deliberados na sessão e o recurso 3.2.2.1 (Uno Health Care).",
+   "Item 2.3.1 retirado pelo Diretor-Presidente; 2.5.3 retirado por Meiruze Freitas (requerimento de esgotamento de estoque; empresa desistiu).",
+   "Itens 2.1.3/2.4.8 (prescrição eletrônica) e 2.1.6/2.4.12 (inscrições; portaria da Casa Civil) mantidos em pauta por Marcus Aurelio, ou seja, não deliberados nesta sessão.",
+   "Manifestações orais/sustentações recebidas para os itens 2.1.3, 2.2.1, 2.3.3, 2.3.4, 2.3.5, 2.4.6, 2.4.7, 2.4.8, 3.2.1, 3.4.1 e 3.5.1; apenas as dos itens deliberados aparecem (ABIMED em 2.2.1 e ABIHPEC em 2.4.6)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.4",
+   "ts": "0:47:35",
+   "processo": "25351.919707/2015-20",
+   "interessado": "GGALI / 2ª Diretoria",
+   "assunto": "Proposta de abertura de processo regulatório e de RDC para atualizar as especificações de referência de compostos de nutrientes e outras substâncias em fórmulas para nutrição enteral (altera a RDC 22/2015), com dispensa de AIR e consulta pública",
+   "tema": [
+    "alimentos / nutrição enteral",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública",
+    "simplificação"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração pontual do art. 3º da RDC 22/2015 para ampliar as especificações de referência aceitas (inclui outras referências já reconhecidas para alimentos e avaliação da Anvisa); a lista atual está desatualizada e barra inovação; dispensa de AIR e consulta pública justificada, com revisão mais ampla (TAP 72) a seguir.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "0:47:45",
+     "justificativa": "lista de especificações desatualizada é barreira à inovação e ao acesso; alteração não prejudica a segurança; revisão ampla das RDC 21/22 virá com AIR e consulta pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:56:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:56:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:56:46",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "0:56:51",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.5",
+   "ts": "0:57:44",
+   "processo": "25351.923268/2001-14",
+   "interessado": "GGMED / 2ª Diretoria",
+   "assunto": "Proposta de abertura de processo regulatório e de RDC com critérios e procedimentos extraordinários e temporários para excepcionalidade de requisitos de rotulagem e bulas de medicamentos durante a emergência de saúde pública da covid-19 (dispensa de AIR e consulta pública)",
+   "tema": [
+    "medicamentos / rotulagem e bulas",
+    "covid-19",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Formaliza em RDC prática que já vinha sendo adotada em circuito deliberativo: lotes idênticos aos registrados, exceto bula e rotulagem em outro idioma, restritos a hospitais e clínicas (sem venda em farmácias), com folheto em português, empresas com CBPF válido e notificação à Anvisa; responde ao parecer da procuradoria sobre risco sanitário e justifica dispensa de AIR e consulta pública pela urgência.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "0:57:44",
+     "justificativa": "benefícios superam riscos; risco mitigado por folheto em português, uso por profissionais de saúde e bulário eletrônico; urgência da pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:13:55",
+     "justificativa": "isonomia ao setor e agilidade, sem depender de decisão caso a caso da Dicol",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "1:18:10",
+     "justificativa": "risco minimizado por uso em serviços de saúde e notificação à área de registro; regulado deve usar a medida só quando essencial",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o voto",
+     "ts": "1:19:56",
+     "justificativa": "pede que a área técnica sinalize a medida a portos e aeroportos (GGPAF) e fortaleça a integração das áreas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:20:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4, 2.4.10 e 2.5.2",
+   "ts": "1:21:44",
+   "processo": "25351.923251/2000-67",
+   "interessado": "GGMON / GPCON / 5ª Diretoria",
+   "assunto": "Proposta de abertura de processo regulatório e de RDC com critérios de prescrição, aviamento, dispensação e escrituração de medicamentos com substâncias do anexo (cloroquina, hidroxicloroquina, nitazoxanida, ivermectina) durante a emergência de covid-19, e atualização extraordinária da agenda regulatória (lista de substâncias sob controle)",
+   "tema": [
+    "medicamentos controlados",
+    "covid-19",
+    "uso off-label",
+    "regulação normativa",
+    "agenda regulatória",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Retira as substâncias da lista C1 da Portaria 344/98 e cria instrumento específico e temporário com lista anexa atualizável, mantendo a exigência de receita (retenção, escrituração no SNGPC); evita desabastecimento de quem usa nas indicações de bula (lúpus, malária, parasitoses) e a automedicação; dispensa de AIR e consulta pública pela urgência; parecer favorável da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:21:44",
+     "justificativa": "instrumento mais adequado que a lista C1: mantém receita, evita desabastecimento e permite atualizar a lista com agilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:37:17",
+     "justificativa": "sem necessidade de complementos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:37:50",
+     "justificativa": "destaca a organização do processo pelo relator e o trabalho da 5ª Diretoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente",
+     "ts": "1:42:58",
+     "justificativa": "destaca a integração das áreas e o respeito ao uso consagrado e aos prescritores",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:44:23",
+     "justificativa": "elogia o voto e defende a preservação do acesso e do ato médico de prescrição (uso off-label)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 e 2.4.9",
+   "ts": "1:45:15",
+   "processo": "25351.911/2020-46",
+   "interessado": "GGMON / 5ª Diretoria",
+   "assunto": "Proposta de abertura de processo regulatório e de RDC para autorizar, de forma extraordinária e temporária, pontos adicionais de entrada e saída de substâncias sujeitas a controle especial (aeroportos de Viracopos e Confins) durante a covid-19",
+   "tema": [
+    "controlados / importação e exportação",
+    "portos, aeroportos e fronteiras",
+    "covid-19",
+    "regulação normativa",
+    "simplificação"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Habilita temporariamente os aeroportos internacionais de Viracopos (SP) e Confins (MG), além do Rio e de São Paulo, para entrada e saída de substâncias das listas A, B e F e plantas controladas, diante da queda de voos internacionais; Polícia Federal e Receita Federal manifestaram-se favoravelmente; dispensa de AIR e consulta pública.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova",
+     "ts": "1:45:15",
+     "justificativa": "alternativas logísticas na pandemia sem prejuízo ao controle; norma temporária que tende a virar definitiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:54:33",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:54:50",
+     "justificativa": "simplificação e efetividade do despacho aduaneiro",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:55:14",
+     "justificativa": "boas notícias da agência em meio aos desafios da pandemia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "1:56:02",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.7 e 2.4.13",
+   "ts": "1:57:10",
+   "processo": "25351.919458/2001-37",
+   "interessado": "GGTPS / 3ª Diretoria",
+   "assunto": "Proposta de abertura de processo regulatório e de RDC que altera as RDC 36 e 40/2015 para dispensar tradução juramentada de documentos em inglês e espanhol nas petições de regularização de dispositivos médicos",
+   "tema": [
+    "produtos para saúde / dispositivos médicos",
+    "simplificação administrativa",
+    "desburocratização",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensa tradução juramentada de documentos em espanhol e inglês (alteração dos arts. da RDC 36/2015 e RDC 40/2015); reduz custo e prazo do setor sem prejuízo da análise técnica, com possibilidade de exigir tradução em diligência; alinhada à Lei da Liberdade Econômica; dispensa de AIR e consulta pública por se tratar de simplificação; parecer favorável da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "1:57:10",
+     "justificativa": "simplificação administrativa; técnicos dominam inglês e espanhol; mantida a diligência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:09:49",
+     "justificativa": "tradução já gerava divergência de entendimento; avanço na desburocratização",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:14:09",
+     "justificativa": "ressalta a transparência da agência e solidariedade ao gerente-geral Leandro, alvo de golpe com uso de seu nome",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:18:38",
+     "justificativa": "sugere estender a regra a outras áreas (medicamentos, alimentos) após consulta informal aos gerentes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "2:20:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1, 2.3.3, 2.3.4 e 2.3.5",
+   "ts": "2:32:06",
+   "processo": "25351.479004/2016-63",
+   "interessado": "SGEG / GEREG / 5ª Diretoria",
+   "assunto": "Relatório final de AIR sobre monitoramento econômico de produtos para saúde (revisão da RDC 185/2006) e consultas públicas de RDC sobre monitoramento econômico de dispositivos médicos e de duas instruções normativas (lista de dispositivos selecionados e atributos técnicos); apresentação técnica da GEREG e manifestação oral da ABIMED",
+   "tema": [
+    "produtos para saúde / dispositivos médicos",
+    "monitoramento econômico / preços",
+    "stents coronarianos",
+    "AIR",
+    "consulta pública",
+    "agenda regulatória"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (consultas públicas por 60 dias)",
+   "resumo_voto": "Aprova o relatório final de AIR que recomenda monitoramento econômico e divulgação de informações em vez de regulação de preços (custo estimado de R$ 20 milhões contra R$ 295 milhões em dez anos, melhor custo-benefício), e submete a consulta pública o novo marco (RDC mais duas INs), começando pelos stents coronarianos; ABIMED apoia; relator alerta para a necessidade de cerca de 10 servidores e cita acórdão do TCU.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:55:30",
+     "justificativa": "competência legal da Anvisa, melhor relação custo-benefício, viabilidade técnica e atendimento às determinações do TCU; combate a preços abusivos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "3:07:37",
+     "justificativa": "excelente voto e trabalho da GEREG",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:08:06",
+     "justificativa": "destaca a liderança de Renato Porto no tema e o alinhamento com a Liberdade Econômica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o voto",
+     "ts": "3:10:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente",
+     "ts": "3:11:00",
+     "justificativa": "impacto para o setor e a sociedade, inclusive hospitais públicos e privados",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2 e 2.4.3",
+   "ts": "3:18:35",
+   "processo": "25351.915531/2020-22",
+   "interessado": "GEREG / GGPRO",
+   "assunto": "Proposta de consulta pública e de RDC para revogar normas obsoletas (guilhotina regulatória) da Câmara Técnica de Alimentos, CNNPA, CNS, SNVS, SVS e Anvisa, em atendimento ao Decreto 10.139/2019",
+   "tema": [
+    "regulação normativa",
+    "estoque regulatório / guilhotina regulatória",
+    "consulta pública",
+    "consolidação de atos normativos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (consulta pública por 45 dias)",
+   "resumo_voto": "Aprova RDC que revoga atos sem consulta pública (cerca de 45) e consulta pública de 45 dias para revogar os demais (cerca de 726 atos) da SNVS, SVS, CNNPA e outros; resultado de levantamento que identificou 854 atos candidatos e 771 passíveis de revogação.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "3:19:30",
+     "justificativa": "cumprimento do Decreto 10.139/2019 e racionalização do estoque regulatório",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "3:31:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "3:31:45",
+     "justificativa": "avanço na facilidade de entendimento regulatório",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "3:32:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "3:32:35",
+     "justificativa": "organização do arsenal regulatório; regulador não deve acumular normas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3.6",
+   "ts": "3:33:39",
+   "processo": "25351.328705/2015-89",
+   "interessado": "GGMED / GMESP",
+   "assunto": "Propostas de consulta pública para revisão da RDC 70/2008 (registro, notificação e pós-registro de gases medicinais) e de instrução normativa com a lista de gases medicinais sujeitos a notificação",
+   "tema": [
+    "medicamentos / gases medicinais",
+    "oxigênio medicinal",
+    "consulta pública",
+    "regulação normativa",
+    "notificação"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consultas públicas por 60 dias)",
+   "resumo_voto": "Atualiza prazos e procedimentos de notificação e registro de gases medicinais (oxigênio, óxido nitroso, ar medicinal etc.), com rotulagem padronizada, isenção de bula nos notificados e flexibilização de estudos de estabilidade; prazo de 12 meses para adequação; pede novo sistema de notificação (GGTIN).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "3:33:39",
+     "justificativa": "primeira norma completa sobre gases medicinais; oxigênio essencial na covid-19; pede priorização de novo sistema de notificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "3:54:32",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "3:54:40",
+     "justificativa": "pede avaliar o prazo de 60 dias e discutir autorização de funcionamento; apoio ao novo sistema de notificação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "3:58:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:58:41",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.7",
+   "ts": "4:01:05",
+   "processo": "25351.117086/2017-31",
+   "interessado": "GGMED / 2ª Diretoria",
+   "assunto": "Proposta de consulta pública de RDC sobre procedimento simplificado de registro, pós-registro e renovação de medicamentos e produtos biológicos (revisão da RDC 31/2014)",
+   "tema": [
+    "medicamentos / registro simplificado",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública por 60 dias)",
+   "resumo_voto": "Revisa a RDC 31/2014: revoga o art. 24 (procedimento simplificado para já registrados, o chamado medicamento clone), define documentos exigidos (licença de funcionamento, CPF atualizado) e orienta casos de desvinculação entre registro simplificado e medicamento de referência.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "4:01:05",
+     "justificativa": "harmonizar e dar segurança ao procedimento simplificado; prazo de 60 dias considerando a pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "4:06:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "4:06:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "4:06:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "4:06:52",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.8 e 2.3.9",
+   "ts": "4:08:15",
+   "processo": "25351.923159/2005-24; 25351.922698/2019",
+   "interessado": "GGTOX / 4ª Diretoria",
+   "assunto": "Propostas de consulta pública para inclusão e alteração de monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (oito monografias, incluindo o fungicida microbiológico Clonostachys rosea)",
+   "tema": [
+    "agrotóxicos / toxicologia",
+    "saneantes",
+    "consulta pública",
+    "monografias de ingredientes ativos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (consultas públicas por 60 dias)",
+   "resumo_voto": "Submete a consulta pública oito propostas de monografia (sete alterações e uma inclusão), atualização periódica fruto de avaliação toxicológica.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "4:08:35",
+     "justificativa": "atualização periódica das monografias a partir da avaliação toxicológica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "4:10:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:10:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "4:11:03",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "4:11:06",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1 e 2.4.2",
+   "ts": "4:11:27",
+   "processo": "25351.065381/2016-34",
+   "interessado": "GGMON / GFARM / 1ª Diretoria",
+   "assunto": "Proposta de RDC sobre boas práticas de farmacovigilância para detentores de registro de medicamentos de uso humano e de instrução normativa sobre o relatório periódico de avaliação benefício-risco (RPBR), em substituição à RDC 4/2009 e IN 14/2009",
+   "tema": [
+    "medicamentos / farmacovigilância",
+    "harmonização internacional (ICH)",
+    "regulação normativa",
+    "VigiMed / MedDRA",
+    "pós-comercialização"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Internaliza guias ICH, torna compulsório o MedDRA, adota o sistema VigiMed e muda os relatórios periódicos para avaliação por fármaco ou combinação, com datas ditadas pelo primeiro registro internacional (reduz volume e duplicação); resultado de cerca de cinco anos de discussão com setor regulado e todas as diretorias.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "4:12:10",
+     "justificativa": "urgência por causa do prazo de internalização dos guias ICH e alinhamento a boas práticas internacionais",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "4:25:55",
+     "justificativa": "migra o foco do pré para o pós-mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:26:20",
+     "justificativa": "reforço da farmacovigilância e do pós-mercado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:26:45",
+     "justificativa": "norma permitirá simplificações futuras baseadas em risco sanitário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente",
+     "ts": "4:27:36",
+     "justificativa": "espera farmacovigilância efetiva no pós-registro",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.6 e 2.4.7",
+   "ts": "4:28:03",
+   "processo": "25351.391262/2015-76",
+   "interessado": "GGCOS / 2ª Diretoria",
+   "assunto": "Proposta de RDC com requisitos técnicos para regularização de produtos cosméticos para alisar ou ondular cabelos e de IN com a lista de ativos permitidos (manifestação oral da ABIHPEC)",
+   "tema": [
+    "cosméticos",
+    "alisantes capilares / formaldeído",
+    "regulação normativa",
+    "lista positiva",
+    "risco ocupacional"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Estabelece critérios de segurança e eficácia, dados toxicológicos e rotulagem, passa ondulantes a grau 2 com registro (24 meses de adequação) e cria lista positiva de ativos em IN com atualização periódica; motivada pelo risco do formaldeído liberado no aquecimento; ABIHPEC apoia, com preocupação com a agilidade da atualização da lista.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "4:28:40",
+     "justificativa": "produtos irregulares liberam formaldeído, risco a profissionais de salão e consumidores; regras de transição para o setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "4:39:25",
+     "justificativa": "agradece a GGCOS e à relatora pelos esclarecimentos à 3ª Diretoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:40:00",
+     "justificativa": "conquista da nova regulamentação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "4:40:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "4:40:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.11",
+   "ts": "4:40:27",
+   "processo": "25351.915237/2020-90",
+   "interessado": "GPCON / 5ª Diretoria",
+   "assunto": "Proposta de RDC para inclusão nominal da substância armodafinila na lista A3 (psicotrópicos) da Portaria SVS/MS 344/1998",
+   "tema": [
+    "medicamentos controlados",
+    "psicotrópicos (armodafinila/modafinila)",
+    "Portaria 344/98",
+    "regulação normativa"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui nominalmente o isômero armodafinila, pois o adendo da lista A3 só controla isômeros não citados se constarem em medicamentos registrados e há produto com indicação terapêutica proposta por empresa.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova",
+     "ts": "4:40:51",
+     "justificativa": "necessidade de listar nominalmente o isômero para abarcar produtos regularizados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:43:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "4:43:33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "4:43:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "4:43:41",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.1",
+   "ts": "4:43:47",
+   "processo": "25351.919449/2020-46",
+   "interessado": "Empresa de logística importadora (doação da entidade Church World / ONG para missão humanitária em Petrolina-PE)",
+   "assunto": "Solicitação de importação excepcional de carga proveniente de doação internacional para missão humanitária (medicamentos, produtos para saúde, alimentos e cosméticos), sem o licenciamento regular",
+   "tema": [
+    "importação excepcional / doação",
+    "medicamentos",
+    "produtos para saúde",
+    "alimentos",
+    "portos, aeroportos e fronteiras",
+    "covid-19"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade, após reforma parcial do voto do relator: liberação dos produtos para saúde e alimentos e indeferimento quanto aos medicamentos",
+   "resumo_voto": "Voto original pelo indeferimento total, porque a lista de 69 apresentações de medicamentos não permite identificar registro (nota técnica da GGMED) e não havia hospital responsável; diante da discussão, o relator reformou o voto para liberar produtos para saúde (nota técnica 34 da GGTPS) e alimentos (nota técnica 43 da GGALI), mantendo o indeferimento para medicamentos, com ofício solicitando a lista correta de fabricantes.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, indefere; depois reforma o voto: aprova parcialmente",
+     "ts": "4:44:08",
+     "justificativa": "segurança sanitária exige identificar registro e fabricantes dos medicamentos; produtos para saúde e alimentos já avaliados favoravelmente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator (na redação reformada)",
+     "ts": "4:49:57",
+     "justificativa": "antes da reforma, indagou se o objeto não se perdeu (missão ocorreu em junho) e disse que acompanharia o relator; reiterou na nova redação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "diverge em parte; depois acompanha a nova redação",
+     "ts": "4:51:15",
+     "justificativa": "propôs aceitar o parecer da GGMED para medicamentos mas liberar produtos para saúde de baixo risco (oxímetro etc.) e alimentos, com resguardo de responsabilidade; proposta incorporada pelo relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a nova proposição",
+     "ts": "4:56:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a nova proposição",
+     "ts": "4:56:13",
+     "justificativa": "reinício da votação após a reforma parcial do voto do relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.1",
+   "ts": "0:42:00",
+   "processo": "não identificado",
+   "interessado": "não identificado",
+   "assunto": "Item de relatoria do Diretor-Presidente julgado em sigilo (requerimento de sigilo aprovado por unanimidade no início da sessão); não discutido na parte pública",
+   "tema": [
+    "sigiloso",
+    "recurso administrativo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "não divulgado (sessão reservada)",
+   "resumo_voto": "Requerimento de sigilo aprovado por unanimidade; mérito não aparece na transmissão.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "aprova o sigilo",
+     "ts": "0:42:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova o sigilo",
+     "ts": "0:42:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "aprova o sigilo",
+     "ts": "0:42:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "aprova o sigilo",
+     "ts": "0:42:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "propõe o sigilo e aprova",
+     "ts": "0:42:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "2.3.1 (retirado pelo Diretor-Presidente)",
+  "2.5.3 (Meiruze Freitas; esgotamento de estoque, empresa desistiu)",
+  "2.1.3 e 2.4.8 (norma de prescrição eletrônica; mantidos pelo relator Marcus Aurelio para ampliar discussão)",
+  "2.1.6 e 2.4.12 (inscrições/portaria da Casa Civil; Marcus Aurelio)",
+  "Itens de Alessandra Soares retirados (numeração incerta na legenda): 3.2.1 e outros de recursos e revisões de ato",
+  "Itens mantidos em pauta por Meiruze Freitas (numeração incerta: 3.4.1.1, 3.4.1.10, 3.4.2.5, 4.4.1) e por Rômison Mota (2.3.10, 2.5.4, 3.5.1.1, 5.1.23?)",
+  "3.2.2.1 (recurso Uno Health Care, relatora Alessandra Soares): mantido em pauta, sustentação com prazo estendido; não aparece deliberação pública"
+ ],
+ "limites_da_analise": [
+  "Legenda automática com nomes distorcidos: Marcos Miranda = Marcus Aurelio Araújo; Robson/Ronilson/Anderson Mota = Rômison Mota; Antônio Barros = Antonio Barra Torres; Meiruze aparece como Miro/Meiruzi/Amir.",
+  "Barra Torres não é nomeado quando vota; voto atribuído por inferência (Presidente Substituto na data, conforme mandatos.json), confiança media. Em 2.2.1, 2.3.2 e 2.4.1 ele é o relator.",
+  "Números de processo extraídos de fala ruidosa da legenda (podem estar errados); item 3.1.7.1 e o recurso em sigilo não têm mérito acessível.",
+  "Resultado do item 5.1 e votos: relator reformou parcialmente o voto durante a votação; Rômison votou antes da reforma e repetiu o voto na nova redação.",
+  "Minutos dos votos de quem só acompanha são aproximados.",
+  "O .md traz apenas um marcador de tempo; minutos obtidos da transcrição JSON."
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "meta": {
+  "video_id": "e39zKblYPv4",
+  "fonte": "legenda automática do YouTube (muito ruidosa); falantes inferidos; ts aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "3",
+  "data": "2022-02-23",
+  "formato": "videoconferência (3ª reunião ordinária pública da Dicol)",
+  "presidente_da_sessao": "Meiruze Freitas (Diretora-Presidente Substituta)",
+  "diretores_presentes": [
+   "Meiruze Freitas",
+   "Cristiane Gomes",
+   "Alex Campos",
+   "Rômison Mota"
+  ],
+  "ausentes": [
+   "Antonio Barra Torres"
+  ],
+  "observacoes": [
+   "Sessão aberta às 9h32 e encerrada às 13h32 (cerca de 4 horas, com intervalo de 10 minutos).",
+   "Diretor-Presidente Antonio Barra Torres ausente por falecimento na família; presidiu a sessão a Diretora-Presidente Substituta Meiruze Freitas (identificada na própria fala, confiança média nos votos dela).",
+   "Pauta abre com falas sobre a covid-19 e a tragédia de Petrópolis.",
+   "Julgamento de demais recursos administrativos por circuito deliberativo; item 3.4.1.1 com manifestação oral e pedido da recorrente de apreciação presencial, remetido à reunião seguinte; itens 2.1.1, 2.4.1 a 2.4.5, 2.5.1 e 2.5.2 mantidos em pauta sem deliberação identificável na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.1",
+   "ts": "0:16:03",
+   "processo": "não identificado (item sigiloso)",
+   "interessado": "não identificado",
+   "assunto": "Requerimento de sigilo (item sigiloso, conteúdo não divulgado na sessão)",
+   "tema": [
+    "sigilo processual",
+    "institucional"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Presidente da sessão consulta os diretores sobre o pedido de sigilo; todos acatam.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "0:16:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha a relatora",
+     "ts": "0:16:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora (presidente da sessão)",
+     "ts": "0:16:27",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.6",
+   "ts": "0:18:32",
+   "processo": "25351.937675/2000-17 (número parcial na legenda)",
+   "interessado": "Janssen-Cilag Farmacêutica (pedido de registro do Spravato, esketamina)",
+   "assunto": "Abertura de processo regulatório e RDC que atualiza o Anexo I (listas de substâncias entorpecentes, psicotrópicas, precursoras e de controle especial) da Portaria SVS/MS 344/1998: inclusão de esketamina na lista B1 e migração da cetamina da lista C1 para B1",
+   "tema": [
+    "controle especial / Portaria 344",
+    "registro de medicamentos",
+    "regulação normativa (RDC)",
+    "dispensa de AIR e consulta pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Esketamina (Spravato) com potencial de abuso exige controle sanitário; inclusão em B1 e reenquadramento da cetamina; rotulagem com a frase «uso restrito a hospitais», faixa preta, prazo de 180 dias para esgotamento de estoque de rotulagem; dispensa de AIR e de consulta pública; vigência em 2 de maio de 2022.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova abertura e RDC",
+     "ts": "0:18:40",
+     "confianca": "alta",
+     "justificativa": "controle sanitário necessário por potencial de abuso; cuidado com impacto de rotulagem e estoques"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:26:17",
+     "confianca": "alta",
+     "justificativa": "parabeniza a gerente de produtos controlados"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:26:42",
+     "confianca": "alta",
+     "justificativa": "destaca o cuidado da relatoria com esgotamento de estoque de embalagens"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator (presidente da sessão)",
+     "ts": "0:27:44",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3 e 2.4.8",
+   "ts": "0:28:02",
+   "processo": "25351.908999/2020-73 (aprox., legenda)",
+   "interessado": "Anvisa / GGFIS (inspeção e fiscalização sanitária)",
+   "assunto": "Abertura de processo regulatório e RDC com critérios e procedimentos extraordinários e temporários para certificação de boas práticas de fabricação (IFA, medicamentos e produtos para saúde) na emergência de covid-19, com revogação da RDC 346/2020",
+   "tema": [
+    "boas práticas de fabricação",
+    "covid-19",
+    "regulação normativa (RDC)",
+    "dispensa de AIR, consulta pública e ARR",
+    "desabastecimento"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mantém certificação temporária: validade máxima de dois anos ou da vigência da norma (o que for menor), renovação condicionada a petição entre 90 e 30 dias antes do vencimento, critérios técnicos adicionais, análise do INCQS e envio de 100 unidades de kits diagnósticos; vigência na publicação por urgência.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:28:15",
+     "confianca": "alta",
+     "justificativa": "manter acesso e evitar desabastecimento, com isonomia frente ao rito ordinário de CBPF (validade de 2 anos)"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:45:10",
+     "confianca": "alta",
+     "justificativa": "capacidade de adaptação da agência na pandemia"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "0:47:18",
+     "confianca": "alta",
+     "justificativa": "pertinente manter a certificação temporária com prazo semelhante ao ordinário"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator (presidente da sessão)",
+     "ts": "0:51:50",
+     "confianca": "alta",
+     "justificativa": "sugere monitorar o prazo de 5 dias de envio de amostras ao INCQS; propõe pensar a certificação temporária como legado para produtos essenciais"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 e 2.3.1",
+   "ts": "0:52:27",
+   "processo": "25351.934412/2020-28 (aprox., legenda)",
+   "interessado": "Setor regulado (Sindusfarma, Abralog, NTC e outras entidades) / GGFIS",
+   "assunto": "Abertura de processo regulatório e consulta pública de RDC que altera os arts. 64 e 89 da RDC 430/2020 (boas práticas de distribuição, armazenagem e transporte de medicamentos): monitoramento de temperatura e umidade com base em avaliação de risco e ampliação de prazo",
+   "tema": [
+    "boas práticas de distribuição e transporte",
+    "medicamentos",
+    "consulta pública",
+    "regulação normativa (RDC)",
+    "dispensa de AIR",
+    "logística / cadeia fria"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (consulta pública com prazo reduzido a 10 dias)",
+   "resumo_voto": "Alteração permite análise de risco e mapeamento de rotas para decidir o monitoramento de temperatura e umidade, dado o impacto sobre frota, terminais de carga e risco de desabastecimento; exigência do art. 64 entraria em vigor em 15/03/2022; prazo da CP reduzido excepcionalmente a 10 dias (carnaval). Sorteio da relatoria da fase seguinte: Cristiane Gomes.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura e consulta pública com prazo de 10 dias",
+     "ts": "0:54:30",
+     "confianca": "alta",
+     "justificativa": "setor apontou inviabilidade técnica e de custo (frota de cerca de 30 mil veículos); referências internacionais (PIC/S, Canadá, Austrália, Reino Unido)"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:23:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o voto",
+     "ts": "1:23:42",
+     "confianca": "alta",
+     "justificativa": "parabeniza a GGFIS"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator (presidente da sessão)",
+     "ts": "1:25:10",
+     "confianca": "alta",
+     "justificativa": "transporte é etapa crítica para a qualidade do medicamento"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "1:26:36",
+   "processo": "25351.945793/2019-57 (aprox., legenda)",
+   "interessado": "Empresas detentoras de registro de carbendazim (24 empresas); GGTOX",
+   "assunto": "Relatório de análise de impacto regulatório sobre a reavaliação toxicológica do ingrediente ativo carbendazim (agrotóxico), com proposta de proibição",
+   "tema": [
+    "agrotóxicos",
+    "reavaliação toxicológica",
+    "análise de impacto regulatório",
+    "carbendazim",
+    "saúde pública"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "vista conjunta (Alex Campos e Meiruze Freitas); sem deliberação nesta reunião",
+   "resumo_voto": "Relatora apresenta AIR: carbendazim com aspectos toxicológicos proibitivos de registro (mutagenicidade, toxicidade reprodutiva e do desenvolvimento, sem limiar seguro); alternativa sugerida é a proibição, com prazos de descontinuação via instrução normativa conjunta Anvisa/Ibama/Mapa. Houve dúvida de rito entre os diretores (AIR em fase única vs consulta pública), intervalo de 10 minutos para consultar a gerência e a procuradoria, e ao final pedido de vista.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, vota pela aprovação do relatório de AIR",
+     "ts": "1:52:17",
+     "confianca": "alta",
+     "justificativa": "reavaliação se justifica por critérios proibitivos de registro e impossibilidade de definir limiar seguro de exposição"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "pede vista",
+     "ts": "3:06:09",
+     "confianca": "alta",
+     "justificativa": "dúvidas sobre o rito processual da AIR após o período de dispensas na pandemia; elogia o mérito do trabalho da relatora"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "vista conjunta com a 5ª Diretoria (Alex Campos)",
+     "ts": "3:09:54",
+     "confianca": "alta",
+     "justificativa": "reconhece a importância da reavaliação de agrotóxicos pela Anvisa e propõe vista conjunta para aprimorar o conhecimento do colegiado sobre o rito de AIR"
+    }
+   ]
+  },
+  {
+   "id": "2.4.7",
+   "ts": "3:10:55",
+   "processo": "25351.912120/2020-26 (aprox., legenda)",
+   "interessado": "Anvisa / monitoramento econômico de dispositivos médicos",
+   "assunto": "Proposta de instrução normativa que atualiza a IN 105/2021 sobre atributos técnicos dos dispositivos médicos selecionados para monitoramento econômico (desfibriladores implantáveis, próteses valvulares cardíacas, ajustes em stents e marca-passos)",
+   "tema": [
+    "dispositivos médicos",
+    "monitoramento econômico",
+    "instrução normativa",
+    "regulação normativa"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui atributos técnicos de novos nomes técnicos para permitir o monitoramento de preços; busca reduzir dispersão de preços e assimetria de informação; dispensa de análise jurídica fundamentada no art. 19 da OS 60/2019.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova a minuta de IN",
+     "ts": "3:11:30",
+     "confianca": "alta",
+     "justificativa": "monitoramento econômico é relevante para a saúde pública e a transparência de preços"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "3:15:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "3:15:39",
+     "confianca": "alta",
+     "justificativa": "reduz disfuncionalidades do mercado de dispositivos médicos"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator (presidente da sessão)",
+     "ts": "3:15:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.9",
+   "ts": "3:16:15",
+   "processo": "25351.912547/2020-33 (aprox., legenda)",
+   "interessado": "GGTPS (tecnologia de produtos para saúde)",
+   "assunto": "Proposta de RDC sobre uso compassivo de dispositivos médicos não registrados para pacientes com doenças debilitantes graves ou que ameaçam a vida sem alternativa terapêutica satisfatória (pós-consulta pública)",
+   "tema": [
+    "dispositivos médicos",
+    "uso compassivo",
+    "regulação normativa (RDC)",
+    "acesso a tecnologias"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Estabelece critérios para o uso compassivo, em caráter individual, com participação do patrocinador, do médico assistente e da autoridade sanitária, envio anual de dados de segurança e eficácia; não aplicável a produtos sob medida; referência na regulamentação de uso compassivo de medicamentos (RDC 38/2013). CP recebeu 11 contribuições.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova a RDC",
+     "ts": "3:17:00",
+     "confianca": "alta",
+     "justificativa": "regulamentar o que hoje é tratado de forma discricionária e excepcional pela Dicol"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "3:26:21",
+     "confianca": "media",
+     "justificativa": "cumprimenta o relator e a área técnica"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o voto do relator",
+     "ts": "3:26:40",
+     "confianca": "alta",
+     "justificativa": "importante avanço para acesso de pacientes graves a produtos promissores"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator (presidente da sessão)",
+     "ts": "3:29:40",
+     "confianca": "alta",
+     "justificativa": "defende revisar também a regulamentação de uso compassivo e acesso expandido de medicamentos"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1.1 e 3.5.1.2",
+   "ts": "3:30:13",
+   "processo": "25351.038540/2006 e 25351.388294/2006 (aprox., legenda)",
+   "interessado": "Fundação Oswaldo Cruz (Fiocruz); Bahia Farma como parte interessada",
+   "assunto": "Recursos administrativos contra o indeferimento da renovação do registro das insulinas humanas recombinantes NPH e R (Fiocruz); retorno de vista de Alex Campos; relatoria originalmente de Alessandra Soares, redistribuída a Rômison Mota",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "insulina / produtos biológicos",
+    "abastecimento do SUS",
+    "PDP"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "recursos desprovidos (mantido o indeferimento da renovação), por unanimidade; decisão não incide sobre importação e distribuição no âmbito do contrato 348/2018 com o Ministério da Saúde",
+   "resumo_voto": "Estudos clínicos de comparabilidade prometidos desde 2007 não foram apresentados em cerca de 15 anos; mercado privado abastecido por outras empresas; ressalva de que a decisão não interrompa a entrega de insulinas ao SUS pela Bahia Farma até o fim do contrato, com compromisso de não importar nem distribuir sem novo registro.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "voto-vista: nega provimento, com ressalva quanto ao contrato 348 com o Ministério da Saúde",
+     "ts": "3:31:09",
+     "confianca": "alta",
+     "justificativa": "a Fiocruz não apresentou os estudos em quase 15 anos; mercado suprido; preservar abastecimento do SUS no âmbito do contrato"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, nega provimento; reformula conclusão para acompanhar a ressalva do voto-vista",
+     "ts": "3:52:34",
+     "confianca": "alta",
+     "justificativa": "mesma conclusão do voto-vista; adota a modulação proposta por Alex Campos"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "3:56:03",
+     "confianca": "alta",
+     "justificativa": "insulina exige cuidado de abastecimento, mas o produto não tem mérito para manter o registro; pode haver novo pedido"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o voto-vista (presidente da sessão)",
+     "ts": "3:59:07",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.4.3.1",
+   "ts": "3:59:57",
+   "processo": "25743.735046/2011-93 (aprox., legenda)",
+   "interessado": "Administração dos Portos de Paranaguá e Antonina (APPA)",
+   "assunto": "Revisão de ato (pedido de revisão) contra decisão da Dicol que não conheceu do recurso por intempestividade, mantendo a multa aplicada pela vigilância sanitária",
+   "tema": [
+    "fiscalização e sanções",
+    "revisão de ato",
+    "portos e aeroportos"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "revisão improcedente, por unanimidade",
+   "resumo_voto": "Não foi identificada razão para a recorrente; mantém-se a intempestividade e a penalidade de multa.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, vota pela improcedência da revisão",
+     "ts": "4:00:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:01:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "4:01:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator (presidente da sessão)",
+     "ts": "4:02:00",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.4.1.1",
+   "motivo": "recurso com manifestação oral; recorrente pediu apreciação em reunião presencial, incluído na pauta da reunião subsequente"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo, nomes e cifras são aproximados.",
+  "Nomes da legenda como Cristiane Jordão/Jordaan e Rômison/Robson foram normalizados para Cristiane Gomes e Rômison Mota; Cristiane Gomes é a diretora da 3ª Diretoria e Alex Campos o da 5ª.",
+  "Presidente da sessão: Meiruze Freitas identificada na fala como Diretora-Presidente Substituta; votos dela com confiança média.",
+  "Itens 2.1.1, 2.4.1 a 2.4.5, 2.5.1 e 2.5.2 foram mantidos em pauta e não aparecem deliberados na legenda; não registrados.",
+  "Itens deliberados por circuito deliberativo não constam da sessão.",
+  "ts de quem só acompanha o relator são aproximados.",
+  "No item 2.2.1 o voto de Rômison Mota não foi identificado com segurança; omitido."
+ ]
+}

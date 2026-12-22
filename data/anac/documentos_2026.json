@@ -1,5 +1,436 @@
 {
  "indice": null,
- "nota": "gov.br/anac responde com bloqueio anti-robô (429 «Acesso Temporariamente Interrompido» / desafio JavaScript); conferir no navegador. 2026-12-14",
- "reunioes": []
+ "nota": "gov.br/anac responde com bloqueio anti-robô (429 «Acesso Temporariamente Interrompido» / desafio JavaScript); conferir no navegador. 2026-12-14 | Mac: 43 documentos de data/atas_mac ligados por ligar_atas_mac.py",
+ "reunioes": [
+  {
+   "numero": "2ª Eletrônica",
+   "data": "2026-01-13",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:4927",
+   "tipo": "resultado",
+   "titulo": "2ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_4927_2_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "3ª Eletrônica",
+   "data": "2026-01-22",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:4947",
+   "tipo": "resultado",
+   "titulo": "3ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_4947_3_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "4ª Eletrônica",
+   "data": "2026-01-27",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:4987",
+   "tipo": "resultado",
+   "titulo": "4ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_4987_4_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "5ª Eletrônica",
+   "data": "2026-02-03",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5007",
+   "tipo": "resultado",
+   "titulo": "5ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5007_5_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "6ª Eletrônica",
+   "data": "2026-02-10",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5047",
+   "tipo": "resultado",
+   "titulo": "6ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5047_6_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "7ª Eletrônica",
+   "data": "2026-02-19",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5067",
+   "tipo": "resultado",
+   "titulo": "7ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5067_7_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "8ª Eletrônica",
+   "data": "2026-03-03",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5107",
+   "tipo": "resultado",
+   "titulo": "8ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5107_8_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "9ª Eletrônica",
+   "data": "2026-03-11",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5147",
+   "tipo": "resultado",
+   "titulo": "9ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5147_9_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "10ª Eletrônica",
+   "data": "2026-03-24",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5187",
+   "tipo": "resultado",
+   "titulo": "10ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5187_10_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "1ª Eletrônica Extraordinária",
+   "data": "2026-04-06",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5287",
+   "tipo": "resultado",
+   "titulo": "1ª Reunião Deliberativa Eletrônica Extraordinária da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5287_1_Reuni_o_Deliberativa_Eletr_nica_Extraordin_ria_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "11ª Eletrônica",
+   "data": "2026-04-29",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5247",
+   "tipo": "resultado",
+   "titulo": "11ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5247_11_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "12ª Eletrônica",
+   "data": "2026-05-12",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5347",
+   "tipo": "resultado",
+   "titulo": "12ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5347_12_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "13ª Eletrônica",
+   "data": "2026-05-19",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5447",
+   "tipo": "resultado",
+   "titulo": "13ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5447_13_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "14ª Eletrônica",
+   "data": "2026-05-26",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5507",
+   "tipo": "resultado",
+   "titulo": "14ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5507_14_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "15ª Eletrônica",
+   "data": "2026-06-02",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5547",
+   "tipo": "resultado",
+   "titulo": "15ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5547_15_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "4ª reunião deliberativa de 2026",
+   "data": "2026-06-12",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:4852",
+   "tipo": "resultado",
+   "titulo": "4ª Reunião Deliberativa da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_4852_4_Reuni_o_Deliberativa_da_Diretoria_Colegiada.html",
+   "na_base": true,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "16ª Eletrônica",
+   "data": "2026-06-16",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5587",
+   "tipo": "resultado",
+   "titulo": "16ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5587_16_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "17ª Eletrônica",
+   "data": "2026-06-24",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5687",
+   "tipo": "resultado",
+   "titulo": "17ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5687_17_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "18ª Eletrônica",
+   "data": "2026-06-30",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5727",
+   "tipo": "resultado",
+   "titulo": "18ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5727_18_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "19ª Eletrônica",
+   "data": "2026-07-07",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5767",
+   "tipo": "resultado",
+   "titulo": "19ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5767_19_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "20ª Eletrônica",
+   "data": "2026-07-14",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5807",
+   "tipo": "resultado",
+   "titulo": "20ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5807_20_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "21ª Eletrônica",
+   "data": "2026-07-21",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5947",
+   "tipo": "resultado",
+   "titulo": "21ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5947_21_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "22ª Eletrônica",
+   "data": "2026-07-28",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:5967",
+   "tipo": "resultado",
+   "titulo": "22ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_5967_22_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "23ª Eletrônica",
+   "data": "2026-08-04",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6007",
+   "tipo": "resultado",
+   "titulo": "23ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6007_23_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "24ª Eletrônica",
+   "data": "2026-08-11",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6047",
+   "tipo": "resultado",
+   "titulo": "24ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6047_24_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "25ª Eletrônica",
+   "data": "2026-08-18",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6087",
+   "tipo": "resultado",
+   "titulo": "25ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6087_25_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "26ª Eletrônica",
+   "data": "2026-08-25",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6128",
+   "tipo": "resultado",
+   "titulo": "26ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6128_26_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "2ª Eletrônica Extraordinária",
+   "data": "2026-08-31",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6207",
+   "tipo": "resultado",
+   "titulo": "2ª Reunião Deliberativa Eletrônica Extraordinária da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6207_2_Reuni_o_Deliberativa_Eletr_nica_Extraordin_ria_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "27ª Eletrônica",
+   "data": "2026-09-01",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6167",
+   "tipo": "resultado",
+   "titulo": "27ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6167_27_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "28ª Eletrônica",
+   "data": "2026-09-08",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6187",
+   "tipo": "resultado",
+   "titulo": "28ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6187_28_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "29ª Eletrônica",
+   "data": "2026-09-15",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6247",
+   "tipo": "resultado",
+   "titulo": "29ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6247_29_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "30ª Eletrônica",
+   "data": "2026-09-22",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6307",
+   "tipo": "resultado",
+   "titulo": "30ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6307_30_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "31ª Eletrônica",
+   "data": "2026-10-06",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6327",
+   "tipo": "resultado",
+   "titulo": "31ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6327_31_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "7ª reunião deliberativa 2026",
+   "data": "2026-10-06",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:4856",
+   "tipo": "resultado",
+   "titulo": "7ª Reunião Deliberativa da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_4856_7_Reuni_o_Deliberativa_da_Diretoria_Colegiada.html",
+   "na_base": true,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "32ª Eletrônica",
+   "data": "2026-10-13",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6367",
+   "tipo": "resultado",
+   "titulo": "32ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6367_32_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "33ª Eletrônica",
+   "data": "2026-10-20",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6407",
+   "tipo": "resultado",
+   "titulo": "33ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6407_33_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "34ª Eletrônica",
+   "data": "2026-11-03",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6447",
+   "tipo": "resultado",
+   "titulo": "34ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6447_34_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "35ª Eletrônica",
+   "data": "2026-11-10",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6488",
+   "tipo": "resultado",
+   "titulo": "35ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6488_35_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "36ª Eletrônica",
+   "data": "2026-11-17",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6527",
+   "tipo": "resultado",
+   "titulo": "36ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6527_36_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "37ª Eletrônica",
+   "data": "2026-11-24",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6547",
+   "tipo": "resultado",
+   "titulo": "37ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6547_37_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "38ª Eletrônica",
+   "data": "2026-12-01",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6567",
+   "tipo": "resultado",
+   "titulo": "38ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6567_38_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "39ª Eletrônica",
+   "data": "2026-12-08",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6607",
+   "tipo": "pauta",
+   "titulo": "39ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6607_39_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  },
+  {
+   "numero": "40ª Eletrônica",
+   "data": "2026-12-15",
+   "url": "https://santosdumont.anac.gov.br/menu/f?p=107101:139:0:::139:P139_ID_REUNIAO_DIRETORIA:6628",
+   "tipo": "pauta",
+   "titulo": "40ª Reunião Deliberativa Eletrônica da Diretoria Colegiada",
+   "arquivo": "data/anac/atas_pdf/SD_6628_40_Reuni_o_Deliberativa_Eletr_nica_da_Diretoria_Colegiada.html",
+   "na_base": false,
+   "fonte": "Mac (Santos Dumont)"
+  }
+ ]
 }

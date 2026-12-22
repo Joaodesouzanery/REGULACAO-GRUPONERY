@@ -1,0 +1,35 @@
+{
+  "meta": {"video_id": "MMNcGqCxRQ0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; o .md tem um único marcador de tempo, minutos obtidos da transcrição em json", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª reunião extraordinária pública de 2022", "data": "2022-05-04", "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Cristiane Gomes", "Alex Campos", "Rômison Mota"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada às 14h07 e encerrada às 16h23 de 04/05/2022; pauta de um único item (2.5.1).", "Apresentações técnicas de Gustavo Mendes Lima Santos (GGMED), Ana Carolina Moreira Marinho Araújo (GGFIS) e Elaine Carneiro Capucho (farmacovigilância).", "Relatora propôs contraindicação em bula para gestantes."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1", "ts": "0:02:13",
+      "processo": "25351.932890/2020-12", "interessado": "Merck Sharp & Dohme Farmacêutica Ltda. (MSD)",
+      "assunto": "Avaliação da solicitação de autorização temporária de uso emergencial, em caráter experimental, do medicamento molnupiravir (Lagevrio) para tratamento da covid-19 leve a moderada em adultos com risco de progressão para forma grave",
+      "tema": ["autorização de uso emergencial", "registro de medicamentos", "covid-19", "farmacovigilância", "antiviral"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relatora (voto 107/2022) vota pela aprovação da autorização de uso emergencial: benefício supera o risco; redução de cerca de 30% do risco relativo de hospitalização ou morte; aprovações de MHRA, EMA (parecer), FDA (EUA), Japão, Austrália e recomendação condicional da OMS; contraindicação em bula para gestantes; compromissos de qualidade, eficácia, resistência viral, farmacovigilância e atualização de bula; vacina segue como principal estratégia.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova a autorização de uso emergencial", "ts": "0:38:44", "justificativa": "benefício conhecido e potencial supera os riscos nas condições da bula; opção terapêutica oral domiciliar; contraindicação em gestantes e compromissos de monitoramento", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "1:32:21", "justificativa": "benefícios superam riscos; mais uma alternativa terapêutica, uso restrito e monitorado; não substitui a vacina", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha a relatora", "ts": "1:44:19", "justificativa": "relação benefício-risco favorável; transparência e consistência técnica; destaca farmacovigilância, carta aos profissionais e contraindicação em gestantes; elogia Fiocruz/Farmanguinhos", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente a relatora", "ts": "1:59:39", "justificativa": "autorização emergencial não substitui o registro; indicação estreita e eficácia limitada; cautela com gestantes; decisão de incorporação é do Ministério da Saúde", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha a relatora (proclama aprovação por unanimidade)", "ts": "2:15:45", "justificativa": "produto de aplicação específica, não é panaceia; destaca monitorização e controle de medicamentos; vacinação segue como carro-chefe", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros de nomes (ex.: «Robson Rodrigues Mota» e «Rômison Mota» referem-se ao diretor Rômison Mota; «Alex Machado» = Alex Campos; «Meiruze/Meire Rose Freitas» = Meiruze Freitas; «Cristiane Rose Jordão Gomes» = Cristiane Gomes).",
+    "O cabeçalho de falantes do .md lista também Renato Porto, Marcus Aurelio Araújo, Marcelo Moreira e Thiago Campos, mas eles não participaram da sessão; a presença foi limitada a 5 diretores com base na abertura e nos votos.",
+    "Antonio Barra Torres presidiu; sem voto explícito separado, o voto foi atribuído pela proclamação de unanimidade ao final (ts aproximado, confiança média).",
+    "Minutos de votos dos diretores correspondem ao início da fala de cada um; o voto explícito de Cristiane Gomes ocorre ao final da sua fala (cerca de 2:14).",
+    "Nome do produto na legenda: Lagevrio (molnupiravir) com grafias variadas; número de processo reconstituído da legenda (25351.932890/2020-12), pode conter erro."
+  ]
+}

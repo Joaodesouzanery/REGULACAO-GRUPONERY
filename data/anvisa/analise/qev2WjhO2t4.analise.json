@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "video_id": "qev2WjhO2t4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7",
+  "data": "2019-03-20",
+  "formato": "presencial (sessão da tarde)",
+  "presidente_da_sessao": "Renato Porto (inferido)",
+  "diretores_presentes": [
+   "Alessandra Soares",
+   "Fernando Garcia",
+   "Renato Porto"
+  ],
+  "ausentes": [
+   "William Dib (Diretor-Presidente, em compromisso no início; não aparece votando)"
+  ],
+  "observacoes": [
+   "Retomada da tarde da 7ª Reunião Ordinária Pública de 2019; encerrada às 15h57.",
+   "4 itens: 3461, 3462, 3261 (e 3262 em conjunto, retorno de vista) e 3372."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3461",
+   "ts": "0:00:20",
+   "processo": "25001.003283/... (número truncado na legenda)",
+   "interessado": "Fundação para o Remédio Popular (FURP)",
+   "assunto": "Recurso administrativo contra indeferimento da renovação de registro do medicamento similar Hidroclorotiazida 25 mg por ausência de estudo de bioequivalência/biodisponibilidade relativa (RDC 134/2003)",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "bioequivalência",
+    "renovação de registro",
+    "FURP"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "Provido parcialmente, por unanimidade: retorno à área técnica para avaliar a revalidação do registro à luz do parecer de aprovação do estudo",
+   "resumo_voto": "Relatora não acata o parecer da área e dá parcial provimento: caso enquadrado na situação 1 do Ofício-Circular 5/2017 (convênio com o Ministério da Saúde, licitação, cancelamento temporário do centro de bioequivalência, atrasos de repasse); estudo já protocolado e aprovado.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, dá parcial provimento (diverge do parecer da área)",
+     "ts": "0:00:25",
+     "justificativa": "Entende justificado o atraso (dependência de convênio e licitação, cancelamento do centro, atrasos de repasse) e não razoável manter o indeferimento, já que o estudo foi aprovado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:11:50",
+     "justificativa": "Declara que acompanha o voto da diretora relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "0:11:55",
+     "justificativa": "«Eu também acompanho o voto da relatora»; quem diz é o condutor da sessão. Presidente da sessão inferido (baixa confiança): voto do condutor atribuído por inferência.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3462",
+   "ts": "0:12:03",
+   "processo": "2500100126/86 (conforme legenda; número incerto)",
+   "interessado": "Fundação para o Remédio Popular (FURP)",
+   "assunto": "Recurso administrativo contra indeferimento da renovação de registro do medicamento similar Propranolol 40 mg por ausência de dados de bioisenção e de estudo de bioequivalência",
+   "tema": [
+    "recursos administrativos",
+    "registro de medicamentos",
+    "bioequivalência",
+    "cancelamento de registro",
+    "FURP"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "Negado provimento, por unanimidade: mantido o indeferimento da renovação e cancelado o registro do FURP Propranolol 40 mg",
+   "resumo_voto": "Diferentemente do caso anterior, o estudo foi protocolado dois anos após o prazo e sem justificativa do atraso; não se enquadra na situação 1 do Ofício-Circular 5/2017.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, nega provimento",
+     "ts": "0:12:05",
+     "justificativa": "Ausência de justificativa para o atraso do estudo de bioequivalência (protocolado cerca de dois anos após o prazo); acata o parecer da área e cancela o registro.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:19:00",
+     "justificativa": "Declara que acompanha o voto da relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "0:19:00",
+     "justificativa": "Acompanha, por unanimidade (fala truncada na legenda). Presidente da sessão inferido (baixa confiança): voto do condutor atribuído por inferência.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3261",
+   "ts": "0:19:14",
+   "processo": "25351.xxxxxx/2015 (números truncados na legenda) e processos conexos",
+   "interessado": "Allergan Produtos Farmacêuticos Ltda.",
+   "assunto": "Retorno de vista de recursos contra a caducidade do registro do Relestat (epinastina, solução oftálmica 0,5 mg/mL) e contra o indeferimento do novo pedido de registro",
+   "tema": [
+    "recursos administrativos",
+    "caducidade de registro",
+    "registro de medicamentos",
+    "voto-vista",
+    "Allergan"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "Aprovado por unanimidade (acompanharam o voto do relator): provido o recurso contra a caducidade, com retorno à área técnica para análise do dossiê de renovação; recurso contra o indeferimento do novo registro extinto por perda de objeto",
+   "resumo_voto": "Voto-vista de Alessandra Soares: renovações foram intempestivas pela lei 6.360/76, mas o erro de publicação da validade contribuiu; concorda com o relator (provimento e perda de objeto).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, dá provimento ao recurso contra a caducidade e extingue o outro por perda de objeto (voto 75/2018 apresentado na reunião anterior)",
+     "ts": "0:19:14",
+     "justificativa": "Voto do relator apresentado em reunião anterior; mantido após o voto-vista.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:20:50",
+     "justificativa": "Reconhece as renovações como intempestivas, mas o equívoco da publicação da validade justifica a razoabilidade; concorda com provimento e com a perda de objeto do recurso do novo registro. Pedira vista na reunião anterior.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:27:39",
+     "justificativa": "Acompanha o voto do diretor Renato Porto.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3372",
+   "ts": "0:27:57",
+   "processo": "não identificado na legenda",
+   "interessado": "Multilab Indústria e Comércio de Produtos Farmacêuticos Ltda.",
+   "assunto": "Recurso administrativo contra multa por importação de insumo farmacêutico (aciclovir) não regularizado quanto a fabricante e prazo de validade (Lei 6.360/76, RDC 81/2008; Lei 6.437/77); sustentação oral da recorrente",
+   "tema": [
+    "fiscalização e sanções",
+    "multa",
+    "importação de insumo farmacêutico",
+    "recursos administrativos",
+    "sustentação oral",
+    "Multilab"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "Recurso conhecido e não provido, por unanimidade: mantida multa de R$ 12 mil (R$ 6 mil dobrada por reincidência)",
+   "resumo_voto": "Rejeitadas as preliminares de nulidade; infração comprovada: na data da importação o prazo de validade de 60 meses ainda não estava aprovado e a razão social do fabricante não estava atualizada no registro; sem prova de má-fé nem de erro.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega provimento",
+     "ts": "0:28:00",
+     "justificativa": "Materialidade e autoria incontroversas, ausência de fatos novos; mantém a multa dobrada por reincidência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:44:24",
+     "justificativa": "Acompanha o voto do diretor Fernando.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:44:26",
+     "justificativa": "«Eu também acompanho o voto». Presidente da sessão inferido (baixa confiança): voto do condutor atribuído por inferência.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: números de processos, valores e nomes truncados ou errados.",
+  "Quem conduziu a sessão não é nomeado: o Diretor-Presidente William Dib avisado como ausente por compromisso; condutor inferido como Renato Porto (baixa confiança), por ser o terceiro diretor presente e os votos de «eu também acompanho» serem dele.",
+  "Item 3262 foi julgado em conjunto com o 3261 (mesmos recursos Allergan), registrado num só item.",
+  "Minutos dos votos de quem apenas acompanha são aproximados.",
+  "Item 3461: o processo aparece como 25001.003283 só de forma parcial na legenda."
+ ]
+}

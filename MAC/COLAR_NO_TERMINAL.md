@@ -17,7 +17,7 @@ Cada lote sobe sozinho ao GitHub (`-> enviado ao GitHub`). Se aparecer `PUSH FAL
 
 ## 2) DOU completo (INLABS): mede a retenção e baixa os últimos 35 dias das 12 agências
 ```bash
-cd ~/REGULACAO-GRUPONERY && python3 pipeline/baixar_dou_mac.py --todas --dias 35 --com-teste ; git add data && git commit -qm "DOU: atos novos e log" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
+cd ~/REGULACAO-GRUPONERY && python3 pipeline/baixar_dou_mac.py --todas --dias 35 --com-periodos --periodos-desde 2026-01-01 --com-teste ; git add data && git commit -qm "DOU: atos novos e log" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
 ```
 **Onde digitar a senha:** só quando o próprio script perguntar. Vai aparecer `E-mail da INLABS:` (digite e Enter) e `Senha (não aparece enquanto digita; Enter ao terminar):` (digite e Enter; o cursor não anda, é normal). São 3 tentativas; a senha só fica na memória e é pedida uma única vez. **Nunca digite a senha fora dessas perguntas**: no zsh vira comando e dá `not an identifier`. Se o login falhar 3 vezes, confira e-mail e senha entrando em https://inlabs.in.gov.br.
 

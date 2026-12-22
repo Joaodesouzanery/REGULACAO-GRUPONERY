@@ -1,0 +1,49 @@
+{
+  "meta": {"video_id": "CHdXwUJMyxg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "3ª Reunião Extraordinária Pública de 2022", "data": "2022-01-28", "formato": "videoconferência",
+    "presidente_da_sessao": "Meiruze Freitas (Diretora-Presidente Substituta)",
+    "diretores_presentes": ["Meiruze Freitas", "Cristiane Gomes", "Alex Campos", "Rômison Mota"],
+    "ausentes": ["Antonio Barra Torres (Diretor-Presidente, ausente por motivo de saúde na família)"],
+    "observacoes": ["Sessão aberta às 10h39 e encerrada às 11h55 de 28/01/2022.", "2 processos deliberados: autotestes de antígeno para Sars-CoV-2 (aprovado por unanimidade) e alteração da RDC 584/2021 sobre plataformas e embarcações de carga (convertido em diligência de 10 dias, por unanimidade)."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 / 2.4.1", "ts": "0:31:08",
+      "processo": "25351.900749/2021-13", "interessado": "Anvisa (GGTPS); Ministério da Saúde",
+      "assunto": "Abertura de processo regulatório e RDC sobre requisitos e procedimentos para registro, distribuição, comercialização e utilização de dispositivos médicos para diagnóstico in vitro como autotestes para detecção de antígeno de Sars-CoV-2",
+      "tema": ["produtos para saúde / diagnóstico in vitro", "regulamentação (RDC)", "covid-19 / testagem", "dispensa de AIR e consulta pública por urgência"],
+      "relator": "Cristiane Gomes", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Após diligência junto ao Ministério da Saúde (reunião de 19/01/2022), o ministério incluiu capítulo sobre autotestes no Plano Nacional de Expansão da Testagem, cumprindo o requisito do art. 15 da RDC 36/2015. Relatora propõe a RDC com sensibilidade >= 80% e especificidade >= 97% verificadas pelo INCQS, venda também em farmácias e estabelecimentos licenciados, canal de atendimento ao usuário e dispensa de AIR e consulta pública por urgência (variante ômicron).",
+      "votos": [
+        {"diretor": "Cristiane Gomes", "voto": "relatora, aprova a abertura do processo regulatório e a RDC", "ts": "0:34:49", "justificativa": "autotestes ampliam a testagem e quebram a cadeia de transmissão na onda da ômicron; política pública do Ministério da Saúde formalizada; urgência justifica dispensa de AIR e consulta pública", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha integralmente a relatora", "ts": "0:49:40", "justificativa": "presta contas da diligência com o Ministério da Saúde que propôs; destaca o risco de preços abusivos e o papel dos órgãos de defesa do consumidor; propôs ajuste para permitir venda em estabelecimentos de saúde licenciados", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha integralmente o voto da relatora", "ts": "1:04:54", "justificativa": "autotestes como triagem e autoproteção; não servem para viagens internacionais, licença médica nem teste em terceiros; capítulo de tecnovigilância e atendimento ao consumidor", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha integralmente a relatora", "ts": "1:17:04", "justificativa": "regulamentação permite ampliar testagem; é preciso registro prévio dos produtos antes da venda; lembra a vacinação e as demais medidas de proteção", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.1.2 / 2.4.2", "ts": "1:26:05",
+      "processo": "25351.936505/2021-89", "interessado": "Setor aquaviário e de petróleo; Petrobras (citada); Anvisa",
+      "assunto": "Proposta de abertura de processo regulatório e RDC para alterar a RDC 584/2021 (medidas sanitárias para operação, embarque e desembarque em plataformas em águas jurisdicionais brasileiras e embarcações de carga na pandemia de covid-19), em especial a política de testagem e o conceito de contactante",
+      "tema": ["vigilância sanitária de portos e fronteiras", "plataformas de petróleo / embarcações de carga", "regulamentação (RDC)", "covid-19 / testagem", "diligência"],
+      "relator": "Alex Campos", "resultado": "convertido em diligência por 10 dias, aprovado por unanimidade",
+      "resumo_voto": "O relator, que tinha voto pronto para a RDC, propõe converter a deliberação em diligência (arts. 28 e 29 da RDC 585/2021, regimento interno) para reuniões interinstitucionais com sociedades médicas, Ministérios da Saúde, Minas e Energia, Infraestrutura e Economia, setor regulado incluindo a Petrobras, representantes dos petroleiros e Ministério Público do Trabalho. Motivo: a testagem expõe explosão de casos em plataformas e a política sanitária tem forte impacto econômico, extrapolando a esfera da Anvisa. Prazo de 10 dias para a matéria voltar.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, propõe converter em diligência de 10 dias", "ts": "1:41:42", "justificativa": "tema extrapola o aspecto sanitário (economia, trabalho, energia); solução precisa ser pactuada de forma multidisciplinar; avançar sem ouvir os demais atores seria precipitado", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha integralmente o relator", "ts": "1:44:00", "justificativa": "decisão envolve muitos outros atores e precisa de entendimento nacional", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha o relator", "ts": "1:45:10", "justificativa": "diligência de dez dias contribui para o aprimoramento regulatório; tema impacta saúde e economia e exige avaliação multissetorial", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "1:45:43", "justificativa": "vota integralmente com o relator; proclama a aprovação por unanimidade da diligência de 10 dias", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros de nomes: Cristiane Gomes aparece como «Cristiane Jordan/Jordanian»; Rômison Mota como «Robson Mota», «Ronson»; Meiruze Freitas como «Tamires Freitas», «meiose».",
+    "Os falantes inferidos no cabeçalho do .md incluem Antonio Barra Torres, mas ele estava ausente por motivo de saúde na família (dito na abertura); Renato Porto também não aparece como presente.",
+    "A presidência foi exercida pela Diretora-Presidente Substituta Meiruze Freitas, nomeada na fala de abertura; seus votos foram atribuídos a ela com base nisso.",
+    "Número dos processos transcrito da legenda (25351.900749/2021 e 25351.936505/2021), dígitos verificadores incertos.",
+    "Minutos de Cristiane Gomes no item 2.1.2 e das aberturas dos votos são aproximados.",
+    "A numeração das reuniões 2022 foi tirada do título: 3ª Extraordinária Pública."
+  ]
+}

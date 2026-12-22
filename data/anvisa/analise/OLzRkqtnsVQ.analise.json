@@ -1,0 +1,143 @@
+{
+  "meta": {"video_id": "OLzRkqtnsVQ", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "16", "data": "2021-08-20", "formato": "videoconferência (reunião ordinária pública, transmitida no YouTube)",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Cristiane Gomes", "Alex Campos", "Rômison Mota"],
+    "ausentes": [],
+    "observacoes": ["Quórum verificado às 14h36; encerrada às 17h27 de 20/08/2021.", "Abertura do presidente sobre a reunião extraordinária de 18/08 (recomendação de terceira dose ao Ministério da Saúde, variante Delta, manutenção de máscara e distanciamento).", "Incluídos extrapauta por unanimidade: submissão contínua de vacinas por universidades (Meiruze Freitas) e importação de vacinas regularizadas (Alex Campos).", "Itens 3.2.1.1 e 3.5.1.1 tiveram sigilo aprovado por unanimidade (relatoras/relatores Meiruze Freitas e Rômison Mota) e não foram apreciados em público.", "Sustentações orais recebidas por escrito/vídeo para os itens 3.1.1, 3.2.1, 3.2.2.1, 3.4.1.2, 3.4.1.3 e 5.1.1; recursos administrativos passam a ser julgados em circuito deliberativo (RDC 522/2021).", "Barra Torres seguiu o mesmo desfecho em todos os itens; no SNCM relatou o voto original e retornaram vistas de Meiruze Freitas e Rômison Mota; Alex Campos não votou (impedido por já ter se manifestado o diretor substituto que o antecedeu)."]
+  },
+  "itens": [
+    {
+      "id": "pauta", "ts": "0:24:51",
+      "processo": "", "interessado": "Diretoria Colegiada",
+      "assunto": "Alteração da pauta: inclusão de dois itens extrapauta (submissão contínua de vacinas por universidades; importação de vacinas regularizadas)",
+      "tema": ["institucional", "vacinas covid-19"],
+      "relator": "Antonio Barra Torres (condução)", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Meiruze Freitas e Alex Campos propuseram incluir um item cada; todos aprovaram as alterações, citando o estado de alerta permanente na pandemia.",
+      "votos": [
+        {"diretor": "Rômison Mota", "voto": "aprova a inclusão", "ts": "2:08:00", "justificativa": "estado de alerta; medidas de combate à pandemia necessárias", "confianca": "baixa"},
+        {"diretor": "Alex Campos", "voto": "aprova", "ts": "2:08:10", "confianca": "baixa"},
+        {"diretor": "Cristiane Gomes", "voto": "de acordo", "ts": "2:08:15", "confianca": "baixa"},
+        {"diretor": "Meiruze Freitas", "voto": "aprova", "ts": "2:08:25", "confianca": "baixa"},
+        {"diretor": "Antonio Barra Torres", "voto": "aprova", "ts": "2:08:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.2.1.1", "ts": "0:48:09",
+      "processo": "", "interessado": "(sigiloso)",
+      "assunto": "Requerimento de sigilo, item 3.2.1.1 (relatoria de Meiruze Freitas); apreciação em sigilo",
+      "tema": ["sigilo"],
+      "relator": "Meiruze Freitas", "resultado": "sigilo aprovado por unanimidade",
+      "resumo_voto": "A relatora acatou o pedido de sigilo; os demais acompanharam. Conteúdo não público.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relator, acata o sigilo", "ts": "0:48:10", "confianca": "media"},
+        {"diretor": "Rômison Mota", "voto": "acompanha", "ts": "0:48:20", "confianca": "media"},
+        {"diretor": "Alex Campos", "voto": "acompanha", "ts": "0:48:30", "confianca": "media"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha", "ts": "0:48:40", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha", "ts": "0:48:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.5.1.1", "ts": "0:49:00",
+      "processo": "", "interessado": "(sigiloso)",
+      "assunto": "Requerimento de sigilo, item 3.5.1.1 (relatoria de Rômison Mota); apreciação em sigilo",
+      "tema": ["sigilo"],
+      "relator": "Rômison Mota", "resultado": "sigilo aprovado por unanimidade",
+      "resumo_voto": "O relator acatou o pedido de sigilo; os demais acompanharam. Conteúdo não público.",
+      "votos": [
+        {"diretor": "Rômison Mota", "voto": "relator, acata o sigilo", "ts": "0:49:00", "confianca": "media"},
+        {"diretor": "Alex Campos", "voto": "acompanha o relator", "ts": "0:49:20", "confianca": "media"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha o relator", "ts": "0:49:30", "confianca": "media"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "0:49:40", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha", "ts": "0:49:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.1.1 e 2.4.1", "ts": "0:50:17",
+      "processo": "25351.916984/2018-26", "interessado": "Coordenação da Farmacopeia Brasileira",
+      "assunto": "Abertura de processo regulatório e RDC para atualizar a lista das Denominações Comuns Brasileiras (DCB), alterando a RDC 469/2021 (57 inclusões e 2 alterações)",
+      "tema": ["regulação normativa (resolução)", "medicamentos", "farmacopeia / DCB"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Atualização periódica, dispensa de AIR (baixo impacto) e de consulta pública; recomendações do comitê temático de DCB; inclusão de 57 DCBs e alteração do número CAS de duas.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relator, aprova abertura e RDC", "ts": "0:51:04", "justificativa": "atualização periódica sem impacto negativo; dispensa de AIR e CP", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "0:54:00", "confianca": "media"},
+        {"diretor": "Alex Campos", "voto": "acompanha a relatora", "ts": "0:54:15", "justificativa": "destaca o trabalho de rotina da Anvisa apesar da pandemia", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o voto da relatora", "ts": "0:55:15", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha", "ts": "0:56:15", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.1.2 e 2.3.1", "ts": "0:56:47",
+      "processo": "25351.920832/2000-28", "interessado": "Gerência-Geral de Toxicologia (GGTOX)",
+      "assunto": "Abertura de processo regulatório e consulta pública (45 dias) de RDC que inclui a monografia do ingrediente ativo haloxifope-P-metílico (H20 na legenda) na relação de monografias de agrotóxicos, domissanitários e preservantes de madeira (RE 165/2003)",
+      "tema": ["agrotóxicos", "regulação normativa (RDC, consulta pública)", "toxicologia"],
+      "relator": "Cristiane Gomes", "resultado": "aprovado por unanimidade, com consulta pública de 45 dias",
+      "resumo_voto": "Monografia decorre da avaliação toxicológica; ingrediente é visto como possível substituto do paraquat, banido; dispensa de AIR (art. 41, II, Decreto 10.411/2020); instrumento adequado é RDC e não RE; consulta pública de 45 dias.",
+      "votos": [
+        {"diretor": "Cristiane Gomes", "voto": "relatora, aprova abertura e consulta pública de 45 dias", "ts": "0:57:28", "justificativa": "dispensa excepcional de AIR; necessidade do setor produtivo e uso da RDC como instrumento", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "1:07:30", "justificativa": "parabeniza a equipe da GGTOX pela otimização de prazos", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha", "ts": "1:08:00", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha na íntegra", "ts": "1:08:30", "justificativa": "mudança de instrumento (de resolução específica para RDC) alinhada a boas práticas regulatórias", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente", "ts": "1:09:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.4.2", "ts": "1:10:28",
+      "processo": "25351.048778/2012-10", "interessado": "Sistema Nacional de Controle de Medicamentos (SNCM)",
+      "assunto": "Proposta de instrução normativa que estabelece os medicamentos sujeitos ao SNCM e os prazos para serialização e início da comunicação de eventos; retorno de vista das diretoras Meiruze Freitas e Alessandra Soares (e Rômison Mota)",
+      "tema": ["rastreabilidade de medicamentos (SNCM)", "regulação normativa (instrução normativa)", "voto-vista"],
+      "relator": "Antonio Barra Torres", "resultado": "aprovado por maioria",
+      "resumo_voto": "Voto-vista de Meiruze Freitas aprova a IN: prazo legal de 28/04/2022 (Lei 11.903/2009, alterada pela Lei 13.410/2016) não pode ser flexibilizado pela Anvisa, conforme pareceres da Procuradoria; facultada a comunicação a SUS e a clínicas, serialização facultativa para certas categorias, sem plano de implementação com prazos intermediários. Cristiane Gomes reformulou seu voto original e acompanhou a voto-vista.",
+      "votos": [
+        {"diretor": "Antonio Barra Torres", "voto": "relator, voto original de 07/10/2020 pela aprovação (IN anterior); resultado final por maioria", "ts": "2:08:50", "justificativa": "voto original apresentado em 07/10/2020; manifestação nesta sessão não nítida na legenda", "confianca": "baixa"},
+        {"diretor": "Meiruze Freitas", "voto": "voto-vista: aprova a IN com a nova proposta", "ts": "1:14:00", "justificativa": "prazo é fixado em lei federal; benefícios da rastreabilidade, mas impactos da pandemia e dificuldades do setor reconhecidos; Anvisa ainda não contratou o sistema definitivo", "tom": "cuidadoso", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "não vota (manifestação oral sem voto; já houve manifestação do diretor que o antecedeu na diretoria)", "ts": "1:36:00", "justificativa": "reconhece o voto da relatora, observa a limitação legal e sugere mobilização institucional; Anvisa não tem iniciativa de lei", "confianca": "media"},
+        {"diretor": "Cristiane Gomes", "voto": "reformula o voto original (vista conjunta) e acompanha integralmente o voto-vista de Meiruze Freitas", "ts": "1:59:48", "justificativa": "o voto original ficou superado pelo tempo; acompanha a relatora do voto-vista", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o voto-vista de Meiruze Freitas", "ts": "2:00:00", "justificativa": "prazo legal é 28/04/2022; setor e pandemia; contratação do sistema complexa; a Anvisa trabalha no limite da legalidade", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "extrapauta (Meiruze Freitas)", "ts": "2:09:06",
+      "processo": "25351.922466/2021-14", "interessado": "Universidades públicas e instituições com financiamento público",
+      "assunto": "Abertura de processo regulatório e RDC extraordinária e temporária sobre submissão contínua de dossiê de desenvolvimento clínico de vacinas contra covid-19 por universidades públicas brasileiras",
+      "tema": ["vacinas covid-19", "pesquisa clínica", "regulação normativa (RDC extraordinária)", "universidades públicas"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Proposta como piloto para acompanhar projetos de vacinas nas universidades; dispensa de AIR e de consulta pública por emergência; não incidência de taxa de fiscalização; vigência imediata.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova", "ts": "2:09:50", "justificativa": "previsibilidade regulatória, apoio às universidades e fortalecimento da ciência regulatória", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o voto", "ts": "2:22:00", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha, parabeniza a relatora", "ts": "2:22:30", "justificativa": "relação com instituições de pesquisa pavimenta conquistas ao país", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente", "ts": "2:24:00", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente", "ts": "2:25:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "extrapauta (Alex Campos)", "ts": "2:28:13",
+      "processo": "25351.923009/2020-15", "interessado": "Importadores de vacinas covid-19 regularizadas e Gerência-Geral de Portos, Aeroportos e Fronteiras",
+      "assunto": "Abertura de processo regulatório e RDC que estabelece procedimentos excepcionais e temporários para importação de vacinas covid-19 regularizadas na Anvisa e seus insumos",
+      "tema": ["vacinas covid-19", "importação / anuência", "portos, aeroportos e fronteiras", "regulação normativa (RDC extraordinária)"],
+      "relator": "Alex Campos", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Simplifica a anuência de importação de vacinas com registro ou autorização de uso emergencial e insumos regularizados; importador responsável pelo monitoramento da temperatura; dispensa de AIR e consulta pública; vigência imediata. Meta de manter a celeridade diante do volume crescente de importações.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, aprova", "ts": "2:28:38", "justificativa": "evitar atrasos com a chegada de grande volume; cadeia de temperatura já monitorada", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha integralmente", "ts": "2:45:00", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente", "ts": "2:47:00", "justificativa": "dá celeridade ao acesso a vacinas do PNI", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha integralmente", "ts": "2:58:40", "justificativa": "mantém a competência de controle sanitário da Anvisa", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha inteiramente", "ts": "3:02:19", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [
+    {"id": "5.1.1 e 5.1.2", "motivo": "Revisões de ato mantidas em pauta pelo Diretor-Presidente; os recursos administrativos passam a ser julgados em circuito deliberativo (RDC 522/2021), sem apreciação em reunião; sem votos na reunião."}
+  ],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e artigos podem estar errados; números de processo e relatores dos itens extrapauta foram reconstruídos da fala da secretária e podem conter erros.",
+    "Itens sigilosos (3.2.1.1 e 3.5.1.1) e demais da pauta (3.1.1, 3.2.1, 3.2.2.1, 3.4.1.x, 5.1.x) não foram apreciados em público.",
+    "Presidente da sessão: Antonio Barra Torres, nomeado na fala de abertura; voto dele em itens finais inferido ('Eu também acompanho'), confiança media.",
+    "No item 2.4.2 a posição de Barra Torres nesta sessão não é clara na legenda; há registro de voto original de 07/10/2020 e resultado final por maioria (provavelmente divergente do voto-vista); sem confirmação.",
+    "A diretora Alessandra Soares e o substituto Marcos Aurélio são citados no histórico do item 2.4.2 mas não estavam presentes; Meiruze Freitas votou como relatora do voto-vista.",
+    "Os timestamps de votos de seguidores são aproximados (estimados pela estrutura da sessão)."
+  ]
+}

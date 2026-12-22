@@ -1,0 +1,36 @@
+{
+  "meta": {"video_id": "qqCQVGQVt-A", "fonte": "legenda automática do YouTube; falantes inferidos (lista de diretores inicial da legenda é ruidosa); ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "10ª Reunião Extraordinária Pública de 2022", "data": "2022-07-06", "formato": "videoconferência",
+    "presidente_da_sessao": "Meiruze Freitas (Diretora-Presidente substituta)",
+    "diretores_presentes": ["Meiruze Freitas", "Cristiane Gomes", "Rômison Mota", "Alex Campos"],
+    "ausentes": ["Antonio Barra Torres (Diretor-Presidente, substituído por Meiruze Freitas; inferido)"],
+    "observacoes": ["Sessão extraordinária dedicada a um único item (2.2.1): relatório de AIR sobre dispositivos eletrônicos para fumar (DEF), relatoria da diretora Cristiane (citada na legenda como Jordão/Julian). Aberta às 9h50, encerrada às 14h13 (fala de encerramento); a reunião ordinária pública seguiria às 15h30.", "Antes do voto houve cerca de 26 a 27 manifestações orais em vídeo (sociedade civil, entidades médicas, INCA, Fiocruz, Philip Morris Brasil, parlamentares) e apresentação técnica da servidora Glória Latuff (GGTAB).", "Aprovada por unanimidade a alternativa 2 da AIR (manutenção da proibição da RDC 46/2009 com revisão do texto e medidas não normativas). Sorteio da relatoria da etapa seguinte (proposta de consulta pública de revisão da RDC 46): Antonio Barra Torres.", "Não houve mudança de regra nesta data; o processo segue para consulta pública."]
+  },
+  "itens": [
+    {
+      "id": "2.2.1", "ts": "0:12:50",
+      "processo": "25351.912021/2019-74 (legenda: 25 35 11.912 021/2019-74; número a confirmar)", "interessado": "GGTAB (Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos); setor regulado: Philip Morris Brasil, Souza Cruz, JTI e outros",
+      "assunto": "Relatório de análise de impacto regulatório (AIR) sobre dispositivos eletrônicos para fumar (cigarros eletrônicos e tabaco aquecido), para fins de revisão da RDC 46/2009",
+      "tema": ["produtos fumígenos / tabaco", "dispositivos eletrônicos para fumar (DEF)", "cigarro eletrônico e tabaco aquecido", "análise de impacto regulatório (AIR)", "regulação normativa (revisão da RDC 46/2009)", "participação social (TPS, audiências, manifestações orais)", "fiscalização e comércio ilegal (portos, aeroportos e fronteiras)", "princípio da precaução"],
+      "relator": "Cristiane Gomes", "resultado": "aprovado por unanimidade (alternativa 2); relatoria da etapa seguinte sorteada para Antonio Barra Torres",
+      "resumo_voto": "Relatora aprova a AIR e a alternativa 2: manter a proibição de comercialização, importação e propaganda de todos os DEF (RDC 46/2009), revisar e aprimorar o texto e adotar medidas não normativas (fiscalização com outros órgãos, campanhas, combate ao comércio ilegal e à venda pela internet); considera inviável regularizar os DEF por falta de evidência de segurança, diversidade de produtos, atratividade a jovens e ausência de prova de redução de danos. Recomenda sorteio imediato de diretor-relator para a proposta de consulta pública de revisão da RDC 46.",
+      "votos": [
+        {"diretor": "Cristiane Gomes", "voto": "relatora, aprova a AIR e a alternativa 2", "ts": "1:57:01", "justificativa": "princípio da precaução; avaliação técnica de segurança e eficácia prevalece sobre argumentos econômicos ou de comércio ilegal; sem evidência de redução de danos, risco de iniciação de jovens, dependência de nicotina, diversidade de produtos impede avaliação de risco; AIR cumpriu os requisitos formais e materiais", "tom": "técnico, firme em defesa da saúde pública", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora (voto 128/2022)", "ts": "3:30:32", "justificativa": "contexto de queda do tabagismo no Brasil (de 33% para cerca de 9%); papel regulatório da Anvisa e judicialização do tema (ADI 4874, RDC 14/2012); proibição precisa de ações de outros órgãos e da sociedade (educação, combate ao comércio ilegal); sugere que o relator sorteado avalie complementar a instrução do processo a partir das contribuições da TPS", "tom": "técnico, institucional", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha a relatora, aprova a AIR", "ts": "3:50:30", "justificativa": "reunião extraordinária pública mostra transparência e compromisso com decisão baseada em evidências; a AIR é etapa do processo regulatório e não muda as regras hoje (produtos seguem proibidos); destaca o contrabando em Foz do Iguaçu e nos Correios (Curitiba), a carência de servidores e a necessidade de atuação de outros órgãos; acompanha a sugestão de Rômison Mota de complementar a instrução", "tom": "institucional, enfático quanto ao comércio ilegal", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha a relatora, aprova a AIR e a alternativa 2 (voto 147/2022)", "ts": "4:12:30", "justificativa": "o debate é sobre a AIR e não sobre as regras atuais; levou em conta evidências internacionais (Japão, Coreia) e a baixa prevalência no Brasil; sem evidência de ausência de risco ou de redução de danos; acrescenta recomendações: acompanhamento internacional, ações educativas com o Ministério da Saúde, fiscalização com Ministério da Justiça, Receita Federal e polícias e avaliar incluir narguilé na revisão", "tom": "técnico, ponderado", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa (trechos em inglês e em outros idiomas, números e nomes truncados); número do processo e do voto de Rômison Mota (128/2022) e de Meiruze Freitas (147/2022) como ouvidos na legenda.",
+    "A lista de diretores no início do .md (William Dib, Renato Porto, Alessandra Soares, Marcelo Moreira, Thiago Campos etc.) é inferência automática e não reflete os presentes: pelas saudações da presidente substituta estavam Cristiane (citada como Jordão), Rômison Mota e Alex Campos, além dela própria.",
+    "Relatora citada na legenda como Cristiane Jordão/Julian; mapeada para Cristiane Gomes, nome canônico da lista da agência (nome na legenda difere do config; mapeamento inferido).",
+    "Antonio Barra Torres (Diretor-Presidente) não participa da sessão: a presidência é exercida por Meiruze Freitas como substituta (mandatos.json: presidiu como substituta em 2022); só aparece como sorteado para a relatoria da etapa seguinte. Ausência inferida, não dita expressamente.",
+    "Voto de Meiruze Freitas atribuído por inferência: fala após o voto de Alex Campos, com a presidente substituta alegando que todos os diretores têm voto; confiança media. O ts dos votos de Rômison Mota, Alex Campos e Meiruze Freitas é aproximado ao início da fala.",
+    "A decisão de unanimidade consta da fala da presidente substituta ('fica aprovado por unanimidade'); o voto de cada diretor em favor da alternativa 2 foi inferido do conteúdo.",
+    "Manifestações orais (cerca de 26 a 27) e apresentação técnica não foram registradas como itens separados; não há votos de diretores nelas."
+  ]
+}

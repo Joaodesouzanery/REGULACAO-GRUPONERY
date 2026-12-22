@@ -9,6 +9,7 @@ mais alta; preferência ata > resultado > pauta. Reuniões que não estão na ba
 lida do PDF (período da reunião virtual / dia da abertura).
 ANTT: nº da reunião do cartão do índice/título/URL (só Reunião de Diretoria; eletrônica e administrativa têm numeração própria).
 ANS: nº na página «deliberacoes-da-Nª-reuniao» (HTML oficial, tipo resultado) ou no nome da pauta; extraordinárias pelo ordinal.
+ANAC: páginas HTML do Santos Dumont, por tipo + nº (ver ligar_anac).
 ANA (e genérico): nº e data no título do link ou no texto do PDF (pdftotext); casa pela data ou pelo nº.
 Arquivos com outro ano (20xx ≠ ano) são ignorados.
 
@@ -60,6 +61,7 @@ def candidatos(ag, ano):
     for url, v in json.load(open(p)).items():
         if v.get("tipo") != "documento" or v.get("status") != "ok" or not v.get("arquivo"): continue
         f = f"{D}/{v['arquivo']}"
+        if not os.path.exists(f) and os.path.exists(f"{pasta(ag)}/atas_pdf/{v['arquivo']}"): f = f"{pasta(ag)}/atas_pdf/{v['arquivo']}"
         if not os.path.exists(f): continue
         pdf = open(f, "rb").read(4) == b"%PDF"
         if not pdf and not f.endswith(".html"): continue
@@ -218,11 +220,37 @@ def ligar_generico(cands, base, ano):
     return out
 
 
+def ligar_anac(cands, base, ano):
+    """ANAC: páginas HTML do sistema Santos Dumont (SD_<id>_<título>.html em data/anac/atas_pdf/, índice
+    data/atas_mac/anac/indice.json). Cada página = pauta + deliberação de cada item (+ links de ata/voto).
+    Presencial «Nª Reunião Deliberativa» casa com a base pelo nº; eletrônicas («Nª Eletrônica») e extraordinárias
+    («Nª Eletrônica Extraordinária») não têm vídeo e entram como só documento (na_base=false)."""
+    bnum = dict(base)
+    pres = {}
+    for n in bnum:
+        m = re.match(r"\s*(\d+)", n)
+        if m and not re.search(r"eletr|extra", n, re.I): pres.setdefault(m.group(1), n)
+    out = []
+    for c in cands:
+        t = texto_doc(c)
+        m = re.search(r"(\d+)\s*ª\s*Reuni[ãa]o Deliberativa( Eletr[ôo]nica)?( Extraordin[áa]ria)? da Diretoria Colegiada da ANAC", t)
+        if not m: print(f"  anac: título não reconhecido em {os.path.basename(c['arquivo'])}"); continue
+        k = m.group(1)
+        if m.group(2): n = f"{k}ª Eletrônica Extraordinária" if m.group(3) else f"{k}ª Eletrônica"
+        else: n = pres.get(k) or (f"{k}ª Extraordinária" if m.group(3) else k)
+        ds = datas(t[m.end():m.end() + 200], ano)
+        if not ds: continue
+        tp = "resultado" if re.search(r"Delibera[çc][ãa]o:\s*\S", t) else "pauta"
+        out.append(dict(numero=n, data=bnum.get(n) or ds[0], url=c["url"], tipo=tp, titulo=c["titulo"],
+                        arquivo=os.path.relpath(c["arquivo"], RAIZ), na_base=n in bnum, fonte="Mac (Santos Dumont)"))
+    return out
+
+
 def ligar(ag, ano="2026"):
     cands = candidatos(ag, ano)
     if not cands: return 0
     base = reunioes_base(ag, ano)
-    f_lig = {"antaq": ligar_antaq, "antt": ligar_antt, "ans": ligar_ans}.get(ag, ligar_generico)
+    f_lig = {"antaq": ligar_antaq, "antt": ligar_antt, "ans": ligar_ans, "anac": ligar_anac}.get(ag, ligar_generico)
     novos = f_lig(cands, base, ano)
     if ag != "antt" and novos:  # data/atas_mac/ não vai ao git: copia os documentos usados para data/<ag>/atas_pdf/
         import shutil
@@ -230,8 +258,10 @@ def ligar(ag, ano="2026"):
         ip = f"{dest}/indice.json"; idx = json.load(open(ip)) if os.path.exists(ip) else {}
         for x in novos:
             src = f"{RAIZ}/{x['arquivo']}"
-            if "/atas_mac/" not in src or not os.path.exists(src): continue
-            arq = os.path.basename(src); shutil.copyfile(src, f"{dest}/{arq}")
+            if not os.path.exists(src): continue
+            arq = os.path.basename(src)
+            if "/atas_mac/" in src: shutil.copyfile(src, f"{dest}/{arq}")
+            elif os.path.dirname(src) != dest: continue
             idx[x["url"]] = dict(titulo=x["titulo"], numero=x["numero"], data_reuniao=x["data"], arquivo=arq, status="ok", origem=f"data/atas_mac/{ag} (Mac)")
             x["arquivo"] = os.path.relpath(f"{dest}/{arq}", RAIZ)
         json.dump(idx, open(ip, "w"), ensure_ascii=False, indent=1)

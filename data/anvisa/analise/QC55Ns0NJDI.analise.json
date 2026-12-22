@@ -1,0 +1,346 @@
+{
+ "meta": {
+  "video_id": "QC55Ns0NJDI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de quem só acompanha o relator é aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "19/2018 (parte 2)",
+  "data": "2018-09-03",
+  "formato": "presencial",
+  "presidente_da_sessao": "Fernando Garcia (Diretor-Presidente Substituto, inferido)",
+  "diretores_presentes": [
+   "Fernando Garcia",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2 da 19ª Reunião Ordinária Pública de 2018: apreciação de recursos com sustentação oral; encerrada às 16h31, seguida de sessão reservada para itens em sigilo (não transmitida).",
+   "Alessandra Soares retirou de pauta o item 3.4.6.3 (genérico clone) após pedir vista do item 3.1.6.9."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3.1.6.1",
+   "ts": "0:00:34",
+   "processo": "recurso administrativo (relatório e voto 125/2018 SMS)",
+   "interessado": "empresa recorrente (sustentação oral de Rodrigo Pavani e Maria Helena Vaisbich); protocolo de ensaio clínico de ravulizumab (ALXN1210) em síndrome hemolítico-urêmica atípica pediátrica",
+   "assunto": "Recurso contra o indeferimento de petição de inclusão de protocolo de ensaio clínico de fase 3 (ALXN1210-aHUS-312) em crianças e adolescentes com SHUa, não previsto no plano inicial de desenvolvimento",
+   "tema": [
+    "medicamentos / ensaio clínico",
+    "recursos administrativos",
+    "doenças raras",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade: recurso conhecido e provido, com retorno à área técnica para reavaliação",
+   "resumo_voto": "Relator acata o parecer 214/2018 da Corec: o plano pediátrico foi aprovado pelo comitê de pediatria da EMA em dez/2016 e o medicamento tem designação de órfão; dados preliminares justificam reavaliação pela área técnica.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e dá provimento com retorno à área técnica",
+     "ts": "0:05:50",
+     "confianca": "alta",
+     "justificativa": "Parecer da Corec; plano pediátrico aprovado pelo comitê pediátrico da EMA, designação de medicamento órfão e dados preliminares dos estudos em andamento."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator (dá provimento com retorno à área técnica)",
+     "ts": "0:17:10",
+     "confianca": "baixa",
+     "justificativa": "Legenda confusa no trecho; resultado final unânime."
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:17:35",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:17:43",
+     "confianca": "media",
+     "justificativa": "Depois pergunta sobre priorizar o item e a representatividade do Brasil no estudo (0:19:13)."
+    }
+   ]
+  },
+  {
+   "id": "3.1.6.2",
+   "ts": "0:20:24",
+   "processo": "recurso administrativo (relatório e voto 13x/2018 SNVS/Anvisa)",
+   "interessado": "União Química Farmacêutica Nacional Ltda.",
+   "assunto": "Recurso contra indeferimento da renovação de registro do medicamento similar Codex (paracetamol + fosfato de codeína, comprimido simples) por falta do estudo de biodisponibilidade/equivalência exigido pela RDC 34/2003",
+   "tema": [
+    "registro de medicamentos",
+    "renovação de registro",
+    "medicamento similar",
+    "bioequivalência",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Estudo iniciado só após o protocolo da renovação; empresa tinha mais de seis anos desde a RDC 34/2003; estudo feito com fórmula diferente da registrada; sem justificativa técnica no protocolo.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:30:30",
+     "confianca": "alta",
+     "justificativa": "Estudo de bioequivalência iniciado após o protocolo e fora do prazo; fórmula do estudo não é a registrada nem a proposta na renovação; RDC 17/2007 e RDC 34/2003 não cumpridas."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:31:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:31:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:31:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.6.9",
+   "ts": "0:32:06",
+   "processo": "recurso administrativo (relatório e voto 127/2018 SMDS/Anvisa); expediente 0300 74/17",
+   "interessado": "Blau Farmacêutica (medicamento similar Clafordil, cefotaxima sódica injetável); sustentação oral de Marcos Roberto e Priscila Menino/Érica Maluf",
+   "assunto": "Recurso contra indeferimento parcial da renovação de registro do similar Clafordil por falta de comprovação de comercialização de algumas apresentações; empresa pediu julgamento conjunto com o recurso do genérico clone sob relatoria de Alessandra Soares (item 3.4.6.3)",
+   "tema": [
+    "registro de medicamentos",
+    "renovação de registro",
+    "Lei 6.360/1976 e Lei 13.411/2016 (comprovação de comercialização)",
+    "recursos administrativos",
+    "sustentação oral",
+    "pedido de vista"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "pedido de vista (Alessandra Soares); sem deliberação nesta sessão",
+   "resumo_voto": "Após a sustentação, Alessandra Soares pede vista deste item e retira de pauta o seu item 3.4.6.3 (genérico clone); o relator se põe à disposição para esclarecer dúvidas.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator (relatório lido; sem voto proferido)",
+     "ts": "0:32:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "0:43:14",
+     "confianca": "alta",
+     "justificativa": "Pede vista do item do relator e retira o seu próprio item (genérico clone) até o desfecho deste."
+    }
+   ]
+  },
+  {
+   "id": "3.1.7.5",
+   "ts": "0:44:39",
+   "processo": "auto de infração 076/2008 GGIMP/Anvisa (relatório e voto 124/2018 SMS/Anvisa)",
+   "interessado": "Cellofarm Ltda. / Aspen Pharma Indústria Farmacêutica (sustentação oral); medicamento micofenolato de mofetila",
+   "assunto": "Recurso contra multa por descumprir notificação de recolhimento (não enviar o cronograma de recolhimento) do medicamento micofenolato de mofetila, com registro cancelado por falta de bioequivalência; agravamento da pena (reincidência) em discussão",
+   "tema": [
+    "fiscalização e sanções",
+    "auto de infração sanitário",
+    "recolhimento de medicamento",
+    "prescrição intercorrente",
+    "Lei 6.437/1977",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento, mantendo multa de R$ 75 mil dobrada para R$ 150 mil por reincidência",
+   "resumo_voto": "Rejeita prescrição intercorrente (atos que interromperam o prazo), afasta decadência (art. 54 da Lei 9.784 só vale para atos favoráveis), aplica a agravante do art. 8º, V da Lei 6.437/77 e eleva a multa após dar contraditório (ofício 002/2018).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e nega provimento, agravando a multa",
+     "ts": "1:05:39",
+     "confianca": "alta",
+     "justificativa": "Materialidade e autoria incontroversas (art. 10, IV da Lei 6.437/77); sem fatos novos que justifiquem reforma; reincidência."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:06:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator (conhece e nega provimento)",
+     "ts": "1:06:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:06:28",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.6.2",
+   "ts": "1:06:45",
+   "processo": "recurso administrativo (parecer Corec 231/2018); petição de registro de genérico de ácido acetilsalicílico comprimido",
+   "interessado": "empresa recorrente de Pernambuco (sustentação oral de Romildo Alves Paes Barreto e outras)",
+   "assunto": "Recurso contra indeferimento de registro de medicamento genérico (ácido acetilsalicílico), interposto com um dia de atraso (postagem nos Correios)",
+   "tema": [
+    "registro de medicamentos",
+    "medicamento genérico",
+    "intempestividade de recurso",
+    "recursos administrativos",
+    "sustentação oral",
+    "fila de análise / Lei 13.411"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade: recurso não conhecido (intempestivo)",
+   "resumo_voto": "Recurso postado fora do prazo legal (um dia); Renato Porto acompanha o parecer da Corec e não conhece. Diretores lamentam e reconhecem a dificuldade do prazo e da fila (antes da Lei 13.411, 763 processos na fila de registro; hoje 70).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, não conhece (intempestivo)",
+     "ts": "1:11:30",
+     "confianca": "media",
+     "justificativa": "Intempestividade: prazo contado da ciência do ofício; postagem um dia após o limite; acompanha parecer 231/2018 da Corec."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:20:50",
+     "confianca": "media",
+     "justificativa": "Sensibilizada pela presença dos recorrentes, mas cita órgãos de controle e a lei de prazos."
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:22:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:23:11",
+     "confianca": "baixa",
+     "justificativa": "Informa o tamanho da fila de registros antes e depois da Lei 13.411."
+    }
+   ]
+  },
+  {
+   "id": "3.3.6.4",
+   "ts": "1:23:30",
+   "processo": "recurso administrativo; petição de registro do medicamento Detisol (colecalciferol), comprimido mastigável",
+   "interessado": "Aspen Pharma Indústria Farmacêutica S.A. (sustentação oral de Luiz Augusto de Brito Caixeta e Márcio Raposo de Almeida)",
+   "assunto": "Recurso contra indeferimento de registro por método analítico sem especificidade (separação de picos de colecalciferol/pré-colecalciferol) e estudos de estabilidade; documentação apresentada após exigência não foi avaliada",
+   "tema": [
+    "registro de medicamentos",
+    "estabilidade e método analítico",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade: conhece e dá provimento, com retorno à área técnica",
+   "resumo_voto": "Sem impedimento legal para trocar a metodologia durante a análise; novo método, nova validação e estudos de estabilidade apresentados antes do indeferimento (9/2018) devem ser reavaliados pela área técnica.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e dá provimento com retorno à área técnica",
+     "ts": "1:33:00",
+     "confianca": "alta",
+     "justificativa": "Não há prejuízo na alteração promovida pela empresa; novos métodos, validação e estudos de estabilidade apresentados antes do indeferimento devem ser considerados."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:37:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:37:58",
+     "confianca": "media",
+     "justificativa": "Comenta que a pressão de prazos da lei dificulta avaliar o mérito."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:41:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.6.6",
+   "ts": "1:42:19",
+   "processo": "recurso administrativo; registro de medicamento genérico cloridrato de tansulosina cápsula dura de liberação prolongada (parecer Corec 210/2018)",
+   "interessado": "empresa recorrente (sustentação oral do representante Márcio Raposo)",
+   "assunto": "Recurso contra indeferimento sumário de registro de genérico de tansulosina: sem quantificação de produtos de degradação na estabilidade, sem validação dos métodos do controle de qualidade dos microgrânulos, sem estudo de tempo de espera, dossiê de produção com apenas dois lotes de microgrânulos",
+   "tema": [
+    "registro de medicamentos",
+    "medicamento genérico",
+    "estabilidade",
+    "recursos administrativos",
+    "juntada de documentos em recurso",
+    "sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Motivos de indeferimento não afastados; insuficiência documental no protocolo (RDC 204/2005, RDC 16/2007); dossiê de quarto lote juntado só no recurso não pode ser aceito sob pena de transformar a segunda instância em primeira.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:05:00",
+     "confianca": "alta",
+     "justificativa": "Quantificação de produtos de degradação obrigatória (RDC 1/2005 e RDC 899/2003); métodos sem validação; documento novo em recurso inadmissível."
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha a relatora",
+     "ts": "2:05:28",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "2:05:31",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora (presidente da sessão, anuncia a unanimidade)",
+     "ts": "2:05:38",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.4.6.3",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado de pauta pela relatora por depender do desfecho do recurso 3.1.6.9 (renovação do medicamento matriz, relator Fernando Garcia, objeto de pedido de vista)",
+   "ts": "0:44:05"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; números de processos e pareceres podem estar incorretos (ex.: relatório e voto 13x/2018 do item 3.1.6.2).",
+  "O presidente da sessão não é nomeado na legenda; atribuído a Fernando Garcia (Diretor-Presidente Substituto em set/2018 conforme mandatos.json) com confiança media, por ser quem lê os relatórios dos itens 3.1.x e anuncia as unanimidades.",
+  "Cabeçalho de falantes lista também Marcus Aurelio Araújo e Cristiane Gomes, mas nenhum voto deles aparece no texto; não incluídos. Pode haver diretor presente não identificado.",
+  "Votos de quem apenas acompanha o relator têm minuto aproximado; no item 3.1.6.1 e no 3.2.6.2 a legenda está muito confusa e a atribuição de votos tem confiança baixa.",
+  "Itens em sigilo da sessão reservada não constam da transmissão."
+ ]
+}

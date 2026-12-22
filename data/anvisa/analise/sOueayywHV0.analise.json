@@ -1,0 +1,41 @@
+{
+  "meta": {"video_id": "sOueayywHV0", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "18ª Reunião Extraordinária Pública de 2021",
+    "data": "2021-11-24",
+    "formato": "videoconferência",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Alex Campos", "Cristiane Gomes"],
+    "ausentes": [],
+    "observacoes": ["Sessão iniciada com cerca de 40 minutos de atraso (prevista para 14h, aberta às 14h40) e encerrada às 16h59.", "Reunião de ofício com um único item: avaliação da Anvisa sobre doses de reforço das vacinas contra a covid-19, motivada pela decisão do Ministério da Saúde (16/11/2021) de ampliar o reforço a maiores de 18 anos sem consulta prévia à Anvisa.", "Antes do voto, apresentações técnicas de Suzie Marie Gomes (GGMON) e Gustavo Mendes (GGMED); o gerente-geral anunciou a aprovação da dose de reforço homóloga da vacina da Pfizer/Comirnaty (resolução publicada no DOU do dia) e informou que os pedidos de AstraZeneca e Janssen estavam em análise e que não havia pedido para a CoronaVac."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1", "ts": "0:20:54",
+      "processo": "25351.931900/2021-10",
+      "interessado": "Anvisa (reunião de ofício); recomendações dirigidas ao Ministério da Saúde",
+      "assunto": "Avaliação da Anvisa sobre doses de reforço para as vacinas contra a covid-19",
+      "tema": ["vacinas covid-19", "dose de reforço", "farmacovigilância e monitoramento", "recomendações ao Ministério da Saúde", "esquema homólogo e heterólogo", "institucional"],
+      "relator": "Meiruze Freitas",
+      "resultado": "Aprovado por unanimidade: recomendações da Anvisa ao Ministério da Saúde (preferência por reforço homólogo; programa adicional de monitoramento e farmacovigilância; reforço heterólogo preferencialmente com vacina de RNA mensageiro quando necessário).",
+      "unanime": true,
+      "resumo_voto": "A relatora propôs recomendações da Anvisa ao Ministério da Saúde: manter o monitoramento e a farmacovigilância do uso fora da bula, adiar reforço de RNAm para quem teve miocardite/pericardite, reavaliar o intervalo de cinco meses e, se o Ministério mantiver a ampliação do reforço independentemente da bula, adotar preferencialmente o esquema homólogo (Pfizer, AstraZeneca e Janssen) e, para quem tomou CoronaVac, reforço heterólogo com vacina de RNAm. Ressaltou que as recomendações não aprovam nem reprovam os pedidos de bula em análise.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relator, aprova", "ts": "0:54:06", "justificativa": "Considerando a decisão do Ministério da Saúde tomada sem consulta prévia e em desacordo com a posologia das bulas, a Anvisa deve recomendar monitoramento reforçado e, mantido o programa, esquema homólogo preferencial; as recomendações podem ser revistas conforme novos dados e não aprovam protocolos em análise.", "categoria": "relator", "confianca": "media"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "2:02:48", "justificativa": "Diz que o cenário ideal seria incluir o reforço nas bulas por rito regulatório ordinário, mas a realidade impõe decidir com as informações disponíveis; caso o Ministério mantenha a decisão do dia 16/11, acompanha o voto da relatora. A legenda grafa o nome como Robson Rodrigues Mota.", "categoria": "acompanha", "confianca": "media"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha o relator", "ts": "2:03:01", "justificativa": "Acompanha integralmente o voto da relatora; destaca a importância do monitoramento contínuo das reações adversas graves, da comunicação clara sobre os novos esquemas e de que as vacinas continuam sendo a melhor proteção contra a covid-19.", "categoria": "acompanha", "confianca": "media"},
+        {"diretor": "Alex Campos", "voto": "acompanha o relator", "ts": "2:08:06", "justificativa": "Defende a institucionalidade da Anvisa diante da decisão do Ministério da Saúde de reforço fora de bula, que amplia a responsabilidade de monitoramento; acompanha integralmente a recomendação, com leitura de que o esquema homólogo é o mais condizente com o plano de monitoramento e de gerenciamento de risco.", "categoria": "acompanha", "confianca": "media"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator", "ts": "2:24:17", "justificativa": "Como presidente, resumiu a reunião, afirmou que a recomendação segue sendo o reforço homólogo e proclamou aprovado por unanimidade o item 2.5.1; voto inferido da condução e da proclamação final, sem declaração formal separada.", "categoria": "acompanha", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros; trechos das falas dos diretores são aproximados.",
+    "O diretor Rômison Mota aparece na legenda como Robson Rodrigues Mota e Rômison/Nilson Mota; identificado pelo contexto (4ª Diretoria).",
+    "Voto do Diretor-Presidente Antonio Barra Torres inferido (presidente vota por último e proclama a unanimidade; mandatos.json o indica como Diretor-Presidente titular em 24/11/2021); confiança média.",
+    "O cabeçalho da legenda lista Thiago Campos entre os falantes, mas ele não é diretor presente nesta sessão (cinco diretores identificados).",
+    "Ts dos votos de seguidores são aproximados ao início da fala de cada diretor.",
+    "Número do processo conforme legenda (25351.931900/2021-10); pode conter erro de transcrição."
+  ]
+}

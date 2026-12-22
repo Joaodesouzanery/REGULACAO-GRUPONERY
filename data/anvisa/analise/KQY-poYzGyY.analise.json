@@ -1,0 +1,333 @@
+{
+ "meta": {
+  "video_id": "KQY-poYzGyY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "13",
+  "data": "2019-02-28",
+  "formato": "presencial",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente, citado na abertura)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
+   "William Dib",
+   "Alessandra Soares"
+  ],
+  "ausentes": [
+   "Renato Porto (em reunião internacional)"
+  ],
+  "observacoes": [
+   "13ª Reunião Ordinária Pública de 2018, parte 1; data 2019-02-28 é a do vídeo (upload), data real da reunião não confirmada.",
+   "Sessão suspensa para almoço por volta de 12:15 e retomada depois; parte 2 em outro vídeo.",
+   "Sorteio de relator para consulta pública do item 2.2: sorteado Fernando Garcia (entre quatro diretores, presidente excluído).",
+   "Item 3.4.5 retirado de pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:25",
+   "processo": "",
+   "interessado": "Teuto Brasileiro; Stiefel; Germed; Momenta e outros recorrentes",
+   "assunto": "Requerimentos de tratamento sigiloso de dados e sustentações orais em recursos (itens 3.1.1.7.1, 3.3.7.3/3.3.7.4, 3.4.7.1, 3.4.7.2, 3.5.5.2, 3.5.7.2 e outros)",
+   "tema": [
+    "recursos administrativos",
+    "sigilo em sessão",
+    "sustentação oral"
+   ],
+   "relator": "não identificado",
+   "resultado": "requerimentos de sigilo apreciados caso a caso: aprovados para 3.4.7.1 (relator Fernando Garcia), 3.4.7.2/3.4.7.5, 3.4.7.3 e 3.5.7.2; negados (sem sigilo, tratados na parte pública) para 3.3.5.x e 3.5.5.2; sustentações orais deferidas",
+   "resumo_voto": "Diretores votam os requerimentos de sigilo; relatores Fernando Garcia e Alessandra Soares são acompanhados pelos demais; sustentações orais tempestivas ficam concedidas.",
+   "unanime": true,
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova (sigilo nos itens de sua relatoria)",
+     "ts": "0:05:30",
+     "justificativa": "Acata os pedidos de sigilo nos itens que relata.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, acompanha",
+     "ts": "0:06:10",
+     "justificativa": "Acompanha os relatores nos requerimentos e é relatora do 3.5.5.2 e 3.5.7.2.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:07:30",
+   "processo": "Processo de regulamentação 101/2018",
+   "interessado": "GGTOX (Gerência-Geral de Toxicologia)",
+   "assunto": "Consulta pública para alteração e inclusão de monografias de ingredientes ativos de agrotóxicos na relação publicada pela RDC 165/2003, com 30 dias para manifestação",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agrotóxicos",
+    "monografias de ingredientes ativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Relator vota pela aprovação da proposta de consulta pública de 30 dias para alterar monografias de ingredientes ativos de agrotóxicos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:09:00",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.2",
+   "ts": "0:09:50",
+   "processo": "",
+   "interessado": "GGTOX / Anvisa, Ibama e MAPA",
+   "assunto": "Consulta pública (30 dias) para revisão da Instrução Normativa Conjunta 02/2008 sobre limites máximos de impurezas relevantes em produtos técnicos de agrotóxicos",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "agrotóxicos",
+    "impurezas relevantes",
+    "certificado de análise"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (consulta pública de 30 dias)",
+   "unanime": true,
+   "resumo_voto": "Atualiza definições, exige amostragem lote a lote e certificados de análise com rastreabilidade, guarda por 5 anos; responsabiliza o titular do registro pela qualidade do produto.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:15:30",
+     "justificativa": "Voto pela aprovação da proposta de consulta pública com prazo de 30 dias.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:15:40",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator, com sugestão",
+     "ts": "0:15:45",
+     "justificativa": "Acompanha, sugerindo que o prazo de 30 dias possa ser pequeno (identidade do diretor inferida pela ordem).",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:17:37",
+   "processo": "Voto 95/2018 DIREG",
+   "interessado": "GGTPS (Gerência-Geral de Tecnologia de Produtos para Saúde)",
+   "assunto": "Proposta de RDC que altera o inciso VII do artigo 4º da RDC 102/2016 (definição de operação comercial na transferência de titularidade de registro, incluindo cessão de ativos sem venda)",
+   "tema": [
+    "regulação normativa",
+    "RDC",
+    "transferência de titularidade de registro"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Alteração da definição de operação comercial para abranger cessão de ativos sem venda; não aumenta risco sanitário.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:22:00",
+     "justificativa": "Entende fundamentada a necessidade, conveniência e oportunidade; vota pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:22:10",
+     "justificativa": "Diz que a alteração dá fluidez e agiliza os processos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:22:20",
+     "justificativa": "Destaca que a redação anterior admitia só a venda, o que criava barreira.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:22:59",
+   "processo": "Voto 93/2018 DIREG",
+   "interessado": "GPCON / GGMON",
+   "assunto": "Proposta de RDC (regime especial) que altera a Portaria 344/1998 permitindo formação de estoque de padrões de substâncias proscritas por distribuidoras autorizadas para ensino, pesquisa e análises laboratoriais (caso Denatran)",
+   "tema": [
+    "regulação normativa",
+    "RDC",
+    "controle especial / Portaria 344",
+    "substâncias proscritas",
+    "padrões analíticos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado",
+   "resumo_voto": "Facilita acesso de laboratórios e instituições a padrões de referência, alinhado ao guia da JIFE e com parecer favorável da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:29:30",
+     "justificativa": "Proposta fundamentada em necessidade, conveniência e oportunidade; voto pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:30:10",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.1.1",
+   "ts": "0:30:25",
+   "processo": "",
+   "interessado": "recorrentes diversos",
+   "assunto": "Recursos sem destaque (3.1.1.5.1, 3.1.1.8.2, 3.1.1.4.1, 3.1.1.8.1): conhecer e negar provimento; não conhecer por exaurimento da esfera administrativa e por intempestividade",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relator acata os pareceres da Coari e CRT/PF em quatro recursos.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:31:20",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:31:25",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x",
+   "ts": "0:31:30",
+   "processo": "",
+   "interessado": "recorrentes diversos",
+   "assunto": "Bloco de recursos de relatoria de William Dib (3.3.2 a 3.3.8): provimento, provimento parcial, perda de objeto, negativa de provimento, não conhecimento e revisão de ofício",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado",
+   "resumo_voto": "Acata os pareceres da área técnica em cada recurso.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova",
+     "ts": "0:31:35",
+     "justificativa": "Acata os pareceres da área técnica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:34:20",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.x",
+   "ts": "0:34:32",
+   "processo": "",
+   "interessado": "recorrentes diversos",
+   "assunto": "Bloco de recursos de relatoria de Fernando Garcia (3.4.4 a 3.4.7 e 3.4.1x): negar provimento, perda de objeto, intempestividade (multa de R$ 6 mil dobrada para R$ 12 mil mantida) e revisão de ofício",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado",
+   "resumo_voto": "Acata os pareceres da Coari e Corife em cada recurso.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "0:34:40",
+     "justificativa": "Acata os pareceres das áreas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:36:50",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.5.x",
+   "ts": "0:37:00",
+   "processo": "",
+   "interessado": "recorrentes diversos",
+   "assunto": "Recursos 3.5.1.1 a 3.5.1.4 de relatoria de Alessandra Soares: conhecer e negar provimento; no 3.5.1.4 provimento parcial mantendo multa de R$ 7 mil",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "multa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Acata pareceres da Coari.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "0:37:10",
+     "justificativa": "Acata os pareceres da Coari.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:38:00",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  "3.4.5 (retirado de pauta, segundo a abertura)"
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruidosa: números de itens e processos podem estar errados; relatores dos itens 2.2.1 e do primeiro bloco de recursos não identificados.",
+  "Votos do presidente Jarbas Barbosa e de William Dib são pouco audíveis; registrados só onde há indício, com confiança baixa.",
+  "Identidade do diretor que sugere prazo diferente no item 2.2.2 inferida (William Dib).",
+  "Quórum de unanimidade em itens sem relator identificado depende da fala do presidente na legenda."
+ ]
+}

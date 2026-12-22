@@ -1,0 +1,1828 @@
+{
+ "meta": {
+  "video_id": "wCCnafhezCs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; reunião com ~9h30 de transmissão; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "20",
+  "data": "2020-11-04",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente substituto até 04/11/2020; citado na legenda como diretor-presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Alessandra Soares",
+   "Rômison Mota",
+   "Marcus Aurelio Araújo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "20ª Reunião Ordinária Pública, aberta às 9h25 de 04/11/2020; primeira reunião de Meiruze Freitas como diretora nomeada (DOU do mesmo dia); interrupções por problemas de conexão e intervalo para almoço; reunião encerrada com parte reservada (sigilosa) sem deliberações públicas.",
+   "Barra Torres sugeriu continuar no dia seguinte para os itens restantes, mas a sessão seguiu até o fim da pauta.",
+   "Legenda cita Rômison Mota como Robson Mota e Marcus Aurelio Araújo como Marcos Miranda; Meiruze Freitas como Meiose ou Meruzzi; nomes normalizados para a lista da agência.",
+   "Item 3.3.8 (Sumitomo) foi o único com voto dividido (3 a 2), decidido pelo voto do Diretor-Presidente; pedidos de vista em 2.4.3 (Meiruze e Alessandra) e 2.4.6 (Alessandra)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "pauta",
+   "ts": "0:08:30",
+   "processo": "(n/a)",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da pauta com alterações: Alessandra Soares retira de pauta os recursos das empresas As Ervas Curam (3.2.1.3) e Carta Goiás (4.2.2.1) e mantém o recurso da Hypofarma (3.2.1.2); Rômison Mota retira de pauta o recurso de empresa de comércio e importação (3.5.1, nome distorcido na legenda); Barra Torres propõe incluir extrapauta o referendo da IN conjunta SDA/Anvisa sobre paraquat e ajustes em aditivos alimentares",
+   "tema": [
+    "institucional / pauta",
+    "recursos administrativos"
+   ],
+   "relator": "Antonio Barra Torres (presidente da sessão)",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Diretora Meiruze Freitas toma posse como titular na data (DOU de 04/11/2020) e é saudada pelos colegas; pauta aprovada nos termos do art. 16 §3º da RDC de 2018.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo, aprova a pauta alterada",
+     "ts": "0:14:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "de acordo, aprova a pauta alterada",
+     "ts": "0:14:42",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "de acordo, aprova a pauta alterada",
+     "ts": "0:14:48",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "de acordo, aprova a pauta alterada",
+     "ts": "0:14:54",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova a pauta alterada (unanimidade)",
+     "ts": "0:14:59",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo-1",
+   "ts": "0:16:05",
+   "processo": "(sigiloso)",
+   "interessado": "(sigiloso)",
+   "assunto": "Requerimento de sigilo (item 3.3.2, relator Marcus Aurelio Araújo): acatado o pedido da empresa",
+   "tema": [
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade (acatado o pedido de sigilo)",
+   "resumo_voto": "Relator acata o pedido de sigilo da empresa; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, acata o pedido de sigilo",
+     "ts": "0:16:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:16:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:17:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:17:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:17:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo-2",
+   "ts": "0:17:20",
+   "processo": "(sigiloso)",
+   "interessado": "(sigiloso)",
+   "assunto": "Requerimento de sigilo (item de relatoria de Rômison Mota; produto citado na legenda como Palio Weekend, nome distorcido): acatado",
+   "tema": [
+    "sigilo"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (acatado o pedido de sigilo)",
+   "resumo_voto": "Relator concorda com o pedido; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, de acordo com o pedido de sigilo",
+     "ts": "0:17:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:17:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:17:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:18:02",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:18:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1/2.4.1",
+   "ts": "0:21:07",
+   "processo": "25351.911533/2015 (aprox.)",
+   "interessado": "Ministério da Agricultura / laboratórios oficiais de defesa agropecuária",
+   "assunto": "Abertura de processo regulatório para alterar o art. 3º da RDC 364/2020 (suspensão temporária dos efeitos da RDC 302/2005 para laboratórios federais de defesa agropecuária que fazem diagnóstico de covid-19) e referendo da RDC 426/2020",
+   "tema": [
+    "covid-19",
+    "laboratórios",
+    "regulação normativa",
+    "dispensa de AIR e consulta pública",
+    "referendo"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vigência da RDC 364/2020 cessou; necessária adequação ao Decreto Legislativo 6/2020 (calamidade); dispensa de consulta pública e AIR por urgência; referenda a RDC 426/2020; parecer da Procuradoria 63/2020 observado.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova abertura e referenda a RDC 426",
+     "ts": "0:22:30",
+     "justificativa": "dispensa de AIR/CP justificada por urgência da pandemia e ampliação da capacidade laboratorial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:26:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:26:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:26:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:26:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2/2.4.4",
+   "ts": "0:27:30",
+   "processo": "25351.995600/2020 (aprox.)",
+   "interessado": "Anvisa (prazos processuais)",
+   "assunto": "Abertura de processo regulatório e RDC que revoga a RDC 355/2020 (suspensão de prazos processuais na pandemia) e mantém por 30 dias o arquivamento temporário de petições, assinatura digital e cópias eletrônicas de processos",
+   "tema": [
+    "covid-19",
+    "prazos processuais",
+    "regulação normativa",
+    "medicamentos e produtos biológicos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fim da MP 928/2020 e risco de embate jurídico (Procuradoria, parecer 174) levam à revogação dos arts. 1º, 2º, 3º e 6º da RDC 355; vacatio de 30 dias; associações do setor farmacêutico ouvidas pela Agemed.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, aprova",
+     "ts": "0:28:30",
+     "justificativa": "revogação com vacatio de 30 dias para dar previsibilidade; mantém arquivamento temporário de petições",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:34:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "0:34:08",
+     "justificativa": "destaca importância da continuidade dos processos administrativos sanitários e do abastecimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:34:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:34:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3/2.4.5",
+   "ts": "0:36:30",
+   "processo": "15394.2820/2019 (aprox.)",
+   "interessado": "Anvisa (enquadramento de produtos de fronteira)",
+   "assunto": "Abertura de processo regulatório e RDC para enquadramento de lágrimas artificiais e lubrificantes oculares (medicamento x produto para saúde); retorno de vista da diretora Meiruze Freitas",
+   "tema": [
+    "produtos de fronteira",
+    "medicamentos",
+    "produtos para saúde",
+    "regulação normativa",
+    "enquadramento sanitário"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (voto-vista de Meiruze Freitas acolhido; encaminhamento ao COMEPI por 15 dias e revogação da RDC 5/2015)",
+   "resumo_voto": "Relatora Alessandra havia proposto regra de enquadramento em duas categorias (voto 147/2020); Meiruze, em vista, propõe encaminhar ao comitê de enquadramento (COMEPI) em 15 dias, revogar a RDC 5/2015, elaborar diretrizes de qualidade e devolver o processo à 2ª Diretoria; Alessandra modifica o voto e acompanha.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "voto-vista: encaminha ao comitê de enquadramento (15 dias) e revoga a RDC 5/2015",
+     "ts": "0:37:30",
+     "justificativa": "área técnica (GGFIS, GGMON, GELAS, Agemed) apontou riscos de duas categorias; proposta temporária e definição por evidência científica e risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora; altera o voto e acompanha o voto-vista de Meiruze",
+     "ts": "0:46:40",
+     "justificativa": "agradece o trabalho de Meiruze; modifica seu entendimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:48:50",
+     "justificativa": "comitê já tem trabalho iniciado sobre o tema; 15 dias bastam",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora e o voto-vista",
+     "ts": "0:59:20",
+     "justificativa": "traz histórico de 2014, preocupação com oligopólio e barreira à entrada no mercado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:05:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4/2.3.2",
+   "ts": "1:06:54",
+   "processo": "25351.914549/2017-31 (aprox.)",
+   "interessado": "Agemed, GGTPS e GGCOS",
+   "assunto": "Abertura de processo regulatório e consulta pública (60 dias) para critérios de enquadramento de produtos com mentol (medicamento, produto para saúde ou cosmético); dispensa de AIR",
+   "tema": [
+    "produtos de fronteira",
+    "mentol",
+    "consulta pública",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Concentração de 1% como limite de enquadramento como medicamento; apenas 3 produtos a reenquadrar; transição de 5 anos; baixo impacto justifica dispensa de AIR.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura e consulta pública de 60 dias",
+     "ts": "1:07:30",
+     "justificativa": "dar transparência a enquadramento já praticado; baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:19:00",
+     "justificativa": "importância de tratar temas de fronteira com baixo risco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:19:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente o voto do relator",
+     "ts": "1:19:50",
+     "justificativa": "produtos de baixo risco; esforço de colocar recurso onde há maior atenção",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5",
+   "ts": "1:34:03",
+   "processo": "25351.927236/2015-98 (aprox.)",
+   "interessado": "GGMON/GHBIO (Nutrivigilância)",
+   "assunto": "Abertura de processo regulatório (tema fora da agenda) para requisitos de nutrivigilância e vigilância pós-uso de alimentos, cosméticos e saneantes",
+   "tema": [
+    "alimentos",
+    "nutrivigilância",
+    "pós-mercado",
+    "regulação normativa",
+    "tema fora da agenda regulatória"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ausência de norma que defina sistema de nutrivigilância; fortalecimento do pós-mercado diante da simplificação do pré-mercado; tema não cabe na atualização ordinária da agenda 2017/2020 e segue como tema fora da agenda.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura",
+     "ts": "1:34:20",
+     "justificativa": "reforço das ações pós-mercado de alimentos, alinhado ao planejamento estratégico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:42:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:42:40",
+     "justificativa": "simplificamos o pré-mercado; falta monitorar o pós-mercado e saber quem produz",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:45:00",
+     "justificativa": "virar a chave do registro para o monitoramento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:47:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6",
+   "ts": "1:47:41",
+   "processo": "25351.9325/2020-91 (aprox.)",
+   "interessado": "GGCOS",
+   "assunto": "Abertura de processo regulatório (com dispensa de AIR por notório baixo impacto) e consulta pública de 30 dias para alteração pontual da RDC 46/2002 (álcool etílico em outras formas físicas, como espumas e lenços, acima de 54 °GL)",
+   "tema": [
+    "álcool etílico",
+    "saneantes",
+    "covid-19",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Procuradoria admite nova interpretação técnica mas exige alteração da norma; dispensa de AIR justificada por baixo impacto (não por urgência); consulta pública de 30 dias recomendada pelo relator.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura e CP de 30 dias",
+     "ts": "1:48:10",
+     "justificativa": "segurança jurídica a produtos regularizados temporariamente pela RDC 350/2020; CP para ouvir o setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:00:30",
+     "justificativa": "elogia a escuta da sociedade e o AIR",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:00:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:01:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:01:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "2:03:16",
+   "processo": "25351.017086/2017-31 (aprox.)",
+   "interessado": "Agemed; associações da indústria farmacêutica",
+   "assunto": "Reabertura do prazo da Consulta Pública 875/2020 (procedimentos simplificados de registro, pós-registro e renovação de medicamentos) por mais 15 dias, total de 75 dias",
+   "tema": [
+    "medicamentos",
+    "consulta pública",
+    "regulação normativa",
+    "registro e pós-registro"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Associações pediram mais 15 dias para consolidar contribuições após reunião com a Anvisa; 2ª Diretoria não se opõe.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, aprova reabertura por 15 dias",
+     "ts": "2:03:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:07:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:07:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:07:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:07:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3 a 2.3.9",
+   "ts": "2:07:50",
+   "processo": "vários (CPs de monografias)",
+   "interessado": "GGTOX",
+   "assunto": "Sete consultas públicas (60 dias) para inclusão ou alteração de monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (voto padrão 93/2020; 27 propostas, 12 ingredientes ativos)",
+   "tema": [
+    "agrotóxicos",
+    "toxicologia",
+    "consulta pública",
+    "monografias de ingredientes ativos"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica da relação de monografias (RE 165/2013) após avaliação e reavaliação toxicológica; consultas públicas de 60 dias.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova as consultas públicas",
+     "ts": "2:08:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:11:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:11:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:11:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:11:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "2:12:01",
+   "processo": "SEI 115.7833 (aprox.); 25351.930048/2019-11",
+   "interessado": "Anvisa (GGREG)",
+   "assunto": "RDC que dispensa cópia autenticada e reconhecimento de firma em documentos apresentados à Anvisa (alteração de 12 normas, 25 exigências; economia estimada de cerca de R$ 700 mil por ano)",
+   "tema": [
+    "simplificação administrativa",
+    "desburocratização",
+    "regulação normativa",
+    "Decreto 10.139 (revisaço)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Base legal: Lei 13.460/2017 e Decreto 9.094/2017; já passou por AIR dispensada e CP 757/2019; Procuradoria sem ressalva; conclui primeira etapa do Decreto 10.139.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:30:30",
+     "justificativa": "desburocratização e simplificação, sem reduzir critérios de segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:34:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:35:00",
+     "justificativa": "retira barreiras burocráticas mantendo requisitos de segurança",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha na integralidade",
+     "ts": "2:36:00",
+     "justificativa": "lembra RDC de simplificação de 2018 e sugere que cada área técnica revise exigências",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha integralmente",
+     "ts": "2:38:30",
+     "justificativa": "alegria em tirar carga administrativa pesada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "2:40:24",
+   "processo": "25351.048778/2012 (aprox.)",
+   "interessado": "SNCM (rastreabilidade de medicamentos); sustentação oral da Alanac",
+   "assunto": "Instrução normativa que define medicamentos sujeitos ao SNCM, prazos de início da comunicação de eventos e outras definições da fase de implementação (RDC 300/2019); relator Barra Torres; retorno de vista de Marcus Aurelio Araújo",
+   "tema": [
+    "rastreabilidade de medicamentos (SNCM)",
+    "medicamentos",
+    "regulação normativa",
+    "sustentação oral",
+    "pedido de vista"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "pedidos de vista (Meiruze Freitas e Alessandra Soares); processo adiado",
+   "resumo_voto": "Sustentação da Alanac contra a serialização ampla; Marcus (voto-vista) propõe faseamento: lista de medicamentos da Portaria 344 (exceto lista A, desde 2022), lista C1 desde 2023 e antimicrobianos desde 2024, com atualização anual e prazo de 1 ano; Meiruze e Alessandra pedem vista; Barra Torres reconhece necessidade de mais contribuições.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator; reconhece necessidade de mais contribuições e fundamentação",
+     "ts": "4:55:50",
+     "justificativa": "tema importante; cita premência de tempo mas vê necessidade de mais debate",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "voto-vista: propõe faseamento (Portaria 344 e antimicrobianos) com prazos 2022, 2023 e 2024",
+     "ts": "4:28:49",
+     "justificativa": "capacidade técnica e tecnológica da Anvisa e do setor; evitar erros de experiências internacionais; previsibilidade de um ano para novas inclusões",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "pede vista",
+     "ts": "4:55:35",
+     "justificativa": "quer avaliar o voto-vista e a proposta do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "4:56:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "não registrado nesta etapa",
+     "ts": "4:56:09",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.6",
+   "ts": "4:57:51",
+   "processo": "25351.900595/2017-10",
+   "interessado": "GPBIO",
+   "assunto": "Resoluções (RDC e duas INs) sobre registro de radiofármacos e insumos radiofarmacêuticos, revisando a RDC 64/2009; substituição da isenção de registro por notificação simplificada",
+   "tema": [
+    "radiofármacos",
+    "medicamentos",
+    "registro",
+    "regulação normativa",
+    "pedido de vista"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "pedido de vista (Alessandra Soares); processo adiado",
+   "resumo_voto": "Relator retorna ao texto da área técnica, troca isenção de registro por notificação simplificada e adia a regulação do uso in house por considerá-la prematura (pedido do GSI/GT-10); parecer da Procuradoria chegou na véspera.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, propõe aprovação das resoluções",
+     "ts": "5:01:02",
+     "justificativa": "isenção de registro seria prematura (nem dipirona tem); notificação simplificada resguarda qualidade e segurança",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "pede vista",
+     "ts": "5:08:20",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.7",
+   "ts": "5:08:31",
+   "processo": "25351.926902/2015-81 (aprox.)",
+   "interessado": "Coordenação da Farmacopeia Brasileira",
+   "assunto": "RDC que atualiza a lista das Denominações Comuns Brasileiras (DCB), incluindo 25 novos itens e correções (vacinas covid-19 e outras)",
+   "tema": [
+    "farmacopeia",
+    "DCB",
+    "regulação normativa",
+    "medicamentos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica sem AIR nem consulta pública (baixo impacto), após reunião de especialistas.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "5:09:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "5:13:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:13:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "5:14:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "5:14:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.8/2.5.2",
+   "ts": "5:14:08",
+   "processo": "25351.333639/2014-39 (aprox.)",
+   "interessado": "Indústria de cosméticos; ação civil pública (TRF2)",
+   "assunto": "Desarquivamento de processo regulatório e RDC que obriga descrição da composição em língua portuguesa na rotulagem de cosméticos e produtos de higiene pessoal, em cumprimento de decisão judicial transitada em julgado",
+   "tema": [
+    "cosméticos",
+    "rotulagem",
+    "decisão judicial",
+    "INCI",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (cumprimento de decisão judicial)",
+   "resumo_voto": "Último dia do prazo judicial; relator registra impactos negativos (INCI é padrão internacional, 727 contribuições, 74,75% de impacto negativo) mas aprova por cumprimento; Procuradoria informa recurso negado no TRF2; texto sem previsão de QR Code.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, desarquiva e aprova a RDC por cumprimento de decisão judicial",
+     "ts": "5:16:39",
+     "justificativa": "decisão judicial não admite recurso; ressalva a importância da nomenclatura INCI e os impactos econômicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:27:00",
+     "justificativa": "decisão judicial deve ser acatada; menciona QR code e data matrix como alternativa moderna",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator, discordando do mérito",
+     "ts": "5:28:10",
+     "justificativa": "acompanha por dever de cumprir decisão judicial, embora se posicione contra a proposta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "5:29:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "5:29:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.10",
+   "ts": "5:35:23",
+   "processo": "25351.906335/2019 (aprox.)",
+   "interessado": "GGALI",
+   "assunto": "Instrução normativa que atualiza as listas de constituintes, limites de uso, alegações e rotulagem complementar de suplementos alimentares (IN 28/2018); prazo de adequação ampliado de 12 para 24 meses",
+   "tema": [
+    "suplementos alimentares",
+    "alimentos",
+    "atualização periódica",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Primeira atualização da IN 28/2018 (44 ingredientes, limites mínimos e máximos, 16 alegações, 20 dizeres); consulta pública 786 realizada; Procuradoria dispensada pela minuta padrão; prazo ampliado por causa da pandemia.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "5:36:00",
+     "justificativa": "atualização periódica; prazo maior de adequação por impacto da pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "5:43:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:43:50",
+     "justificativa": "comentário pontual sobre a ordem dos fatores",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "5:44:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "5:44:40",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "ts": "5:44:51",
+   "processo": "25351.936633/2019-17 (aprox.)",
+   "interessado": "Senado Federal; PL 5.158/2019 (canabidiol no SUS)",
+   "assunto": "Manifestação da Anvisa sobre o PL 5.158/2019, que obriga o SUS a fornecer medicamentos com canabidiol (e emenda Mara Gabrilli ampliando para cannabis); posição: fora da competência da Anvisa",
+   "tema": [
+    "cannabis",
+    "canabidiol",
+    "manifestação legislativa",
+    "SUS",
+    "medicamentos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (manifestação: matéria fora de competência da Anvisa)",
+   "resumo_voto": "Relatora: fornecimento pelo SUS compete ao Ministério da Saúde (CONITEC); Anvisa deve apenas esclarecer vias de regularização (RDC 26/2014, RDC 327/2019) e que não é preciso restringir ao canabidiol único; Rômison inicialmente defendia posição contrária ao PL e depois concorda com fora de competência.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, fora de competência",
+     "ts": "5:46:10",
+     "justificativa": "coerência com manifestações anteriores; mérito de incorporação é do Ministério da Saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "inicialmente propõe posição contrária ao PL; depois concorda com fora de competência",
+     "ts": "5:51:08",
+     "justificativa": "busca coerência com a RDC 327; ajusta após esclarecimentos de Meiruze",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "fora de competência",
+     "ts": "5:54:30",
+     "justificativa": "Lei 12.401/2011: incorporação de tecnologias é do Ministério da Saúde (CONITEC)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "fora de competência",
+     "ts": "5:57:00",
+     "justificativa": "incorporação de tecnologias é competência do Ministério da Saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "fora de competência (acompanha a relatora)",
+     "ts": "6:03:10",
+     "justificativa": "coerência com a votação da RDC 327/2019",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extra-1",
+   "ts": "6:05:00",
+   "processo": "25351.935163/2020-21 (aprox.)",
+   "interessado": "MAPA (SDA) e Anvisa; agricultores",
+   "assunto": "Referendo da IN conjunta SDA/MAPA/Anvisa 3/2020 (monitoramento e fiscalização do uso e recolhimento de estoques de paraquat), abertura de processo e RDC que altera as RDC 177/2017 e 428/2020 para incluir a soja nas regiões Norte e Nordeste na safra 2020/2021",
+   "tema": [
+    "agrotóxicos",
+    "paraquat",
+    "referendo",
+    "regulação normativa",
+    "soja",
+    "MAPA"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Equívoco de comunicação do MAPA retirou Norte e Nordeste da autorização para soja; correção alinha prazo de 31/03/2021 aos demais; Procuradoria favorável (pareceres 10 e 11/2020).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, referenda a IN, abre o processo e aprova a RDC",
+     "ts": "6:07:05",
+     "justificativa": "corrigir equívoco do MAPA e permitir uso dos estoques remanescentes na soja do Norte e Nordeste",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:17:30",
+     "justificativa": "a inclusão foi pedido do MAPA retirado por equívoco; sem novidade técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "6:18:30",
+     "justificativa": "importância do instrumento para retirar o produto do mercado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "6:19:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:20:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extra-2",
+   "ts": "6:22:30",
+   "processo": "25351.9397/2017 (aprox.)",
+   "interessado": "GGALI; Ministério da Saúde (CGAN)",
+   "assunto": "Abertura de processo regulatório e alteração da RDC 239/2018 para atualizar aditivos autorizados em suplementos para lactentes e crianças de primeira infância (maltodextrina, fosfato de cálcio tribásico, dióxido de silício) ligados à estratégia NutriSUS",
+   "tema": [
+    "suplementos alimentares",
+    "aditivos alimentares",
+    "nutrição infantil",
+    "regulação normativa"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pedido do Ministério da Saúde para viabilizar a compra de micronutrientes em pó; substâncias previstas no Codex Alimentarius.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "6:23:00",
+     "justificativa": "viabilizar o programa NutriSUS de combate à anemia infantil; respaldo no Codex",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:29:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "6:29:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "6:29:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "6:29:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.1",
+   "ts": "6:45:24",
+   "processo": "25992.009103/39 (aprox.)",
+   "interessado": "Casi Química Farmacêutica Indústria e Comércio Ltda.",
+   "assunto": "Recurso administrativo contra decisão da 2ª instância sobre indeferimento de renovação de registro (ausência de DMF do fornecedor do insumo); a relatora propõe não conhecer do pedido por exaurimento da esfera administrativa (decisão de 2014)",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "renovação de registro",
+    "DMF"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade dos votantes (recurso não conhecido; Meiruze impedida)",
+   "resumo_voto": "Empresa percorreu todas as instâncias até 2014; art. 63 IV da Lei 9.784/99 impede conhecimento; sem ilegalidade a justificar revisão de ofício.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relatora, anula a decisão da 2ª instância e não conhece do pedido",
+     "ts": "6:46:00",
+     "justificativa": "exaurimento da esfera administrativa; não há vício de legalidade na decisão de 2014",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "declarou-se impedida",
+     "ts": "6:59:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "6:59:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "6:59:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "6:59:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.2",
+   "ts": "7:00:05",
+   "processo": "25351.200993/2020-17 (aprox.)",
+   "interessado": "Eurofarma Laboratórios S.A. (Belviq, lorcasserina)",
+   "assunto": "Recurso contra a decisão que manteve a RE 928/2020 (recolhimento, suspensão de comercialização e uso do medicamento Belviq por risco de câncer)",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "farmacovigilância",
+    "recolhimento",
+    "obesidade"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Estudo CAMELIA mostrou possível risco de câncer; FDA pediu retirada voluntária; área técnica reavaliou o risco como classe II; medida proporcional e de precaução; Meiruze distingue recurso da suspensão e do cancelamento do registro.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega provimento",
+     "ts": "7:00:15",
+     "justificativa": "princípios da precaução, razoabilidade e proporcionalidade; fabricante retirou o produto nos EUA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "7:20:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:20:20",
+     "justificativa": "distingue a ação sobre suspensão da ação sobre o cancelamento do registro",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:21:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:21:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-Techline",
+   "ts": "7:24:54",
+   "processo": "25759.038525/2004-18 (aprox.)",
+   "interessado": "Techline Comercial Importadora Exportadora e Serviços Ltda.",
+   "assunto": "Recurso contra multa de R$ 4 mil por importação de aparelho de pressão sem anuência (PAF Guarulhos); prescrição intercorrente alegada",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "produtos para saúde",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Sem prescrição intercorrente (tramitações no processo); infração leve; multa dentro dos limites da Lei 6.437/77.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega provimento",
+     "ts": "7:25:51",
+     "justificativa": "não incide prescrição intercorrente; fatos não contestados; multa proporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "7:29:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:29:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:29:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:29:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-Galena",
+   "ts": "7:29:36",
+   "processo": "25379.687049/2010 (aprox.)",
+   "interessado": "Galena Química e Farmacêutica Ltda.",
+   "assunto": "Recurso contra multa dobrada (R$ 6 mil para R$ 12 mil, reincidência) por não cumprir notificação da PAF Guarulhos sobre destinação de carga de extrato seco interditada",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "importação",
+    "insumos farmacêuticos",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "negado provimento (votos dos demais diretores não aparecem na legenda)",
+   "resumo_voto": "Produto declarado como medicamento/insumo sem avaliação de eficácia pela Anvisa (importação proibida); não prosperam os argumentos de prescrição e de manipulação magistral.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega provimento",
+     "ts": "7:29:46",
+     "justificativa": "importação de insumo destinado a medicamento sem eficácia avaliada é proibida; nem alimento nem medicamento",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-Aracatu",
+   "ts": "7:35:32",
+   "processo": "25760.505521/2010 (aprox.)",
+   "interessado": "Empresa de navegação (Aracatu, nome distorcido; navio na rota de Rondônia)",
+   "assunto": "Recurso contra multa de R$ 3 mil dobrada para R$ 6 mil (reincidência) por água imprópria para consumo a bordo (bebedouro sem filtro, contaminação física e coliformes)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "água potável",
+    "embarcações",
+    "portos, aeroportos e fronteiras"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Análise laboratorial insatisfatória (cloro residual, turbidez, coliformes); sem cerceamento de defesa nem prescrição.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega provimento",
+     "ts": "7:35:50",
+     "justificativa": "água imprópria comprovada por análise; atuação sanitária de fronteira é essencial mesmo na pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "7:40:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:40:10",
+     "justificativa": "ressalta a importância da fiscalização sanitária",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:40:40",
+     "justificativa": "cuidar de bebedouro mostra a abrangência da agência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:41:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-resíduos oleosos",
+   "ts": "7:42:01",
+   "processo": "25741.5375.34/2010-21 (aprox.)",
+   "interessado": "Empresa de coleta de resíduos oleosos (nome distorcido), Imbituba/SC",
+   "assunto": "Recurso contra multa de R$ 18 mil por prestar serviço de coleta de resíduos oleosos em área aeroportuária sem autorização de funcionamento (RDC 345/2002 e RDC 56/2008)",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "resíduos",
+    "portos, aeroportos e fronteiras",
+    "autorização de funcionamento"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Sem prescrição; competência da Anvisa em portos e aeroportos inclui gerenciamento de resíduos sólidos; juros de mora não aplicados, só correção monetária.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega provimento",
+     "ts": "7:42:30",
+     "justificativa": "exercício regular do poder de polícia; AFE é exigível em portos e aeroportos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "7:49:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:49:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:49:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:49:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-Transpetro",
+   "ts": "7:50:00",
+   "processo": "25751.339.12/2011-44 (aprox.)",
+   "interessado": "Petrobras Transporte S.A. (Transpetro)",
+   "assunto": "Recurso contra multa de R$ 18 mil dobrada para R$ 36 mil (reincidência) por contratar, no porto de Rio Grande/RS, empresa de limpeza e desinfecção sem autorização de funcionamento",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "portos, aeroportos e fronteiras",
+    "autorização de funcionamento"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Contratante responde pela contratada sem AFE; sem prescrição intercorrente; dosimetria dentro da Lei 6.437/77.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega provimento",
+     "ts": "7:52:17",
+     "justificativa": "responsabilidade da contratante; multa proporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "7:56:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "7:56:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "7:56:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "7:57:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-Lavilabor",
+   "ts": "7:57:42",
+   "processo": "25351.158165/2019-74 (aprox.)",
+   "interessado": "Lavilabor Produtos Naturais Ltda.",
+   "assunto": "Recurso contra decisão que não conheceu, por intempestividade, de recurso contra indeferimento de petição de registro de novos alimentos (suplemento)",
+   "tema": [
+    "recursos administrativos",
+    "alimentos",
+    "registro de novos alimentos",
+    "intempestividade"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — negado provimento por intempestividade",
+   "resumo_voto": "Recurso de 1ª instância protocolado 44 dias após a publicação; prazo encerrou em 15/2020 (art. 88 RDC 266/2019); preclusão administrativa.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, conhece e nega provimento por intempestividade",
+     "ts": "7:58:00",
+     "justificativa": "preclusão administrativa; sem ato ilegal a revisar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "8:02:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "8:02:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "8:02:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "8:02:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x-Sumitomo",
+   "ts": "8:02:52",
+   "processo": "25351.423042/2010-71 (aprox.)",
+   "interessado": "Sumitomo Chemical do Brasil Representações Ltda. (sustentação oral)",
+   "assunto": "Recurso contra indeferimento de petição de avaliação toxicológica de produto formulado com ingrediente ativo já registrado (agrotóxico), por não cumprimento de exigência técnica; pedido protocolado em 2010 e exigência emitida só em 2019",
+   "tema": [
+    "recursos administrativos",
+    "agrotóxicos",
+    "toxicologia",
+    "exigência técnica",
+    "sustentação oral",
+    "RDC 204/2005"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "negado provimento por maioria (3 x 2); relator vencido",
+   "resumo_voto": "Relator reconhece que a exigência foi enviada à caixa postal conforme a RDC 204 mas que 9 anos de inércia da Anvisa e o prazo de 30 dias do Decreto 4.074 tornam razoável devolver à área técnica; Meiruze e Alessandra votam pelo não provimento por coerência com decisões que mantiveram o prazo; Barra Torres desempata acompanhando a área técnica.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, dá provimento e devolve o processo à área técnica",
+     "ts": "8:12:47",
+     "justificativa": "razoabilidade e proporcionalidade; 9 anos sem análise; evitar novo protocolo e taxas; ressalta responsabilidade da empresa na gestão da caixa postal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator (vencido)",
+     "ts": "8:19:00",
+     "justificativa": "processo parado 9 anos; razoabilidade; empresa tem responsabilidade pela caixa postal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "diverge; nega provimento (vencedora)",
+     "ts": "8:20:30",
+     "justificativa": "RDC 204 aplicável; empresa deve gerir a caixa postal; sugere priorização de processos já avaliados pelo MAPA",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "diverge; nega provimento (vencedora)",
+     "ts": "8:27:53",
+     "justificativa": "coerência com caso de empresa menor indeferida por um dia de atraso; prazo é prazo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "diverge do relator; nega provimento (voto de desempate)",
+     "ts": "8:29:30",
+     "justificativa": "primeira vez em que o voto da presidência define o resultado; acompanha a área técnica e a regra de prazos fixados",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1",
+   "ts": "8:31:01",
+   "processo": "25013.246/75 (aprox.)",
+   "interessado": "Casi Química Farmacêutica Indústria e Comércio Ltda. (sustentação oral)",
+   "assunto": "Recurso contra indeferimento da renovação de registro de medicamento (Termoprin, dipirona) por descumprimento de exigência (prazo de 120 dias; alegação de 180 dias e de nulidade de intimação)",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "renovação de registro",
+    "exigência técnica",
+    "sustentação oral"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Prazo de 180 dias da Lei 6.360/76 se refere ao registro inicial; renovação segue a RDC 204/2005 (120 dias); responsabilidade pela caixa postal é da empresa.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "8:33:30",
+     "justificativa": "cumprimento do prazo regulatório de 120 dias; formalidade imperativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "8:38:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "8:38:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a relatora",
+     "ts": "8:38:20",
+     "justificativa": "prazo é prazo; sugere que a agência reveja o prazo de cumprimento de exigência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "8:38:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2",
+   "ts": "8:39:13",
+   "processo": "25351.055517/2015-24 (aprox.)",
+   "interessado": "TV SBT Canal 4 de São Paulo S.A.",
+   "assunto": "Recurso contra multa de R$ 150 mil por propaganda irregular de produto (alegação terapêutica sem registro); recurso não conhecido por intempestividade na 1ª instância",
+   "tema": [
+    "recursos administrativos",
+    "fiscalização e sanções",
+    "propaganda de produtos",
+    "intempestividade"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade — negado provimento (intempestividade)",
+   "resumo_voto": "Prazo de 20 dias contados da ciência; recurso protocolado fora do prazo; mantida multa de R$ 150 mil.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, conhece e nega provimento por intempestividade",
+     "ts": "8:39:48",
+     "justificativa": "protocolo fora do prazo do art. 30 da Lei 6.437/77",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "8:43:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "8:43:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "8:43:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "8:43:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.1-Diffucap",
+   "ts": "8:43:57",
+   "processo": "25000.027093/97-19 (aprox.)",
+   "interessado": "Diffucap Chemobrás Química e Farmacêutica Ltda.",
+   "assunto": "Recurso contra indeferimento de registro de medicamento (itraconazol) por falta de bioequivalência e estudo de estabilidade",
+   "tema": [
+    "recursos administrativos",
+    "medicamentos",
+    "bioequivalência",
+    "registro"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Empresa não apresentou estudo de bioequivalência aprovado; alta variabilidade do fármaco pode ser tratada com mais voluntários ou bioequivalência escalonada; sem razões para reformar a decisão.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "8:44:10",
+     "justificativa": "falta de comprovação de bioequivalência; alternativas técnicas existem",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "8:49:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "8:49:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "8:50:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "8:50:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.x-Titan",
+   "ts": "8:52:06",
+   "processo": "(aprox.) renovação de registro de produto fumígeno",
+   "interessado": "Empresa importadora de produto fumígeno Philips Titan chocolate (nome da empresa não identificado; sustentação oral)",
+   "assunto": "Recurso contra indeferimento de renovação de registro de produto fumígeno por ausência de averbação de contrato de licenciamento de marca no INPI (art. 6º III da RDC 26/2018)",
+   "tema": [
+    "recursos administrativos",
+    "produtos fumígenos",
+    "tabaco",
+    "registro",
+    "propriedade industrial",
+    "sustentação oral"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Declaração de empresa dispensa anexar certificado, mas a consulta mostrou protocolo no INPI posterior à decisão de 1ª instância; simplificação administrativa pressupõe veracidade da declaração.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "8:55:36",
+     "justificativa": "simplificação é via de mão dupla: a empresa declarou ter averbação que não existia à época",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "9:04:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "9:04:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "9:04:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "9:04:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.5.x-DKT",
+   "ts": "9:06:18",
+   "processo": "25351.402440/2019 (aprox.) e outros 2",
+   "interessado": "DKT do Brasil Produtos de Higiene (três processos)",
+   "assunto": "Recursos contra indeferimento de renovação de Certificação de Boas Práticas de Fabricação (CBPF) de produtos para saúde, protocolada fora do prazo (159 dias antes do vencimento)",
+   "tema": [
+    "recursos administrativos",
+    "produtos para saúde",
+    "boas práticas de fabricação",
+    "CBPF"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade — negado provimento",
+   "resumo_voto": "Petição protocolada fora da janela de 270 a 180 dias da RDC 39/2013; empresa sem CBPF válido desde 26/06/2019.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "9:06:30",
+     "justificativa": "petição fora do prazo; ausência de CBPF válido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "9:09:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "9:09:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "9:10:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "9:10:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.3.3",
+   "ts": "9:10:55",
+   "processo": "25351.923723/2020 (aprox.)",
+   "interessado": "Ministério da Saúde (vacina DTPa tríplice acelular pediátrica, OPAS)",
+   "assunto": "Pedido de revisão (recebido como reconsideração) da decisão que não liberou o termo de guarda e responsabilidade da vacina DTPa após registro de temperatura de 2 a 39,9 °C",
+   "tema": [
+    "vacinas",
+    "importação",
+    "excursão de temperatura",
+    "Ministério da Saúde",
+    "reconsideração"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "aprovado por unanimidade — procedente (libera o termo de guarda)",
+   "resumo_voto": "Fato novo: parecer da OPAS mostrou que a temperatura de 39,9 °C era do monitor externo; máxima interna 8,1 °C; 8.950 doses podem ser liberadas. Procurador sugere tratar como pedido de reconsideração (revisão de ato só cabe em processo sancionador).",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, julga procedente o pedido",
+     "ts": "9:11:55",
+     "justificativa": "nova informação mostra ausência de excursão relevante; estudo da Sanofi admite até 24 °C por 3 meses",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "9:17:00",
+     "justificativa": "ressalva o esclarecimento sobre monitores interno e externo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "9:18:30",
+     "justificativa": "relevância para a saúde pública da liberação das vacinas",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "9:19:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "9:20:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.4.3.1",
+   "ts": "9:23:34",
+   "processo": "25000.120917/2019-83 (aprox.)",
+   "interessado": "Ministério da Saúde (vacina pentavalente acelular Pentaxim, OPAS)",
+   "assunto": "Pedido de revisão de ato: dispensa excepcional da declaração do detentor de regularização (DR) para importação da vacina pentavalente acelular",
+   "tema": [
+    "vacinas",
+    "importação",
+    "declaração do detentor de regularização",
+    "Ministério da Saúde",
+    "revisão de ato"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade — improcedente",
+   "resumo_voto": "Revisão de ato só cabe em processo sancionador (art. 65 Lei 9.784); sem ilegalidade na decisão anterior; o Ministério informou que a empresa já emitiu a declaração e deve protocolar nova solicitação; Meiruze já havia sido favorável à excepcionalidade no voto vencido anterior.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, julga improcedente o pedido de revisão",
+     "ts": "9:24:23",
+     "justificativa": "procuradoria entende incabível a revisão; a empresa emitiu a declaração, bastando nova solicitação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "9:30:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "9:30:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "9:30:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "9:30:50",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.2.1.3 — recurso da empresa As Ervas Curam",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado de pauta pela relatora",
+   "ts": "0:07:24"
+  },
+  {
+   "item": "4.2.2.1 — recurso da empresa Carta Goiás",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado de pauta pela relatora",
+   "ts": "0:07:29"
+  },
+  {
+   "item": "3.5.1 — recurso de empresa de comércio e importação (nome distorcido na legenda)",
+   "relator": "Rômison Mota",
+   "motivo": "retirado de pauta pelo relator",
+   "ts": "0:14:12"
+  },
+  {
+   "item": "4.2.2 — outro item retirado de pauta pela diretora Alessandra Soares (anunciado perto do fim)",
+   "relator": "Alessandra Soares",
+   "motivo": "retirado de pauta",
+   "ts": "9:10:44"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com ruído grave: números de processo, nomes de empresas e numeração de itens da pauta estão parciais ou distorcidos (marcados como aprox.); ids de alguns itens são descritivos.",
+  "Presidente da sessão: Barra Torres, citado na legenda como diretor-presidente (presidente substituto até 04/11/2020 segundo mandatos.json); confiança média na atribuição de votos finais.",
+  "Votos de seguidores (acompanha o relator) têm ts aproximados e confiança média; em vários itens a legenda trunca a chamada nominal.",
+  "No item Galena, a legenda não registra os votos dos demais diretores; o resultado é registrado só como negado provimento pelo relator.",
+  "Itens 3.3.2 (sigilo) e o sigilo de Rômison: só o requerimento é público, sem identificação das empresas.",
+  "Parte reservada (sigilosa) ao final não analisada; nenhum voto público nela.",
+  "Item 2.4.3: voto de Rômison Mota na etapa de vista não identificado na legenda."
+ ]
+}

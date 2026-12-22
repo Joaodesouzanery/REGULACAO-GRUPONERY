@@ -1,0 +1,965 @@
+{
+ "meta": {
+  "video_id": "F84CJUgxIrc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:42); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "11",
+  "data": "2023-08-02",
+  "formato": "presencial/transmissão ao vivo (YouTube)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Alex Campos",
+   "Rômison Mota",
+   "Daniel Meirelles"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "11ª Reunião Ordinária Pública da Dicol 2023, aberta às 14h35 e encerrada às 19h07; intervalo de cerca de 15 min, retomada às 16h22; 370 espectadores no início e 40 no encerramento.",
+   "Abertura: exoneração a pedido do secretário-executivo da CMED e indicação, aprovada por unanimidade pela Dicol, de Daniela Marreco (servidora, adjunta da 3ª Diretoria) para a secretaria-executiva; todos os diretores a cumprimentam.",
+   "Ordem de votação dos diretores: Daniel Meirelles, Rômison Mota, Alex Campos, Meiruze Freitas e por último o Presidente, quando não é relator.",
+   "Itens 2.3.x e 2.4.x tratam de consultas públicas e normas dos mesmos processos dos itens 2.1.x; chamados em conjunto.",
+   "Recursos administrativos da pauta foram julgados em circuito deliberativo (fora da transmissão); ao final da sessão, a Dicol aprova levar efeitos suspensivos e revisões de ato também ao circuito deliberativo.",
+   "Itens 3.3.11 P1/P2 e 3.5.1 P1/P2 apreciados em sigilo, sem transmissão."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Alterações de pauta",
+   "ts": "0:46:00",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da pauta com alterações: retirada de itens (2.5.1 pelo Presidente; 2.1.4 e 2.4.4 por Meiruze Freitas; 2.1.7, 2.1.8, 2.3.5, 2.4.6, 3.3.1 P1 e 3.3 P1.2 por Alex Campos) e inclusão, a pedido de Rômison Mota, da abertura de processo regulatório para alterar a RDC 768/2022 (rotulagem de medicamentos)",
+   "tema": [
+    "institucional",
+    "pauta",
+    "regulação normativa",
+    "rotulagem de medicamentos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Antes da pauta, o Presidente registra a exoneração a pedido do secretário-executivo da CMED e a indicação aprovada por unanimidade de Daniela Marreco (adjunta da 3ª Diretoria) para o cargo; todos os diretores a elogiam. Rômison Mota pede inclusão da abertura do processo regulatório de alteração da RDC 768/2022, que por lapso não fora pautada.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "aprova a alteração da pauta",
+     "ts": "1:13:16",
+     "justificativa": "aprova a pauta alterada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "aprova a alteração da pauta",
+     "ts": "1:13:24",
+     "justificativa": "proponente da inclusão do processo regulatório da RDC 768/2022",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "aprova a alteração da pauta",
+     "ts": "1:13:56",
+     "justificativa": "retirou 2.1.7, 2.1.8, 2.3.5, 2.4.6, 3.3.1 P1 e 3.3 P1.2",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprova a alteração da pauta",
+     "ts": "1:14:18",
+     "justificativa": "retirou 2.1.4 e 2.4.4",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova a alteração da pauta; retira o item 2.5.1",
+     "ts": "1:14:30",
+     "justificativa": "retirada do 2.5.1 para maiores diligências e retorno de vista dos autos",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "Requerimentos de sigilo",
+   "ts": "1:14:35",
+   "processo": "",
+   "interessado": "Itens 3.3.11 P1, 3.3.11 P2, 3.5.1 P1, 3.5.1 P2 e 5.4.1 P1",
+   "assunto": "Votação dos requerimentos de sigilo: itens 3.3.11 P1 e P2 (relator Alex Campos), 3.5.1 P1 e P2 (relator Daniel Meirelles) apreciados em sigilo; o item 5.4.1 P1 (relator Rômison Mota) teve o pedido de sigilo da empresa não acatado, sendo apreciado em sessão pública",
+   "tema": [
+    "institucional",
+    "sigilo",
+    "itens sigilosos"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "sigilo aprovado por unanimidade para 3.3.11 P1/P2 e 3.5.1 P1/P2; pedido de sigilo do 5.4.1 P1 rejeitado por unanimidade",
+   "resumo_voto": "Os relatores dos itens 3.3.11 e 3.5.1 acataram os pedidos de sigilo; Rômison Mota não acatou o da empresa no 5.4.1 P1. Os demais acompanharam os relatores em cada votação. Os itens em sigilo não foram transmitidos.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha os relatores (aprova sigilo 3.3.11 P1/P2 e 3.5.1 P1/P2; rejeita o do 5.4.1 P1)",
+     "ts": "1:14:41",
+     "justificativa": "relator dos itens 3.5.1 P1 e P2, nos quais pediu/acatou o sigilo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha os relatores",
+     "ts": "1:14:45",
+     "justificativa": "relator do 5.4.1 P1, onde não acatou o sigilo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha os relatores",
+     "ts": "1:14:54",
+     "justificativa": "relator dos itens 3.3.11 P1 e P2, nos quais pediu sigilo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha os relatores",
+     "ts": "1:15:01",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha os relatores",
+     "ts": "1:15:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3, 2.3.2 e 2.5.3",
+   "ts": "1:17:40",
+   "processo": "",
+   "interessado": "GGALI/Gerência-Geral de Alimentos",
+   "assunto": "Abertura única de processo administrativo de regulação para atualizar as listas de aditivos alimentares e coadjuvantes de tecnologia; consulta pública (60 dias) de instrução normativa que altera a IN 211/2023; e delegação de competência à GGALI para aprovar monocraticamente a abertura de consultas públicas dessas atualizações periódicas, com dispensa de AIR (convergência Mercosul)",
+   "tema": [
+    "alimentos",
+    "aditivos alimentares e coadjuvantes de tecnologia",
+    "regulação normativa",
+    "consulta pública",
+    "Mercosul",
+    "dispensa de AIR",
+    "delegação de competência"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica das listas de aditivos amparada em projeto de alteração das Resoluções GMC Mercosul 50/1997 e 9/2007; dispensa de AIR por convergência a padrões internacionais; delegação semelhante à já dada à GGTOX para agrotóxicos; CP de 60 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova abertura, CP de 60 dias, dispensa de AIR e delegação de competência",
+     "ts": "1:18:45",
+     "justificativa": "delegação agiliza o andamento e a deliberação final continua com a Dicol; convergência Mercosul",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha integralmente",
+     "ts": "1:27:05",
+     "justificativa": "delegação para a consulta agiliza o processo regulatório e concentra a Diretoria na fase de aprovação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:27:58",
+     "justificativa": "delegação de competência traz eficiência, como na GGTOX",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "1:28:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:28:30",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.5 e 2.3.4",
+   "ts": "1:28:58",
+   "processo": "",
+   "interessado": "GGMED/Gerência-Geral de Medicamentos",
+   "assunto": "Abertura de processo regulatório e consulta pública (15 dias) de RDC que altera a RDC 73/2016 (alterações pós-registro de medicamentos sintéticos e semissintéticos novos ou inovadores), para convergência com a RDC 753/2022, com dispensa de AIR",
+   "tema": [
+    "medicamentos",
+    "pós-registro",
+    "regulação normativa",
+    "consulta pública",
+    "dispensa de AIR",
+    "convergência regulatória"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ajuste pontual para alinhar a RDC 73 à abordagem conceitual da RDC 753/2022 (via de desenvolvimento, dados de literatura e vida real); dispensa de AIR por redução de exigências, dispensa de CP pedida pela área mas relatora propõe CP de 15 dias por transparência; relatoria sorteada a seguir.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova abertura com dispensa de AIR e CP de 15 dias",
+     "ts": "1:29:28",
+     "justificativa": "evitar requisitos diferentes para situações iguais entre registro e pós-registro; ampliar acesso e reduzir custos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:41:54",
+     "justificativa": "tema de relevância e urgência; já há relatos no radar da vigilância",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "1:42:22",
+     "justificativa": "RDC 753 foi a mudança de registro; natural aplicar ao pós-registro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relatório",
+     "ts": "1:42:38",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:42:55",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.6 e 2.4.5",
+   "ts": "1:43:46",
+   "processo": "",
+   "interessado": "GGALI",
+   "assunto": "Abertura única de processo regulatório e instrução normativa que altera a IN 162/2022 (IDA, DRfA e limites máximos de resíduos de insumos farmacêuticos ativos de medicamentos veterinários em alimentos de origem animal), com dispensa de AIR e de consulta pública",
+   "tema": [
+    "alimentos",
+    "medicamentos veterinários",
+    "resíduos (LMR)",
+    "regulação normativa",
+    "dispensa de AIR",
+    "dispensa de consulta pública",
+    "MAPA"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Atualização periódica da lista de IFAs veterinários (inclusão da nota para testosterona e do enxofre, entre outras); diálogo setorial prévio com mais de 150 participantes; dispensa de AIR por baixo impacto e de CP por improdutividade; PF atestou juridicidade.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:44:19",
+     "justificativa": "proteção da saúde, redução de barreiras técnicas e segurança jurídica ao setor; área técnica da GGALI elogiada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "1:52:49",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatoria",
+     "ts": "1:53:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "1:53:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "1:53:38",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.9 e 2.3.8",
+   "ts": "1:54:15",
+   "processo": "",
+   "interessado": "GGCOS/Gerência-Geral de Cosméticos e Saneantes",
+   "assunto": "Abertura de processo regulatório e consulta pública (15 dias) de RDC que altera o art. 24 da RDC 752/2022 para criar petição simplificada de alteração de rotulagem (novas advertências e restrições de uso de cosméticos), com dispensa de AIR",
+   "tema": [
+    "cosméticos",
+    "rotulagem",
+    "regulação normativa",
+    "consulta pública",
+    "dispensa de AIR",
+    "simplificação"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mais de 6.000 registros ativos anteriores à RDC 752 precisarão adequar a rotulagem; petição simplificada reduz carga administrativa da GGCOS sem aumentar risco; relatoria sorteada ao próprio Alex Campos.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova abertura e CP de 15 dias",
+     "ts": "1:55:11",
+     "justificativa": "reduzir carga administrativa e direcionar a equipe a atividades de maior risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra a posição do relator",
+     "ts": "1:59:30",
+     "justificativa": "eficiência: risco maior e menor na mesma fila não segue lógica regulatória",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto do relator",
+     "ts": "2:00:25",
+     "justificativa": "equipe da GGCOS reduzida mas produtiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "2:00:56",
+     "justificativa": "simplificação e eficiência regulatória; reduzir cargas desnecessárias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente",
+     "ts": "2:01:22",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.10 e 2.4.7",
+   "ts": "2:02:13",
+   "processo": "",
+   "interessado": "GGCOS",
+   "assunto": "Abertura de processo regulatório e RDC que altera a RDC 530/2021 (lista de substâncias proibidas e de componentes de fragrâncias em cosméticos) para internalizar a Resolução GMC Mercosul 35/2022, corrigindo duplicidade da linha 105, com dispensa de AIR e de consulta pública",
+   "tema": [
+    "cosméticos",
+    "Mercosul",
+    "internalização de norma",
+    "regulação normativa",
+    "dispensa de AIR",
+    "dispensa de consulta pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mudança burocrática: transfere informações da linha 105 para a linha 49 e reordena a linha 106; dispensa de AIR e CP por eficiência; sugestões da procuradoria acolhidas.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "2:03:01",
+     "justificativa": "alteração burocrática que simplifica; dá sequência ao Mercosul",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "2:06:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:06:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:06:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "2:07:03",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1.12",
+   "ts": "2:32:05",
+   "processo": "",
+   "interessado": "GGPAF/Gerência-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegados",
+   "assunto": "Proposta de abertura de processo administrativo de regulação para edição de ato normativo de controle sanitário de aeronaves e aeroportos com foco no risco sanitário, fora da agenda regulatória 2021-2023, com AIR e consulta pública previstas",
+   "tema": [
+    "portos, aeroportos e fronteiras",
+    "controle sanitário de aeronaves e aeroportos",
+    "risco sanitário",
+    "regulação normativa",
+    "agenda regulatória",
+    "AIR"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Quadro de 450 servidores na PAF em queda; 30% recebem abono de permanência; necessidade de inspeção por risco e de colaboração com vigilâncias subnacionais; tema excluído da agenda e retomado por urgência; relatoria a ser sorteada depois da instrução.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova abertura fora da agenda regulatória",
+     "ts": "2:32:05",
+     "justificativa": "problema regulatório: demanda crescente de inspeções diante de quadro de pessoal escasso e métodos superados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:44:58",
+     "justificativa": "avaliação por risco dá segurança jurídica aos servidores diante da carência de mão de obra",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:46:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:46:35",
+     "justificativa": "parabeniza pela abertura do processo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (declara aprovação unânime)",
+     "ts": "2:46:49",
+     "justificativa": "destaca o risco físico da inspeção em navios fundeados e a perda de servidores por requisições",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.6",
+   "ts": "2:46:57",
+   "processo": "CP 1158/2023",
+   "interessado": "GGALI",
+   "assunto": "Reabertura do prazo da consulta pública 1158 de 24/04/2023 (proposta de RDC sobre comprovação de segurança e autorização de uso de novos alimentos e novos ingredientes) por mais 30 dias, totalizando 120 dias",
+   "tema": [
+    "alimentos",
+    "novos alimentos e ingredientes",
+    "consulta pública",
+    "regulação normativa",
+    "prorrogação de prazo"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A CP ficou aberta de 3/5 a 31/7; entidades de classe pediram mais prazo pela abrangência do escopo; a área técnica considerou a extensão oportunidade para contribuições mais robustas.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova reabertura por 30 dias",
+     "ts": "2:47:19",
+     "justificativa": "pedidos das entidades de classe e escopo amplo; contribuições mais qualificadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "2:49:55",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatoria",
+     "ts": "2:50:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha (agradece a relatoria)",
+     "ts": "2:50:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (declara aprovação unânime)",
+     "ts": "2:50:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "2:50:31",
+   "processo": "",
+   "interessado": "GGCOS",
+   "assunto": "Instrução normativa que altera a IN 69/2020 sobre declaração de «nova fórmula» na rotulagem de produtos de higiene pessoal, cosméticos e perfumes, restringindo a obrigação",
+   "tema": [
+    "cosméticos",
+    "rotulagem",
+    "nova fórmula",
+    "regulação normativa",
+    "simplificação",
+    "desoneração"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A obrigação de «nova fórmula» em qualquer mudança gerava confusão informacional e custo sem alteração da rotulagem; risco de cosméticos menor que o de medicamentos e alimentos; pleito da ABIPLA por tratamento isonômico; processo aprovado na ROP 10/2023 com dispensa de AIR e CP.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:50:31",
+     "justificativa": "tratamento proporcional ao risco sanitário e evitar confusão informacional ao consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha (elogia a rapidez do retorno do processo)",
+     "ts": "2:56:00",
+     "justificativa": "tema caro à GGCOS; equipe de poucos analistas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatoria",
+     "ts": "2:58:30",
+     "justificativa": "necessidade de tratamento célere do tema",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha (aprovação unânime declarada)",
+     "ts": "2:58:40",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha (aprovação unânime declarada)",
+     "ts": "2:58:40",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "2:58:57",
+   "processo": "",
+   "interessado": "GGPAF",
+   "assunto": "Proposta de RDC que dispõe sobre a importação de bens e produtos sujeitos à vigilância sanitária por meio da Declaração Única de Importação (DUIMP)",
+   "tema": [
+    "portos, aeroportos e fronteiras",
+    "importação",
+    "DUIMP / Portal Único de Comércio Exterior",
+    "regulação normativa",
+    "comércio exterior"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Adequação ao Decreto 11.577/2023, que torna o Portal Único obrigatório a partir de 1/3/2024; Anvisa é o principal órgão anuente (380 mil anuências, cerca de 25% das importações, segundo Daniel Meirelles); prazo máximo de 5 dias para liberação de cargas no fluxo regular.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:59:07",
+     "justificativa": "guichê único, eliminação de etapas e foco da fiscalização por risco; reforça necessidade de aprimorar a Portaria 162/2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "3:08:33",
+     "justificativa": "agradece a rapidez; destaca peso da Anvisa no Siscomex e vitória do prazo de 5 dias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente o voto",
+     "ts": "3:10:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "3:10:30",
+     "justificativa": "cumprimenta relatora, Daniel e a equipe de PAF; DUIMP simplifica a importação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha",
+     "ts": "3:14:11",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "ts": "3:14:29",
+   "processo": "",
+   "interessado": "GGCOS",
+   "assunto": "Instrução normativa sobre a declaração de «nova fórmula» na rotulagem de produtos saneantes, revogando a IN 157/2022",
+   "tema": [
+    "saneantes",
+    "rotulagem",
+    "nova fórmula",
+    "regulação normativa",
+    "simplificação"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Obrigação passa a existir só em modificação qualitativa da fórmula ou quando a mudança altere os dizeres de rotulagem; saneantes têm risco menor que medicamentos e alimentos; processo já maduro, relatora defende deliberar abertura e minuta conjuntamente, tema de aprimoramento da Portaria 162/2021.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "3:14:46",
+     "justificativa": "evitar confusão informacional e carga desnecessária; proporcionalidade ao risco",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o voto da relatora",
+     "ts": "3:21:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto da relatoria",
+     "ts": "3:22:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "3:22:21",
+     "justificativa": "avanço importante para a equipe da GGCOS",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "3:23:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4.9 (com item incluído em pauta)",
+   "ts": "3:24:12",
+   "processo": "",
+   "interessado": "Rômison Mota (relator original do marco de rotulagem); ACESSA e Alanac (manifestações orais)",
+   "assunto": "Abertura de processo regulatório (incluída em pauta) e RDC que altera a RDC 768/2022 (regras de rotulagem de medicamentos): ajustes em frases das embalagens primárias (arts. 44 e 45), informações na face frontal de MIPs (indicações e alegações de bula, quantidade total e dosadores, mantida a vedação de figuras anatômicas), restrição da técnica TALL man lettering aos medicamentos de uso restrito a estabelecimento de saúde e apresentações de destinação exclusiva listados na IN 199/2022, e correções pontuais",
+   "tema": [
+    "medicamentos",
+    "rotulagem",
+    "RDC 768/2022",
+    "TALL man lettering",
+    "MIPs",
+    "segurança do paciente",
+    "regulação normativa",
+    "dispensa de AIR",
+    "dispensa de consulta pública",
+    "manifestação oral"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Foram acolhidos, após ofícios inter-entidades e do Sindusfarma, alguns pleitos do setor, rejeitando o retorno de figuras anatômicas; a técnica TALL man fica restrita ao ambiente hospitalar, com monitoramento por grupo multissetorial e Rede Sentinela; dispensa de AIR e CP por já terem sido feitas no processo original; PF Parecer 128/2023.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova abertura e RDC alteradora",
+     "ts": "3:32:15",
+     "justificativa": "ajustes pontuais sem alterar o mérito, em prol da segurança do paciente e do uso correto de medicamentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "4:20:45",
+     "justificativa": "relatoria mantida por coerência processual; oferece a GGMON/Rede Sentinela para avaliar o resultado do uso do TALL man",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha integralmente",
+     "ts": "4:24:08",
+     "justificativa": "homenagem à liderança do relator e ao diálogo com o setor; solução conformadora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha integralmente",
+     "ts": "4:24:50",
+     "justificativa": "a intenção original não era alterar o que podia constar na face frontal dos MIPs; propõe boa prática de devolver pequenos ajustes ao relator original e aprimorar a Portaria 162/2021",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha integralmente a relatoria",
+     "ts": "4:25:27",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.5.2",
+   "ts": "4:33:56",
+   "processo": "",
+   "interessado": "ASREG (Assessoria de Melhoria da Qualidade Regulatória)",
+   "assunto": "Revisão da Portaria 488/2021 sobre competências e procedimentos de revisão e consolidação dos atos normativos inferiores a decreto (Decreto 10.139/2019); retorno de vista da diretora Meiruze Freitas (voto 190/2023, nova minuta de portaria) sobre o voto do relator Barra Torres (130/2023)",
+   "tema": [
+    "institucional",
+    "consolidação normativa",
+    "Decreto 10.139/2019",
+    "regulação normativa",
+    "voto-vista",
+    "retorno de vista",
+    "ASREG"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovada nova minuta da portaria, conforme o voto-vista de Meiruze Freitas, por unanimidade",
+   "resumo_voto": "Na ROP 10 (19/7), com Alex Campos ausente, Rômison acompanhou Meiruze e Daniel acompanhou o relator (empate); a deliberação foi sobrestada. Hoje Barra Torres e Daniel reformam seus votos para acompanhar a vista e Alex também acompanha Meiruze; a nova minuta traz automatização da consolidação, simplificação, ajustes de prazos e monitoramento por etapa.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "voto-vista (retorno): aprova nova minuta de portaria",
+     "ts": "4:34:22",
+     "justificativa": "nova proposta da ASREG reduz sobrecarga e simplifica o fluxo, mantendo o cumprimento do Decreto 10.139/2019",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "reforma o voto de relator e acompanha o voto-vista",
+     "ts": "4:34:30",
+     "justificativa": "não usou o voto de desempate na ROP 10 por ausência de Alex; o período adicional permitiu análise mais ampla",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "reforma o voto anterior e acompanha o voto-vista",
+     "ts": "4:34:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o voto-vista de Meiruze Freitas (voto proferido na ROP 10)",
+     "ts": "4:35:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o voto-vista de Meiruze Freitas",
+     "ts": "4:36:10",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4.3.21",
+   "ts": "4:44:30",
+   "processo": "",
+   "interessado": "Mendel Indústria e Comércio de Equipamentos Médicos Hospitalares Ltda (recorrente)",
+   "assunto": "Retirada do efeito suspensivo de recurso administrativo contra a resolução RE 2003/2023 (publicada em 30/1/2023) que manteve a empresa como insatisfatória em boas práticas de fabricação de dispositivos médicos classes 2 e 3",
+   "tema": [
+    "dispositivos médicos",
+    "boas práticas de fabricação",
+    "recursos administrativos",
+    "efeito suspensivo",
+    "fiscalização e sanções"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatório de inspeção (VISA São José dos Pinhais, out/2022) e reinspeção pela VISA-PR (fev/2023): duas não conformidades parcialmente atendidas e quatro não atendidas; mesmo com termo de compromisso e suspensão voluntária da fabricação das classes 2 e 3, há risco sanitário; mantidos os efeitos da RE.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, retira o efeito suspensivo",
+     "ts": "4:45:01",
+     "justificativa": "não conformidades de BPF podem impactar a segurança e eficácia dos produtos; acompanha a recomendação da GGFIS; efeito suspensivo subverte o propósito da RE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha na íntegra",
+     "ts": "4:48:14",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "4:48:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatoria",
+     "ts": "4:48:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "4:49:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta - circuito deliberativo",
+   "ts": "4:48:37",
+   "processo": "",
+   "interessado": "Diretoria Colegiada (proposta de Daniel Meirelles)",
+   "assunto": "Proposta, feita em questão de ordem por Daniel Meirelles, de passar a julgar efeitos suspensivos e revisões de ato em circuito deliberativo, nos termos do art. 26, par. 2 do Regimento Interno, em vez de em reunião pública; com parecer do procurador-chefe Fabrício Braga",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "circuito deliberativo",
+    "efeito suspensivo",
+    "revisão de ato",
+    "recursos administrativos"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta de coerência: recursos já vão a circuito deliberativo, mas efeitos suspensivos e revisões de ato ocupam a reunião pública; PF vê coerência com o par. 2 do art. 26 e possibilidade de qualquer diretor ou interessado pedir deliberação em reunião pública (RDC 1522/2021, alterada pela RDC 794/2022).",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "proponente, aprova",
+     "ts": "4:48:37",
+     "justificativa": "coerência com o regimento, mais clareza e formalidade, e tempo da Dicol para temas regulatórios",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "5:00:10",
+     "justificativa": "aplicar ao julgamento de efeito suspensivo e revisão de ato o rito já previsto na RDC 1522/2021 para recursos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "4:53:57",
+     "justificativa": "liberar o palco da reunião pública para debates regulatórios, sem prejuízo de trazer a pauta casos excepcionais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "4:57:24",
+     "justificativa": "economia e rapidez, mantendo previsibilidade e transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha (declara aprovado)",
+     "ts": "5:00:30",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.4.1 P1",
+   "ts": "5:01:24",
+   "processo": "",
+   "interessado": "Infan Indústria Química Farmacêutica Nacional S.A. (recorrente; medicamento fitoterápico, nome do produto incerto na legenda)",
+   "assunto": "Revisão de ato: pedido da empresa para rever decisão da Dicol (Aresto 1541/2022) que não conheceu por intempestividade recurso contra o indeferimento da renovação de registro de fitoterápico; sustentação oral do advogado da recorrente",
+   "tema": [
+    "medicamentos fitoterápicos",
+    "revisão de ato",
+    "recursos administrativos",
+    "renovação de registro",
+    "manifestação oral"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator julga improcedente: revisão de ato do art. 65 da Lei 9.784/99 só cabe em processos sancionadores, e o indeferimento de renovação de registro é ato de consentimento, não sanção; não se aplicam prescrição nem decadência; esfera administrativa já exaurida.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, julga improcedente o pedido de revisão de ato",
+     "ts": "5:07:09",
+     "justificativa": "não é processo sancionador; sem prescrição ou decadência; esfera administrativa exaurida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "acompanha o relator",
+     "ts": "5:14:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "5:14:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "5:14:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatoria",
+     "ts": "5:14:59",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.5.1",
+   "relator": "Antonio Barra Torres",
+   "motivo": "maiores diligências e retorno de vista dos autos",
+   "ts": "0:48:30"
+  },
+  {
+   "item": "2.1.4 e 2.4.4",
+   "relator": "Meiruze Freitas",
+   "motivo": "retirados por Meiruze Freitas (sem motivo detalhado)",
+   "ts": "0:52:00"
+  },
+  {
+   "item": "2.1.7 e 2.4.6",
+   "relator": "Alex Campos",
+   "motivo": "retirados por Alex Campos",
+   "ts": "0:56:00"
+  },
+  {
+   "item": "2.1.8 e 2.3.5",
+   "relator": "Alex Campos",
+   "motivo": "retirados por Alex Campos",
+   "ts": "0:56:00"
+  },
+  {
+   "item": "3.3.1 P1 e 3.3 P1.2 (numeração incerta na legenda)",
+   "relator": "Alex Campos",
+   "motivo": "retirados por Alex Campos",
+   "ts": "0:56:00"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes distorcidos (Daniel Meirelles aparece como Daniel Pereira; Rômison como romon/romisson; Meiruze como meiru/meruzzi) e números de processo incompletos; a data da sessão não consta na legenda (dia omitido).",
+  "A data 2023-08-02 é inferida: a 10ª ROP foi em 19/07/2023 e a 12ª em 16/08/2023 (análise U-wyAR27HeE); a legenda diz apenas «agosto de 2023».",
+  "Itens sigilosos 3.3.11 P1/P2 e 3.5.1 P1/P2 (relatores Alex Campos e Daniel Meirelles) não aparecem na transmissão; só os requerimentos de sigilo foram votados em público.",
+  "Itens 2.1.7, 2.1.8, 2.3.5, 2.4.6, 3.3.1 P1 e 3.3 P1.2: numeração dos itens retirados por Alex Campos é lida da legenda e pode estar imprecisa.",
+  "A legenda não traz o minuto de cada voto de quem só acompanha o relator; os ts desses votos são estimados (confiança media/baixa). Nos itens 2.1.5, 2.4.1 e 2.4.2 alguns votos de seguidores não estão audíveis na legenda e foram inferidos da declaração de unanimidade do Presidente.",
+  "No item 2.5.2 os votos de Rômison Mota e Meiruze Freitas refletem o que a secretária-geral e o Presidente relataram da ROP 10; os votos reformados de Barra Torres e Daniel Meirelles foram dados nesta sessão.",
+  "Nome do fitoterápico e de alguns interessados (Infan, Mendel) pode estar grafado de forma imprecisa pela legenda; advogado da Infan citado como Daniel Valano Barros Mour (incerto).",
+  "A numeração oficial dos itens 2.3.x/2.4.x que acompanham os 2.1.x foi agrupada pela leitura da secretária-geral Lilian Pimentel."
+ ]
+}

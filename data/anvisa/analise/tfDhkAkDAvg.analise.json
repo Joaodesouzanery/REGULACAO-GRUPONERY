@@ -1,0 +1,51 @@
+{
+  "meta": {"video_id": "tfDhkAkDAvg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "5ª Reunião Extraordinária Pública (título do vídeo: 5ª Ordinária; tarde)", "data": "2021-03-31", "formato": "presencial/transmissão online",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Rômison Mota", "Alex Campos", "Cristiane Gomes"],
+    "ausentes": [],
+    "observacoes": ["Sessão aberta às 13h36; encerrada às 16h54 (fala de encerramento).", "Dois itens deliberados, ambos por unanimidade: 2.5.1 autorização temporária de uso emergencial da vacina Janssen covid-19 (aprovada) e 2.5.2 pedido do Ministério da Saúde de importação excepcional da vacina Covaxin (negada).", "Rômison Mota votou como diretor substituto supervisionando a 4ª Diretoria.", "O Diretor-Presidente abre a sessão com considerações sobre a pandemia, defesa do trabalho técnico da agência e das medidas de prevenção."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1", "ts": "0:07:16",
+      "processo": "Voto 62/2021 (expediente 1139893/21 citado na legenda; número do processo não claro)", "interessado": "Janssen-Cilag Farmacêutica Ltda",
+      "assunto": "Solicitação de autorização temporária de uso emergencial, em caráter experimental, da vacina Janssen covid-19 (Ad26.COV2.S, dose única)",
+      "tema": ["vacina covid-19", "autorização de uso emergencial", "boas práticas de fabricação", "farmacovigilância", "termo de compromisso"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Autorização condicionada à assinatura de termo de compromisso (dados de estabilidade, comparabilidade entre fabricantes e validação de processo) e publicação do extrato no DOU; benefício superior ao risco, eficácia global cerca de 66,9% em estudo fase 3, plano de gerenciamento de risco e monitoramento pós-autorização.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova com termo de compromisso", "ts": "0:50:56", "justificativa": "avaliação das três áreas técnicas (medicamentos, inspeção, monitoramento) mostra relação benefício-risco favorável; incertezas (estabilidade, comparabilidade, variantes) cobertas por termo de compromisso; quinta vacina contra a covid-19 autorizada pela Anvisa", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora, aprova", "ts": "1:26:01", "justificativa": "análise circunscrita às boas práticas de fabricação das oito plantas, todas verificadas pela Anvisa ou por autoridades do PIC/S; decisão técnica, não burocrática", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha a relatora, aprova", "ts": "1:33:33", "justificativa": "contexto de recrudescimento da pandemia exige resposta ágil e proporcional, com base na técnica e na ciência; vacinas são a forma mais eficaz de prevenção; lotes serão liberados após análise do INCQS", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente a relatora", "ts": "1:55:25", "justificativa": "vacinas são as armas mais eficazes contra a pandemia; Anvisa atuou de forma célere e responsável", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente a relatora (presidente, último voto)", "ts": "1:57:49", "justificativa": "análise de mais de 28 mil páginas, submissão contínua e reuniões prévias com a empresa; certificações de boas práticas concluídas; destaca aprovação condicional da EMA, uso emergencial nos EUA e opinião positiva da OMS", "confianca": "alta"}
+      ]
+    },
+    {
+      "id": "2.5.2", "ts": "2:20:19",
+      "processo": "25351.900810/2021-03 (legenda: 25 35 1.900 81 0/2000 e 21-0 três)", "interessado": "Ministério da Saúde / Precisa Comercialização de Medicamentos (representante da Bharat Biotech)",
+      "assunto": "Solicitação do Ministério da Saúde de autorização excepcional e temporária para importação e distribuição da vacina Covaxin (BBV152), 20 milhões de doses",
+      "tema": ["vacina covid-19", "importação excepcional (Lei 14.124/2021, RDC 476/2021)", "boas práticas de fabricação", "inspeção internacional"],
+      "relator": "Alex Campos", "resultado": "pedido não aprovado (importação negada), por unanimidade",
+      "resumo_voto": "Pedido não cumpriu a Lei 14.124 e a RDC 476: faltaram relatório técnico de avaliação emitido pela autoridade indiana, certificados de liberação de lotes, declaração de farmacovigilância e licença de importação coerente; inspeção da Anvisa na Bharat Biotech (1 a 5/03/2021) apontou não conformidades (12 maiores, 14 menores) e a certificação de boas práticas foi indeferida em 29/03/2021. Novos pedidos podem ser feitos a qualquer tempo.",
+      "votos": [
+        {"diretor": "Alex Campos", "voto": "relator, voto pela não aprovação do pedido", "ts": "2:21:01", "justificativa": "documentação essencial ausente apesar de diligências; incertezas sobre eficácia e segurança; não conformidades de boas práticas (método de potência, inativação viral, esterilidade, pureza); não é avaliação de uso emergencial nem de registro", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha o relator", "ts": "3:00:33", "justificativa": "Lei 14.124 atribui à Anvisa a avaliação; sem os documentos exigidos não há como deferir; compromisso é proteger a saúde com critérios e excepcionalidades necessárias", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente o relator", "ts": "3:02:47", "justificativa": "controle de importações é atribuição da Anvisa; requisitos técnicos mínimos não demonstrados; espera que as exigências sejam superadas", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha integralmente o relator", "ts": "3:04:58", "justificativa": "decisão no sentido da segurança da população; sem porta fechada: adequações às boas práticas ou novo pedido podem ser feitos; a OMS qualifica produtos, não a fábrica", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha o relator (presidente, último voto)", "ts": "3:08:11", "justificativa": "não se trata de uso emergencial nem de registro, mas de importação excepcional; decisão é retrato do momento, novas análises não ficam prejudicadas; inspeção da Anvisa na Índia classificou a empresa em situação de ação oficial", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruidosa (nomes, números e trechos deturpados); o resumo dos votos foi reconstruído do contexto.",
+    "Número do processo do item 2.5.1 não identificado com clareza; 2.5.2 inferido da legenda.",
+    "Cristiane Jordão (como dito na sessão) mapeada para Cristiane Gomes da lista canônica; Rômison Mota atuou como diretor substituto da 4ª Diretoria.",
+    "A lista de falantes do início do .md inclui nomes que não participaram (Renato Porto, Marcus Aurelio Araújo, Marcelo Moreira, Thiago Campos); ignorados como ruído.",
+    "Ordem e minuto dos votos aproximados a partir da legenda; o Diretor-Presidente Antonio Barra Torres vota por último (inferido).",
+    "Título do vídeo diz Ordinária; a fala de abertura diz quinta reunião extraordinária pública."
+  ]
+}

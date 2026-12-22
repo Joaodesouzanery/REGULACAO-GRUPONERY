@@ -1,0 +1,290 @@
+{
+  "meta": {"video_id": "h7gKUznfAP8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª Reunião Ordinária Pública (parte 2)",
+    "data": "2018-11-14",
+    "formato": "presencial",
+    "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente)",
+    "diretores_presentes": ["Jarbas Barbosa", "Fernando Garcia", "William Dib", "Renato Porto", "Alessandra Soares"],
+    "ausentes": [],
+    "observacoes": [
+      "Parte 2: retomada às 14h12 no item 2.3.3; encerrada às 18h20 (ts 4:08:21), seguida de sessão reservada.",
+      "A data do cabeçalho (2018-11-14) parece ser a de publicação do vídeo: o conteúdo cita painel de novos produtos fumígenos em 11 de abril, inspeção de fevereiro e HOP de 13 de março de 2018, sugerindo reunião por volta de março/abril de 2018.",
+      "Renato Porto participa até cerca de 2:34:00 e parece ausentar-se depois (quem avisa que precisa sair às 17h não é identificado com certeza; Renato é citado como justificado em 2:38:07).",
+      "Itens de recurso sem destaque foram votados em bloco; sigilosos e um recurso com requerimento de sigilo vão para a sessão reservada."
+    ]
+  },
+  "itens": [
+    {
+      "id": "2.3.3", "ts": "0:00:11",
+      "processo": "Revisão da RDC 90/2007 (registro de produtos fumígenos derivados do tabaco); CP 314/2017",
+      "interessado": "Setor de tabaco (Abifumo, Philip Morris Brasil, Souza Cruz) e sociedade civil (ACT, Fundação Interamericana do Coração, CETAB/Fiocruz, AMB/Incor, ACT/Projeto, INCA)",
+      "assunto": "Proposta de revisão da RDC 90/2007, com nove sustentações orais; discussão sobre incluir tabaco aquecido e dispositivos eletrônicos (RDC 46/2009)",
+      "tema": ["regulação normativa", "produtos fumígenos / tabaco", "consulta pública", "agenda regulatória", "tabaco aquecido e dispositivos eletrônicos para fumar", "pesquisa científica (RDC 172/2017)"],
+      "relator": "Jarbas Barbosa", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator vota pela aprovação da minuta, com entrada em vigor em 6 de agosto de 2018. A norma trata só de produtos tradicionais; novos produtos (tabaco aquecido, cigarro eletrônico) ficam para a revisão da RDC 46/2009 e para painel técnico em 11 de abril. Prazos de 60 dias (registro) e 120 dias (renovação); alterações significativas de composição e embalagem não poderão ser feitas como renovação. Para importação com fins de pesquisa, aplica-se a RDC 172/2017.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, aprova", "ts": "1:21:36", "justificativa": "separar produtos tradicionais e novos produtos em normas distintas; diálogo transparente com o setor regulado é parte da boa regulação; guias da Anvisa são orientativos e sem caráter normativo", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "1:22:40", "justificativa": "regulamentar com cautela e ouvir todas as partes; pede que a revisão da RDC 46 seja feita em curto prazo", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "1:24:32", "confianca": "alta"},
+        {"diretor": "Renato Porto", "voto": "acompanha o relator, com observações", "ts": "1:24:38", "justificativa": "quer certeza de que não haverá dúvida jurídica entre a norma de pesquisa clínica e a RDC 46 para permitir pesquisa com esses produtos no Brasil", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator, com observações", "ts": "1:26:45", "justificativa": "defende ouvir o setor produtivo, base técnico-científica independente, grupo focal e AIR para a revisão da RDC 46; reconhece dúvidas jurídicas sobre onde tratar o tabaco aquecido; pede pauta rápida", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.3.4", "ts": "1:36:11",
+      "processo": "25351.903457/2018-56 (número lido pela legenda; incerto)",
+      "interessado": "Anvisa (Farmacopeia Brasileira, CTT DCB/FB)",
+      "assunto": "Atualização da lista de Denominações Comuns Brasileiras (DCB) da RDC 64/2012: 18 novas DCB, retificação de cinco, alteração de duas e exclusão de uma",
+      "tema": ["regulação normativa", "farmacopeia brasileira / DCB", "agenda regulatória", "atualização periódica"],
+      "relator": "Alessandra Soares", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Concorda com a atualização proposta pelo CTT DCB/FB e pela Cofarm/Gemed; exclusão de uma DCB não impacta registros de medicamentos.",
+      "votos": [
+        {"diretor": "Alessandra Soares", "voto": "relatora, aprova", "ts": "1:42:10", "justificativa": "concorda com a pertinência técnica da atualização da lista de DCB", "confianca": "alta"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha a relatora", "ts": "1:42:25", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha a relatora", "ts": "1:42:29", "confianca": "media"},
+        {"diretor": "Renato Porto", "voto": "acompanha a relatora", "ts": "1:42:35", "confianca": "media"},
+        {"diretor": "Jarbas Barbosa", "voto": "acompanha a relatora", "ts": "1:42:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2.4.2", "ts": "1:43:06",
+      "processo": "Atualizações periódicas: controle da talidomida/lenalidomida, medicamentos de notificação simplificada, fármacos candidatos à bioisenção",
+      "interessado": "Anvisa",
+      "assunto": "Distribuição por sorteio da relatoria de itens de atualização periódica; relator Renato Porto informa que a lista de medicamentos de notificação simplificada exige consulta pública e revisão da RDC 199/2006",
+      "tema": ["regulação normativa", "agenda regulatória", "atualização periódica", "distribuição de relatoria"],
+      "relator": "Fernando Garcia (relatoria sorteada para fármacos candidatos à bioisenção)", "resultado": "sorteio de relatoria; sem deliberação de mérito",
+      "resumo_voto": "Renato Porto expõe os itens; diretoria propõe divisão igualitária e sorteia: Fernando fica com fármacos candidatos à bioisenção (2.4.2.2). Lista de notificação simplificada não se enquadra em atualização periódica.",
+      "votos": []
+    },
+    {
+      "id": "2.4.3", "ts": "1:47:50",
+      "processo": "Inclusão de monografias de hemocomponentes (concentrado de hemácias, de plaquetas e de granulócitos) na Farmacopeia Brasileira",
+      "interessado": "Anvisa / Ministério da Saúde (sangue e hemoderivados)",
+      "assunto": "Proposta de atualização periódica da Farmacopeia Brasileira com monografias de hemocomponentes; Ministério da Saúde contrário",
+      "tema": ["regulação normativa", "farmacopeia brasileira", "sangue e hemoderivados", "competência regulatória", "agenda regulatória"],
+      "relator": "Jarbas Barbosa", "resultado": "arquivamento aprovado por unanimidade",
+      "resumo_voto": "Vota pelo arquivamento: a Lei 10.205/2001 e pareceres da consultoria jurídica do MS e da Procuradoria afastam a competência da Anvisa para normatizar tecnicamente hemoterapia; componentes sanguíneos não são medicamentos.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, pelo arquivamento", "ts": "1:53:05", "justificativa": "competência é do Sistema Nacional de Sangue, no Ministério da Saúde (Lei 10.205/2001, pareceres da CONJUR/MS e PROCON)", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "1:53:10", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "1:53:15", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "1:53:20", "confianca": "media"},
+        {"diretor": "Renato Porto", "voto": "acompanha o relator", "ts": "1:53:25", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.1", "ts": "1:54:13",
+      "processo": "recurso contra declaração de caducidade do registro do medicamento similar Coaching (número do processo não legível)",
+      "interessado": "Green Pharma Química e Farmacêutica Ltda. (em recuperação judicial)",
+      "assunto": "Recurso contra caducidade do registro por pedido de renovação protocolado fora do prazo (28/6/2013; limite 31/1/2013), julgado em bloco com 3.1.7.2, 3.1.7.3, 3.1.7.4, 3.1.7.8 e item de Fernando Garcia; sustentação oral única da empresa",
+      "tema": ["recursos administrativos", "caducidade de registro", "renovação de registro", "registro de medicamentos", "medicamento similar", "recuperação judicial"],
+      "relator": "Jarbas Barbosa", "resultado": "recurso conhecido e negado (mantida a caducidade); aprovado por unanimidade",
+      "resumo_voto": "Prazo do art. 12 da Lei 6.360/76 foi descumprido por mais de cinco meses; interdição sanitária decorre de infração e não justifica o atraso; ausência de ofício com o motivo não prejudicou a defesa. Tratar a empresa de modo igual ao mercado; recuperação judicial não afasta a lei.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, conhece e nega provimento", "ts": "2:29:00", "justificativa": "descumprimento do prazo legal; tratamento igualitário ao mercado; flexibilizar induziria empresas a se deixar interditar", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "2:37:45", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "2:37:55", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "2:37:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.3", "ts": "1:55:49",
+      "processo": "recurso contra indeferimento da renovação do registro do medicamento similar Coaching",
+      "interessado": "Green Pharma Química e Farmacêutica Ltda.",
+      "assunto": "Primeiro recurso (contra indeferimento de 2012), prejudicado pela caducidade posterior",
+      "tema": ["recursos administrativos", "registro de medicamentos", "perda de objeto"],
+      "relator": "Jarbas Barbosa", "resultado": "extinto sem julgamento do mérito por perda de objeto; aprovado por unanimidade",
+      "resumo_voto": "Com a caducidade mantida em 3.1.7.1, não haveria finalidade prática em julgar o mérito.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, extingue por perda de objeto", "ts": "2:29:52", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "2:37:45", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "2:37:55", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "2:37:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.4", "ts": "1:59:35",
+      "processo": "recurso contra cancelamento do registro do medicamento similar Bacidermina (pomada dermatológica)",
+      "interessado": "Green Pharma Química e Farmacêutica Ltda.",
+      "assunto": "Recurso contra cancelamento do registro, após caducidade por renovação protocolada com mais de um ano de atraso (28/6/2013; limite 21/4/2012)",
+      "tema": ["recursos administrativos", "caducidade e cancelamento de registro", "renovação de registro", "medicamento similar"],
+      "relator": "Jarbas Barbosa", "resultado": "recurso conhecido e negado; aprovado por unanimidade",
+      "resumo_voto": "Prazo legal descumprido; a empresa teve cerca de quatro meses e meio após a retirada dos lacres. Como não exige bioequivalência, a empresa pode pedir novo registro, já com CBPF, em análise breve.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, conhece e nega provimento", "ts": "2:30:13", "justificativa": "tratamento igualitário ao mercado; sugere novo pedido de registro", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "2:37:45", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "2:37:55", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "2:37:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.2", "ts": "1:59:55",
+      "processo": "recurso contra indeferimento da renovação do registro de Bacidermina",
+      "interessado": "Green Pharma Química e Farmacêutica Ltda.",
+      "assunto": "Primeiro recurso (indeferimento de 2012), prejudicado pelo cancelamento posterior",
+      "tema": ["recursos administrativos", "registro de medicamentos", "perda de objeto"],
+      "relator": "Jarbas Barbosa", "resultado": "extinto sem julgamento do mérito por perda de objeto; aprovado por unanimidade",
+      "resumo_voto": "Prejudicado por fato superveniente (cancelamento do registro).",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, extingue por perda de objeto", "ts": "2:31:20", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "2:37:45", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "2:37:55", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "2:37:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.8", "ts": "2:02:41",
+      "processo": "recurso da Green Pharma (terceiro medicamento)",
+      "interessado": "Green Pharma Química e Farmacêutica Ltda.",
+      "assunto": "Recurso do terceiro medicamento: empresa desistiu oralmente durante a reunião (avaliação do administrador judicial: investimento inviável naquele momento)",
+      "tema": ["recursos administrativos", "desistência", "recuperação judicial"],
+      "relator": "Jarbas Barbosa", "resultado": "extinto sem julgamento do mérito por desistência declarada oralmente",
+      "resumo_voto": "Desistência registrada.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, extingue por desistência", "ts": "2:38:27", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.4.7.1", "ts": "2:34:12",
+      "processo": "recurso contra caducidade do registro do medicamento similar Estiranox (RE 75 de 22/4/2014); numeração incerta",
+      "interessado": "Green Pharma Química e Farmacêutica Ltda.",
+      "assunto": "Recurso contra caducidade por renovação protocolada fora do prazo (28/6/2013); relator Fernando Garcia. Empresa pediu manifestação sobre cronograma e proposta de TAC; Jarbas respondeu que a Anvisa não aceita cronograma para prazo legal descumprido e que TAC não é instrumento regulado na agência",
+      "tema": ["recursos administrativos", "caducidade de registro", "renovação de registro", "termo de ajustamento de conduta", "recuperação judicial"],
+      "relator": "Fernando Garcia", "resultado": "recurso conhecido e negado (mantido o cancelamento); aprovado por unanimidade",
+      "resumo_voto": "Prazo do art. 12 da Lei 6.360/76 não foi observado; falta de ofício com o motivo não prejudicou a defesa; mantém a caducidade para as duas apresentações (cápsulas de 100 mg, blísteres de 4 e de 15).",
+      "votos": [
+        {"diretor": "Fernando Garcia", "voto": "relator, conhece e nega provimento", "ts": "2:37:30", "justificativa": "prazo legal descumprido", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "2:37:45", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "2:37:55", "confianca": "media"},
+        {"diretor": "Jarbas Barbosa", "voto": "acompanha o relator", "ts": "2:38:00", "justificativa": "explica que cronograma e TAC não têm previsão normativa e quebrariam o tratamento igualitário", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.6", "ts": "2:38:38",
+      "processo": "indeferimento da renovação do registro do cloridrato de mepivacaína solução injetável (tubete de vidro)",
+      "interessado": "DFL Indústria e Comércio S.A.",
+      "assunto": "Recurso contra indeferimento por pedido de renovação protocolado um dia após o prazo (3/2/2017; limite 2/2/2017) e falta do sumário do RPF/relatório periódico de farmacovigilância; discussão da interpretação do art. 12, par. 6, da Lei 6.360/76 e da competência da unidade de triagem",
+      "tema": ["recursos administrativos", "renovação de registro", "revalidação automática", "farmacovigilância", "registro de medicamentos", "formalismo moderado"],
+      "relator": "Jarbas Barbosa", "resultado": "recurso conhecido e negado; aprovado por unanimidade",
+      "resumo_voto": "A Lei 6.360, o Decreto 8.077/2013 e a RDC 250/2004 fixam o prazo (antecedência mínima de 6 meses); revalidação automática só vale para pedido tempestivo; ausência do RPF é causa independente; a unidade de triagem apenas emitiu o ofício com base em decisão da Gemed (Portaria 610/2017); metilparabeno não é proibido no Brasil e há outros produtos no mercado.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, conhece e nega provimento", "ts": "3:21:30", "justificativa": "prazo é cumprimento, não atraso de um dia; erro do check-list da Anvisa não autoriza flexibilizar a lei; desabastecimento se trata com instrumento excepcional, não com tolerância", "confianca": "alta"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "3:22:32", "confianca": "alta"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "3:22:40", "justificativa": "discorda de ponto de prazo trazido pelo relator e anunciou que tratará disso em outra oportunidade; só acompanha por causa da falta do relatório de farmacovigilância", "confianca": "alta"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "3:23:05", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.7", "ts": "3:23:28",
+      "processo": "indeferimento da renovação do registro de extrato alergênico de ácaros (Aleuroglyphus ovatus)",
+      "interessado": "FDA Allergenic (FD Alergênico) Indústria Farmacêutica Ltda. (RJ)",
+      "assunto": "Recurso contra indeferimento (peticionado em 4/7/2009, indeferido em 25/9/2017) por ausência de CBPF; empresa pede retirada de pauta, pois a inspeção da vigilância estadual do RJ ocorreu em fevereiro e o relatório ainda não saiu",
+      "tema": ["recursos administrativos", "renovação de registro", "boas práticas de fabricação (CBPF)", "produto biológico / extratos alergênicos"],
+      "relator": "Jarbas Barbosa", "resultado": "mantido em pauta, sem decisão nesta sessão (relator vai averiguar com a vigilância estadual do RJ e trazer na próxima reunião)",
+      "resumo_voto": "Relator rebate o argumento de que a situação deve ser avaliada em 2009; cbpf é exigência contínua, notificações já ocorreram em 2011 a 2013 e a empresa teve 2013 a 2017 para regularizar; apesar disso mantém em pauta para apurar a situação oficial.",
+      "votos": [],
+      "ts_decisao": "3:37:30"
+    },
+    {
+      "id": "3.3.7.4", "ts": "3:38:41",
+      "processo": "recurso contra indeferimento do registro de medicamento fitoterápico Ginkgo biloba L., comprimido revestido (expediente 12750.4/16); numeração incerta",
+      "interessado": "Brasterápica Indústria Farmacêutica Ltda.",
+      "assunto": "Indeferimento por terceirização de testes de controle de qualidade em mais de um laboratório (RDC 25/2007, arts. 28 a 30; RDC 26/2014, art. 12); empresa e setor de fitoterápicos pedem flexibilização",
+      "tema": ["recursos administrativos", "medicamentos fitoterápicos", "terceirização de controle de qualidade", "regulação normativa (revisão da RDC 25/2007)"],
+      "relator": "William Dib", "resultado": "conhecido e julgamento sobrestado até a nova norma; sobrestamento estendido a casos semelhantes; aprovado por unanimidade",
+      "resumo_voto": "Dib entende imprudente julgar o mérito enquanto a RDC 25/2007 está em revisão (relatoria de Renato Porto, agenda 2017-2020) e recomenda que as demais diretorias sobrestem processos semelhantes.",
+      "votos": [
+        {"diretor": "William Dib", "voto": "relator, conhece e sobresta o julgamento", "ts": "3:41:41", "justificativa": "revisão em curso da RDC 25/2007; equidade nas decisões da agência", "confianca": "alta"},
+        {"diretor": "Jarbas Barbosa", "voto": "acompanha o relator, com proposta de sobrestar processos semelhantes em todos os gabinetes", "ts": "3:52:37", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "3:52:45", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "3:52:50", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.5.7.1", "ts": "3:53:29",
+      "processo": "recurso contra indeferimento da petição de inclusão de local de fabricação do medicamento Imipenem + cilastatina (pó para solução injetável) (numeração do processo não legível)",
+      "interessado": "União Química Farmacêutica Nacional S.A. (fabricante: Farmalimírio / Limírio Indústria Farmacêutica, GO)",
+      "assunto": "Indeferimento (24/11/2016) porque o CBPF da fabricante venceu em outubro de 2016 durante a análise; decisão judicial exigiu análise em 30 dias",
+      "tema": ["recursos administrativos", "boas práticas de fabricação (CBPF)", "pós-registro", "inclusão de local de fabricação", "registro de medicamentos", "razoabilidade e proporcionalidade"],
+      "relator": "Alessandra Soares", "resultado": "recurso provido; aprovado por unanimidade",
+      "resumo_voto": "O CBPF estava válido ao protocolo, a renovação já havia sido solicitada antes, prazos da primeira instância foram cumpridos e a linha está hoje certificada (válida até 2019); pelos princípios da razoabilidade e proporcionalidade, dá provimento nos termos do parecer da Coare.",
+      "votos": [
+        {"diretor": "Alessandra Soares", "voto": "relatora, dá provimento", "ts": "4:02:22", "justificativa": "razoabilidade e proporcionalidade; CBPF vigente no protocolo; linha hoje certificada", "confianca": "alta"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha a relatora", "ts": "4:02:40", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha a relatora", "ts": "4:02:45", "confianca": "media"},
+        {"diretor": "Jarbas Barbosa", "voto": "acompanha a relatora", "ts": "4:02:55", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.1.7.5 e bloco 3.1.x (Jarbas)", "ts": "4:03:04",
+      "processo": "recursos administrativos sem destaque, relatoria de Jarbas Barbosa (incluindo 3.1.7.5, 3.1.8.1 a 3.1.8.6 e outros)",
+      "interessado": "diversos (não identificados)",
+      "assunto": "Bloco de recursos sem destaque ou sustentação oral: um com provimento (3.1.8.2 ou similar, conforme parecer da Coare) e os demais conhecidos e negados conforme pareceres da Coare, CRPF e Coafi",
+      "tema": ["recursos administrativos", "julgamento em bloco"],
+      "relator": "Jarbas Barbosa", "resultado": "aprovado por unanimidade (um recurso provido, demais negados)",
+      "resumo_voto": "Votos por acatamento dos pareceres da área técnica; numeração dos itens ilegível na legenda automática.",
+      "votos": [
+        {"diretor": "Jarbas Barbosa", "voto": "relator, acata pareceres (um provido, demais negados)", "ts": "4:04:14", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "4:04:24", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "4:04:27", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.3.x (bloco Dib)", "ts": "4:04:50",
+      "processo": "recursos administrativos sem destaque, relatoria de William Dib (3.3.1.1 a 3.3.9.2, e 3.7.2)",
+      "interessado": "diversos (não identificados)",
+      "assunto": "Bloco de recursos sem destaque: conhecidos e negados provimento acompanhando a área técnica; um extinto por perda de objeto",
+      "tema": ["recursos administrativos", "julgamento em bloco"],
+      "relator": "William Dib", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Acompanha a área técnica; um item extinto por perda de objeto.",
+      "votos": [
+        {"diretor": "William Dib", "voto": "relator, conhece e nega provimento (um extinto por perda de objeto)", "ts": "4:05:50", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "4:06:10", "confianca": "media"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "4:06:15", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.4.x (bloco Fernando)", "ts": "4:06:20",
+      "processo": "recursos administrativos sem destaque, relatoria de Fernando Garcia (3.4.3.1 a 3.4.3.4, 3.4.4.1 a 3.4.4.3, 3.4.2.1 a 3.4.2.3 e outros)",
+      "interessado": "diversos (não identificados)",
+      "assunto": "Bloco de recursos sem destaque: conhecidos e negados provimento conforme pareceres; um não conhecido por intempestividade (parecer 43/2018)",
+      "tema": ["recursos administrativos", "julgamento em bloco", "intempestividade"],
+      "relator": "Fernando Garcia", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Acata pareceres da área técnica; um recurso não conhecido por intempestividade.",
+      "votos": [
+        {"diretor": "Fernando Garcia", "voto": "relator, conhece e nega provimento (um não conhecido por intempestividade)", "ts": "4:06:20", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "4:07:16", "confianca": "media"},
+        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "4:07:25", "confianca": "media"},
+        {"diretor": "Jarbas Barbosa", "voto": "acompanha o relator", "ts": "4:07:30", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "3.3.5.10", "ts": "4:07:50",
+      "processo": "recurso sem destaque omitido do bloco de Dib",
+      "interessado": "não identificado",
+      "assunto": "Item 3.3.5.10, acrescentado depois de omitido na leitura do bloco do relator Dib",
+      "tema": ["recursos administrativos"],
+      "relator": "William Dib", "resultado": "conhecido e negado provimento; aprovado por unanimidade",
+      "resumo_voto": "Conhece e nega provimento, acompanhando o parecer da área técnica.",
+      "votos": [
+        {"diretor": "William Dib", "voto": "relator, conhece e nega provimento", "ts": "4:07:58", "confianca": "media"},
+        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "4:08:05", "confianca": "baixa"},
+        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "4:08:10", "confianca": "baixa"},
+        {"diretor": "Jarbas Barbosa", "voto": "acompanha o relator", "ts": "4:08:12", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática: nomes, números de processo e numeração de itens (3.1.7.x, 3.3.x, 3.4.x) saem truncados ou errados; ids marcados com ? ou x são aproximados.",
+    "O .md preparado traz um único marcador de tempo; todos os ts foram obtidos na transcrição JSON e os de quem só acompanha são aproximados (confiança media ou baixa).",
+    "Data do cabeçalho (2018-11-14) provavelmente é a da publicação do vídeo; o conteúdo indica reunião por volta de março/abril de 2018.",
+    "Presidente da sessão: Jarbas Barbosa, tratado como Diretor-Presidente na sessão (conteúdo explícito); isso diverge do mandatos.json (fim 2018-07-19), o que reforça que a reunião é anterior a julho de 2018.",
+    "Renato Porto vota até cerca de 2:34 e parece sair antes do fim (citado como justificado em 2:38:07); não foram atribuídos votos a ele depois disso. Quem avisou que precisava sair às 17h não está claro.",
+    "Item 3.1.7.7 (FDA Alergênicos) ficou sem decisão; item 2.4.2 foi apenas sorteio de relatoria; itens de bloco têm numeração e partes interessadas ilegíveis.",
+    "Em 3.5.7.1 há trecho ambíguo na legenda (Obrigada Renata acompanha) que pode indicar voto de Renato Porto; não registrado por incerteza.",
+    "Itens 3.3.7.4 e 3.4.7.1 têm relator inferido da relatoria dos blocos (Dib e Fernando); id e processo podem estar errados.",
+    "Sustentações orais do item 2.3.3: ACT, Fundação Interamericana do Coração, Abifumo, CETAB/Fiocruz, Philip Morris Brasil, Souza Cruz, AMB/Incor, Projeto IPC Brasil e INCA."
+  ]
+}

@@ -1,0 +1,453 @@
+{
+ "meta": {
+  "video_id": "jBlqtJsZ4so",
+  "fonte": "legenda automática do YouTube (parte 1 da reunião, 0:00 a 2:09); falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4ª ROP 2018 (parte 1)",
+  "data": "2018-11-29",
+  "formato": "presencial, transmitida pela internet",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente; inferido pela abertura e pela relatoria dos itens 3.1.x); Fernando Garcia assume a presidência após a pausa de 1:20:22",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
+   "William Dib",
+   "Renato Porto",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão iniciada às 10h05; parte 1 encerra com pausa para o almoço e retorno às 14h30 (sigilosos e itens restantes na parte 2).",
+   "O presidente se ausentou por volta de 1:20 para reunião no Ministério (excepcionalidade de importação de produto sem registro); Renato Porto se ausentou antes do item 3.4.7.1 (1:58:01).",
+   "Item central: RDC de aprovação condicional (2.1.1), com parecer contrário da procuradoria, aprovada por unanimidade.",
+   "Itens 3.4.7.x finais e itens sigilosos podem continuar na parte 2 (não analisada aqui)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "REQ",
+   "ts": "0:03:44",
+   "processo": null,
+   "interessado": "vários recorrentes (Nestlé Brasil, Allergan, União Química, Luxbiotech, Mila, outros)",
+   "assunto": "Requerimentos de sustentação oral, sigilo e retirada de pauta apreciados antes dos itens; alterações de pauta (item 3.4.7.4 e outro retirados; 3.3.7.1/3.3.7.2 retirados de pauta a pedido da recorrente; 3.2.7.10 mantido em pauta com sustentação oral e em sigilo; sustentações orais deferidas sem sigilo em 2.1.1, 2.2.5, 3.2.7.2, 3.3.9, 2.4.1, 2.7.9, 3.4.8; pedidos intempestivos negados em 3.2.3.1 e 3.2.7)",
+   "tema": [
+    "procedimento da diretoria colegiada",
+    "sustentação oral",
+    "recursos administrativos"
+   ],
+   "relator": "vários (cada relator se posiciona sobre os requerimentos do seu processo)",
+   "resultado": "aprovados por unanimidade, em blocos",
+   "resumo_voto": "Relatores acatam sustentação oral e, em regra, negam sigilo; requerimentos chegados fora do prazo regimental (10h do dia anterior) são negados por intempestividade; os demais diretores acompanham o relator em cada bloco.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator/acompanha relator nos requerimentos",
+     "ts": "0:04:50",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator/acompanha relator nos requerimentos",
+     "ts": "0:06:52",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "relator/acompanha relator nos requerimentos",
+     "ts": "0:07:52",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:06:58",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "ts": "0:13:19",
+   "processo": "Processo de regulamentação nº 008/2018",
+   "interessado": "Diretoria colegiada; sustentações do Sindusfarma/Sindifargo (Marcelo Henrique Soares) e da ANAC (Henrique)",
+   "assunto": "Proposta de RDC sobre diretrizes para aprovação condicional das petições de alteração pós-registro de medicamentos protocoladas antes da vigência da Lei 13.411/2016 (prazo legal de 1 ano vencia em 30/03/2018 segundo a fala do relator)",
+   "tema": [
+    "registro e pós-registro de medicamentos",
+    "regulação normativa (RDC)",
+    "aprovação condicional / Lei 13.411/2016",
+    "fila de análise"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade; incluída solicitação de acompanhamento pela Dgeg/farmacovigilância da execução",
+   "resumo_voto": "Relator discorda do parecer da procuradoria (PGR/AGGEO, parecer nº 2/2018) que recomendou rejeitar a RDC; defende que a aprovação condicional (art. 17-A, §§3º e 4º, Lei 6.360/76) se aplica também ao passivo anterior à lei, por causa do art. 4º da Lei 13.411; norma baseada em confiança e corresponsabilidade do regulado, com monitoramento pós-mercado. Setor pediu ampliar de 60 para 120 dias o prazo do art. 5º e revisar o parágrafo único do art. 9º (análise de amostra em inspeção).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova a RDC",
+     "ts": "0:13:39",
+     "confianca": "alta",
+     "justificativa": "aprovação condicional é decisão final precária e reversível, não simplificação; lei obriga a resolver todo o passivo; exige acompanhamento integrado registro/fiscalização/monitoramento"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:03:17",
+     "confianca": "media",
+     "justificativa": "destaca o pós-mercado como contrapeso e a redução do peso da avaliação documental"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:04:27",
+     "confianca": "baixa",
+     "justificativa": "diz que serão necessárias outras RDCs para pós-mercado e modernização, para evitar filas maiores no futuro"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator (com ressalva de risco)",
+     "ts": "1:04:57",
+     "confianca": "baixa",
+     "justificativa": "manifesta preocupação técnica e de risco sanitário com renovações automáticas; sugere priorizar na avaliação definitiva os processos há mais tempo sem análise; atribuição da fala por falante incerta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:14:12",
+     "confianca": "baixa",
+     "justificativa": "lei obrigou olhar criativo por risco; responsabilidade primária é do fabricante; defende integração pré e pós-mercado; atribuição ao presidente por inferência (última fala antes da proclamação)"
+    }
+   ]
+  },
+  {
+   "id": "2.2.3",
+   "ts": "1:19:37",
+   "processo": null,
+   "interessado": "Gerência de biovigilância (ver legenda)",
+   "assunto": "Proposta de consulta pública para implantação de sistema de biovigilância: relator pede para manter em pauta sem decidir, para incorporar as várias propostas de alteração recebidas; promete trazer a proposta de RDC na reunião seguinte",
+   "tema": [
+    "biovigilância",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "não identificado",
+   "resultado": "mantido em pauta (adiado), sem objeção dos diretores",
+   "resumo_voto": "Adiamento por falta de tempo de analisar as propostas de alteração.",
+   "votos": []
+  },
+  {
+   "id": "2.2.1 e 2.2.2",
+   "ts": "1:24:30",
+   "processo": "Processo de regulamentação nº 13/2018",
+   "interessado": "Gerência de Toxicologia (GGTOX)",
+   "assunto": "Propostas de consulta pública (30 dias) para alterar monografias de dois ingredientes ativos de agrotóxicos na lista da RE 165/2003 (nomes dos ingredientes não legíveis na legenda)",
+   "tema": [
+    "agrotóxicos",
+    "toxicologia",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "não identificado (conduz a sessão após a pausa; provável Fernando Garcia)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova as propostas de consulta pública das monografias, com 30 dias para manifestação.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:26:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:26:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.1.4.1 a 3.1.8.2 (bloco)",
+   "ts": "1:26:46",
+   "processo": null,
+   "interessado": "vários recorrentes",
+   "assunto": "Recursos administrativos em bloco (itens 3.1.4.1 a 3.1.4.4, 3.1.5.1, 3.1.8.1 e 3.1.8.2), relatoria originalmente do Diretor-Presidente e repassada a Fernando Garcia; inclui retificação de voto da ROP 3/2018 para declarar insubsistência de auto de infração sanitária",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "não identificado (relatoria do presidente, repassada a Fernando Garcia)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe os pareceres das coordenações de recursos: conhecer e negar provimento.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:28:07",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:28:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:28:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.x (bloco Renato Porto)",
+   "ts": "1:28:34",
+   "processo": null,
+   "interessado": "vários recorrentes",
+   "assunto": "Bloco de recursos de relatoria de Renato Porto (3.2.1.3, 3.2.2.1 a 3.2.2.4, 3.2.3.x, 3.2.4.x, 3.2.5, 3.2.6, 3.2.7.x): maioria conhecer e negar provimento nos termos de pareceres das coordenações de recursos (cosméticos, medicamentos); 3.2.3.1 conhece e dá provimento para retorno à área técnica; um recurso não conhecido por intempestividade; 3.2.7.3 não conhecido por intempestividade",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acompanha os pareceres técnicos; nega provimento na maioria; um provimento (3.2.3.1, retorno à área técnica).",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova em bloco",
+     "ts": "1:28:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:31:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:31:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:31:17",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.x (bloco William Dib)",
+   "ts": "1:31:30",
+   "processo": null,
+   "interessado": "vários recorrentes",
+   "assunto": "Bloco de recursos de relatoria de William Dib (3.3.4.1, 3.3.4.4, 3.3.4.5, 3.3.5.1, 3.3.5.2: conhecer e negar provimento acompanhando a área técnica; 3.3.8.1 e 3.3.8.2: não conhecer por intempestividade)",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acompanha a área técnica.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, aprova em bloco",
+     "ts": "1:31:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:32:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:32:22",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:32:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.x (bloco Fernando Garcia)",
+   "ts": "1:32:50",
+   "processo": null,
+   "interessado": "vários recorrentes",
+   "assunto": "Bloco de recursos de relatoria de Fernando Garcia (3.4.1.x, 3.4.4.x, 3.4.5.x, 3.4.7.x, 3.4.8.x, 3.4.9.1; inclui multas de R$ 6 mil, R$ 8 mil e R$ 15 mil mantidas, uma multa convertida em advertência (3.4.8.7), extinção por perda de objeto e arquivamentos); 3.2.7.3 lido por último como conheço e nego provimento (parecer 1/2018)",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe os pareceres das coordenações de recursos; um provimento parcial (conversão de multa em advertência).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova em bloco",
+     "ts": "1:32:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:37:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:37:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:37:15",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.3.9.1 e 3.3.9.2",
+   "ts": "1:38:42",
+   "processo": "expedientes 2169294/17 e 2169327/17 (conforme legenda)",
+   "interessado": "JT International / Japan Tobacco (Natural American Spirit Blue e Yellow)",
+   "assunto": "Recursos contra o indeferimento do registro de produtos fumígenos cuja embalagem traz imagem de um indígena com cachimbo (sustentação oral em sessão com sigilo)",
+   "tema": [
+    "produtos fumígenos / tabaco",
+    "registro",
+    "publicidade e embalagem",
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "recurso conhecido e provimento negado; aprovado por unanimidade; determinada medida administrativa quanto à embalagem do Cigarro de Palha (Coronel Palheiro) de outra empresa",
+   "resumo_voto": "Imagem associa o produto a herança cultural e rito, podendo induzir o consumo (Lei 9.294/96, Decreto 2.018/96 alterado pelo Decreto 8.262/2014, RDC 15/2003); registro do INPI tem finalidade distinta; a área técnica deve tomar medidas sobre a outra embalagem apontada pela recorrente (isonomia). Empresa alegou tratamento diferente dado ao Coronel Palheiro.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "1:46:00",
+     "confianca": "alta",
+     "justificativa": "embalagem com índio fumando cachimbo contraria a lei de controle do tabaco; determina medida contra a embalagem do Cigarro de Palha"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:55:19",
+     "confianca": "alta",
+     "justificativa": "exige tratamento isonômico e pede revisão do registro da outra marca"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:56:42",
+     "confianca": "media",
+     "justificativa": "sua preocupação era o tratamento isonômico; pede abertura imediata de processo educativo/de apuração da outra marca"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:56:54",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.1",
+   "ts": "1:57:44",
+   "processo": null,
+   "interessado": "Diffucap Chemobrás Química Farmacêutica Ltda. (similar Ulcestop, lansoprazol)",
+   "assunto": "Recurso contra indeferimento da renovação de registro de medicamento similar por ausência de estudo de bioequivalência (medicamento de referência retirado da lista e novo referência indicado 27 dias antes do indeferimento)",
+   "tema": [
+    "registro de medicamentos",
+    "medicamento similar",
+    "bioequivalência",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "provido; retorna para análise (aprovado, Renato ausente)",
+   "resumo_voto": "Conhece e dá provimento para retornar à análise de todos os requisitos de qualidade e segurança do IFA e do produto; a retirada do referência antes do protocolo justificava exigência ou sobrestamento. Empresa dispensou a palavra.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "2:00:00",
+     "confianca": "alta",
+     "justificativa": "retirada do medicamento de referência da lista tornou o estudo inviável no prazo"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:02:20",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:02:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.7.x (GeoLab)",
+   "ts": "2:03:09",
+   "processo": "expediente 2326087/17 (outro recurso vinculado: 23260 87/17-4)",
+   "interessado": "GeoLab Indústria Farmacêutica S.A. (similar Clone Procordis HCT, candesartana + hidroclorotiazida)",
+   "assunto": "Recurso contra indeferimento parcial de modificação pós-registro, interposto 37 dias após a publicação (intempestivo; art. 15, §3º, Lei 9.782/99 e art. 4º RDC 25/2008, com 30 dias); empresa pede julgamento conjunto com recurso do cancelamento do registro do mesmo produto",
+   "tema": [
+    "pós-registro de medicamentos",
+    "recursos administrativos",
+    "intempestividade"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "voto do relator pelo não conhecimento por intempestividade; relator mantém em pauta para julgamento conjunto com o outro recurso (sem proclamação na parte 1)",
+   "resumo_voto": "Recurso protocolado fora do prazo de 30 dias; empresa (Ubirajara Marques) pede análise conjunta; relator, que também relata o outro recurso, mantém em pauta para julgamento em conjunto.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, não conhece por intempestividade; mantém em pauta para julgamento conjunto",
+     "ts": "2:05:26",
+     "confianca": "media",
+     "justificativa": "prazo findou em 18/10/2017; recurso protocolado em 25/10/2017 segundo a legenda"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3.4.7.4 (pedido de retirada de pauta já ocorrido na ROP anterior, segundo o relator)",
+   "relator": "Fernando Garcia",
+   "motivo": "item já havia sido retirado de pauta; requerimento tratado como intempestivo",
+   "ts": "0:11:49"
+  },
+  {
+   "item": "3.3.7.1 e 3.3.7.2 — recursos com retirada de pauta reiterada pela recorrente",
+   "relator": "William Dib",
+   "motivo": "retirada de pauta acatada pelo relator, ainda que fora dos prazos da Lei 13.411/2016",
+   "ts": "0:10:09"
+  },
+  {
+   "item": "3.2.7.10 — pedido de retirada de pauta negado",
+   "relator": "Renato Porto",
+   "motivo": "mantido em pauta, com sustentação oral e em sigilo",
+   "ts": "0:09:19"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo, de itens (ex.: 3.2.x, 3.4.x) e nomes de empresas são aproximados; a numeração de blocos de recursos foi reconstruída.",
+  "Presidente: a abertura nomeia Jarbas Barbosa Silva Júnior e a relatoria dos itens 3.1.x é do presidente; mandatos.json registra fim legal do mandato em 2018-07-19 (não conferido no DOU) e outras reuniões de nov/2018 têm William Dib como presidente inferido. Atribuição ao presidente com confiança baixa.",
+  "Atribuição das falas longas nos votos de 2.1.1 (Dib, Renato e presidente) é inferida; falantes não rotulados no áudio.",
+  "Trecho 1:20 a 1:24 contém ruído de pausa (conversas fora de microfone) e não foi analisado.",
+  "Votos de blocos de recursos são em bloco; ts aproximados; só deliberações da parte 1 foram registradas.",
+  "Sustentações orais em sigilo (3.3.9) estão no vídeo apesar do rótulo de sigilo; itens restantes dependem da parte 2."
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "_nota": "Controle da diretoria da ANM por cadeira (dez/2026), montado de data/anm/mandatos.json e vacancias.json: Diretor-Geral + 4 diretorias. Cláudio Freire (substituto, 2025–2026) fica fora por não haver fonte da cadeira em que atuou.",
+ "cadeiras": [
+  {
+   "cadeira": "Diretoria-Geral",
+   "ocupantes": [
+    {
+     "nome": "Victor Hugo Froner Bicca",
+     "nome_chave": "Victor Bicca",
+     "tipo": "titular",
+     "inicio": "2018-11-28",
+     "fim_legal": "2022-12-04",
+     "posse": null,
+     "saida": "2022-12-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Mauro Henrique Moreira Sousa",
+     "nome_chave": "Mauro Sousa",
+     "tipo": "titular",
+     "inicio": "2022-12-05",
+     "fim_legal": "2026-12-04",
+     "posse": null,
+     "saida": "2026-12-04",
+     "decreto": "Nomeação: decreto de 25 de abril de 2022 (DOU)",
+     "a_confirmar": true,
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 2",
+   "ocupantes": [
+    {
+     "nome": "Ronaldo Jorge da Silva Lima",
+     "nome_chave": "Ronaldo Lima",
+     "tipo": "titular",
+     "inicio": "2021-08-11",
+     "fim_legal": "2022-12-04",
+     "posse": null,
+     "saida": "2022-12-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Julio César Mello Rodrigues",
+     "nome_chave": "Júlio Rodrigues",
+     "tipo": "substituto",
+     "inicio": "2022-12-05",
+     "fim_legal": null,
+     "posse": null,
+     "saida": "2023-05-08",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Caio Mário Trivellato Seabra Filho",
+     "nome_chave": "Caio Seabra",
+     "tipo": "titular",
+     "inicio": "2023-12-27",
+     "fim_legal": "2026-12-04",
+     "posse": null,
+     "saida": "2026-12-04",
+     "decreto": "Nomeação: decreto de 26 de dezembro de 2023 (DOU)",
+     "a_confirmar": true,
+     "fontes": []
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 3",
+   "ocupantes": [
+    {
+     "nome": "Guilherme Santana Lopes Gomes",
+     "nome_chave": "Guilherme Gomes",
+     "tipo": "titular",
+     "inicio": "2021-08-11",
+     "fim_legal": "2024-12-04",
+     "posse": null,
+     "saida": "2024-12-04",
+     "decreto": null,
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "José Fernando de Mendonça Gomes Júnior",
+     "nome_chave": "José Fernando Gomes",
+     "tipo": "titular",
+     "inicio": "2025-09-01",
+     "fim_legal": "2028-12-04",
+     "posse": null,
+     "saida": null,
+     "decreto": "Nomeação: decreto de 28 de agosto de 2025 (DOU)",
+     "a_confirmar": false,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 4",
+   "ocupantes": [
+    {
+     "nome": "Tasso Mendonça Júnior",
+     "nome_chave": "Tasso Mendonça",
+     "tipo": "titular",
+     "inicio": "2022-04-26",
+     "fim_legal": "2025-12-04",
+     "posse": null,
+     "saida": "2025-12-04",
+     "decreto": "Recondução: decreto de 25 de abril de 2022 (DOU)",
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Fábio Fernando Borges",
+     "nome_chave": "Fábio Borges",
+     "tipo": "substituto",
+     "inicio": "2025-12-05",
+     "fim_legal": null,
+     "posse": null,
+     "saida": null,
+     "decreto": "Decretos de 30/01/2025 (DOU 31/01/2025)",
+     "a_confirmar": true,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719"
+     ]
+    }
+   ]
+  },
+  {
+   "cadeira": "Diretoria 5",
+   "ocupantes": [
+    {
+     "nome": "Roger Romão Cabral",
+     "nome_chave": "Roger Cabral",
+     "tipo": "titular",
+     "inicio": "2022-04-26",
+     "fim_legal": "2025-12-04",
+     "posse": null,
+     "saida": "2025-12-04",
+     "decreto": "Nomeação: decreto de 25 de abril de 2022 (DOU)",
+     "a_confirmar": true,
+     "fontes": []
+    },
+    {
+     "nome": "Luiz Paniago Neves",
+     "nome_chave": "Luís Paniago",
+     "tipo": "substituto",
+     "inicio": "2025-12-05",
+     "fim_legal": null,
+     "posse": null,
+     "saida": null,
+     "decreto": "Decretos de 30/01/2025 (DOU 31/01/2025)",
+     "a_confirmar": true,
+     "fontes": [
+      "https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719"
+     ]
+    }
+   ]
+  }
+ ]
+}

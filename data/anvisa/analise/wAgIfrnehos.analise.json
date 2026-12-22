@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "video_id": "wAgIfrnehos",
+  "fonte": "legenda automática do YouTube; sem marcadores de tempo no .md (ts obtidos de transcricoes/wAgIfrnehos.json, tempo do vídeo); ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª Extraordinária",
+  "data": "2022-08-08",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão extraordinária dedicada à reavaliação toxicológica do carbendazim; pauta alterada para incluir o despacho de revogação (aprovada por unanimidade), tratado em conjunto com o item 2.4.1.",
+   "Alex Campos acumulava a 3ª diretoria (vaga de Cristiane Gomes); em plenário citou que o novo diretor ainda não havia tomado posse.",
+   "Encerrada às 13h11."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.4.1",
+   "ts": "0:28:57",
+   "processo": "25351.xxxxx (legenda ilegível: 25351.194793/2019-57 provável; confirmar)",
+   "interessado": "Força-tarefa para reavaliação toxicológica do carbendazim (sustentação oral: Lídia Cristina Jorge dos Santos); GGTOX/Anvisa; MAPA, IBAMA, Ministério da Saúde",
+   "assunto": "Proposta de RDC que dispõe sobre a proibição do ingrediente ativo carbendazim em produtos agrotóxicos no país e medidas transitórias de mitigação de riscos (reavaliação toxicológica)",
+   "tema": [
+    "agrotóxicos",
+    "reavaliação toxicológica",
+    "proibição de ingrediente ativo",
+    "carbendazim",
+    "regulação normativa (RDC)",
+    "descontinuação gradual / esgotamento de estoque",
+    "saúde do trabalhador",
+    "decisão judicial / ação civil pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade, com acréscimo da medida proposta por Meiruze Freitas (comunicação ao Ministério da Saúde sobre saúde do trabalhador) e vigência imediata na publicação (em vez de 1º de setembro)",
+   "resumo_voto": "Proibição do carbendazim como ingrediente ativo de agrotóxico; classificação toxicológica categoria 1B para mutagenicidade, carcinogenicidade e toxicidade reprodutiva; plano de descontinuação: proibição imediata de importação, 3 meses de produção de formulados, 6 meses de comercialização, 12 meses de exportação, depois destinação adequada; indeferimento automático de pedidos de registro; monografia mantida só para monitoramento de resíduos. Sustentação oral da força-tarefa pediu manutenção para tratamento de sementes ou prazo de 28 meses; a área técnica (Daniel Coradi, GGTOX) apresentou a conclusão (3726s).",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova (voto pela aprovação da RDC)",
+     "ts": "0:29:40",
+     "justificativa": "reavaliação toxicológica concluída: carbendazim presumidamente mutagênico, carcinogênico e tóxico à reprodução, sem limiar seguro de dose; cumpre ação civil pública e prazo de 60 dias; descontinuação gradual (3 meses produção, 6 comercialização, 12 exportação) para evitar incineração",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "vota, acompanha o relator (presidente da sessão)",
+     "ts": "2:33:19",
+     "justificativa": "acompanha a relatoria integralmente, com a medida adicional da diretora Meiruze e a vigência imediata",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator com proposição adicional",
+     "ts": "2:11:37",
+     "justificativa": "voto pelo banimento para fins agrícolas e pelo esgotamento de estoques conforme a área técnica; propõe comunicar a coordenação de saúde do trabalhador do Ministério da Saúde (e MAPA e IBAMA)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:01:44",
+     "justificativa": "acompanha integralmente o voto; destaca a robustez técnica da análise, as diligências a MAPA, Embrapa, IBAMA e Ministério da Saúde e que a agência decide com base em evidências",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "0:28:57",
+   "processo": "Despacho nº 60 de 21/06/2022 (revogação)",
+   "interessado": "Anvisa",
+   "assunto": "Proposta de despacho que revoga o Despacho nº 60 de 21/06/2022, que suspendeu cautelarmente importação, fabricação, comercialização e distribuição do carbendazim (item incluído em pauta pelo diretor Alex Campos e tratado em conjunto com o 2.4.1)",
+   "tema": [
+    "agrotóxicos",
+    "carbendazim",
+    "medida cautelar",
+    "decisão judicial / ação civil pública"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade (votado em conjunto com o 2.4.1)",
+   "resumo_voto": "A RDC substitui a cautelar com proibição definitiva; revogação formal por zelo, orientada pela Procuradoria, para evitar dúvidas sobre os efeitos do despacho e cumprir a decisão judicial.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova (voto pela aprovação da RDC)",
+     "ts": "0:29:40",
+     "justificativa": "voto conjunto com o item 2.4.1 (mesmo processo)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "vota, acompanha o relator (presidente da sessão)",
+     "ts": "2:33:19",
+     "justificativa": "voto conjunto com o item 2.4.1 (mesmo processo)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator com proposição adicional",
+     "ts": "2:11:37",
+     "justificativa": "voto conjunto com o item 2.4.1 (mesmo processo)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:01:44",
+     "justificativa": "voto conjunto com o item 2.4.1 (mesmo processo)",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; número do processo ilegível (provável 25351.xxx/2019-57).",
+  "Texto cita 'Cristiane Jordão' = Cristiane Gomes (nome canônico da lista).",
+  "Antonio Barra Torres presidiu e votou por último, nomeado na abertura; ts dos votos de Torres, Mota e Freitas aproximados.",
+  "Item do despacho de revogação votado em conjunto: votos replicados com confiança baixa.",
+  "Votação de Mota ocorreu antes da proposta adicional de Freitas e foi reafirmada em 2:32:41; vigência imediata aprovada ao final (2:35:21).",
+  "mandatos.json indica início de Daniel Meirelles em 2022-07-25, mas em plenário foi dito que o novo diretor ainda não tomara posse; ele não participou."
+ ]
+}

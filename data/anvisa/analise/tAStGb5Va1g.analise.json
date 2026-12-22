@@ -1,0 +1,415 @@
+{
+ "meta": {
+  "video_id": "tAStGb5Va1g",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7",
+  "data": "2018-11-14",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente, inferido por mandatos.json)",
+  "diretores_presentes": [
+   "William Dib",
+   "Renato Porto",
+   "Fernando Garcia",
+   "Alessandra Soares"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "7ª Reunião Ordinária Pública de 2018, parte 1 (manhã); suspensa às 12:25 para retorno às 14h com os recursos administrativos e sustentações orais, que estão na parte 2.",
+   "Itens de recurso e sigilosos (3.x) não aparecem nesta parte além dos requerimentos preliminares.",
+   "Fim da transmissão com vídeo contendo apenas a manhã."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Requerimentos preliminares",
+   "ts": "0:01:15",
+   "processo": "",
+   "interessado": "Anvisa (área técnica)",
+   "assunto": "Apreciação de requerimentos: aplicação da RDC 220 (prazos de sustentação oral e manifestação oral), mantido em pauta o item 3.3.8.2 por pedido intempestivo e pedidos de apreciação em sigilo",
+   "tema": [
+    "procedimento da reunião",
+    "sustentação oral",
+    "sigilo",
+    "recursos administrativos"
+   ],
+   "relator": "William Dib",
+   "resultado": "Pedidos tempestivos aceitos; item 3.3.8.2 mantido em pauta; sigilo negado para os itens 3.1.1.7.x e discutido para 3.3.7.3 e 3.4.1.7.1",
+   "resumo_voto": "Presidente informa a RDC 220 (inscrições até 2 dias úteis antes) e aceita como tempestivas as já feitas. Relator Dib mantém o item 3.3.8.2 em pauta. Sobre sigilo, o relator do 3.1.1.7.x nega por tratar de infração sanitária sem segredo industrial; Alessandra, Fernando e Renato acompanham os relatores nos pedidos seguintes.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, decide",
+     "ts": "0:06:22",
+     "justificativa": "Posição de não conceder apreciação em sigilo: tema é infração sanitária e descumprimento de prazo, sem segredo industrial. Mantém o item 3.3.8.2 em pauta para reunião posterior.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:07:27",
+     "justificativa": "Acompanha o relator nos pedidos de sigilo e sustentação oral (3.3.7.3).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:07:30",
+     "justificativa": "Acompanha o relator nos pedidos de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, acompanha",
+     "ts": "0:07:49",
+     "justificativa": "Como relator do item 3.4.1.7.1 consultado sobre sigilo; os demais acompanham.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "ts": "0:08:28",
+   "processo": "",
+   "interessado": "GGREG/Anvisa",
+   "assunto": "Proposta de iniciativa regulatória para revisão da RDC 185/2006 (envio de informações econômicas de produtos para saúde)",
+   "tema": [
+    "regulação normativa",
+    "iniciativa regulatória",
+    "produtos para saúde",
+    "informações econômicas",
+    "AIR"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (regime comum de tramitação); relatoria sorteada para William Dib",
+   "resumo_voto": "Relator vota pela abertura da iniciativa em regime comum para reduzir a assimetria de informação e a dispersão de preços de produtos para saúde, citando o Sunshine Act dos EUA, o acórdão do TCU e a CPI de órteses e próteses.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:19:00",
+     "justificativa": "Considera a proposta da GGREG pertinente e de extrema importância; aprova em regime comum.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:19:30",
+     "justificativa": "Acompanha o relator e parabeniza a equipe da GGREG pelo trabalho cirúrgico.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:19:42",
+     "justificativa": "Acompanha o relator; considera a iniciativa muito relevante.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:20:01",
+     "justificativa": "Presidente da sessão; voto não nomeado na legenda, inferido pelo resultado proclamado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.1",
+   "ts": "0:20:46",
+   "processo": "",
+   "interessado": "GGREG/Anvisa; manifestação oral do grupo Pharma Brasil",
+   "assunto": "Guilhotina regulatória: proposta de iniciativa para revogação conjunta de cerca de 80 atos normativos obsoletos (2.1.2) e despacho declaratório de normas caducas e tacitamente revogadas (2.4.1), incluindo atos ligados à Portaria 344/98",
+   "tema": [
+    "regulação normativa",
+    "guilhotina regulatória",
+    "estoque regulatório",
+    "Portaria 344/98",
+    "iniciativa regulatória"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade; relatoria da proposta 2.1.2 sorteada para William Dib",
+   "resumo_voto": "Relator vota pela aprovação do despacho declaratório e da iniciativa em regime comum para as 80 normas possivelmente obsoletas; ressalta a necessidade de avaliação de resultado regulatório e de revisão contínua do estoque. Houve manifestação oral do grupo Pharma Brasil, favorável.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "0:39:58",
+     "justificativa": "Aprova o despacho declaratório e a iniciativa em regime comum, para permitir manifestação de todos os afetados; defende AIR e revisão contínua do estoque.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:40:20",
+     "justificativa": "Acompanha o relator nos dois itens; organiza o arcabouço regulatório e dá clareza ao setor regulado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:40:45",
+     "justificativa": "Acompanha o relator nos dois itens e parabeniza a GGREG; cita o Decreto 9.094 e a retirada de exigências excessivas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:42:38",
+     "justificativa": "Presidente declara aprovado por unanimidade e o despacho do item 2.4.1.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "ts": "0:43:27",
+   "processo": "",
+   "interessado": "GGMED/Anvisa",
+   "assunto": "Proposta de iniciativa regulatória para regulamentar o art. 21 do Decreto 8.077/2013 (autorização de uso off-label no SUS a pedido da Conitec)",
+   "tema": [
+    "regulação normativa",
+    "off-label",
+    "Conitec",
+    "SUS",
+    "medicamentos",
+    "legalidade de decreto"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "retirado de pauta; processo devolvido à gerência-geral de medicamentos para instrução (nova iniciativa a vir completa)",
+   "resumo_voto": "Relator vota pela aprovação em regime comum, vendo a norma como necessária para segurança jurídica e acesso. Fernando Garcia vota contra a abertura nesse momento, pois consultou a Procuradoria. Renato propõe então retirar o item e devolver à gerência para instrução, sem decidir o mérito; o presidente concorda.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova; propõe retirada",
+     "ts": "0:58:43",
+     "justificativa": "Aprova a iniciativa no voto e depois, diante da consulta à Procuradoria e de dúvidas sobre legalidade do decreto, retira de pauta e devolve para instrução.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "vota contra a abertura",
+     "ts": "1:01:17",
+     "justificativa": "Contrário à abertura da iniciativa agora, aguardando resposta da Procuradoria (consulta feita por ele).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "concorda com a retirada",
+     "ts": "1:06:02",
+     "justificativa": "Considera prudente; declara retirada a proposta e devolvido o processo à diretoria de origem. Voto inferido pela condução.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4",
+   "ts": "1:06:11",
+   "processo": "",
+   "interessado": "GGMED/Anvisa",
+   "assunto": "Proposta de iniciativa regulatória para revisão da RDC 50/2011 (estudos de estabilidade de produtos biológicos) para harmonizar com o guia ICH Q5C",
+   "tema": [
+    "regulação normativa",
+    "produtos biológicos",
+    "estudos de estabilidade",
+    "harmonização ICH",
+    "medicamentos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (regime comum); relatoria sorteada para Alessandra Soares",
+   "resumo_voto": "Relator vota pela abertura em regime comum para harmonizar a RDC 50/2011 com o guia ICH Q5C, apoiando a adesão da Anvisa ao ICH e a redução do tempo entre submissão no exterior e no Brasil.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:10:30",
+     "justificativa": "Proposta motivada; relevante implementar o guia Q5C e reduzir o tempo de acesso.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:11:23",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:11:35",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:12:00",
+     "justificativa": "Presidente defende a entrada do Brasil no ICH e aprova; voto inferido.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1 a 2.2.8",
+   "ts": "1:13:41",
+   "processo": "",
+   "interessado": "GGTOX/Anvisa",
+   "assunto": "Propostas de consulta pública para alteração e inclusão de monografias de ingredientes ativos de agrotóxicos, domissanitários e preservantes de madeira (RDC 165/2003), prazo de 30 dias",
+   "tema": [
+    "consulta pública",
+    "agrotóxicos",
+    "toxicologia",
+    "monografias",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (consulta pública de 30 dias)",
+   "resumo_voto": "Relator vota pela aprovação das oito consultas públicas com 30 dias para manifestações.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:15:00",
+     "justificativa": "Aprova as propostas de consulta pública das monografias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:15:41",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:15:48",
+     "justificativa": "Declara aprovado por unanimidade; voto inferido.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:15:52",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:16:07",
+   "processo": "",
+   "interessado": "GGTES/Anvisa",
+   "assunto": "Proposta de RDC para revisão da RDC 306/2004 (gerenciamento de resíduos de serviços de saúde), com alteração pontual da RDC 305/2002",
+   "tema": [
+    "regulação normativa",
+    "resíduos de serviços de saúde",
+    "política nacional de resíduos sólidos",
+    "logística reversa",
+    "RDC 306/2004",
+    "consulta pública"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a revisão alinhada à Lei 12.305/2010, mantendo a não obrigatoriedade de tratamento prévio do subgrupo A4 (custo estimado 10 a 20% maior), e recomenda que a GGPAF e a GGREG avaliem incluir as RDC 305/2002 e 68/2003 na guilhotina.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "1:43:00",
+     "justificativa": "Aprova a nova RDC, destacando atualização técnica e alinhamento à PNRS; 94,7% das contribuições da CP concordaram total ou parcialmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:45:10",
+     "justificativa": "Acompanha o relator e parabeniza a equipe; fala da importância pela experiência em serviços de saúde.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:45:38",
+     "justificativa": "Acompanha o relator e parabeniza a área; norma simplifica e atualiza regulamento antigo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:45:52",
+     "justificativa": "Declara aprovado por unanimidade; voto inferido.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "1:46:08",
+   "processo": "",
+   "interessado": "GGTOX/Anvisa",
+   "assunto": "Proposta de RDC sobre critérios e procedimentos de reavaliação toxicológica de ingredientes ativos de agrotóxicos (substitui a RDC 48/2008)",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "reavaliação toxicológica",
+    "TCU",
+    "toxicologia"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator aprova a RDC que permite reavaliar a qualquer tempo ingredientes ativos com indícios de alteração de risco, define etapas, edital de início e medidas regulatórias, em atendimento ao acórdão 1083/2015 do TCU.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:55:00",
+     "justificativa": "Aprova a proposta; consulta pública anterior em 2017 e parecer favorável da Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:56:53",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:57:05",
+     "justificativa": "Acompanha o relator; destaca que a regulamentação traz regras claras para a reavaliação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:57:30",
+     "justificativa": "Declara aprovado nos termos do relator; voto inferido.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.1.3",
+   "motivo": "retirado por Renato Porto e devolvido à gerência para instrução"
+  },
+  {
+   "id": "3.3.8.2",
+   "motivo": "mantido em pauta para reunião posterior (pedido intempestivo)"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: sem marcadores de tempo por turno; ts obtidos por busca de trechos no JSON de transcrição e aproximados para quem só acompanha o relator.",
+  "Presidente não nomeado na legenda: William Dib inferido por mandatos.json (Diretor-Presidente desde out/2018); votos dele marcados confiança media.",
+  "A legenda cita Jarbas Barbosa na abertura, mas seu mandato terminou em 07/2018; tratado como ruído de legenda e não incluído.",
+  "Quem dissentiu no item 2.1.3 é inferido como Fernando Garcia (Renato o chama pelo nome na resposta); Alessandra Soares não tem voto registrado nesse item.",
+  "Itens 3.x (recursos administrativos e sustentações orais) ocorrem após o almoço, na parte 2.",
+  "Nomes e números da legenda podem estar errados."
+ ]
+}

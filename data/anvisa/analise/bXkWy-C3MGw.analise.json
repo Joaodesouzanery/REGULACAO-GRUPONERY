@@ -1,0 +1,696 @@
+{
+ "meta": {
+  "video_id": "bXkWy-C3MGw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1",
+  "data": "2018-01-17",
+  "formato": "presencial",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
+   "William Dib",
+   "Alessandra Soares",
+   "Renato Porto"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "1ª Reunião Ordinária Pública de 2018; primeira reunião de Alessandra Soares (tomou posse em dezembro de 2017), completando a diretoria de cinco.",
+   "Renato Porto chegou atrasado (problema de saúde de familiar) e relatou os itens 2.1.1.1, 2.1.1.2 e 2.3.1; não votou no 2.4.1.",
+   "A gravação termina no intervalo de almoço (2:48:44) com retomada prevista às 14h30 para os recursos; a parte da tarde não está no vídeo."
+  ],
+  "data_incerta": "A data 2018-01-17 é estimada pelo conteúdo (janeiro de 2018); o upload no YouTube foi em 14/06/2019."
+ },
+ "itens": [
+  {
+   "id": "0.1",
+   "ts": "0:03:24",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Ajustes de pauta: Fernando Garcia pede retirada dos itens 3.4.1.7.1 (e correlato) e inclusão de item extrapauta (correção do erro material da RDC 39/2013); William Dib pede que o item 3.3.5.6 volte na próxima reunião; destaques e pauta aprovada",
+   "tema": [
+    "institucional",
+    "pauta"
+   ],
+   "relator": "Jarbas Barbosa (presidente da sessão)",
+   "resultado": "pauta aprovada com alterações",
+   "resumo_voto": "Numeração dos itens retirados/mantidos é incerta na legenda; sem objeção, pauta aprovada.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "pede retirada de pauta de itens e inclusão de extrapauta",
+     "ts": "0:03:45",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "pede que um item volte na próxima reunião",
+     "ts": "0:05:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "proclama pauta aprovada sem objeção",
+     "ts": "0:07:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "sem objeção à pauta; agradece acolhida (primeira reunião)",
+     "ts": "0:05:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "REQ-1",
+   "ts": "0:07:37",
+   "processo": "",
+   "interessado": "Sindusfarma",
+   "assunto": "Requerimento de manifestação oral do Sindusfarma para o item 2.2.1 (retorno de vista, RDC 39/2013)",
+   "tema": [
+    "requerimento",
+    "sustentação oral",
+    "regulação normativa"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Presidente acata a manifestação oral; demais acompanham.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acata a manifestação oral",
+     "ts": "0:07:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha",
+     "ts": "0:08:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:08:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:08:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "REQ-2",
+   "ts": "0:08:50",
+   "processo": "",
+   "interessado": "ABIFUMO, ACT Promoção da Saúde, Projeto ITC/Interface",
+   "assunto": "Requerimentos de manifestação oral para o item 2.6.2/2.3.2 (exposição e comercialização de produtos fumígenos)",
+   "tema": [
+    "requerimento",
+    "sustentação oral",
+    "tabaco"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovados por unanimidade",
+   "resumo_voto": "Relator consultado; diretores acompanham.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, acata manifestações orais",
+     "ts": "0:09:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:09:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:09:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "0:09:17",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "REQ-3",
+   "ts": "0:10:01",
+   "processo": "",
+   "interessado": "Empresa não identificada (item 3.1.2.4) e empresa (item 3.3.1.1.2)",
+   "assunto": "Requerimentos de sigilo no tratamento de itens 3.1.2.4 e 3.3.1.1.2 (sem pedido de sustentação oral); relatores não concedem sigilo",
+   "tema": [
+    "requerimento",
+    "sigilo"
+   ],
+   "relator": "Jarbas Barbosa (3.1.2.4) e William Dib (3.3.1.1.2)",
+   "resultado": "sigilo negado por unanimidade",
+   "resumo_voto": "Relatores entendem não haver motivo para tratamento em sigilo; deliberação pública não causa prejuízo e a área técnica já se manifestou.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator em 3.1.2.4, nega sigilo",
+     "ts": "0:10:10",
+     "confianca": "media",
+     "justificativa": "não vê motivo para sigilo; sem sustentação oral não há risco de expor informação confidencial"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:10:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator; relator em 3.3.1.1.2, nega sigilo",
+     "ts": "0:11:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:11:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "REQ-4",
+   "ts": "0:11:44",
+   "processo": "",
+   "interessado": "Empresas dos itens 3.1.1.7.2 a 3.1.1.7.5",
+   "assunto": "Requerimentos de sustentação oral e sigilo; concedida a sustentação oral, negado o sigilo",
+   "tema": [
+    "requerimento",
+    "sigilo",
+    "sustentação oral"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "sustentação oral concedida; sigilo negado por unanimidade",
+   "resumo_voto": "Casos semelhantes já foram tratados publicamente pela agência; tratamento público pode esclarecer requerimentos futuros.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, concede oral e nega sigilo",
+     "ts": "0:11:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:12:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:12:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:12:30",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "REQ-5",
+   "ts": "0:12:52",
+   "processo": "",
+   "interessado": "Empresa do item 3.1.1.1 (liberação de carga no porto, infração sanitária)",
+   "assunto": "Requerimento de retirada de pauta do item 3.1.1.1 negado",
+   "tema": [
+    "requerimento",
+    "fiscalização e sanções"
+   ],
+   "relator": "Jarbas Barbosa",
+   "resultado": "retirada de pauta não acatada",
+   "resumo_voto": "Julgamento administrativo deve ser finalizado mesmo havendo decisão judicial; a ação judicial não eliminou a questão da infração sanitária.",
+   "votos": [
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, contra a retirada de pauta",
+     "ts": "0:13:00",
+     "confianca": "alta",
+     "justificativa": "julgamento administrativo segue apesar da decisão judicial; infração sanitária subsiste"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:13:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:13:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:13:36",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "INF-1",
+   "ts": "0:13:42",
+   "processo": "",
+   "interessado": "Itens 3.4.1.7.2 a 3.4.1.7.5",
+   "assunto": "Informes de interposição de recursos nos itens 3.4.1.7.2 a 3.4.1.7.5; concordância com os informes",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Informe do relator sobre a existência de recursos; diretores acompanham.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, informa recursos",
+     "ts": "0:13:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:14:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "0:14:04",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "0:14:09",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:15:34",
+   "processo": "25351.205211/2016-12",
+   "interessado": "Sindusfarma (sustentação oral)",
+   "assunto": "Retorno de vista da proposta de consulta pública de revisão da RDC 39/2013 (certificação de boas práticas de fabricação, prazos de validade do CBPF, CBPF para alimentos, cosméticos e saneantes)",
+   "tema": [
+    "regulação normativa",
+    "boas práticas de fabricação",
+    "consulta pública",
+    "arrecadação / taxa de fiscalização"
+   ],
+   "relator": "Jarbas Barbosa (relator original; voto-vista de William Dib)",
+   "resultado": "aprovado por unanimidade: arquivamento da proposta",
+   "resumo_voto": "Dib (voto-vista) endossa a avaliação da área e vota pelo arquivamento: contra instrução normativa de priorização de inspeções, contra CBPF para alimentos, não vê necessidade de tratar cosméticos e saneantes, considera inócua a mudança de prazos e cita redução de receita de ~R$ 46,8 milhões/ano (33,9%). Jarbas, relator, concorda com o arquivamento mas discorda do argumento da arrecadação: a agência não é arrecadadora e deve buscar modelo de financiamento; defende debater CBPF em nova perspectiva na agenda regulatória 2018.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "voto-vista: arquivamento da proposta",
+     "ts": "0:15:50",
+     "confianca": "alta",
+     "justificativa": "sem embasamento técnico para novos prazos; sobrecarga ao SNVS; perda de receita de ~R$ 46,8 milhões/ano"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o voto de Dib (retorno de vista)",
+     "ts": "0:22:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha (legenda confusa)",
+     "ts": "0:22:43",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, acompanha o arquivamento com ressalva quanto ao argumento da arrecadação",
+     "ts": "0:23:00",
+     "confianca": "alta",
+     "justificativa": "agência não é arrecadadora; propõe discutir CBPF (autodeclaração, inspeção aleatória) na agenda regulatória 2018"
+    }
+   ]
+  },
+  {
+   "id": "2.2.2 a 2.2.7",
+   "ts": "0:27:29",
+   "processo": "(seis propostas de consulta pública)",
+   "interessado": "Gerência de Toxicologia",
+   "assunto": "Propostas de consulta pública para alteração/inclusão de monografias de ingredientes ativos de agrotóxicos na relação da RDC 165/2003 (itens 2.2.2 a 2.2.7), 30 dias",
+   "tema": [
+    "agrotóxicos",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Seis monografias (resultado de avaliação e reavaliação toxicológica); consulta pública de 30 dias.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova as consultas públicas",
+     "ts": "0:27:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:29:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:29:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "0:29:48",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:30:40",
+   "processo": "25351.521702/2016-81",
+   "interessado": "ABIFUMO (Abifumo), ACT Promoção da Saúde, Projeto ITC (sustentações orais)",
+   "assunto": "Proposta de RDC sobre exposição à venda e comercialização de produtos fumígenos derivados do tabaco (complementa a RDC 195/2017; nova versão das advertências sanitárias; prazo 25/05/2018)",
+   "tema": [
+    "tabaco / produtos fumígenos",
+    "regulação normativa",
+    "advertências sanitárias"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator rejeita pedidos do setor (inclusive prazo mínimo de 12 meses): fim do contrato de cessão de uso das imagens atuais em 25/05/2018; ajusta o inciso do patrocínio para atividade cultural ou esportiva; mantém proibição de venda pela internet e por remessa expressa; iluminação direcionada vedada; produtos fumígenos o mais distante possível de itens infantis. ABIFUMO pediu 12 meses, ACT e ITC defenderam restrições maiores à exposição.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova a RDC",
+     "ts": "0:30:40",
+     "confianca": "alta",
+     "justificativa": "complementação regulatória exigida por lei; prazo de 25/05/2018 decorre do fim do contrato de uso de imagens, não de razão sanitária"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:19:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator; elogia o relatório",
+     "ts": "1:19:44",
+     "confianca": "alta",
+     "justificativa": "prazo decorre de contrato e direito de imagem; substituição rápida evita recolhimento"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "1:21:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "EXTRA-1",
+   "ts": "1:21:40",
+   "processo": "",
+   "interessado": "Gerência-Geral de Tecnologia de Produtos para a Saúde (GGTPS)",
+   "assunto": "Extrapauta: correção de erro material da RDC 39/2013, art. 4º, para restabelecer a possibilidade de certificação de boas práticas (MDSAP) por relatório de organismo auditor para empresas nacionais e do Mercosul",
+   "tema": [
+    "produtos para a saúde",
+    "boas práticas de fabricação",
+    "regulação normativa"
+   ],
+   "relator": "William Dib",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração anterior revogou inadvertidamente a previsão do MDSAP para empresas nacionais e do Mercosul; texto do art. 4º acrescido do trecho que permite relatório de auditoria de organismo terceiro reconhecido.",
+   "votos": [
+    {
+     "diretor": "William Dib",
+     "voto": "relator, propõe correção",
+     "ts": "1:21:40",
+     "confianca": "alta",
+     "justificativa": "corrigir erro de redação que revogou previsão anterior"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:24:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha",
+     "ts": "1:24:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "1:24:21",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "ts": "1:24:56",
+   "processo": "(proposta 03/2017, INC Anvisa/MAPA)",
+   "interessado": "Anvisa e Secretaria de Defesa Agropecuária do MAPA",
+   "assunto": "Proposta de instrução normativa conjunta sobre rastreabilidade na cadeia produtiva de produtos vegetais frescos para monitoramento de resíduos de agrotóxicos",
+   "tema": [
+    "agrotóxicos",
+    "alimentos",
+    "rastreabilidade",
+    "regulação normativa"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Apenas 31% das amostras 2013-2015 tinham rastreabilidade até o produtor; norma exige registros por todos os elos, identificação por etiqueta/QR code e guarda por 18 meses. Consulta pública recebeu 74 sugestões. Renato Porto chegou durante a leitura e não votou.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova",
+     "ts": "1:24:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:35:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:35:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "1:36:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1.1",
+   "ts": "1:37:35",
+   "processo": "(voto 01/2018 DIREC)",
+   "interessado": "Gerência de Produtos de Higiene, Perfumes, Cosméticos e Saneantes; ABIHPEC (sustentação oral, Renata Amaral)",
+   "assunto": "Proposta de iniciativa regulatória para alterar a RDC 7/2015: dispensa de registro de cosméticos infantis, exclusão de bloqueadores solares da lista de produtos sujeitos a registro, separação de produtos para tingir e alisar cabelos; géis antissépticos adiados para após decisão do comitê de enquadramento",
+   "tema": [
+    "cosméticos",
+    "iniciativa regulatória",
+    "registro de produtos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relator propõe regime comum de tramitação com consulta pública reduzida e que as áreas de fiscalização e monitoramento reforcem o pós-mercado dos infantis; Dib sugere consulta pública bem curta (15 dias) e defende que cosméticos não precisam de pré-mercado, citando 9,94 dias médios para publicar iniciativa, 17,14 para publicar a norma e 14,5 para a CP; ABIHPEC pediu regime especial para o que é pacífico. Presidente sugere reuniões presenciais em vez de consulta longa.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova a iniciativa em regime comum",
+     "ts": "1:38:00",
+     "confianca": "alta",
+     "justificativa": "harmonização internacional, redução de filas e foco no pós-mercado"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha; sugere consulta pública bastante reduzida",
+     "ts": "2:05:24",
+     "confianca": "alta",
+     "justificativa": "tempo perdido em etapas; cosméticos de baixo risco dispensariam pré-mercado"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:05:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:05:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; elogia a equipe técnica",
+     "ts": "2:06:00",
+     "confianca": "media",
+     "justificativa": "debate já avançado com o setor, pode ser feito por reuniões presenciais"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1.2",
+   "ts": "2:08:11",
+   "processo": "",
+   "interessado": "Gerência-Geral de Tecnologia de Produtos para a Saúde (GGTPS)",
+   "assunto": "Proposta de iniciativa regulatória para adotar a norma ISO 15197:2013 no registro de glicosímetros e tiras de glicose (complementa a RDC 36/2015), em regime especial",
+   "tema": [
+    "produtos para a saúde",
+    "diagnóstico in vitro",
+    "glicosímetros",
+    "iniciativa regulatória"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade; relatora sorteada: Alessandra Soares",
+   "resumo_voto": "Requisitos mais rigorosos de acurácia; procuradoria admite exigir norma internacional não internalizada; relator critica a apresentação tardia e a consulta direta à procuradoria sem passar pela diretoria; recomenda consulta à GGREG sobre o instrumento.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova em regime especial",
+     "ts": "2:08:11",
+     "confianca": "alta",
+     "justificativa": "maior segurança para pessoas com diabetes; alinhamento à referência internacional"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:19:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "2:19:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:19:13",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; proclama unanimidade",
+     "ts": "2:19:14",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "2:19:50",
+   "processo": "",
+   "interessado": "Gerência-Geral de Tecnologia de Produtos para a Saúde (GGTPS); Sindusfarma (sustentação oral, Alexandre Faria Vasconcelos)",
+   "assunto": "Proposta de RDC que amplia de cinco para dez anos o prazo de validade do registro de produtos para a saúde (Lei 13.097/2015) e altera a RDC 250/2004 quanto ao prazo de pedido de reavaliação (antecedência máxima de 12 e mínima de seis meses)",
+   "tema": [
+    "produtos para a saúde",
+    "validade de registro",
+    "regulação normativa",
+    "arrecadação / taxa de fiscalização"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Reavaliação é atividade administrativa sem análise técnica; ~99% dos indeferimentos por perda de prazo; controle por tecnovigilância e certificação do Inmetro mantido; impacto de arrecadação estimado pela GEAR em ~R$ 12 milhões/ano, contestado pela GGTPS. Relator separa a alteração da RDC 250/2004 em minuta própria e propõe contagem regressiva em meses.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, aprova",
+     "ts": "2:19:50",
+     "confianca": "alta",
+     "justificativa": "preserva o controle sanitário; elimina procedimento sem agregar risco; ganho de eficiência"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "2:47:19",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator; parabeniza a GGTPS",
+     "ts": "2:47:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:47:39",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha; reitera que a missão não é arrecadar; proclama unanimidade",
+     "ts": "2:47:42",
+     "confianca": "alta",
+     "justificativa": "redução de arrecadação não pode engessar o ambiente regulatório; buscar formas de compensar"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "3.4.1.7.1",
+   "motivo": "retirado de pauta a pedido de Fernando Garcia (numeração incerta)"
+  },
+  {
+   "id": "3.3.5.6",
+   "motivo": "William Dib pede que volte na próxima reunião (numeração incerta)"
+  },
+  {
+   "id": "3.3.1.x e 3.1.1.x (recursos de relatoria de Renato Porto)",
+   "motivo": "transferidos para a próxima reunião por ausência do relator no momento dos recursos"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; numeração dos itens de pauta e processos é aproximada. O falante inferido «Daniel Meirelles» é erro de legenda: a fala atribuída a «Fernando Meirelles/Mendes» é de Fernando Garcia (Fernando Mendes Garcia Neto); «diretor do ib/de bi» é William Dib.",
+  "A data da reunião foi estimada (janeiro de 2018); o vídeo foi publicado em 14/06/2019. Confira na ata.",
+  "Presidente da sessão: Jarbas Barbosa (Diretor-Presidente em 2018, identificado na própria abertura).",
+  "Os votos de seguidores têm minuto aproximado (confiança media); o voto de Alessandra em 2.2.1 está confuso na legenda (confiança baixa).",
+  "O vídeo termina no intervalo; os itens de recursos administrativos e sustentações da tarde (inclusive os itens 3.x) não foram deliberados no vídeo disponível.",
+  "Itens de requerimento (REQ/INF) agrupam vários itens de pauta; empresas interessadas não identificáveis na legenda."
+ ]
+}

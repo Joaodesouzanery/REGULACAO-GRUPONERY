@@ -1,0 +1,560 @@
+{
+ "meta": {
+  "video_id": "aS2dE7DWgG4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de quem só acompanha são aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16",
+  "data": "2020-08-26",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Marcus Aurelio Araújo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão pública iniciada às 9h20 e encerrada ao meio-dia e vinte; sessão reservada em seguida (itens sigilosos 3.2.1.x e 5.3.1.1, não analisados).",
+   "Mantidos em pauta: 2.4.3, 2.4.6 a 2.4.13, 2.1.3/2.4.5, 3.2.8.1, 2.10.1 (pedidos de Soares e Freitas).",
+   "Barra Torres informou vista própria no processo PEC 64 da relatora Soares (itens 2.3.1 e 2.3.4 da RO de 04/08/2020), que não voltou à pauta."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:32:30",
+   "processo": "25351.xxxxx/2019-30 (número lido na legenda: 251 253 5194 820 2019 30; incerto)",
+   "interessado": "Anvisa (2ª Diretoria; GGMED, GGTPS)",
+   "assunto": "Abertura de processo regulatório e proposta de RDC sobre o enquadramento de lágrimas artificiais e lubrificantes oculares para fins de registro sanitário (medicamento ou produto para a saúde classe 2), com revogação das RDC 05/2015 e 139/2017",
+   "tema": [
+    "registro_medicamentos",
+    "produtos para a saúde",
+    "regulação normativa (resolução, dispensa de consulta pública/AIR)",
+    "enquadramento de produtos (borderline)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "vista concedida (pedido de vista de Meiruze Freitas); sem deliberação final nesta reunião",
+   "resumo_voto": "Relatora propõe RDC que permite regularizar lágrimas artificiais e lubrificantes oculares como medicamento ou como produto para a saúde classe 2, proíbe dupla regularização (prazo até 01/10/2021 para optar), exige CBPF de produtos para a saúde, e revoga as RDC 05/2015 e 139/2017; dispensa consulta pública e AIR. Meiruze Freitas propõe submeter a consulta pública; a relatora mantém a proposta sem consulta; Freitas pede vista.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova abertura do processo regulatório e a RDC, sem consulta pública",
+     "ts": "0:34:40",
+     "justificativa": "risco sanitário baixo (despachos de fiscalização e farmacovigilância), indefinição regulatória há 5 anos, dupla categoria sem convergência internacional, necessidade de segurança jurídica; temas já discutidos exaustivamente com o setor e a PF",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "elogia o voto e propõe consulta pública; pede vista",
+     "ts": "1:20:25",
+     "justificativa": "pede consulta pública por tempo mínimo para ampliar debate com a sociedade; em seguida pede vista (registrada pela secretária-geral)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "conduz a votação; sem voto registrado (vista de Freitas)",
+     "ts": "1:24:42",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.4.2",
+   "ts": "1:25:32",
+   "processo": "25351.927288/2020-64 (número aproximado pela legenda)",
+   "interessado": "Anvisa (GGMED); manifestação oral de Fernando (representante da ALANAC)",
+   "assunto": "Abertura de processo regulatório e proposta de RDC com novos critérios e procedimentos extraordinários para petições de registro e pós-registro de medicamentos e produtos biológicos na emergência da covid-19 (sucessora da RDC 348/2020), com dispensa de AIR e consulta pública",
+   "tema": [
+    "registro_medicamentos",
+    "covid-19",
+    "regulação normativa (resolução, dispensa de AIR e consulta pública)",
+    "pós-registro",
+    "manifestação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Vigência até 30 dias após o fim da emergência em saúde pública nacional; exclui diagnóstico in vitro; amplia a abrangência a medicamentos de manejo clínico; prazo de 120 dias para implementar mudanças; implementação imediata de inclusão de local de fabricação de IFA; sanções mais claras. Dispensa de AIR/CP por urgência (parecer PF 137/2020). A ALANAC sugeriu ajustes (art. 8º, art. 4º inciso VII, termo 'risco' de desabastecimento).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "1:44:42",
+     "justificativa": "urgência da pandemia, garantir acesso a medicamentos essenciais e abastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "1:52:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "1:53:20",
+     "justificativa": "destaca a importância da 348 para o abastecimento (anestésicos, relaxantes musculares) e que talvez o prazo de 30 dias precise ser estendido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "1:54:26",
+     "justificativa": "simplificação e retirada de barreiras ao mercado justificam dispensa de consulta pública",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora (proclama aprovação)",
+     "ts": "1:55:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "1:56:30",
+   "processo": "25351.925557/2019-14 (aprox. pela legenda)",
+   "interessado": "Anvisa (GGTES)",
+   "assunto": "Proposta de consulta pública de RDC que altera dispositivos relativos a serviços de saúde na RDC 44/2009 (boas práticas em farmácias e drogarias; consultório farmacêutico, vacinação, parâmetros bioquímicos), prazo de 45 dias",
+   "tema": [
+    "vigilancia_sanitaria",
+    "serviços de saúde em farmácias",
+    "regulação normativa (consulta pública)",
+    "assistência farmacêutica"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (consulta pública por 45 dias)",
+   "resumo_voto": "Revisão da RDC 44/2009 após a Lei 13.021/2014: cuidado farmacêutico, consultório farmacêutico, retirada da restrição à glicemia, regras para perfuração de lóbulo auricular; consulta pública de 45 dias. Diretores sugerem que o prazo possa ser ampliado. Relatoria sorteada para o diretor Barra Torres.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "1:58:00",
+     "justificativa": "atualização após a Lei 13.021/2014, ampliar acesso e dar clareza aos serviços ofertados em farmácias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:08:30",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:09:30",
+     "justificativa": "atualização importante, amplia acesso (vacinação, testes rápidos); avaliar se 45 dias bastam",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:11:11",
+     "justificativa": "tema precisa de consulta pública pela complexidade sanitária; 45 dias, prorrogando se preciso",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:13:00",
+     "justificativa": "satisfeita com a discussão; importância do farmacêutico e da vacinação em farmácias",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "2:18:38",
+   "processo": "25351.xxxxx/2017-36 (número incerto)",
+   "interessado": "Anvisa (GGTES)",
+   "assunto": "Proposta de consulta pública de RDC sobre requisitos técnicos para testes de análises clínicas em serviços de apoio ao diagnóstico e terapêutico (revisão da RDC 302/2005), prazo de 45 dias",
+   "tema": [
+    "vigilancia_sanitaria",
+    "laboratórios clínicos",
+    "regulação normativa (consulta pública)",
+    "análises clínicas"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade (consulta pública por 45 dias)",
+   "resumo_voto": "Altera o foco normativo para serviços de apoio diagnóstico e terapêutico (SADT), inclui anatomia patológica, exclui autotestes, permite testes fora do laboratório, exige programa de garantia da qualidade e registro histórico de material biológico. Sorteio da relatoria apontou, na legenda, o diretor Rômison Mota (ambíguo).",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "2:25:31",
+     "justificativa": "atualização de norma de 15 anos, novas tecnologias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:26:21",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:26:27",
+     "justificativa": "primeira mudança do marco regulatório de laboratórios, importante abrir debate; avaliar prazo de 45 dias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:27:57",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:28:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.3",
+   "ts": "2:29:18",
+   "processo": "25351.926967/2016-xx (incerto)",
+   "interessado": "Anvisa (GGTOX/GHCOS)",
+   "assunto": "Proposta de consulta pública para inclusão e autorização de uso domissanitário de monografias de ingredientes ativos (agrotóxicos, domissanitários e preservantes de madeira), 45 dias",
+   "tema": [
+    "alimentos_cosmeticos",
+    "saneantes",
+    "agrotóxicos / domissanitários",
+    "regulação normativa (consulta pública)"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (consulta pública por 45 dias)",
+   "resumo_voto": "Duas monografias para inclusão (ex.: colecalciferol como rodenticida) e cinco para autorização de uso domissanitário (ex.: um piretroide inseticida), relação da RDC 165/2013.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova consulta pública por 45 dias",
+     "ts": "2:29:41",
+     "justificativa": "atualização periódica das monografias a partir de avaliação toxicológica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:32:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:32:20",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:32:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:32:46",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "ts": "2:33:10",
+   "processo": "25351.919108/2020-xx (incerto)",
+   "interessado": "Anvisa (GGMED)",
+   "assunto": "Proposta de RDC que altera o anexo I da RDC 73/2016 para reclassificar mudanças pós-registro de testes, limites de especificação e métodos analíticos do controle de qualidade e estabilidade de IFA e medicamento",
+   "tema": [
+    "registro_medicamentos",
+    "pós-registro",
+    "regulação normativa (resolução)"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "pedido de vista (Antonio Barra Torres); sem deliberação",
+   "resumo_voto": "Relatora propõe reclassificar essas mudanças (cerca de 17% das petições) como de implementação imediata, reduzindo protocolos e alinhando à EMA; houve consulta pública (97 contribuições). O diretor-presidente pediu vista.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "2:34:19",
+     "justificativa": "redução de burocracia em mudanças de menor risco; foco da análise nas mudanças de maior risco; PF sem ressalvas jurídicas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "pede vista",
+     "ts": "2:43:26",
+     "justificativa": "precisa conhecer mais profundamente o tema",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta",
+   "ts": "2:44:15",
+   "processo": "25351.900943/2020-37 (aprox.)",
+   "interessado": "Anvisa",
+   "assunto": "Abertura de processo regulatório e RDC que estabelece a classificação de risco e os prazos de resposta aos requerimentos de atos públicos de liberação (Decreto 10.178/2019, Lei da Liberdade Econômica), com dispensa de AIR e consulta pública",
+   "tema": [
+    "regulamentacao",
+    "liberdade econômica / aprovação tácita",
+    "regulação normativa (dispensa de AIR e consulta pública)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cumpre os arts. 3º e 10 do Decreto 10.178/2019; urgência legal; dispensa de AIR e CP; PF favorável.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:44:40",
+     "justificativa": "atender ao decreto, previsibilidade e transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha integralmente",
+     "ts": "2:49:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:49:19",
+     "justificativa": "transparência e previsibilidade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:49:36",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:49:43",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.1",
+   "ts": "2:52:33",
+   "processo": "25351.xxxxx/2012-81 (aprox.)",
+   "interessado": "Infraero (recorrente)",
+   "assunto": "Recurso administrativo da Infraero contra decisão da Gerência-Geral de Recursos (aresto 1339) que dobrou a multa por reincidência; alega prescrição",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recursos administrativos",
+    "prescrição punitiva e intercorrente",
+    "aeroportos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhecer e negar provimento",
+   "resumo_voto": "Não há prescrição: houve movimentações que interromperam o prazo; não superados cinco anos nem três anos intercorrente. Mantida a decisão; voto 154/2020.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "2:52:53",
+     "justificativa": "não ocorreu prescrição (atos de impulso processual) e recurso não traz elemento novo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:56:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "2:56:15",
+     "justificativa": "alerta que a prescrição será discutida adiante na diretoria colegiada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "2:56:25",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "2:57:04",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.3.2",
+   "ts": "2:57:28",
+   "processo": "25351.717075/2013-78 (aprox.)",
+   "interessado": "Empresa de alimentação (filial; recorrente, nome incerto na legenda)",
+   "assunto": "Recurso administrativo contra aresto 1291 que não conheceu recurso por intempestividade",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recursos administrativos",
+    "intempestividade",
+    "dialeticidade"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: não conhecer do recurso",
+   "resumo_voto": "Recorrente não ataca a intempestividade, só mérito; violação ao princípio da dialeticidade; mantida a decisão recorrida; voto 155/2020.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, não conhece do recurso",
+     "ts": "2:57:42",
+     "justificativa": "falta de dialeticidade; silêncio sobre intempestividade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "2:59:53",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "3:00:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "3:00:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "3:00:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9.1",
+   "ts": "3:00:35",
+   "processo": "25351.689895/2018-61 (aprox.)",
+   "interessado": "LF Latino-Americana Solutions Importação e Exportação Ltda. (nome aprox.)",
+   "assunto": "Recurso administrativo contra indeferimento de registro de família de parafusos ortopédicos multifix (não cancelados, mini/microfragmentos); aresto 1346",
+   "tema": [
+    "produtos_saude",
+    "recursos administrativos",
+    "registro de material implantável em ortopedia"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade: conhece e nega provimento",
+   "resumo_voto": "Empresa não cumpriu a exigência (certificados de livre comércio dos modelos comerciais, RDC 204/2005 e RDC 185/2001); mantida a decisão; voto 150/2020.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "3:01:03",
+     "justificativa": "exigência não cumprida; sem elemento apto a infirmar a decisão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha a relatora",
+     "ts": "3:05:00",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha a relatora",
+     "ts": "3:05:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "3:05:15",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "3:05:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.10.1",
+   "ts": "3:05:47",
+   "processo": "25351.055088/2016-58 (aprox.)",
+   "interessado": "Inove Terceirização de Serviços Eireli (recorrente)",
+   "assunto": "Recurso contra sanção em pregão eletrônico 05/2016 (não envio de proposta): impedimento de licitar com a União por 2 meses, descredenciamento do SICAF e multa",
+   "tema": [
+    "fiscalizacao_sancoes",
+    "recursos administrativos",
+    "licitações e contratos"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (Rômison Mota impedido): conhece e nega provimento",
+   "resumo_voto": "Mantida a sanção (2 meses e multa de cerca de R$ 13 mil), dosimetria proporcional; voto 136/2020.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, conhece e nega provimento",
+     "ts": "3:06:40",
+     "justificativa": "recusa de honrar proposta é infração relevante; dosimetria proporcional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "impedido",
+     "ts": "3:06:06",
+     "justificativa": "declarou-se impedido por ter atuado nas instâncias inferiores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "3:14:52",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha a relatora",
+     "ts": "3:15:08",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha a relatora",
+     "ts": "3:15:10",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2.4.3, 2.4.6 a 2.4.13, 2.1.3/2.4.5, 3.2.8.1, 2.10.1",
+   "motivo": "mantidos em pauta a pedido de Alessandra Soares e Meiruze Freitas (itens de inspeção/fiscalização, RDC 304 de BPDA de medicamentos e demanda judicial sobre produtos de tabaco, entre outros); republicados para a reunião seguinte"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes, números de processos e valores podem estar errados; números de processo marcados como aproximados.",
+  "Speaker 'diretor Marcos Miranda' na legenda foi atribuído a Marcus Aurelio Araújo; 'Robson Mota' a Rômison Mota; 'Meiruze/Mary Rose Freitas' a Meiruze Freitas (inferência).",
+  "Presidente da sessão não nomeado: atribuído a Antonio Barra Torres (Diretor-Presidente Substituto na data, conforme mandatos.json), confiança media.",
+  "Item 2.1.1/2.4.1: votos de Mota e Araújo não aparecem na legenda (vista de Freitas); a atribuição da proposta de consulta pública e da réplica entre Freitas e Soares é inferida.",
+  "Item 2.3.2/2.3.3: sorteio de relatoria ambíguo na legenda.",
+  "ts de votos de quem só acompanha são aproximados (confiança media/baixa).",
+  "Sessão reservada e itens sigilosos (3.2.1.x, 5.3.1.1) não cobertos pela transmissão."
+ ]
+}

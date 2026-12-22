@@ -1,0 +1,592 @@
+{
+ "meta": {
+  "video_id": "9QeT79MkqkI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:11:32); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "9",
+  "data": "2020-06-09",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Alessandra Soares",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Marcus Aurelio Araújo"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo indica 14ª reunião; a fala de abertura e encerramento diz 9ª reunião ordinária pública (data 09/06/2020).",
+   " Item 2.4.2 foi retorno de vista do voto da reunião nº 6 de 28/04/2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Pauta",
+   "ts": "0:12:37",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da pauta com inclusão de dois itens extrapauta (abertura de processo regulatório e RDC sobre laboratórios federais de defesa agropecuária para diagnóstico da covid-19; informe sobre autorização de importação de medicamentos controlados)",
+   "tema": [
+    "regulação normativa",
+    "institucional"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Diretor-Presidente propôs incluir item de abertura de processo regulatório; Marcus Aurelio Araújo propôs o informe sobre importação de controlados; Rômison Mota, Meiruze Freitas, Marcus e Alessandra aprovaram a pauta.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "aprovado",
+     "ts": "0:14:40",
+     "justificativa": "Sem itens a incluir ou retirar; aprova a pauta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "aprovado",
+     "ts": "0:14:50",
+     "justificativa": "Aprova a pauta.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "aprovado",
+     "ts": "0:14:55",
+     "justificativa": "Aprova a pauta; propôs informe sobre autorização de importação de medicamentos controlados.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "aprovado",
+     "ts": "0:15:05",
+     "justificativa": "Aprova a pauta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprovado",
+     "ts": "0:15:10",
+     "justificativa": "Presidente: considerando seu voto, aprovada por unanimidade a alteração da pauta.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:27:07",
+   "processo": "25351.559157/2012-41",
+   "interessado": "Anvisa (abertura de processo regulatório)",
+   "assunto": "Abertura de processo regulatório e alteração da RDC 352/2020 (autorização prévia para exportação de matéria-prima, produto a granel ou acabado destinados ao combate da covid-19), excluindo anticoagulantes orais do escopo",
+   "tema": [
+    "regulação normativa",
+    "covid-19",
+    "exportação de insumos",
+    "medicamentos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Relatora propôs abertura de processo e alteração da RDC, com dispensa de AIR e consulta pública por urgência; sem evidência científica para manter anticoagulantes orais (apixabana, rivaroxabana etc.) no controle, mantendo heparina e enoxaparina.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:17:50",
+     "justificativa": "Sem evidências científicas que justifiquem manter anticoagulantes orais na RDC; urgência da pandemia dispensa AIR e consulta pública.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:25:50",
+     "justificativa": "Acompanha o voto da diretora Alessandra.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:26:10",
+     "justificativa": "Voto não audível na legenda; unanimidade declarada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:26:30",
+     "justificativa": "Tirou dúvida sobre o prazo (resolução, não consulta) e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:27:00",
+     "justificativa": "Presidente elogia o voto e declara aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 e 2.3.3",
+   "ts": "0:27:20",
+   "processo": "25359.7689/2012",
+   "interessado": "GGTPS (Gerência-Geral de Tecnologia de Produtos para Saúde)",
+   "assunto": "Abertura de processo regulatório e consulta pública de RDC sobre inserções e atualizações de formulário de notificação/cadastro, imagens, instruções de uso e rotulagem em regularização de dispositivos médicos (dados pessoais em assinaturas eletrônicas; LGPD)",
+   "tema": [
+    "dispositivos médicos",
+    "consulta pública",
+    "LGPD / dados pessoais",
+    "regulação normativa"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "aprovado por unanimidade (consulta pública de 30 dias)",
+   "unanime": true,
+   "resumo_voto": "Documentos publicados contêm nome e CPF dos responsáveis; necessidade de adequação à LGPD e transparência no mercado de produtos para saúde; dispensa de AIR por baixo impacto e CP reduzida a 30 dias por urgência.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, aprova",
+     "ts": "0:28:00",
+     "justificativa": "Proposta fundamentada; 30 dias de consulta pública pelo exíguo prazo da LGPD.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:35:40",
+     "justificativa": "Acompanha o voto.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:35:55",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:36:10",
+     "justificativa": "Acompanha o voto do diretor Rômison.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:36:14",
+     "justificativa": "Presidente também acompanha; aprovação por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "0:37:51",
+   "processo": "25351.900007/2000-91",
+   "interessado": "Anvisa (área de alimentos)",
+   "assunto": "Consulta pública de RDC que estabelece solventes de extração e processamento autorizados para uso na produção de alimentos e ingredientes",
+   "tema": [
+    "alimentos",
+    "consulta pública",
+    "regulação normativa",
+    "solventes de extração"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública de 90 dias)",
+   "unanime": true,
+   "resumo_voto": "Norma atual tem lacunas; ampliar o rol de solventes e definir limites máximos de resíduos; impacto positivo ao cidadão; 90 dias dado o impacto internacional.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:38:30",
+     "justificativa": "Atualiza solventes autorizados e limites de resíduos; sem impacto negativo ao setor regulado; CP de 90 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:44:50",
+     "justificativa": "Faz suas as palavras e acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:45:20",
+     "justificativa": "Destaca trabalho de registro de alimentos; acompanha.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "0:46:20",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:47:35",
+     "justificativa": "Presidente também acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "ts": "0:48:47",
+   "processo": "25351.369140/2015-75",
+   "interessado": "Anvisa (área de alimentos); associações de mães metabólicas",
+   "assunto": "Consulta pública de RDC sobre requisitos de composição, qualidade, segurança e rotulagem das fórmulas dietoterápicas para erros inatos do metabolismo",
+   "tema": [
+    "alimentos para fins especiais",
+    "erros inatos do metabolismo",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (consulta pública de 90 dias)",
+   "unanime": true,
+   "resumo_voto": "Lacunas regulatórias, relatos de eventos adversos e baixa qualidade das fórmulas; proposta define as fórmulas como alimentos para fins especiais com prazo de 24 meses para adequação.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:49:30",
+     "justificativa": "Garantir fórmulas seguras e de qualidade a portadores de erros inatos do metabolismo; CP de 90 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:03:50",
+     "justificativa": "Destaca coragem das mães; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:04:30",
+     "justificativa": "Tema reavaliado desde 2017; integralmente com a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:07:00",
+     "justificativa": "Destaca papel da sociedade e dos senadores; acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:10:00",
+     "justificativa": "Presidente também acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.4",
+   "ts": "1:11:20",
+   "processo": "25351.905265/2019-65",
+   "interessado": "Anvisa (área de inspeção de alimentos)",
+   "assunto": "Consulta pública de instrução normativa sobre boas práticas de fabricação de fórmulas dietoterápicas para erros inatos do metabolismo",
+   "tema": [
+    "alimentos para fins especiais",
+    "boas práticas de fabricação",
+    "consulta pública",
+    "erros inatos do metabolismo"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por unanimidade (consulta pública de 90 dias)",
+   "unanime": true,
+   "resumo_voto": "Complementa a Portaria SVS 326/1997 e a RDC 275/2002 (citadas na legenda como 2012); lacuna de BPF para esses fabricantes; CP de 90 dias.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator, aprova",
+     "ts": "1:12:30",
+     "justificativa": "Norma complementar de BPF para fórmulas de erros inatos do metabolismo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:17:30",
+     "justificativa": "Parabeniza o sincronismo entre diretorias; acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:18:20",
+     "justificativa": "Acompanha a diretora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:18:50",
+     "justificativa": "Acompanha integralmente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "1:19:17",
+     "justificativa": "Presidente também acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "ts": "1:20:15",
+   "processo": "25351.423187/2014-10",
+   "interessado": "Abrafarma e Abiquifi (manifestações orais: José Abdalla e Norberto Prezes, nomes conforme legenda)",
+   "assunto": "Retorno de vista (Marcus Aurelio Araújo): instrução normativa sobre diretrizes de qualificação de fornecedores, vinculada à RDC 204/2006 (distribuição e fracionamento de insumos farmacêuticos)",
+   "tema": [
+    "insumos farmacêuticos",
+    "boas práticas de distribuição",
+    "qualificação de fornecedores",
+    "farmácia de manipulação",
+    "voto-vista",
+    "sustentação oral"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovado por maioria, com prorrogação de seis meses dos prazos do art. 6º",
+   "unanime": false,
+   "resumo_voto": "Voto-vista de Marcus aprova a IN mas propõe adiar por seis meses os prazos do art. 6º (pandemia) e pede revisão da RDC 204 quanto a farmácias magistrais e medicamentos órfãos. Alessandra diverge do adiamento (um ano basta). Presidente acompanha o voto-vista.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "voto-vista: aprova com prorrogação de 6 meses",
+     "ts": "1:25:00",
+     "justificativa": "Prazos comprometidos pela pandemia; carece revisão da RDC 204 para farmácia magistral e drogas de uso consagrado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "diverge (contra o adiamento dos prazos)",
+     "ts": "1:36:28",
+     "justificativa": "Acompanha o diretor Marcos desde que o prazo não seja postergado; um ano é suficiente.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o voto-vista",
+     "ts": "1:37:23",
+     "justificativa": "Considera a situação da pandemia; prazo maior razoável.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relator original, aprova",
+     "ts": "1:20:31",
+     "justificativa": "Voto original de 28/04/2020 (relatora); não votou nesta sessão segundo a legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanhou o relator (voto anterior)",
+     "ts": "1:20:31",
+     "justificativa": "Acompanhou o voto em 28/04/2020; não votou novamente nesta sessão.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta 1",
+   "ts": "1:38:32",
+   "processo": "25351.911533/2000-11 (nº incerto)",
+   "interessado": "Laboratórios federais de defesa agropecuária (Embrapa), Biomanguinhos/Fiocruz, UFCA",
+   "assunto": "Abertura de processo regulatório e RDC que altera o art. 1º da RDC 364/2020 e suspende efeitos da RDC 302/2005 em caráter temporário para laboratórios federais de defesa agropecuária realizarem diagnóstico da covid-19",
+   "tema": [
+    "covid-19",
+    "laboratórios",
+    "regulação normativa",
+    "extrapauta"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Ampliar capacidade laboratorial na pandemia; dispensa de AIR e consulta pública por urgência; atende parecer da PF 88/2020.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "1:40:00",
+     "justificativa": "Alto grau de urgência; medida temporária e excepcional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:44:24",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:44:30",
+     "justificativa": "Acompanha.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "1:44:37",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:44:42",
+     "justificativa": "Acompanha o voto do Presidente.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Informe",
+   "ts": "1:45:01",
+   "processo": "",
+   "interessado": "Gerência-Geral de Monitoramento (GGMON)",
+   "assunto": "Informe de Marcus Aurelio Araújo sobre autorização de importação de medicamentos controlados (envio eletrônico em PDF das autorizações durante a pandemia, aceito pela JIFE)",
+   "tema": [
+    "medicamentos controlados",
+    "importação",
+    "institucional"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "informe, sem deliberação",
+   "unanime": null,
+   "resumo_voto": "Procedimento excepcional de envio eletrônico das autorizações de importação; pede apoio da Presidência e Assessoria Internacional para mudar o modelo físico junto à JIFE/ONU.",
+   "votos": []
+  },
+  {
+   "id": "5.4.1",
+   "ts": "2:00:00",
+   "processo": "25351.20279/2019-36",
+   "interessado": "Cristais Brasil Produtos Químicos Ltda (recorrente)",
+   "assunto": "Recurso administrativo contra indeferimento de registro de saneante de risco 2 (detergente) por ausência de ensaio de DL50 oral (RDC 59/2010)",
+   "tema": [
+    "recurso administrativo",
+    "saneantes",
+    "registro de produto"
+   ],
+   "relator": "Rômison Mota",
+   "resultado": "conhecido e negado provimento por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Mesmo com o cálculo teórico apresentado na fase recursal, DL50 estimada de 1.383,12 mg/kg, abaixo do mínimo de 2.000 mg/kg para risco 2 em líquidos; sem erro da área técnica.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "relator, nega provimento",
+     "ts": "2:01:00",
+     "justificativa": "Documento da fase recursal também insatisfatório; indeferimento correto.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:07:00",
+     "justificativa": "Acompanha.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "acompanha o relator",
+     "ts": "2:07:10",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:07:26",
+     "justificativa": "Acompanha o voto do diretor Rômison.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:07:32",
+     "justificativa": "Presidente também acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.3.2",
+   "ts": "2:07:48",
+   "processo": "25351.945506/2019-17",
+   "interessado": "Tecmedic Comércio de Produtos Médicos Ltda (recorrente)",
+   "assunto": "Revisão de ato da Diretoria Colegiada que negou 12 meses para esgotar estoque de 92 unidades do oclusor septal Figulla Flex II (classe de risco IV) após alteração do empurrador e das instruções de uso",
+   "tema": [
+    "dispositivos médicos",
+    "revisão de ato",
+    "esgotamento de estoque",
+    "recurso administrativo"
+   ],
+   "relator": "Marcus Aurelio Araújo",
+   "resultado": "pedido de revisão improcedente, por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Alterações vão além do empurrador: novas contraindicações, advertências e eventos adversos nas instruções de uso, relevantes à segurança; não demonstrada inadequação da decisão.",
+   "votos": [
+    {
+     "diretor": "Marcus Aurelio Araújo",
+     "voto": "relator, nega",
+     "ts": "2:09:00",
+     "justificativa": "Informações atualizadas são essenciais a profissionais e pacientes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:15:29",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:15:40",
+     "justificativa": "Alterações impactam qualidade e segurança do paciente.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:15:50",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:15:56",
+     "justificativa": "Presidente também acompanha.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes na legenda aparecem como Marcos Miranda, Marcus Viana, Mary Rose/Meruzzi Freitas, Robson Mota; mapeados para Marcus Aurelio Araújo, Meiruze Freitas e Rômison Mota da lista da agência.",
+  "Presidente da sessão não nomeado na legenda: atribuído a Antonio Barra Torres (Presidente substituto de 19/12/2019 a 04/11/2020 conforme mandatos.json), confiança média.",
+  "Votos de quem acompanha o relator têm ts aproximado e confiança média/baixa; o voto de Meiruze Freitas nos itens 2.1.1, 2.1.2, 2.3.1 e 5.x é pouco audível.",
+  "Números de processo e de RDC (ex.: RDC 352/2020, 275/2002) reconstruídos a partir da legenda ruidosa; verificar na pauta oficial.",
+  "Item 2.4.2: Meiruze Freitas (relatora) e Rômison Mota constam por voto anterior de 28/04/2020; não votaram nesta sessão.",
+  "A reunião foi transmitida a partir de 0:11:32; a legenda não tem marcadores intermediários."
+ ]
+}

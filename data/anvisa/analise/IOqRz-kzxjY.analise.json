@@ -1,0 +1,451 @@
+{
+ "meta": {
+  "video_id": "IOqRz-kzxjY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "12ª Reunião Ordinária Pública (tarde)",
+  "data": "2019-05-21",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Alessandra Soares",
+   "Renato Porto"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Gravação da tarde começa no meio do voto do item 2,4-D; encerrada às 16h19.",
+   "Legenda chama Fernando Garcia de «Fernando Mendes» (Fernando Mendes Garcia Neto)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:00",
+   "processo": "",
+   "interessado": "Reavaliação toxicológica do ingrediente ativo 2,4-D (agrotóxico); empresas registrantes",
+   "assunto": "Proposta de RDC sobre a manutenção do ingrediente ativo 2,4-D (ácido 2,4-diclorofenoxiacético) em agrotóxicos, com medidas de mitigação de risco, alteração de registro e da monografia (início da gravação já no meio do voto)",
+   "tema": [
+    "agrotóxicos",
+    "reavaliação toxicológica",
+    "regulação normativa (RDC)",
+    "registro de agrotóxico"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mantém o 2,4-D com medidas de mitigação: dioxinas totais como impureza relevante, EPIs e restrições a operadores, zona de segurança mínima de 10 m para aplicação costal e tratorizada, redução de deriva, programas de educação continuada pelas empresas (180 dias), definição de resíduo e inclusão do intervalo de reentrada em bula. Sem evidência suficiente de carcinogenicidade ou distúrbio hormonal.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, aprova (manutenção com mitigação)",
+     "ts": "0:30:22",
+     "confianca": "alta",
+     "justificativa": "Avaliações de risco ocupacional, de residentes e dietético e dados de intoxicação sustentam a manutenção com medidas de mitigação; elogia o trabalho da GGTOX."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:30:58",
+     "confianca": "alta",
+     "justificativa": "Destaca a seriedade e profundidade do trabalho técnico da GGTOX."
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "0:31:42",
+     "confianca": "alta",
+     "justificativa": "Ciência deve guiar a reavaliação; risco maior é do agricultor aplicador, não do consumidor; limites brasileiros alinhados aos das autoridades mais restritas."
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:36:13",
+     "confianca": "media",
+     "justificativa": "Parabeniza a área técnica e o relator; proclama aprovação por unanimidade."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:38:19",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Recurso com requerimento de sigilo (item sem detalhe na legenda), aprovado sem destaque",
+   "tema": [
+    "recursos administrativos",
+    "sigilo"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado",
+   "resumo_voto": "Requerimento de sigilo aprovado, sem destaque.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, aprova",
+     "ts": "0:38:25",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2.1",
+   "ts": "0:38:37",
+   "processo": "Expediente 0465/2018 (Coari 407/2018)",
+   "interessado": "",
+   "assunto": "Recurso administrativo sem sustentação oral, item 3421: conhecer e negar provimento (conforme parecer 407/2018)",
+   "tema": [
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Relatora vota por conhecer e negar provimento ao recurso.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e nega provimento",
+     "ts": "0:38:37",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "0:39:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:39:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.1",
+   "ts": "0:39:35",
+   "processo": "Expediente 46 7749/18-8 (recurso principal da RPC); expediente 02 55 373/12-2",
+   "interessado": "Blau Indústria e Comércio Ltda. (medicamento Clexane, Sanofi-Aventis); RPC Brasil Pesquisa Científica e Desenvolvimento",
+   "assunto": "Recurso contra o cancelamento de petição de anuência em pesquisa clínica da enoxaparina sódica, decorrente da inspeção de boas práticas clínicas na RPC (11 estudos cancelados); sustentação oral de Ubirajara Marques e outros",
+   "tema": [
+    "pesquisa clínica",
+    "boas práticas clínicas",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (retorno à GGREC para julgamento em conjunto com o recurso principal da RPC)",
+   "resumo_voto": "Voto pelo retorno do recurso à Gerência-Geral de Recursos para julgamento conjunto com o recurso principal da RPC, por economia processual; empresa se uniu ao pedido da RPC.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, retorno à GGREC para julgamento conjunto",
+     "ts": "0:43:00",
+     "confianca": "media",
+     "justificativa": "Recurso principal da RPC reflete nos acessórios; análise conjunta por economia processual."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "0:46:50",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "0:47:00",
+     "confianca": "media",
+     "justificativa": "Coerente com seu voto anterior de análise conjunta."
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "0:47:10",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.1.2",
+   "ts": "0:47:35",
+   "processo": "",
+   "interessado": "Requerente de patente de goma de mascar com canabinoide (THC) para dor; sustentação oral de Anderson Ribeiro Nascimento",
+   "assunto": "Recurso contra a não anuência a pedido de patente de goma de mascar com canabinoide (art. 18, inc. I, da Lei 9.279/96; Portaria SVS/MS 344/98)",
+   "tema": [
+    "patentes (anuência prévia)",
+    "cannabis / canabinoides",
+    "recursos administrativos",
+    "sustentação oral"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "pedido de vista; julgamento suspenso",
+   "resumo_voto": "Relatora propõe conhecer e dar provimento parcial, devolvendo o pedido à área técnica (COOPI) para oportunizar nova chance de superar o impedimento do art. 18, deixando claro que patente não autoriza comercialização.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e dá parcial provimento",
+     "ts": "0:48:00",
+     "confianca": "alta",
+     "justificativa": "Decisão invocou o art. 18 de forma genérica, sem demonstrar efeito nocivo; normas sobre cannabis evoluíram; patente não autoriza comercialização."
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "pede vista",
+     "ts": "1:06:36",
+     "confianca": "baixa",
+     "justificativa": "Cautela para a Anvisa não se sobrepor à ciência; patentes podem ser etapas intermediárias de pesquisa."
+    }
+   ]
+  },
+  {
+   "id": "3.2.1",
+   "ts": "1:09:52",
+   "processo": "Recurso da Cristália (renovação de registro de medicamento similar levodopa + carbidopa); voto 74/2018",
+   "interessado": "Cristália",
+   "assunto": "Retorno de vista da diretora Alessandra Soares: recurso contra indeferimento da renovação do registro de medicamento similar levodopa + carbidopa (relatoria de Renato Porto)",
+   "tema": [
+    "registro de medicamento similar",
+    "renovação de registro",
+    "bioequivalência",
+    "recursos administrativos"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "aprovado por unanimidade (conhecer e dar provimento; retorno à área técnica)",
+   "resumo_voto": "Conhecer e dar provimento, retornando à área técnica para analisar estudos de biodisponibilidade e petições pós-registro.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:09:52",
+     "confianca": "media",
+     "justificativa": "Voto da sessão anterior mantido."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "1:10:20",
+     "confianca": "alta",
+     "justificativa": "Dificuldades com o medicamento de referência, ausência de queixas técnicas, item da RENAME e acesso; princípios da razoabilidade e do acesso."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "1:13:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "1:14:00",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.3.1.1",
+   "ts": "1:14:51",
+   "processo": "Mandado de Segurança 10 13 167 91/2017",
+   "interessado": "União Química Farmacêutica Nacional (medicamento Bonalen 70 mg, alendronato de sódio)",
+   "assunto": "Cumprimento de decisão judicial: novo julgamento do recurso contra o indeferimento da renovação do registro do Bonalen",
+   "tema": [
+    "cumprimento de decisão judicial",
+    "renovação de registro",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado (retorno à área técnica, em cumprimento de ordem judicial)",
+   "resumo_voto": "Rever a decisão anterior, conhecer e dar provimento, retornando à área técnica para reanálise com o estudo de bioequivalência da fase recursal; propõe que casos de cumprimento judicial sejam relatados pelo diretor-presidente sem sorteio.",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e dá provimento por ordem judicial",
+     "ts": "1:15:00",
+     "confianca": "alta",
+     "justificativa": "Cumprimento de decisão judicial."
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:19:32",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "manifesta discordância de mérito, mas cumpre a ordem judicial",
+     "ts": "1:19:50",
+     "confianca": "media",
+     "justificativa": "Mantém seu entendimento original; não há opção diante de ordem judicial."
+    }
+   ]
+  },
+  {
+   "id": "3.3.2.1",
+   "ts": "1:23:06",
+   "processo": "",
+   "interessado": "Jorge de Paula Campos Júnior",
+   "assunto": "Recurso contra indeferimento de autorização de funcionamento de empresa (farmácia, São Lourenço/MG)",
+   "tema": [
+    "autorização de funcionamento",
+    "vigilância sanitária",
+    "recursos administrativos"
+   ],
+   "relator": "Fernando Garcia",
+   "resultado": "aprovado por unanimidade (provimento)",
+   "resumo_voto": "Conhecer e dar provimento: motivos do indeferimento sanados (erro de digitação de endereço; relatório de inspeção favorável).",
+   "votos": [
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, conhece e dá provimento",
+     "ts": "1:23:10",
+     "confianca": "alta",
+     "justificativa": "Pendências sanadas; relatório de inspeção atesta aptidão."
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:26:00",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:26:10",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "1:26:20",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.2.2",
+   "ts": "1:27:40",
+   "processo": "Expediente 05503849000100/2018; parecer 72/2018",
+   "interessado": "Infracommerce Negócios e Soluções em Internet Ltda.",
+   "assunto": "Recurso contra indeferimento de AFE para armazenadora de cosméticos (filial), pois a autorização da matriz é extensiva às filiais (RDC 16/2014)",
+   "tema": [
+    "autorização de funcionamento",
+    "cosméticos",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "aprovado por unanimidade (negado provimento)",
+   "resumo_voto": "Conhecer e negar provimento; recomenda nota técnica da área sobre eventual orientação equivocada da Visa local.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, nega provimento",
+     "ts": "1:27:45",
+     "confianca": "alta",
+     "justificativa": "RDC 16/2014: AFE da matriz vale para as filiais."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:31:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha a relatora",
+     "ts": "1:31:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha",
+     "ts": "1:31:16",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.1",
+   "ts": "1:31:22",
+   "processo": "Voto 026/2019; PAS 25761.005002/2009 (inferido, incerto)",
+   "interessado": "VM Indústria e Comércio Ltda.",
+   "assunto": "Recurso contra auto de infração sanitária (multa de R$ 15 mil dobrada para R$ 30 mil por reincidência) por embarque de produtos para a saúde sem anuência prévia (RDC 350/2005)",
+   "tema": [
+    "fiscalização e sanções",
+    "importação de produtos para a saúde",
+    "auto de infração",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "pedido de vista (Renato Porto); julgamento suspenso",
+   "resumo_voto": "Conhecer e dar provimento, anulando o auto, porque a exigência de anuência prévia ao embarque foi suprimida (RDC 48/2012), em linha com voto anterior de Fernando Garcia.",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e dá provimento (anula auto)",
+     "ts": "1:32:00",
+     "confianca": "alta",
+     "justificativa": "Exigência deixou de ser obrigatória; coerência com voto 19/2019 de Fernando Garcia."
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha a relatora",
+     "ts": "1:40:30",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "pede vista",
+     "ts": "1:40:42",
+     "confianca": "media",
+     "justificativa": "Não estava presente na decisão do caso análogo e não teve condições de avaliá-lo."
+    }
+   ]
+  },
+  {
+   "id": "3.4.3.2",
+   "ts": "1:41:07",
+   "processo": "",
+   "interessado": "Empresa importadora de produtos médicos hospitalares (nome não identificado)",
+   "assunto": "Recurso contra auto de infração sanitária (multa R$ 12 mil dobrada para R$ 24 mil) por importação sem anuência prévia; caso idêntico ao anterior",
+   "tema": [
+    "fiscalização e sanções",
+    "importação de produtos para a saúde",
+    "auto de infração",
+    "recursos administrativos"
+   ],
+   "relator": "Alessandra Soares",
+   "resultado": "pedido de vista; julgamento suspenso",
+   "resumo_voto": "Voto idêntico ao do item anterior (anular o auto).",
+   "votos": [
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "relator, conhece e dá provimento (anula auto)",
+     "ts": "1:41:07",
+     "confianca": "media",
+     "justificativa": "Mesmo fundamento do item 3.4.3.1."
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "pede vista",
+     "ts": "1:42:39",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a William Dib, Diretor-Presidente em 2019 conforme mandatos.json (confiança media/baixa).",
+  "Numeração de itens, processos e minutos de quem só acompanha são aproximados; legenda automática ruim.",
+  "O pedido de vista do item de patente de canabinoide (1:06:36) não teve o autor identificado.",
+  "Os pedidos de vista de Renato Porto nos itens 3.4.3.1 e 3.4.3.2 foram inferidos da fala sobre ausência na decisão anterior e da frase final sobre dois pedidos de vista.",
+  "Minutos dos votos intermediários (itens 3.4.1.1, 3.2.1, 3.3.2.1) estimados por interpolação."
+ ]
+}

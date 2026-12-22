@@ -1,5 +1,6 @@
 """DEMONSTRATIVO DE INTELIGÊNCIA REGULATÓRIA — documento padrão de 6 páginas (16:9) para empresa nova (skill demonstrativo-regulatorio, comando /demo).
-Uso: python3 pipeline/demonstrativo.py <slug> [--ag aneel] [--marca iris|circle|nery]
+Uso: python3 pipeline/demonstrativo.py <slug> [--ag aneel] [--marca iris|circle|nery] [--exportar-secoes x.json | --importar-secoes x.json]
+  duas agências: rode a 2ª com --exportar-secoes e a 1ª com --importar-secoes (empresa.json "por_agencia" e "paginas_extras").
   lê clientes/_prospeccao/<slug>/empresa.json (nome, aliases, agencias, logo, setor, foto_capa, regex_entidade, regex_tema, regex_excluir)
   grava clientes/_prospeccao/<slug>/demonstrativo/DEMO_<EMPRESA>_Demonstrativo.pdf (+ .html) — fora do git.
 Páginas: 1 capa + 4 números · 2 Controle da diretoria (5 cadeiras: Diretoria-Geral, 2, 3, 4, 5) · 3 Diretoria em exercício ·
@@ -18,6 +19,7 @@ SLUG = sys.argv[1]; HOJE = datetime.date.today()
 PAST = f"clientes/_prospeccao/{SLUG}"; EMP = json.load(open(f"{PAST}/empresa.json", encoding="utf-8"))
 AG = (arg("--ag") or (EMP.get("agencias") or ["aneel"])[0]).lower(); MARCA = arg("--marca") or "iris"
 os.environ["MARCA_PARCEIRO"] = MARCA
+EMP.update((EMP.get("por_agencia") or {}).get(AG, {}))   # chaves que valem só para uma agência (empresa em duas agências)
 if MARCA in ("iris",): os.environ["LOGO_PARCEIRO_B"] = f"docs/marca/{MARCA}/logo_{MARCA}_branco.png"; os.environ["LOGO_PARCEIRO_P"] = f"docs/marca/{MARCA}/logo_{MARCA}_azul.png"
 NOME = d.NOME_AG.get(AG, AG.upper()); SETOR = d.SETOR_AG.get(AG); D = "data" if AG == "antt" else f"data/{AG}"
 nome_curto = re.sub(r"\s*\(DEMONSTRA[CÇ][AÃ]O\)", "", EMP["nome"]).split("(")[0].strip()
@@ -102,10 +104,17 @@ def _w5(t): return set(re.findall(r"\w{5,}", (t or "").lower()))
 def pontos(v, i):
     t = (v["trecho"] or "").strip()
     if not (70 <= len(t) <= 400) or re.match(r"(>>|obrigad|bom dia|boa tarde|senhor|então, senhor)", t, re.I): return -1
+    if ">>" in t[:80]: return -1   # troca de orador no começo do trecho (fala de condução, não do voto)
     if len(re.findall(r"\d", t)) > 10 or re.search(r"\binfarto\b|\bzé\b", t, re.I): return -1   # valores e números ilegíveis da legenda
     ent = bool(RXE.search(t)); sob = len(_w5(t) & _w5(i["assunto"])) >= 2
     if not ent and not sob: return -1                      # trecho sem ligação com a empresa nem com o assunto do item
     return (3 if ent else 0) + (2 if sob else 0) + (1 if v["eh_relator"] else 0) + (1 if 100 <= len(t) <= 300 else 0)
+def janela(v):
+    """trecho longo que nomeia a entidade no meio: recorta do início da frase em que ela aparece (≈320 caracteres, palavra inteira)"""
+    t = v["trecho"] or ""; m = RXE.search(t)
+    if not m or len(t) <= 400: return v
+    a = t.rfind(". ", 0, m.start()); a = a + 2 if a != -1 and m.start() - a < 220 else max(0, t.find(" ", max(0, m.start() - 120)) + 1)
+    x = dict(v); x["trecho"] = t[a:a + 320].rsplit(" ", 1)[0]; return x
 def fala(i, minimo=2):
     """melhor trecho literal do item (pontos: cita a empresa, é do relator, tamanho útil); None se nenhum chega ao mínimo."""
     vs = [(pontos(v, i), v) for v in c.execute("select * from votos where item_id=? and trecho is not null and trecho!=''", (i["id"],))]
@@ -173,7 +182,7 @@ PAUTA = pauta_da_empresa()
 S = []
 PERFIL = EMP.get("perfil") or {}   # 08/12/2026: etapa 0 obrigatória (atividade real da empresa, com fonte)
 if not PERFIL: print("AVISO: empresa.json sem «perfil» (etapa 0 do /demo: agente pesquisador-empresa)")
-S.append(d.capa(os.environ.get("FOTO_CAPA") or KIT["capa"], EMP.get("foco", "50% 55%"), f"Demonstrativo de Inteligência Regulatória · {NOME}", nome_curto, EMP.get("subtitulo") or f"Diretoria e decisões da {NOME} que envolvem a empresa", (E(PERFIL["resumo_capa"]) + " · " if PERFIL.get("resumo_capa") else "") + "Exemplo com dados públicos: reuniões da diretoria, atos do Diário Oficial e páginas oficiais da agência.",
+S.append(d.capa(os.environ.get("FOTO_CAPA") or KIT["capa"], EMP.get("foco", "50% 55%"), EMP.get("eyebrow") or f"Demonstrativo de Inteligência Regulatória · {NOME}", nome_curto, EMP.get("subtitulo") or f"Diretoria e decisões da {NOME} que envolvem a empresa", (E(PERFIL["resumo_capa"]) + " · " if PERFIL.get("resumo_capa") else "") + "Exemplo com dados públicos: reuniões da diretoria, atos do Diário Oficial e páginas oficiais da agência.",
                 [(len(decididos), f"{'decisão' if len(decididos) == 1 else 'decisões'} da diretoria{(' no tema da entidade ' + NPL) if SO_TEMA else ''} desde {fmtd(ITS[-1]['data'])[-4:]}" + (" (n baixo)" if len(decididos) < 20 else "")), (f"{100 * unan / max(len(decididos), 1):.0f}%" if len(decididos) >= 5 else f"{unan} de {len(decididos)}", "decididas sem voto divergente" + (f" ({unan} de {len(decididos)})" if len(decididos) >= 5 else "") + (" (n baixo)" if len(decididos) < 20 else "")),
                  ((" · ".join(fmtd(x["data"])[:5] for x in cal), "próximas reuniões da diretoria") if cal else (fmtd(c.execute("select max(data) from reunioes").fetchone()[0]), "última reunião analisada (base atualizada até ela)")), (len(abertos), "processos " + ("do tema " if SO_TEMA else "") + "sem decisão posterior localizada (vista, retirada ou adiamento)")], LOGO))
 def renum(h, n, de, para):  # número da pílula e rótulo do cabeçalho da página
@@ -198,9 +207,9 @@ def linha_dec(i):
     extra = interessado_txt(i)
     if classe(i) in DF.SEM_DECISAO and re.search(r"consulta p[uú]blica", i["assunto"] or "", re.I) and re.search(r"\d\d/\d\d a \d\d/\d\d", i["assunto"] or ""): extra = (extra + "; " if extra else "") + "datas previstas na pauta; abertura não confirmada"
     if classe(i) in DF.SEM_DECISAO and i["data"] < (HOJE - datetime.timedelta(days=730)).isoformat(): extra = (extra + "; " if extra else "") + f"item de {i['data'][:4]}: desfecho possivelmente fora da base"
-    return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], 62)) + (f'<br><span style="color:#6B7780">{E(extra)}</span>' if extra else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
+    return [f'{fmtd(i["data"])}<br><span style="color:#6B7780">{E(sessao(i))}</span>', E(corta(i["assunto"], EMP.get("assunto_max", 62))) + (f'<br><span style="color:#6B7780">{E(extra)}</span>' if extra else ""), E(nome_rel(i["relator"]) or "—"), f"<b>{E(rot(i))}</b>", (f"<i>{tr}</i> " if tr else "") + f'<a href="{minuto(i, v)}">▶ minuto</a>']
 cab5 = ["Sessão", "Assunto", "Relator", "Resultado", "Trecho e vídeo"]; l5 = ["17%", "31%", "11%", "11%", "30%"]
-p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:(1 if SO_TEMA and PARTE else 2)]], l5)
+p1 = d.tabela(cab5, [linha_dec(i) for i in decididos[:EMP.get("n_decididos") or (1 if SO_TEMA and PARTE else 2)]], l5)   # "n_decididos": página com mais linhas quando não há itens em aberto
 TEMA_ITS = []; TEMA_TAB = ""
 if len(decididos) < 6 and EMP.get("regex_tema") and not SO_TEMA:   # poucos itens da empresa: mostra também as últimas decisões da diretoria no TEMA dela (rotulado)
     vistos = {i["id"] for i in ITS}; RXT = re.compile(EMP["regex_tema"], re.I)
@@ -222,7 +231,16 @@ cont = collections.Counter(rot(i) for i in ITS)
 cand = []
 for i in ITS[:80]:
     v = fala(i, 3)
-    if v and (RXE.search(v["trecho"]) or (SO_TEMA and len(v["trecho"]) >= 50)): cand.append((pontos(v, i), i["data"], i, v))
+    if not (v and RXE.search(v["trecho"])):   # prefere o trecho que nomeia a entidade, se houver um com pontuação suficiente
+        v = max([x for x in map(janela, c.execute("select * from votos where item_id=? and trecho is not null and trecho!=''", (i["id"],))) if RXE.search(x["trecho"]) and pontos(x, i) >= 3], key=lambda x: pontos(x, i), default=v)
+    _rc = EMP.get("recortar_trecho"); _rc = [_rc] if isinstance(_rc, str) else (_rc or [])
+    if not (v and any(re.search(r_, v["trecho"]) for r_ in _rc)):   # recorte configurado: procura entre todos os votos do item
+        v = next((x for x in c.execute("select * from votos where item_id=? and trecho is not null and trecho!=''", (i["id"],)) for r_ in _rc if re.search(r_, x["trecho"])), v)
+    for r_ in _rc:   # recorta a frase limpa dentro de um trecho com ruído (texto literal da fala)
+        if v and re.search(r_, v["trecho"]):
+            v = dict(v); v["_pts"] = 9; _m = re.search(r_, v["trecho"]); v["trecho"] = _m.group(1) if _m.re.groups else _m.group(0); break
+    if v and EMP.get("excluir_trecho") and re.search(EMP["excluir_trecho"], v["trecho"], re.I): continue   # trecho com ruído da fala (configurado por empresa)
+    if v and (RXE.search(v["trecho"]) or (SO_TEMA and len(v["trecho"]) >= 50)): cand.append(((v["_pts"] if isinstance(v, dict) and "_pts" in v else pontos(v, i)), i["data"], i, v))
 falas = []
 for _, _, i, v in sorted(cand, key=lambda x: (x[0], x[1]), reverse=True)[:2]:
     falas.append(d.citacao(corta(v["trecho"], 260), v["diretor"], f'{sessao(i)} · {fmtd(i["data"])}', minuto(i, v)))
@@ -293,6 +311,27 @@ if "desfechos" in (EMP.get("sem_pagina") or []):
     S = [h for h in S if "04 · Desfechos, falas e calendário" not in h]
     S = [renum(h, 4, "05 · O que você recebe depois", "04 · O que você recebe depois") if "05 · O que você recebe depois" in h else
          renum(h, 5, "06 · Cobertura e conferência", "05 · Cobertura e conferência") if "06 · Cobertura e conferência" in h else h for h in S]
+# duas agências num documento (ex.: EPE = ANEEL + ANP): a 2ª agência roda com --exportar-secoes e a 1ª com --importar-secoes.
+# páginas próprias da empresa (empresa.json "paginas_extras": [{secao, titulo, corpo, rodape}]) entram antes de «O que você recebe depois».
+if arg("--exportar-secoes"):
+    _keep = [h for h in S[1:] if "O que você recebe depois" not in h and 'class="pg fim"' not in h]
+    json.dump({"ag": AG, "css": F["css"], "secoes": _keep}, open(arg("--exportar-secoes"), "w", encoding="utf-8")); print("seções exportadas:", len(_keep)); sys.exit(0)
+_ix = lambda k: next((n for n, h in enumerate(S) if k in h), len(S) - 1)
+if arg("--importar-secoes"):
+    _X = json.load(open(arg("--importar-secoes"), encoding="utf-8"))
+    if _X["css"] not in d.CSS: d.CSS += _X["css"]
+    _cob = [h for h in _X["secoes"] if "Cobertura e conferência" in h]; _sec = [h for h in _X["secoes"] if h not in _cob]
+    _k = _ix("Cobertura e conferência") + 1; S[_k:_k] = _cob
+    _k = _ix("O que você recebe depois"); S[_k:_k] = _sec
+if EMP.get("paginas_extras") and not arg("--exportar-secoes"):
+    _k = _ix("O que você recebe depois")
+    S[_k:_k] = [d.tecnica(p_["secao"], p_["titulo"], p_.get("antes", "") + ('<div class="dense">' + d.tabela(p_["tabela"]["cab"], p_["tabela"]["linhas"], p_["tabela"].get("larg")) + "</div>" if p_.get("tabela") else "") + p_.get("corpo", ""),
+                             p_.get("ag", nome_curto), p_.get("rodape", ""), LOGO) for p_ in EMP["paginas_extras"]]
+if arg("--importar-secoes") or EMP.get("paginas_extras"):   # numeração contínua das seções no documento montado
+    _n = 0
+    for _j, _h in enumerate(S):
+        if '<span class="tnum">' not in _h: continue
+        _n += 1; S[_j] = re.sub(r'(<span class="hs">[^<]*? · )\d\d( · )', rf"\g<1>{_n:02d}\2", re.sub(r'<span class="tnum">\d+</span>', f'<span class="tnum">{_n:02d}</span>', _h, count=1), count=1)
 d.SUBST.update({"a agência a pública": "a agência a publica", " (ex-diretor, )": ""}); d.SUBST.update(EMP.get("substituir") or {})
 _pdf = d.documento(S, f"Demonstrativo de Inteligência Regulatória: {nome_curto}", saida)
 try:   # meta < 1 MB: deduplica logos repetidos e recomprime fotos grandes (JPEG q72)

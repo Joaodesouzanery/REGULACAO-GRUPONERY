@@ -1,0 +1,781 @@
+{
+ "meta": {
+  "video_id": "-h5sT-eZWos",
+  "fonte": "legenda automática do YouTube; ts aproximados por busca em data/transcricoes/-h5sT-eZWos.json; nos votos de quem acompanha o relator o minuto é estimado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "7ª Reunião Ordinária Pública",
+  "data": "2022-04-27",
+  "formato": "videoconferência, transmitida pelo YouTube",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Cristiane Gomes",
+   "Alex Campos",
+   "Rômison Mota"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão suspensa para almoço e encerrada antecipadamente por motivo superveniente; conclusão marcada para 12/05/2022 às 10h; reunião de 11/05 transferida para 12/05.",
+   "Cristiane Gomes saiu da reunião durante a votação do item de nitrosaminas.",
+   "Recursos 3.1.1 a 3.1.6: recorrentes pediram deliberação presencial; seguem para a reunião subsequente.",
+   "Abertura com reflexões sobre fim da emergência de saúde pública (covid-19) e legalidade."
+  ]
+ },
+ "itens": [
+  {
+   "id": "Pauta",
+   "ts": "0:27:45",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação da alteração da pauta: retirados 2.1.1 e 2.4.10 (Meiruze Freitas), 2.4.6 e 2.4.7 (Diretor-Presidente); mantidos 2.4.8 e 2.4.9; Alex Campos mantém em pauta item de 2022; Freitas pede inclusão de IN de monografia do ingrediente ativo n. 130",
+   "tema": [
+    "institucional (pauta)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovada a alteração da pauta",
+   "unanime": true,
+   "resumo_voto": "Diretores manifestam-se de acordo com a alteração proposta (art. 18, II, RDC 585/2021).",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "de acordo",
+     "ts": "0:28:20",
+     "justificativa": "Manifesta-se de acordo com a alteração da pauta.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "de acordo",
+     "ts": "0:28:25",
+     "justificativa": "Também de acordo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "de acordo",
+     "ts": "0:28:30",
+     "justificativa": "Também de acordo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "de acordo",
+     "ts": "0:28:35",
+     "justificativa": "Também de acordo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "propõe e aprova",
+     "ts": "0:27:45",
+     "justificativa": "Conduz a votação e declara aprovada por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "Sigilo 1.1.x / 1.5.1 / 1.5.2",
+   "ts": "0:28:16",
+   "processo": "",
+   "interessado": "Interessados não identificados (sigilosos)",
+   "assunto": "Requerimentos de apreciação em sigilo dos itens 1.1.1 a 1.1.10 e 1.5.1/1.5.2 (relatoria informada na sessão); aprovados por unanimidade; itens deliberados em sigilo",
+   "tema": [
+    "sigilo",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "pedidos de sigilo aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Os requerimentos de sigilo foram votados em bloco; o mérito dos itens sigilosos não consta da transmissão.",
+   "votos": [
+    {
+     "diretor": "Rômison Mota",
+     "voto": "aprova",
+     "ts": "0:28:40",
+     "justificativa": "Vota pela aprovação dos pedidos de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:28:45",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:28:50",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:28:55",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "aprova",
+     "ts": "0:28:20",
+     "justificativa": "Declara aprovados por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.2 / 2.1.3 / 2.3.2 / 2.4.26",
+   "ts": "0:31:16",
+   "processo": "25351.902322/2022-50",
+   "interessado": "Anvisa (Coordenação da Farmacopeia Brasileira)",
+   "assunto": "Aberturas de processo regulatório, CP e RDC para atualizar o Formulário de Fitoterápicos da Farmacopeia Brasileira, 2ª edição (RDC 463/2021), incluindo exclusão de fórmula da monografia de espinheira-santa",
+   "tema": [
+    "farmacopeia",
+    "fitoterápicos",
+    "regulação normativa (RDC, consulta pública)",
+    "dispensa de AIR"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovados por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto pela aprovação das aberturas de processo regulatório (atualização do Formulário de Fitoterápicos da Farmacopeia Brasileira, 2ª ed., RDC 463/2021) com dispensa de AIR por baixo impacto; RDC que autoriza exclusão de fórmula da monografia espinheira-santa (dosagem do extrato cinco vezes maior que outras referências) e CP de 45 dias para revisar a monografia.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "0:31:47",
+     "justificativa": "Voto pela aprovação das aberturas de processo regulatório (atualização do Formulário de Fitoterápicos da Farmacopeia Brasileira, 2ª ed., RDC 463/2021) com dispensa de AIR por baixo impacto; RDC que autoriza exclusão de fórmula da monografia espinheira-santa (dosagem do extrato cinco vezes maior que outras referências) e CP de 45 dias para revisar a monografia.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:35:30",
+     "justificativa": "Acompanha o voto e parabeniza o comitê técnico de plantas medicinais e a Farmacopeia.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:36:00",
+     "justificativa": "Acompanha e parabeniza especialistas e servidores.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:36:30",
+     "justificativa": "Acompanha integralmente; lembra cuidados e riscos de automedicação com fitoterápicos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:37:10",
+     "justificativa": "Acompanha integralmente; declara aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.1.4 / 2.4.27",
+   "ts": "0:37:56",
+   "processo": "25351.903940/2022-17",
+   "interessado": "Anvisa (GGPAF / produtos controlados)",
+   "assunto": "Abertura de processo regulatório e RDC para atualizar listas do Anexo I da Portaria SVS/MS 344/98 (inclusão de canabinoide sintético na lista F2; cetamina migra de C1 para B1)",
+   "tema": [
+    "Portaria 344",
+    "substâncias controladas",
+    "regulação normativa (RDC)"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova a abertura de processo regulatório e a minuta de RDC, com dispensa de AIR e CP por baixo impacto e urgência: inclui 5F-AB-... (canabinoide sintético apreendido em MG) na lista F2 da Portaria SVS/MS 344/98 (adendo 16), inclui substância na lista E1 e migra cetamina da lista C1 para B1, com prazo de 180 dias para adequação de bula/rotulagem e sem recolhimento automático; vigência na publicação.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova",
+     "ts": "0:38:00",
+     "justificativa": "Aprova a abertura de processo regulatório e a minuta de RDC, com dispensa de AIR e CP por baixo impacto e urgência: inclui 5F-AB-... (canabinoide sintético apreendido em MG) na lista F2 da Portaria SVS/MS 344/98 (adendo 16), inclui substância na lista E1 e migra cetamina da lista C1 para B1, com prazo de 180 dias para adequação de bula/rotulagem e sem recolhimento automático; vigência na publicação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "0:47:00",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "0:47:30",
+     "justificativa": "Acompanha e parabeniza a gerência de produtos controlados; destaca controles adequados de substâncias com potencial de abuso.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "0:48:00",
+     "justificativa": "Acompanha integralmente; destaca atualização da 344 e a cetamina retirando peso administrativo de amostras analíticas.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "0:48:30",
+     "justificativa": "Acompanha integralmente; declara aprovados por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "ts": "0:48:19",
+   "processo": "25351.945793/2017-57",
+   "interessado": "Anvisa (GGTOX); ingrediente ativo carbendazim (MAPA, Ibama citados)",
+   "assunto": "Relatório de AIR sobre a reavaliação toxicológica do ingrediente ativo carbendazim; retorno de vista dos diretores Alex Campos e Meiruze Freitas",
+   "tema": [
+    "agrotóxicos",
+    "reavaliação toxicológica",
+    "análise de impacto regulatório (AIR)",
+    "carbendazim",
+    "voto-vista"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovado por maioria o voto-vista (conversão em diligência ao MAPA, Ibama, Embrapa e Ministério da Saúde e CP de subsídios de 30 dias), com acolhimento das propostas de Freitas por Alex Campos",
+   "unanime": false,
+   "resumo_voto": "Voto-vista de Alex Campos: AIR incompleto (alternativas agronômicas, impacto do banimento, prazo de descontinuação, plano de risco ocupacional, logística reversa, participação social); converte em diligência a MAPA e Ibama e divulga notas técnicas e AIR a CP de 30 dias. Freitas soma Embrapa e Ministério da Saúde (saúde do trabalhador) e tratamento de sementes/EPI. Relatora Cristiane Gomes defende seguir. Resultado: maioria acompanha vistas.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora; diverge dos votos-vista (vencida)",
+     "ts": "1:09:40",
+     "justificativa": "Relatora: aprova o relatório de AIR e a reavaliação toxicológica do carbendazim (potencial mutagênico/tóxico à reprodução e ao desenvolvimento embriofetal, sem limiar de dose seguro); alternativa regulatória: banimento por RDC; sorteio de relator. Defende a decisão técnica de seguir sem manifestação do MAPA (convidado sem retorno) e a existência de ação civil pública.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "voto-vista: converte em diligência",
+     "ts": "0:48:45",
+     "justificativa": "Pede diligências ao MAPA e Ibama sobre impactos agronômicos, substitutos e risco ambiental, divulgação de notas técnicas e CP de 30 dias; acolhe depois as sugestões da diretora Freitas, formando posição unitária.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "voto-vista: diligência ampliada",
+     "ts": "1:24:45",
+     "justificativa": "Acompanha Alex; amplia diligências a Embrapa e Ministério da Saúde; destaca que a decisão toxicológica está completa mas faltam elementos de saúde do trabalhador no tratamento de sementes; defende publicar notas técnicas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha voto-vista",
+     "ts": "1:41:00",
+     "justificativa": "Parabeniza a GGTOX; afirma que a Anvisa seguirá a legalidade (Decreto 4.074/2002) e que a deliberação é sobre o AIR; acompanha a conversão em diligência para robustecer o processo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha voto-vista",
+     "ts": "1:51:00",
+     "justificativa": "Acompanha a relatoria situada no pedido de vista dos diretores Meiruze Freitas e Alex Campos; mérito de segurança não em discussão; destaca a necessidade de mais informação e participação social.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "ts": "2:00:27",
+   "processo": "25351.929224/2022-10",
+   "interessado": "Anvisa (GGMED); manifestação oral da ABIMIP/associação do autocuidado (Geraldo Franca)",
+   "assunto": "Proposta de consulta pública para revisar a RDC 98/2016 (critérios e procedimentos para enquadrar medicamentos como isentos de prescrição)",
+   "tema": [
+    "medicamentos isentos de prescrição (MIP)",
+    "consulta pública",
+    "regulação normativa (RDC)",
+    "sustentação oral"
+   ],
+   "relator": "Cristiane Gomes",
+   "resultado": "aprovada por unanimidade, com CP de 45 dias",
+   "unanime": true,
+   "resumo_voto": "Aprova consulta pública de 45 dias da minuta de revisão da RDC 98/2016 (enquadramento de medicamentos isentos de prescrição): coexistência de apresentações isentas e sob prescrição no mesmo registro, petições em condições distintas, documentos exigidos, competência da Diretoria Colegiada, informações mínimas na LMP e prazos de 180 dias para adequação.",
+   "votos": [
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "relatora, aprova",
+     "ts": "2:03:30",
+     "justificativa": "Aprova consulta pública de 45 dias da minuta de revisão da RDC 98/2016 (enquadramento de medicamentos isentos de prescrição): coexistência de apresentações isentas e sob prescrição no mesmo registro, petições em condições distintas, documentos exigidos, competência da Diretoria Colegiada, informações mínimas na LMP e prazos de 180 dias para adequação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:14:00",
+     "justificativa": "Agradece a manifestação oral e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:14:30",
+     "justificativa": "Cumprimenta a relatoria e a GGMED e acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:15:00",
+     "justificativa": "Acompanha integralmente; destaca a agilidade da relatora e a necessidade de aprimorar fluxo, transparência e previsibilidade.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:15:40",
+     "justificativa": "Agradece a manifestação oral e acompanha integralmente; corrige o nome da associação.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.1 a 2.4.5",
+   "ts": "2:15:56",
+   "processo": "",
+   "interessado": "Anvisa (GGMON / GGMED)",
+   "assunto": "Propostas de RDC de consolidação de atos normativos inferiores a decreto (saneantes à base de bactérias, neutralizadores de odores, desinfestantes) e revogações — 5ª etapa, Decreto 10.139/2019",
+   "tema": [
+    "consolidação normativa (Decreto 10.139/2019)",
+    "saneantes",
+    "regulação normativa (RDC)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovadas por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova propostas de RDC de consolidação (saneantes à base de bactérias, neutralizadores de odores, desinfestantes) e de revogação de normas inferiores a decreto (5ª etapa, Decreto 10.139/2019), sem alteração de mérito, com pareceres favoráveis da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "relator, aprova",
+     "ts": "2:16:30",
+     "justificativa": "Aprova propostas de RDC de consolidação (saneantes à base de bactérias, neutralizadores de odores, desinfestantes) e de revogação de normas inferiores a decreto (5ª etapa, Decreto 10.139/2019), sem alteração de mérito, com pareceres favoráveis da Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:23:00",
+     "justificativa": "Acompanha o voto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:23:20",
+     "justificativa": "Acompanha o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:23:40",
+     "justificativa": "Acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "2:24:00",
+     "justificativa": "Acompanha integralmente; lembra que não há alteração de mérito, apenas consolidação.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.11",
+   "ts": "2:21:30",
+   "processo": "25351.900968/2022",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de IN para alterar monografias de 18 ingredientes ativos na relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos",
+    "monografias de ingredientes ativos (IN 103/2021)",
+    "consulta pública",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova IN com alteração de 18 monografias, após CP 1069 (60 dias, contribuições acatadas); sem análise da Procuradoria por ser atualização técnica de lista.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:21:30",
+     "justificativa": "Aprova IN com alteração de 18 monografias, após CP 1069 (60 dias, contribuições acatadas); sem análise da Procuradoria por ser atualização técnica de lista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:27:00",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:27:20",
+     "justificativa": "Acompanha o voto da diretora Meiruze.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:27:40",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:28:00",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.12 a 2.4.14",
+   "ts": "2:25:03",
+   "processo": "25351.902089/2022",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de IN para incluir três monografias de ingredientes ativos na relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos",
+    "monografias de ingredientes ativos (IN 103/2021)",
+    "consulta pública",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova inclusão de três monografias após CPs 1072 a 1074 (60 dias, sem contribuições).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:25:30",
+     "justificativa": "Aprova inclusão de três monografias após CPs 1072 a 1074 (60 dias, sem contribuições).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:27:40",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:28:00",
+     "justificativa": "Acompanha o voto da diretora Meiruze.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:28:20",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:28:40",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.15",
+   "ts": "2:29:20",
+   "processo": "25351.931204/2021-78",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de IN para excluir monografias de 16 ingredientes ativos da relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos",
+    "monografias de ingredientes ativos (IN 103/2021)",
+    "consulta pública",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova exclusão de 16 monografias (reavaliação de agrotóxicos), após CP (60 dias, contribuições acatadas).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:29:30",
+     "justificativa": "Aprova exclusão de 16 monografias (reavaliação de agrotóxicos), após CP (60 dias, contribuições acatadas).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:31:10",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:31:20",
+     "justificativa": "Acompanha o voto da diretora Meiruze.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:31:30",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:31:40",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.16 a 2.4.20",
+   "ts": "2:33:02",
+   "processo": "25351.900377/2022-25",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de IN para incluir seis monografias de ingredientes ativos na relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos",
+    "monografias de ingredientes ativos (IN 103/2021)",
+    "consulta pública",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova inclusão de seis monografias após CPs 1062 a 1066 (60 dias, sem contribuições).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:33:20",
+     "justificativa": "Aprova inclusão de seis monografias após CPs 1062 a 1066 (60 dias, sem contribuições).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:35:00",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:35:15",
+     "justificativa": "Acompanha o voto da diretora Meiruze.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:35:30",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:35:45",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.21",
+   "ts": "2:35:50",
+   "processo": "25351.935506/2021",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Proposta de IN para alterar monografias de 39 ingredientes ativos na relação da IN 103/2021",
+   "tema": [
+    "agrotóxicos",
+    "monografias de ingredientes ativos (IN 103/2021)",
+    "consulta pública",
+    "regulação normativa (instrução normativa)"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprova alteração de 39 monografias após CP 1067 (60 dias, contribuições acatadas).",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:36:30",
+     "justificativa": "Aprova alteração de 39 monografias após CP 1067 (60 dias, contribuições acatadas).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:39:00",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:39:15",
+     "justificativa": "Acompanha o voto da diretora Meiruze.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha o relator",
+     "ts": "2:39:30",
+     "justificativa": "Acompanha a relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:39:45",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.4.22 (citado como 2.4.26)",
+   "ts": "2:38:44",
+   "processo": "25351.921764/2015-33",
+   "interessado": "Anvisa (GGFIS/GIMED); setor farmacêutico",
+   "assunto": "Proposta de RDC sobre avaliação de risco e controle de nitrosaminas potencialmente carcinogênicas em IFAs e medicamentos de uso humano",
+   "tema": [
+    "nitrosaminas",
+    "medicamentos",
+    "regulação normativa (RDC)",
+    "agenda regulatória 2021/2022",
+    "AIR/monitoramento"
+   ],
+   "relator": "Meiruze Freitas",
+   "resultado": "aprovada por unanimidade (diretora Cristiane Gomes ausente na votação)",
+   "unanime": true,
+   "resumo_voto": "Aprova RDC que torna obrigatória a avaliação de risco e controle de nitrosaminas potencialmente carcinogênicas em IFAs e medicamentos de uso humano: prazos escalonados (1/3/2023 para risco muito alto; 1/7/2023 risco alto; 2/6/2025 demais produtos; 36 meses para testes confirmatórios e pós-registro), com base em GT (Portaria 630/2020), CP 1050 e parecer da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "relatora, aprova",
+     "ts": "2:39:00",
+     "justificativa": "Aprova RDC que torna obrigatória a avaliação de risco e controle de nitrosaminas potencialmente carcinogênicas em IFAs e medicamentos de uso humano: prazos escalonados (1/3/2023 para risco muito alto; 1/7/2023 risco alto; 2/6/2025 demais produtos; 36 meses para testes confirmatórios e pós-registro), com base em GT (Portaria 630/2020), CP 1050 e parecer da Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "2:51:30",
+     "justificativa": "Parabeniza a relatora e as áreas técnicas; adverte que o tema de impurezas voltará à Diretoria Colegiada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator",
+     "ts": "2:56:00",
+     "justificativa": "Parabeniza a relatora e a GGMED; destaca o equilíbrio entre risco, acesso e desabastecimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator",
+     "ts": "2:59:00",
+     "justificativa": "Acompanha a relatoria; informa saída superveniente da diretora Cristiane Gomes, com quórum mantido; declara aprovado por unanimidade.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "Encaminhamento",
+   "ts": "5:48:43",
+   "processo": "",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Encerramento antecipado por motivo superveniente: conclusão da 7ª reunião transferida para 12/05 às 10h e reunião ordinária de 11/05 transferida para 12/05",
+   "tema": [
+    "institucional (calendário)"
+   ],
+   "relator": "Antonio Barra Torres",
+   "resultado": "aprovados por unanimidade os dois encaminhamentos",
+   "unanime": true,
+   "resumo_voto": "Diretor-Presidente propõe adiar a conclusão (itens restantes, incl. recursos 3.x) e remanejar a reunião de 11/05.",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha",
+     "ts": "5:49:30",
+     "justificativa": "Acompanha os encaminhamentos.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha",
+     "ts": "5:49:45",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha",
+     "ts": "5:50:00",
+     "justificativa": "Acompanha.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "propõe e aprova",
+     "ts": "5:48:43",
+     "justificativa": "Propõe os encaminhamentos e declara aprovados por unanimidade.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "2.1.1 e 2.4.10",
+   "motivo": "retirados pela diretora Meiruze Freitas"
+  },
+  {
+   "item": "2.4.6 e 2.4.7",
+   "motivo": "retirados pelo Diretor-Presidente"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática de má qualidade: nomes, números de processo e siglas podem estar errados (números de processo e ids de itens aproximados).",
+  "Falantes mal atribuídos no cabeçalho (lista inicial de diretores é ruído da legenda); presentes inferidos do texto: Barra Torres, Meiruze Freitas, Cristiane Gomes (dita Jordão/Jourdan), Alex Campos e Rômison Mota (dito Robson).",
+  "Cristiane Gomes consta em mandatos.json com período até 23/04/2022, mas fala e vota nesta reunião de 27/04; mantido como na transmissão.",
+  "Minutos dos votos de quem acompanha o relator são estimados (confiança média).",
+  "Itens sigilosos (1.x) sem mérito; recursos 3.x e demais itens não deliberados nesta sessão ficaram para 12/05.",
+  "Voto de Rômison Mota e de Barra Torres no item 2.2.1 inferido do contexto (acompanham as diligências); legenda confusa, conferir. Número exato do item de nitrosaminas (2.4.22 vs 2.4.26) inconsistente na legenda."
+ ]
+}

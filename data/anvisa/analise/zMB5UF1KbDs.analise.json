@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "video_id": "zMB5UF1KbDs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17ª Reunião Extraordinária Pública 2021",
+  "data": "2021-10-29",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Meiruze Freitas",
+   "Rômison Mota",
+   "Alex Campos",
+   "Cristiane Gomes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão aberta às 10h35 e encerrada às 12h18 de 29/10/2021; um único processo (itens 2.1.1 e 2.4.1 tratados em conjunto).",
+   "Ao final houve exibição de vídeo sobre segurança sanitária na temporada de cruzeiros; a Ouvidoria (Lorena Dourado) sugeriu perguntas e respostas em linguagem cidadã no portal."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1/2.4.1",
+   "ts": "0:14:04",
+   "processo": "25351.928318/2020-31 (número lido com ruído na legenda)",
+   "interessado": "Anvisa / GGPAF (gerência-geral de portos, aeroportos e fronteiras)",
+   "assunto": "Abertura de processo regulatório e proposta de RDC sobre requisitos sanitários para embarque, desembarque e transporte de viajantes em embarcações de cruzeiros marítimos em águas jurisdicionais brasileiras, no contexto da pandemia de covid-19 (retomada da temporada em 1º/11/2021)",
+   "tema": [
+    "cruzeiros marítimos",
+    "portos aeroportos e fronteiras",
+    "covid-19",
+    "regulação normativa (RDC)",
+    "dispensa de AIR e consulta pública",
+    "vacinação / passaporte vacinal"
+   ],
+   "relator": "Alex Campos",
+   "resultado": "aprovado por unanimidade (abertura do processo regulatório, dispensa de AIR e consulta pública, e RDC; despacho fixando ocupação máxima de 75% e testagem diária mínima de 10%)",
+   "resumo_voto": "Relator apresentou protocolo sanitário: 100% de vacinados elegíveis (comprovante), ocupação máxima de 75%, testagem pré-embarque, testagem diária de ao menos 10% de passageiros e tripulantes, formulário de saúde, assistência médica a bordo, filtragem do ar, quarentena/isolamento, aprovação prévia da Anvisa, vigência condicionada ao cenário epidemiológico favorável. Apresentação técnica do gerente-geral Hélio César de Aquino (nome com ruído na legenda).",
+   "votos": [
+    {
+     "diretor": "Alex Campos",
+     "voto": "relator, aprova abertura de processo regulatório, dispensa de AIR e consulta pública e minuta de RDC",
+     "ts": "0:14:44",
+     "justificativa": "atividade de risco inerente em ambiente confinado; protocolo condicionado à vacinação completa, ocupação de 75%, testagem e monitoramento; retomada condicionada ao cenário epidemiológico, com possibilidade de revisão ou interrupção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator",
+     "ts": "1:24:18",
+     "justificativa": "portaria interministerial autoriza a retomada e atribui à Anvisa as condições sanitárias; destacou a exigência de vacinação completa e a necessidade de acompanhamento contínuo para atualizar requisitos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cristiane Gomes",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:34:28",
+     "justificativa": "parabeniza a 5ª Diretoria e a área técnica; protocolos rígidos de pré-embarque, testagem e medidas não farmacológicas; monitoramento constante do cenário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Meiruze Freitas",
+     "voto": "acompanha o relator",
+     "ts": "1:38:35",
+     "justificativa": "regulamentação inovadora que traz previsibilidade e transparência; destaca vacinação completa, máscara e testagem, e a ação compartilhada com setor, municípios e Ministério da Saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator; declara aprovação por unanimidade",
+     "ts": "1:46:46",
+     "justificativa": "cautela e rigor sanitário; manterá acompanhamento e revisará as decisões se o cenário mudar, para mais ou menos rigor; manutenção das medidas não farmacológicas",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muito ruído: nomes (ex.: Robson para Rômison Mota, Miro/Mirosi para Meiruze Freitas), número do processo e valores podem estar errados.",
+  "Presidente nomeado na própria sessão como diretor-presidente Dr. Antônio Barra Torres; voto atribuído a ele com confiança alta.",
+  "Daniela Marreco e Thiago Campos aparecem em falantes inferidos mas são chefe de gabinete/assessores citados, não votaram; não contados como diretores presentes.",
+  "Votos de seguidores têm ts aproximado pelo início da fala de cada diretor.",
+  "Fala de Antonio Barra Torres citada como acompanhando a relatoria; legenda confunde gênero (relator/relatora)."
+ ]
+}

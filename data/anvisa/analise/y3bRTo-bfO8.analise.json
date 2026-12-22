@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "video_id": "y3bRTo-bfO8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15",
+  "data": "2022-11-03",
+  "formato": "videoconferência (transmissão ao vivo)",
+  "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Antonio Barra Torres",
+   "Daniel Meirelles",
+   "Alex Campos",
+   "Rômison Mota"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Título do vídeo diz 15ª Reunião Ordinária Pública; na fala de abertura o presidente diz 15ª reunião extraordinária pública. Sessão aberta às 10h21 e encerrada às 11h38 de 03/11/2022.",
+   "Um único processo deliberado (itens 2.1.1 e 2.4.1 tratados em conjunto), aprovado por unanimidade.",
+   "Abertura: presidente trata de fake news com sua imagem e dos bloqueios em rodovias e possível prejuízo ao abastecimento de insumos de saúde; Rômison Mota informa ofício à PRF com lista de transportadoras de medicamentos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2.1.1 e 2.4.1",
+   "ts": "0:11:21",
+   "processo": "25351.932365/2021-89",
+   "interessado": "5ª Diretoria / GGPAF (Gerência-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegários)",
+   "assunto": "Proposta de abertura de processo regulatório (fora da agenda, com dispensa de AIR e consulta pública) e minuta de RDC que revisa a RDC 584/2021: medidas sanitárias para operação e para embarque e desembarque de tripulantes em plataformas em águas jurisdicionais brasileiras e embarcações de carga, apoio portuário e marítimo, em razão da covid-19",
+   "tema": [
+    "regulação normativa (RDC)",
+    "vigilância sanitária de portos e fronteiras",
+    "covid-19",
+    "plataformas e apoio marítimo/portuário",
+    "dispensa de AIR e consulta pública",
+    "monitoramento e avaliação de resultado regulatório"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "aprovado por unanimidade, com aditamentos do diretor Alex Campos acatados pelo relator",
+   "resumo_voto": "Relator (voto 182/2022) aprova abertura do processo fora da agenda com dispensa de AIR (art. 18 da Portaria 162) e de consulta pública, mas não aprova a dispensa de monitoramento e avaliação de resultado: determina avaliação executiva simplificada e inclusão na agenda de MRR. Aprova a nova RDC flexibilizando exigências (vacina ou teste, máscara só em situações específicas, fim do distanciamento obrigatório, desembarque livre de saudáveis, definição de surto de 3 casos em 7 dias). Alex Campos propôs alinhar a definição de contato próximo à Portaria Interministerial 17/2022 (art. 3º) e incluir alerta sonoro/comunicação aos tripulantes em caso de surto (art. 25); o relator acatou. Procuradoria (Fabrício Braga) apontou só ajustes redacionais (arts. 27 e 38), acatados.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator, aprova a abertura do processo e a RDC; não aprova a dispensa de monitoramento (determina avaliação simplificada)",
+     "ts": "0:29:45",
+     "justificativa": "Melhora do cenário epidemiológico (queda de casos e óbitos, cobertura vacinal de 85,8% com esquema primário) e encerramento da emergência nacional em abril de 2022 justificam flexibilizar a RDC 584/2021, mantendo proporcionalidade ao risco; texto construído por consenso após reuniões com o setor, trabalhadores e Ministério Público do Trabalho.",
+     "tom": "técnico e articulador",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Campos",
+     "voto": "acompanha o relator, com aditamentos (contato próximo conforme Portaria Interministerial 17/2022; alerta sonoro/comunicação em surto)",
+     "ts": "0:56:51",
+     "justificativa": "Elogia o diálogo com o setor e os trabalhadores e propõe duas contribuições pontuais de convergência, acatadas pelo relator; vota favoravelmente à proposta.",
+     "tom": "colaborativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rômison Mota",
+     "voto": "acompanha o relator, com as alterações sugeridas por Alex Campos",
+     "ts": "1:09:41",
+     "justificativa": "Norma protege a fronteira e a saúde do trabalhador e se adequa ao cenário epidemiológico atual; parabeniza a relatoria e a equipe técnica.",
+     "tom": "favorável",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Antonio Barra Torres",
+     "voto": "acompanha o relator e o aditamento de Alex Campos",
+     "ts": "1:20:48",
+     "justificativa": "Declara acompanhar a relatoria e a proposta de Alex Campos, agradece a procuradoria e as equipes de portos, aeroportos e fronteiras; vota por último como presidente e proclama a unanimidade.",
+     "tom": "favorável",
+     "confianca": "alta"
+    }
+   ],
+   "retirados": []
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números e siglas podem estar errados (ex.: Daniel Pereira = Daniel Meirelles, Robson Mota = Rômison Mota, Getúlio/Honda = presidente/relator na legenda).",
+  "O relator é identificado na fala como diretor Daniel (supervisor da 5ª diretoria/GGPAF); mapeado para Daniel Meirelles pela lista da agência e pela atuação na 5ª Diretoria em 2022.",
+  "O voto de Barra Torres é dito por último e identificado pela fala (acompanho a relatoria); ts aproximados para quem só acompanha o relator.",
+  "Sessão com um único processo deliberado; diretoria com quatro membros presentes."
+ ]
+}

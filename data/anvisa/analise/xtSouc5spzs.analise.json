@@ -1,0 +1,36 @@
+{
+  "meta": {"video_id": "xtSouc5spzs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "2ª Reunião Pública da Diretoria Colegiada de 2022 (título: ordinária; na fala do presidente e no encerramento: extraordinária)",
+    "data": "2022-01-20",
+    "formato": "videoconferência transmitida ao vivo no canal da Anvisa",
+    "presidente_da_sessao": "Antonio Barra Torres (Diretor-Presidente)",
+    "diretores_presentes": ["Antonio Barra Torres", "Meiruze Freitas", "Alex Campos", "Rômison Mota", "Cristiane Gomes"],
+    "ausentes": [],
+    "observacoes": ["Sessão com um único item: ampliação do uso emergencial da vacina Coronavac (Instituto Butantan) para a população pediátrica.", "Aprovado por unanimidade; encerrada às 13h20 (fala do presidente), no Dia do Farmacêutico.", "Presidente explica que, com cinco diretores, votaria por último e teria voto de qualidade em caso de empate 2 a 2; não houve empate."]
+  },
+  "itens": [
+    {
+      "id": "2.5.1", "ts": "0:10:57",
+      "processo": "25351.905522/2021-83 (número lido pela legenda de forma truncada; conferir)", "interessado": "Instituto Butantan",
+      "assunto": "Manifestação técnica relativa à solicitação do Instituto Butantan para alteração das condições autorizadas para uso emergencial da vacina Coronavac (Sinovac), ampliando o uso para a população pediátrica (pedido inicial: acima de 3 anos)",
+      "tema": ["vacina covid-19", "autorização de uso emergencial", "registro de medicamentos e produtos biológicos", "farmacovigilância", "população pediátrica"],
+      "relator": "Meiruze Freitas", "resultado": "aprovado por unanimidade (uso emergencial e temporário para crianças de 6 anos ou mais e adolescentes até 17 anos não imunocomprometidos, com condicionantes ao Butantan)",
+      "resumo_voto": "Segundo pedido do Butantan (o primeiro foi negado em 2021 por falta de dados). Apresentações da GGMED (Gustavo Mendes) e da GFARM (Elaine Capucho). Relatora concluiu que, ressalvadas incertezas, os benefícios superam os riscos para 6 a 17 anos, mesma formulação, duas doses com 28 dias, sem imunocomprometidos; faixa de 3 a 5 anos fica de fora até novos dados. Condicionantes: farmacovigilância ativa com ao menos 2 mil crianças, relatório mensal, estudos de fase 3 e do Chile, ajuste de bula, cronograma para menores de 6 anos, estudos de efetividade frente à ômicron, termo de compromisso. Presidente destaca que a decisão de incorporar ao PNI é do Ministério da Saúde.",
+      "votos": [
+        {"diretor": "Meiruze Freitas", "voto": "relatora, aprova uso emergencial e temporário para 6 a 17 anos não imunocomprometidos, com condicionantes", "ts": "0:59:30", "justificativa": "totalidade das evidências (fases 1/2 e 3 em andamento, efetividade de vida real no Chile, pareceres das sociedades médicas, farmacovigilância) indica benefícios superiores aos riscos; ausência de alternativa terapêutica para menores de 12 anos; ressalva de incertezas e de falta de regulamentação sobre evidência do mundo real", "tom": "técnico, extenso", "confianca": "alta"},
+        {"diretor": "Alex Campos", "voto": "acompanha a relatora (voto escrito)", "ts": "2:33:43", "justificativa": "relação benefício-risco favorável; ausência de medicamentos para menores de 12 anos; parecer favorável das sociedades científicas; dados de vida real; invoca o direito das crianças à vacinação e critica petição da AGU sobre a vacinação infantil", "tom": "enfático, com crítica à petição da AGU", "confianca": "alta"},
+        {"diretor": "Rômison Mota", "voto": "acompanha a relatora", "ts": "2:43:26", "justificativa": "tripé qualidade-segurança-eficácia: qualidade já avaliada (mesmos sítios de fabricação); segurança aceitável; efetividade sugestiva no Chile; contexto ômicron; sociedades médicas favoráveis; reforça o cumprimento das condições pelo Butantan com termo de compromisso", "confianca": "alta"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha integralmente a relatora", "ts": "2:56:57", "justificativa": "benefícios superam riscos; mesma vacina e posologia já usadas em adultos; ausência de alternativa terapêutica para crianças; vacinação infantil como medida de enfrentamento da pandemia; necessidade de farmacovigilância contínua", "confianca": "alta"},
+        {"diretor": "Antonio Barra Torres", "voto": "acompanha integralmente a relatora; declara aprovado por unanimidade", "ts": "3:00:16", "justificativa": "Anvisa oferece opção ao Ministério da Saúde, que decide sobre incorporação ao PNI; mesma vacina e dose usadas em adultos; combate a desinformação", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muito ruído; nomes e números podem estar errados (o diretor Cristiane Gomes aparece na legenda como Cristiane Jordão; Rômison Mota como Robson Mota).",
+    "O cabeçalho do .md lista falantes inferidos incluindo Fernando Garcia, Renato Porto, Alessandra Soares e Thiago Campos, que não participaram desta sessão (cinco diretores presentes, segundo o presidente); desconsiderados.",
+    "Presidente não nomeado na legenda de forma estável: identificado como Antonio Barra Torres pelo contexto (menção a diretor-presidente e mandatos.json); voto atribuído com confiança média.",
+    "Número do processo e numeração do item (2.5.1 / 2.1.5.1) lidos com erro pela legenda; ts dos votos de seguidores aproximados pelo início da fala de cada diretor."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "RNtJ3Crf3uI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "20ª Reunião Extraordinária Pública",
+    "data": "2021-12-23",
+    "formato": "videoconferência",
+    "presidente_da_sessao": "Meiruze Freitas (Diretora-Presidente substituta)",
+    "diretores_presentes": ["Meiruze Freitas", "Rômison Mota", "Cristiane Gomes"],
+    "ausentes": [],
+    "observacoes": ["Encerrada às 15h50; um único processo deliberado (itens 2.1.1 e 2.4.1 em conjunto), aprovado por unanimidade.", "A presidente corrige no início que a reunião é de 23/12/2021."]
+  },
+  "itens": [
+    {
+      "id": "2.1.1 e 2.4.1", "ts": "0:06:42",
+      "processo": "25351.921764/2020-33",
+      "interessado": "Gerência-Geral de Inspeção e Fiscalização Sanitária (área técnica); fabricantes de medicamentos antagonistas do receptor de angiotensina II",
+      "assunto": "Proposta de abertura de processo regulatório e de RDC para alterar pontualmente o art. 9º da RDC 283/2019 (investigação, controle e eliminação de nitrosaminas potencialmente carcinogênicas em IFAs e medicamentos antagonistas do receptor de angiotensina II), evitando o prazo de eliminação total em 31/12/2021 e adotando limites baseados em risco.",
+      "tema": ["regulação normativa (RDC, abertura de processo regulatório)", "nitrosaminas", "medicamentos anti-hipertensivos (sartanas)", "controle de impurezas", "abastecimento de medicamentos", "dispensa de AIR"],
+      "relator": "Rômison Mota",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Relator vota favoravelmente à abertura do processo e à nova redação do art. 9º: deixa de exigir ausência de nitrosaminas a partir de 31/12/2021 e passa a não permitir presença acima dos limites do anexo, com vigência na data da publicação, para evitar desabastecimento enquanto a regulamentação definitiva (CP 50/2021, guia 50/2021) não é concluída. Dispensa de AIR justificada e parecer favorável da Procuradoria.",
+      "votos": [
+        {"diretor": "Rômison Mota", "voto": "relator, aprova", "ts": "0:16:00", "justificativa": "Alteração pontual para harmonizar o art. 9º com os conhecimentos atuais (guia 50/2021, programa de monitoramento com INCQS/Fiocruz) e com a CP 50/2021, diante da proximidade do prazo de 31/12/2021 e do risco de desabastecimento de medicamentos fornecidos pelo SUS.", "tom": "técnico, agradece as áreas envolvidas", "confianca": "media"},
+        {"diretor": "Cristiane Gomes", "voto": "acompanha o relator", "ts": "0:18:15", "justificativa": "Acompanha integralmente o relator; destaca as ações da Anvisa desde 2018 e a abordagem baseada em risco, que garante segurança da população e evita desabastecimento de classe amplamente usada e constante da Rename.", "tom": "institucional", "confianca": "alta"},
+        {"diretor": "Meiruze Freitas", "voto": "acompanha o relator", "ts": "0:23:51", "justificativa": "Vota com o relator; ressalta a preocupação com nitrosaminas também em outros medicamentos e que a regulamentação definitiva, já em consulta pública, deve ser fechada entre fim de janeiro e início de fevereiro; elogia a diligência do relator pelo abastecimento (Farmácia Popular).", "tom": "institucional", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muito ruído: nomes e números (número do processo, datas de atos) podem estar errados; o número do processo 25351.921764/2020-33 é reconstruído da legenda e é incerto.",
+    "A transcrição não nomeia quem preside; Meiruze Freitas é inferida como Diretora-Presidente substituta pela fala de abertura e por mandatos.json (confiança media).",
+    "O nome do relator aparece na legenda como Robson/Motta/Rota; interpretado como Rômison Mota (único da lista compatível).",
+    "Voto de Cristiane Gomes: nome aparece como diretora Cristiane (Gomes pela lista do config); ts aproximado.",
+    "O ts dos votos de Meiruze Freitas refere-se à fala final em que declara voto com o relator (~0:23:51); ts de Rômison Mota refere-se ao fim da leitura do voto (~0:16:00)."
+  ]
+}

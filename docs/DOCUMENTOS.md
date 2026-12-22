@@ -1,6 +1,6 @@
 # Todos os documentos — o que temos e o que podemos fazer
 
-*Gerado por `python3 pipeline/inventario_documentos.py` em 07/12/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
+*Gerado por `python3 pipeline/inventario_documentos.py` em 18/12/2026. Toda entrega pergunta a marca antes (IRIS, Circle ou só Grupo Nery) e passa por auditar_falas + auditor-respostas + conferente-final.*
 
 ## 1. Documentos que sabemos gerar
 
@@ -61,15 +61,15 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 
 ## 3. Inventário de arquivos no repositório
 
-### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (123 arquivos)
+### Documentos prontos (comercial, contratos, agências, produto, marketing) — `documentos/` (127 arquivos)
 
 - `documentos/`: README.md
 - `documentos/agencias/aneel/`: panorama_aneel.html, panorama_aneel.pdf
 - `documentos/agencias/anm/`: panorama_anm.html, panorama_anm.pdf
 - `documentos/agencias/antaq/`: panorama_antaq.html, panorama_antaq.pdf
 - `documentos/agencias/antt/`: panorama_antt.html, panorama_antt.pdf
-- `documentos/agencias/`: auditoria_mandatos.md, conferencia_mandatos.md, diretorias_e_mandatos.html, diretorias_e_mandatos.pdf, diretorias_hoje.md, faltantes.md, mandatos_todos.csv, mandatos_todos.md, prazos_mandatos.md, provas_mandatos.csv, provas_mandatos.md, quadro_agencias.csv, quadro_agencias.md, transparencia_agencias.md, vacancia_12_agencias.md
-- `documentos/comercial/`: IRIS_SIMULACAO_INTERNA_cotas.docx, IRIS_pacotes_processos_agencias.docx, IRIS_servico_monitoramento_cotas.docx, apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, emails.md, empresas_por_agencia.csv, empresas_por_agencia.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
+- `documentos/agencias/`: auditoria_mandatos.md, conferencia_inventario.md, conferencia_mandatos.md, dados_abertos_e_normas.md, diretorias_e_mandatos.html, diretorias_e_mandatos.pdf, diretorias_hoje.md, faltantes.md, mandatos_todos.csv, mandatos_todos.md, prazos_mandatos.md, provas_mandatos.csv, provas_mandatos.md, quadro_agencias.csv, quadro_agencias.md, transparencia_agencias.md, vacancia_12_agencias.md, valor_analises.md
+- `documentos/comercial/`: IRIS_SIMULACAO_INTERNA_cotas.docx, IRIS_pacotes_processos_agencias.docx, IRIS_servico_monitoramento_cotas.docx, apresentacao_grupo_nery.html, apresentacao_grupo_nery.pdf, casos_detalhados.md, concorrentes.md, contatos_escritorios_associacoes.csv, contatos_portos_energia_mineracao.csv, contatos_rodovias_aviacao.csv, copy_inteligencia_regulatoria.md, emails.md, empresas_por_agencia.csv, empresas_por_agencia.md, estrategia.md, exemplos_de_valor.md, one_pager_grupo_nery.html, one_pager_grupo_nery.pdf, pesquisa_dados_alto_impacto.md, plano_clientes_circle.md, precos.md, produto_compliance_regulatorio.md, produtos_empresas_reguladas.md, prospects.csv, prospects.xlsx, prospects_contatos.xlsx, prospects_painel.xlsx, referencia_palantir.md, valor_e_produtos.md
 - `documentos/contratos/`: checklist_contrato.md, clausulas_cliente_final.md, clausulas_parceiro.md, dpa_lgpd.md
 - `documentos/dashboard/demo/`: index.html, index_circle.html, index_iris.html
 - `documentos/dashboard/`: index.html
@@ -84,31 +84,32 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `documentos/pacote/`: README.md, agenda_comparativa.md, alerta_pre_pauta.md, boletim_mensal.md, dashboard.md, demo_agencia.md, demo_empresa.md, diretoria_comparador.md, dossie_ativo.md, dossie_entidade.md, fato_urgente.md, monitoramento_8_blocos.md, pacote_mensal.md, panorama_agencias.md, radar_previsibilidade.md, raio_x_processos.md, relatorio_empresa.md, relatorio_escritorio.md, stories_posts.md
 - `documentos/produto/`: README.md, catalogo_entregas.md, como_comecar.md, conhecimento.md, dashboard_demo.md, dashboard_monitoramento.md, modelo_comercial.md, novas_agencias.md, operacao.md, publico_alvo.md, roadmap.md, situacao_dados.md
 
-### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (170 arquivos)
+### Documentação interna (roteiro, métodos, Mac, lotes, leis) — `docs/` (278 arquivos)
 
-- `docs/`: AUDITORIA.md, AUDITORIA_dados.json, AUDITORIA_respostas.md, BAIXAR_DOU_NO_MAC.md, CONTINUAR.md, DOCUMENTOS.md, HISTORICO_E_DECISOES.md, LEVAR_PARA_OUTRA_CONTA.md, MAC_COMANDOS.md, MAPA.md, OUTRAS_AGENCIAS.md, PACOTE_CLIENTE_SPEC.md, PRODUTO_CONSULTORIA.md, PRODUTO_COTAS_DOCUMENTOS.md, SABADO.md, checagem_mensal.md, erros_documentos.md, lotes.md, metodologia.md, perguntas_modelo.md, tarefa_semanal.txt
+- `docs/`: AUDITORIA.md, AUDITORIA_dados.json, AUDITORIA_respostas.md, BAIXAR_DOU_NO_MAC.md, CONTINUAR.md, DOCUMENTOS.md, HISTORICO_E_DECISOES.md, LEVAR_PARA_OUTRA_CONTA.md, MAC_COMANDOS.md, MAPA.md, OUTRAS_AGENCIAS.md, PACOTE_CLIENTE_SPEC.md, PLANOS_E_DOCUMENTOS.md, PLANOS_E_DOCUMENTOS.xlsx, PRODUTO_CONSULTORIA.md, PRODUTO_COTAS_DOCUMENTOS.md, SABADO.md, checagem_mensal.md, erros_documentos.md, lotes.md, metodologia.md, perguntas_modelo.md, tarefa_semanal.txt
 - `docs/leis/`: README.md, dl-4657-1942-lindb.md, lei-10233-2001.md, lei-12527-2011-lai.md, lei-12813-2013.md, lei-12815-2013.md, lei-12846-2013.md, lei-13575-2017.md, lei-13709-2018-lgpd.md, lei-13848-2019.md, lei-9427-1996.md, lei-9478-1997.md, lei-9784-1999.md, lei-9986-2000.md
-- `docs/lotes/`: analise-lote-aneel.js, analise-lote.js, aneel_fila_2026-11-16.json, aneel_lote3.json, aneel_lote4.json, aneel_lote5.json, aneel_restante.json, fila_anp_ana_anac_2026-11-30.json, fila_anvisa_ans_anatel_2026-12-02.json, reanalise-lote-aneel-opus.js, wf_73310614-164.json
+- `docs/lotes/`: analise-lote-aneel.js, analise-lote.js, aneel_fila_2026-11-16.json, aneel_lote3.json, aneel_lote4.json, aneel_lote5.json, aneel_restante.json, fila_anp_ana_anac_2026-11-30.json, fila_anvisa_ans_anatel_2026-12-02.json, onda1_2026-12-07.json, onda2_2026-12-08.json, reanalise-lote-aneel-opus.js, wf_73310614-164.json
+- `docs/marca/agencias/`: ana.png, ana_claro.png, ana_claro_folha.png, ana_semfundo.png, ana_semfundo_folha.png, anac.png, anac_claro.png, anac_claro_folha.png, anac_semfundo.png, anac_semfundo_folha.png, anatel.png, anatel_claro.png, anatel_claro_folha.png, anatel_semfundo.png, anatel_semfundo_folha.png, ancine.png, ancine_claro.png, ancine_claro_folha.png, ancine_semfundo.png, ancine_semfundo_folha.png, aneel.png, aneel_claro.png, aneel_claro_folha.png, aneel_semfundo.png, aneel_semfundo_folha.png, anm.jpg, anm_claro.png, anm_claro_folha.png, anm_semfundo.png, anm_semfundo_folha.png, anp.jpg, anp_claro.png, anp_claro_folha.png, anp_semfundo.png, anp_semfundo_folha.png, anpd.png, anpd_claro.png, anpd_claro_folha.png, anpd_semfundo.png, anpd_semfundo_folha.png … (+26)
 - `docs/marca/circle/`: logo_circle_branco.png, logo_circle_preto.png
-- `docs/marca/clientes/`: copa-energia.jpg, copa-energia_claro.png, copa-energia_semfundo.png, ons.jpeg, ons_claro.png, ons_semfundo.png
+- `docs/marca/clientes/`: brasilcom.png, brasilcom_claro.png, brasilcom_claro_folha.png, brasilcom_semfundo.png, brasilcom_semfundo_folha.png, copa-energia.jpg, copa-energia_claro.png, copa-energia_semfundo.png, epe.png, epe_claro.png, epe_claro_folha.png, epe_semfundo.png, epe_semfundo_folha.png, franklin.jpg, franklin_claro.png, franklin_claro_folha.png, franklin_semfundo.png, franklin_semfundo_folha.png, huawei.png, huawei_branco.png, huawei_claro.png, huawei_claro_folha.png, huawei_semfundo.png, huawei_semfundo_folha.png, ons.jpeg, ons_claro.png, ons_semfundo.png, vmb-advogados.png, vmb-advogados_claro.png, vmb-advogados_claro_folha.png, vmb-advogados_semfundo.png, vmb-advogados_semfundo_folha.png
 - `docs/marca/fontes/`: anton-latin-400-normal.woff2, oswald-latin-400-normal.woff2, oswald-latin-700-normal.woff2
 - `docs/marca/grupo_nery/`: logo_azul.png, logo_branco.png, logo_preto.png, simbolo_branco.png, simbolo_lilas.png
 - `docs/marca/iris/`: logo_iris_azul.png, logo_iris_branco.png
 - `docs/marca/`: logo_grupo_nery.png
 - `docs/marca/setores/`: CREDITOS.md, barragens.jpg, energia.jpg, ferrovias.jpg, foco.json, kit.json, mineracao.jpg, navegacao.jpg, onibus.jpg, portos.jpg, rodovias.jpg
-- `docs/marca/setores/kit/`: agua.svg, agua_capa.jpg, agua_divisor_1.jpg, agua_divisor_2.jpg, energia.svg, energia_capa.jpg, energia_divisor_1.jpg, energia_divisor_2.jpg, ferrovias.svg, ferrovias_capa.jpg, ferrovias_divisor_1.jpg, ferrovias_divisor_2.jpg, folha.jpg, mineracao.svg, mineracao_capa.jpg, mineracao_divisor_1.jpg, mineracao_divisor_2.jpg, petroleo_gas.svg, petroleo_gas_capa.jpg, petroleo_gas_divisor_1.jpg, petroleo_gas_divisor_2.jpg, portos.svg, portos_capa.jpg, portos_divisor_1.jpg, portos_divisor_2.jpg, rodovias.svg, rodovias_capa.jpg, rodovias_divisor_1.jpg, rodovias_divisor_2.jpg
+- `docs/marca/setores/kit/`: agua.svg, agua_capa.jpg, agua_divisor_1.jpg, agua_divisor_2.jpg, combustiveis_capa.jpg, combustiveis_divisor_1.jpg, combustiveis_divisor_2.jpg, combustiveis_folha.jpg, energia.svg, energia_capa.jpg, energia_divisor_1.jpg, energia_divisor_2.jpg, ferrovias.svg, ferrovias_capa.jpg, ferrovias_divisor_1.jpg, ferrovias_divisor_2.jpg, folha.jpg, glp_capa.jpg, glp_divisor_1.jpg, glp_divisor_2.jpg, glp_folha.jpg, mineracao.svg, mineracao_capa.jpg, mineracao_divisor_1.jpg, mineracao_divisor_2.jpg, petroleo_gas.svg, petroleo_gas_capa.jpg, petroleo_gas_divisor_1.jpg, petroleo_gas_divisor_2.jpg, portos.svg, portos_capa.jpg, portos_divisor_1.jpg, portos_divisor_2.jpg, rodovias.svg, rodovias_capa.jpg, rodovias_divisor_1.jpg, rodovias_divisor_2.jpg, telecom_capa.jpg, telecom_divisor_1.jpg, telecom_divisor_2.jpg … (+1)
 - `docs/marca/setores/opcoes/`: barragens_1.jpg, barragens_2.jpg, barragens_3.jpg, barragens_r2_1.jpg, barragens_r2_2.jpg, barragens_r2_3.jpg, energia_1.jpg, energia_2.jpg, ferrovias_1.jpg, ferrovias_2.jpg, ferrovias_3.jpg, folha_r2.jpg, mineracao_1.jpg, mineracao_2.jpg, mineracao_3.jpg, mineracao_r2_1.jpg, mineracao_r2_2.jpg, mineracao_r2_3.jpg, navegacao_1.jpg, navegacao_2.jpg, navegacao_3.jpg, onibus_1.jpg, onibus_2.jpg, onibus_3.jpg, onibus_r2_1.jpg, onibus_r2_2.jpg, portos_1.jpg, portos_2.jpg, portos_3.jpg, rodovias_1.jpg, rodovias_2.jpg, rodovias_3.jpg, rodovias_r2_1.jpg, rodovias_r2_2.jpg, rodovias_r2_3.jpg
 - `docs/marca/setores/recortes/`: barragens_capa.jpg, barragens_cartao.jpg, barragens_painel.jpg, energia_capa.jpg, energia_cartao.jpg, energia_painel.jpg, ferrovias_capa.jpg, ferrovias_cartao.jpg, ferrovias_painel.jpg, mineracao_capa.jpg, mineracao_cartao.jpg, mineracao_painel.jpg, navegacao_capa.jpg, navegacao_cartao.jpg, navegacao_painel.jpg, onibus_capa.jpg, onibus_cartao.jpg, onibus_painel.jpg, portos_capa.jpg, portos_cartao.jpg, portos_painel.jpg, rodovias_capa.jpg, rodovias_cartao.jpg, rodovias_painel.jpg
 - `docs/referencias/`: README.md, logistica-folheto-company-profile.avif, logistica-folheto-maritimo-azul.jpg, logistica-site-azul-transport-logistics.jpg, logistica-site-laranja-russo.jpg, logistica-site-verde-logisticexpert.jpg
 
-### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (119 arquivos)
+### Árvore organizada por agência (exportações, diretores, temas) — `agencias/` (139 arquivos)
 
 - `agencias/`: README.md, VACANCIA_AGENCIAS.md
 - `agencias/ana/qualidade/`: conferencia_ana_teste.csv, conferencia_ana_teste.md
 - `agencias/anac/mandatos/`: README.md, vacancias.csv
 - `agencias/anac/qualidade/`: conferencia_anac_teste.csv, conferencia_anac_teste.md
 - `agencias/anatel/mandatos/`: README.md, vacancias.csv
-- `agencias/anatel/qualidade/`: conferencia_anatel_piloto_2021_22.csv, conferencia_anatel_piloto_2021_22.md, conferencia_anatel_teste.csv, conferencia_anatel_teste.md
+- `agencias/anatel/qualidade/`: conferencia_anatel_2021_22_b.csv, conferencia_anatel_2021_22_b.md, conferencia_anatel_2021_22_c.csv, conferencia_anatel_2021_22_c.md, conferencia_anatel_2021_22_lote.csv, conferencia_anatel_2021_22_lote.md, conferencia_anatel_lote60.csv, conferencia_anatel_lote60.md, conferencia_anatel_lote60_b.csv, conferencia_anatel_lote60_b.md, conferencia_anatel_onda1.csv, conferencia_anatel_onda1.md, conferencia_anatel_piloto_2021_22.csv, conferencia_anatel_piloto_2021_22.md, conferencia_anatel_teste.csv, conferencia_anatel_teste.md
 - `agencias/aneel/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
 - `agencias/aneel/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
 - `agencias/aneel/mandatos/`: README.md, vacancias.csv
@@ -122,7 +123,7 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `agencias/anm/mandatos/`: README.md, vacancias.csv
 - `agencias/anm/qualidade/`: README.md, conferencia_anm_2019_2026.csv, conferencia_anm_2019_2026.md, conferencia_eventos_trechos.csv, cruzamento_atas.csv, cruzamento_atas.md
 - `agencias/anp/qualidade/`: conferencia_anp_teste.csv, conferencia_anp_teste.md
-- `agencias/ans/qualidade/`: conferencia_ans_teste.csv, conferencia_ans_teste.md
+- `agencias/ans/qualidade/`: conferencia_ans_onda1.csv, conferencia_ans_onda1.md, conferencia_ans_onda2.csv, conferencia_ans_onda2.md, conferencia_ans_teste.csv, conferencia_ans_teste.md
 - `agencias/antaq/`: COBERTURA.md, README.md, inventario.jsonl, mandatos.json, sem_transcricao.md
 - `agencias/antaq/boletins/`: boletim_antaq_2026-10.pdf
 - `agencias/antaq/diretoria/`: diretoria_antaq.html, diretoria_antaq.pdf
@@ -134,9 +135,9 @@ Detalhes de preço e prioridade: `documentos/produto/catalogo_entregas.md` e `do
 - `agencias/antt/exportacoes/`: falas_audiencias.csv, itens.csv, reunioes.csv, votos.csv, votos_diretores.xlsx
 - `agencias/antt/mandatos/`: README.md, vacancias.csv
 - `agencias/antt/qualidade/`: README.md, conferencia_2019_2024_b.csv, conferencia_2019_2024_b.md, conferencia_2025_2026.csv, conferencia_2025_2026.md, conferencia_amostra.csv, conferencia_amostra.md, conferencia_antt_c_2019_2026.csv, conferencia_antt_c_2019_2026.md, conferencia_eventos.csv, conferencia_eventos.md, conferencia_eventos_trechos.csv
-- `agencias/anvisa/qualidade/`: conferencia_anvisa_teste.csv, conferencia_anvisa_teste.md
+- `agencias/anvisa/qualidade/`: conferencia_anvisa_onda1.csv, conferencia_anvisa_onda1.md, conferencia_anvisa_onda2.csv, conferencia_anvisa_onda2.md, conferencia_anvisa_teste.csv, conferencia_anvisa_teste.md
 
 ### Entregas a clientes e prospects — `clientes/` (fora do GitHub)
 
-3 PDFs gerados localmente; nomes e dados de cliente não são listados aqui (LGPD e confidencialidade).
+11 PDFs gerados localmente; nomes e dados de cliente não são listados aqui (LGPD e confidencialidade).
 
