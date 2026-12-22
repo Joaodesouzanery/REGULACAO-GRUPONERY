@@ -53,5 +53,5 @@ Total: **51** · sem /diretoria: 2; sem /audiencia: 1; 2020/diretoria: 2; 2019/d
 - 2016-05-04 · diretoria · 443ª Reunião da Diretoria Colegiada da ANS - 04/05/16 · https://www.youtube.com/watch?v=P63r0PSKrtk · **ainda não baixado (rodar a coleta no Mac)**
 - 2016-04-20 · diretoria · 442ª Reunião da Diretoria Colegiada da ANS - 20/04/16 · https://www.youtube.com/watch?v=Ddf5h4-kEsU · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · audiencia · Audiência Pública nº 73 - colher contribuições em relação à recomendação prelimi · https://www.youtube.com/watch?v=BnfzT3gQocw · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 647ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=4TzplUUkEmU · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · 16ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=LhiaXWUacl4 · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · 647ª Reunião da Diretoria Colegiada · https://www.youtube.com/watch?v=4TzplUUkEmU · **bloqueio temporário do YouTube (tentar de novo)**
+- s/data · diretoria · 16ª Reunião Extraordinária da Diretoria Colegiada · https://www.youtube.com/watch?v=LhiaXWUacl4 · **bloqueio temporário do YouTube (tentar de novo)**
