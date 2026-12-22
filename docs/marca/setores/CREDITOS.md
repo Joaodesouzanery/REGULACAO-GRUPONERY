@@ -84,3 +84,17 @@ Novas fotos via Openverse (fonte Wikimedia Commons). Linhas com "=" reutilizam a
 | kit/telecom_capa.jpg | Base Transceiver Station | Hasan Iqbal | CC BY 3.0 | https://commons.wikimedia.org/w/index.php?curid=73794000 |
 | kit/telecom_divisor_1.jpg | Telecommunications Tower Leipzig | Tobias Hanf | CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=71458212 |
 | kit/telecom_divisor_2.jpg | 139 Server Room 01 | Indrajit Das | CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=65122033 |
+
+## Setores para o relatório de quórum (2026-12-22), opções em opcoes/, 2400 px, Wikimedia Commons (sem SA/NC/ND)
+
+| Arquivo | Foto | Autor | Licença | Fonte |
+|---|---|---|---|---|
+| opcoes/aviacao_civil_1.jpg (2400 px) | 110311-F-NW653-308 Commercial aircraft diverted from Narita IAP to Yokota.jpg | U.S. Air Force photo/Staff Sgt. Samuel Morse | Public domain | https://commons.wikimedia.org/wiki/File:110311-F-NW653-308_Commercial_aircraft_diverted_from_Narita_IAP_to_Yokota.jpg |
+| opcoes/saude_suplementar_1.jpg (2400 px) | Inauguración del Hospital Regional de Apatzingán. (20503993770).jpg | Presidencia de la República Mexicana | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Inauguraci%C3%B3n_del_Hospital_Regional_de_Apatzing%C3%A1n._(20503993770).jpg |
+| opcoes/saude_suplementar_2.jpg (2400 px) | KH St Elisabeth RV 2013 Aufwachraum 02.jpg | Photo: Andreas Praefcke | Public domain | https://commons.wikimedia.org/wiki/File:KH_St_Elisabeth_RV_2013_Aufwachraum_02.jpg |
+| opcoes/vigilancia_sanitaria_1.jpg (2400 px) | Artistic - Candy.jpg | aaronsteger | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Artistic_-_Candy.jpg |
+| opcoes/vigilancia_sanitaria_2.jpg (2400 px) | Equipment and glassware.jpg | Belikov Maxim | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Equipment_and_glassware.jpg |
+| opcoes/cinema_1.jpg (2400 px) | Empty Movie Theater (54280927025).jpg | Eden, Janine and Jim from New York City | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Empty_Movie_Theater_(54280927025).jpg |
+| opcoes/cinema_2.jpg (2400 px) | Berlin Filmtheater am Friedrichshain lub 2024-07-07 Interieur.jpg | Lukas Beck | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Berlin_Filmtheater_am_Friedrichshain_lub_2024-07-07_Interieur.jpg |
+| opcoes/protecao_dados_1.jpg (2400 px) | A view of the server room at The National Archives.jpg | The National Archives (UK) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg |
+| opcoes/protecao_dados_2.jpg (2400 px) | CGRB server room.jpg | Shawn O'Neil | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:CGRB_server_room.jpg |

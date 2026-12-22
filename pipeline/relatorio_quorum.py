@@ -55,7 +55,9 @@ def retrato(a, n):
 
 # ---- capa em mosaico ----
 SET = ["energia", "petroleo_gas", "mineracao", "agua", "rodovias", "portos", "aviacao", "telecom", "vigilancia_sanitaria", "saude_suplementar", "cinema", "dados"]
+OPC = {"aviacao": "aviacao_civil_1", "saude_suplementar": "saude_suplementar_1", "vigilancia_sanitaria": "vigilancia_sanitaria_1", "cinema": "cinema_1", "dados": "protecao_dados_1"}
 def img_setor(s):
+    if s in OPC: return f"docs/marca/setores/opcoes/{OPC[s]}.jpg"
     for p in (f"docs/marca/setores/kit/{s}_capa.jpg", f"docs/marca/setores/{s}.jpg"):
         if os.path.exists(p): return p
 FALTA = [s for s in SET if not img_setor(s)]
@@ -90,8 +92,8 @@ def pg(sec, tit, corpo, rod="", z=None):
 bol = lambda t: f'<span class="bol b{t}"></span>'
 LEG = f'<div class="lg">{bol("T")}titular {bol("S")}substituto ou interino, que também vota {bol("V")}cadeira sem ninguém</div>'
 P = []
-P.append(d.capa(MOS, "50% 50%", "Agências reguladoras federais", "Diretorias incompletas", "Processos parados por falta de diretor e quem pode votar hoje",
-    f"Composição das 12 agências até {HOJE:%d/%m/%Y}", [(f"{SEM} de {NC}", "cadeiras sem titular"), (N_V + N_M, "processos travados na ANEEL em 2024"), (f"{MED} dias", "espera mediana até a decisão"), (TOT, "sessões analisadas desde 2023")]))
+P.append(d.capa(MOS, "50% 50%", "Agências reguladoras federais", "Diretorias incompletas", "Processos parados por falta de diretor e quem vota hoje",
+    f"Composição das 12 agências até {HOJE:%d/%m/%Y}", [(f"{SEM} de {NC}", "cadeiras sem titular"), (N_V + N_M, "processos travados na ANEEL em 2024"), (f"{MED} dias", "espera mediana nos casos de cadeira vaga"), (TOT, "sessões analisadas desde 2023")]))
 # resumo
 pior = sorted(AG, key=lambda a: vot(a))
 P.append(pg("Resumo", "Falta de diretor já parou processos, e pode voltar a parar",
@@ -174,7 +176,7 @@ def metodo():
         "Documento informativo, sem valor de parecer jurídico.")
 def CREDITOS():
     c = json.load(open("data/quorum_mosaico_creditos.json")) if os.path.exists("data/quorum_mosaico_creditos.json") else []
-    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros). Setores: " + ("; ".join(c) if c else "a completar") + "."
+    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros). Setores: " + ("; ".join(c) + "; imagens recortadas" if c else "a completar") + "."
     if SEM_FOTO: s += f" Sem retrato oficial em boa resolução, mostrados com as iniciais: {', '.join(dict.fromkeys(SEM_FOTO))}."
     return s
 P[-1] = metodo()
