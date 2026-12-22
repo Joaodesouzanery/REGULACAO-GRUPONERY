@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "video_id": "GYWwEMxfg-Q",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "59",
+  "titulo": "Audiência Pública nº 59 - balão intragástrico e alectinibe no rol",
+  "data": "2025-09-20",
+  "local": "virtual (Teams, com transmissão no YouTube)",
+  "objeto": "Recomendação preliminar de não incorporação ao rol da ANS do balão intragástrico para obesidade graus 1 e 2 (UAT 168) e do alectinibe adjuvante para câncer de pulmão de não pequenas células ALK positivo (UAT 173)",
+  "processo": null,
+  "tema": [
+   "saúde suplementar",
+   "rol de procedimentos",
+   "avaliação de tecnologias em saúde",
+   "participação social",
+   "obesidade",
+   "oncologia",
+   "medicamentos"
+  ],
+  "presidiu": "Lenise Secchin (diretora, DIPRO) abriu; Marly Peixoto (gerente de Cobertura Assistencial e Incorporação de Tecnologias em Saúde) conduziu",
+  "diretores_presentes": [
+   "Lenise Secchin"
+  ],
+  "participantes_externos": [
+   "Boston Scientific",
+   "Movimento Todos Juntos Contra o Câncer",
+   "Instituto Oncoguia",
+   "Sociedade Brasileira de Cirurgia Torácica",
+   "Roche"
+  ],
+  "resumo": "A diretora Lenise Secchin abriu a audiência sobre duas tecnologias com recomendação preliminar desfavorável na 43ª reunião técnica da Cosaúde. Para o balão intragástrico, a área técnica estimou gasto adicional médio de R$ 134 milhões por ano. Para o alectinibe, apontou evidência moderada, sobrevida global ainda em coleta e custo alto por paciente. Fabricantes, médicos, pacientes e entidades defenderam as incorporações. Um advogado sanitarista elogiou a atuação da diretora na reunião de diretoria anterior e criticou o desalinhamento entre metodologistas e médicos.",
+  "posicoes": [
+   {
+    "quem": "Área técnica da ANS (servidores)",
+    "posicao": "balão: gasto adicional médio de R$ 134 milhões por ano para cerca de 86.000 pacientes",
+    "ts": "0:17:06"
+   },
+   {
+    "quem": "Advogado sanitarista (fala como cidadão)",
+    "posicao": "elogia a diretora Lenise Secchin por levar o contexto da doença à reunião de diretoria",
+    "ts": "0:19:39"
+   },
+   {
+    "quem": "Boston Scientific",
+    "posicao": "defende tratar a obesidade antes do grau 3, pois hoje a intervenção só é ofertada no estágio mais grave",
+    "ts": "0:40:00"
+   },
+   {
+    "quem": "Movimento Todos Juntos Contra o Câncer",
+    "posicao": "destaca o câncer de pulmão como uma das principais causas de morte por câncer e a importância da prevenção",
+    "ts": "1:07:37"
+   },
+   {
+    "quem": "Instituto Oncoguia",
+    "posicao": "destaca o medo da recidiva e a redução do risco de recorrência com o alectinibe",
+    "ts": "1:18:08"
+   },
+   {
+    "quem": "Roche",
+    "posicao": "pede reconsideração: potencial curativo e custos menores que os de terapias já aprovadas",
+    "ts": "1:32:12"
+   }
+  ],
+  "encaminhamentos": [
+   "Consulta pública 161 aberta até 29 de setembro",
+   "Nova rodada na Cosaúde, recomendação final e deliberação da diretoria colegiada",
+   "Relatório da audiência a ser publicado na página da ANS"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Lenise Secchin",
+   "ts": "0:04:28",
+   "tema": [
+    "rol de procedimentos",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Declara aberta a audiência, que colhe contribuições sobre as propostas das UAT 168 e 173.",
+   "trecho": "É com enorme satisfação que eu declaro aberto a audiência número 59",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Lenise Secchin",
+   "ts": "0:05:01",
+   "tema": [
+    "rol de procedimentos",
+    "transparência"
+   ],
+   "tipo": "abertura",
+   "resumo": "Explica que a recomendação preliminar de não incorporação motivou a audiência e a associa à transparência e à escuta da sociedade.",
+   "trecho": "Essa deliberação motivou a realização dessa audiência reforçando o compromisso da MS com a transparência e escuta ativa da sociedade.",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Lenise Secchin",
+   "ts": "0:05:52",
+   "tema": [
+    "participação social",
+    "avaliação de tecnologias em saúde"
+   ],
+   "tipo": "compromisso",
+   "resumo": "Reafirma o compromisso da agência com um sistema transparente, participativo, técnico e baseado em evidências.",
+   "trecho": "Eh, reafirmamos assim o compromisso da agência com o sistema de saúde suplementar cada vez mais transparente, participativo, técnico e orientado pelas melhores evidências científicas",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Lenise Secchin",
+   "ts": "0:06:15",
+   "tema": [
+    "gestão da agência"
+   ],
+   "tipo": "outro",
+   "resumo": "Elogia o trabalho técnico da equipe da DIPRO na condução do processo.",
+   "trecho": "não posso deixar de enaltecer o trabalho técnico dedicado",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Lenise Secchin é chamada pelo nome e fala por cerca de 2 minutos na abertura, por celular, de um evento em São Paulo; nos trechos lidos não se manifesta sobre o mérito das tecnologias.",
+  "A apresentadora a chama de diretora de normas e habilitação das operadoras; data/mandatos.json registra DIPRO (produtos), com posse em 02/09/2025 ainda baseada só em fonte interna.",
+  "A análise cobre as janelas do resumo e trechos pontuais da transcrição, não a sessão inteira; pode haver manifestantes não listados.",
+  "Legenda automática: nomes de pessoas, entidades e medicamentos e os valores podem estar errados.",
+  "Pacientes, familiares e profissionais que falaram em nome próprio não são nomeados.",
+  "A legenda cita impacto de 12 bilhões ao ano para 34 pacientes no alectinibe, valor incompatível com o número de pacientes e provável erro de legenda; não foi usado.",
+  "Data vem do cadastro do vídeo (data de publicação); a transcrição não informa o dia da sessão."
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "video_id": "EVjV0vgw1k4",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "016/2017 (2ª fase)",
+  "titulo": "Audiência Pública 016/2017, 2ª fase: revisão das receitas anuais de geração das usinas cotistas",
+  "data": "2018-11-13",
+  "local": "não informado no texto lido",
+  "objeto": "Aprimoramento da proposta de regulamentação da revisão periódica das receitas anuais de geração (RAG) das hidrelétricas em regime de cotas de garantia física e potência, nos termos da Lei 12.783",
+  "processo": null,
+  "tema": [
+   "geração hidrelétrica",
+   "regime de cotas",
+   "receita anual de geração (RAG)",
+   "custo de capital (WACC)",
+   "custos operacionais",
+   "regulação normativa"
+  ],
+  "presidiu": "Tiago Correia (diretor da ANEEL)",
+  "diretores_presentes": [
+   "Tiago Correia"
+  ],
+  "participantes_externos": [
+   "Cemig",
+   "FGV",
+   "CPFL Geração",
+   "Brookfield",
+   "EMAE",
+   "ABRAGEL",
+   "Thymos",
+   "Quantum",
+   "Furnas"
+  ],
+  "resumo": "A área técnica apresentou a proposta de revisão da receita anual das hidrelétricas cotistas, com impacto médio estimado de 0,5% na tarifa residencial. Geradores, associação, consultorias e um advogado contestaram a retirada da margem de 10% e do limite de 10% do ajuste por indisponibilidade. Também discutiram o custo de capital, a regressão de custos operacionais para usinas menores e os custos socioambientais. O servidor da área técnica reconheceu inversão de colunas na planilha divulgada, sem efeito no cálculo, segundo ele. O diretor Tiago Correia presidiu e encerrou a sessão.",
+  "posicoes": [
+   {
+    "quem": "Cemig",
+    "posicao": "Pediu a manutenção do limite de 10% do ajuste por indisponibilidade, por segurança regulatória",
+    "ts": "0:34:30"
+   },
+   {
+    "quem": "Advogado (escritório ilegível na legenda)",
+    "posicao": "Sustentou que retirar a taxa de 10% não preserva o equilíbrio econômico-financeiro inicial das concessões prorrogadas",
+    "ts": "0:41:10"
+   },
+   {
+    "quem": "FGV (professor)",
+    "posicao": "Defendeu tratamento estatístico padronizado e uso do CAPM da dívida no custo de capital, com resultado entre cerca de 8,5% e pouco menos de 9%",
+    "ts": "0:47:45"
+   },
+   {
+    "quem": "CPFL Geração",
+    "posicao": "Pediu cálculo da receita mais individual, que capture as práticas de operação e manutenção de cada concessionário",
+    "ts": "0:52:47"
+   },
+   {
+    "quem": "Brookfield",
+    "posicao": "Propôs equação própria para usinas de até 50 MW e divulgação de dados transformados para reproduzir as regressões",
+    "ts": "1:01:06"
+   },
+   {
+    "quem": "EMAE",
+    "posicao": "Apontou particularidades de custo de suas usinas, como conduto forçado longo e lixo na captação em área urbana",
+    "ts": "1:08:27"
+   },
+   {
+    "quem": "ABRAGEL",
+    "posicao": "Pediu manter o limite de 10% do ajuste por indisponibilidade e adequar a metodologia para usinas entre 5 e 50 MW",
+    "ts": "1:13:42"
+   },
+   {
+    "quem": "Thymos",
+    "posicao": "Propôs repassar custos socioambientais diretamente à tarifa a cada reajuste",
+    "ts": "1:27:03"
+   },
+   {
+    "quem": "Furnas",
+    "posicao": "Pediu verificação mais detalhada do rateio da administração central entre usinas",
+    "ts": "2:05:53"
+   }
+  ],
+  "encaminhamentos": [
+   "Prazo de contribuições até 9 de abril",
+   "A agência vai analisar as contribuições orais e as enviadas por escrito"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Tiago Correia",
+   "ts": "0:17:21",
+   "tema": [
+    "receita anual de geração (RAG)",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Apresentou-se como diretor e presidente da audiência e destacou o papel da consulta no processo de decisão.",
+   "trecho": "diretor da neo e presidente dessa audiência pública",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Tiago Correia",
+   "ts": "0:19:12",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Tratou dos dois pedidos de extensão de tempo: primeiro as falas de cinco minutos, depois as de quinze.",
+   "trecho": "de modo a preservar o interesse de todos",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Tiago Correia",
+   "ts": "2:10:32",
+   "tema": [
+    "receita anual de geração (RAG)",
+    "participação social"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Disse que a agência vai analisar todas as contribuições e informou o prazo de 9 de abril.",
+   "trecho": "a gente vai se debruçar em relação a todas elas",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "A data registrada é a de publicação do vídeo no YouTube (13/11/2018), não a da sessão. O prazo de 9 de abril citado indica sessão no primeiro semestre, provavelmente de 2018.",
+  "Tiago Correia não consta em data/mandatos.json; a condição de diretor vem da própria sessão. Na abertura a legenda traz: thiago de barros correia diretor da neo.",
+  "Nomes de entidades corrigidos por contexto, por erro da legenda: EMAE (legenda: imagem), ABRAGEL (abrasel), Thymos (tínhamos), Furnas (furnish).",
+  "A fala do diretor é de condução; não houve posição de mérito no texto lido. A apresentação da Quantum foi lida só em parte."
+ ]
+}

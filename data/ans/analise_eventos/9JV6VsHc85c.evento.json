@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "video_id": "9JV6VsHc85c",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "28",
+  "titulo": "Audiência Pública nº 28: recomendação preliminar de não incorporação ao rol (UAT 71 e UAT 74)",
+  "data": "2023-03-10",
+  "local": "virtual (Microsoft Teams)",
+  "objeto": "Recomendação preliminar de não incorporação ao rol de olaparibe com bevacizumabe para manutenção de câncer de ovário avançado HRD positivo (UAT 71) e de darolutamida com docetaxel para câncer de próstata metastático hormônio-sensível (UAT 74)",
+  "processo": null,
+  "tema": [
+   "saúde suplementar",
+   "rol de procedimentos e eventos em saúde",
+   "incorporação de tecnologias",
+   "participação social",
+   "oncologia"
+  ],
+  "presidiu": "Mesa com representantes da Diretoria de Normas e Habilitação dos Produtos; abertura por Carla Soares (diretora-adjunta) e condução das inscrições por Leonardo (servidor)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "AstraZeneca",
+   "Bayer",
+   "Sociedade Brasileira de Oncologia Clínica",
+   "Grupo Brasileiro de Tumores Ginecológicos (EVA)",
+   "Dasa",
+   "Instituto Lado a Lado pela Vida"
+  ],
+  "resumo": "A ANS colheu contribuições sobre duas tecnologias com recomendação preliminar desfavorável, em paralelo à consulta pública nº 107. A área técnica apresentou a UAT 71 e apontou que a evidência para pacientes HRD positivas vem de análise de subgrupo, considerada exploratória. Fabricantes, médicos e entidades de pacientes que aparecem nos trechos lidos pediram a revisão da recomendação, citando ganho de sobrevida, baixo número de pacientes e ausência de alternativa equivalente. Um paciente e sua esposa relataram a experiência com o tratamento do câncer de próstata. Não houve fala identificada de diretor.",
+  "posicoes": [
+   {
+    "quem": "Área técnica da ANS (coordenador de gestão de tecnologias)",
+    "posicao": "Apresentou os resultados da UAT 71 e disse que as evidências para a população HRD positiva são de subgrupo, exploratórias e pedem interpretação cautelosa.",
+    "ts": "0:11:08"
+   },
+   {
+    "quem": "AstraZeneca (gerente de estratégia de valor)",
+    "posicao": "Afirmou que o relatório de análise crítica tem problemas de interpretação clínica e metodológica e citou a recomendação positiva do NICE para o subgrupo HRD positivo.",
+    "ts": "0:29:38"
+   },
+   {
+    "quem": "Grupo Brasileiro de Tumores Ginecológicos (EVA)",
+    "posicao": "Pediu consistência e a aprovação da combinação, citando ganho de sobrevida.",
+    "ts": "0:41:49"
+   },
+   {
+    "quem": "Instituto Lado a Lado pela Vida",
+    "posicao": "Pediu que se aceite a combinação para dar acesso às pacientes com câncer de ovário.",
+    "ts": "0:47:32"
+   },
+   {
+    "quem": "Sociedade Brasileira de Oncologia Clínica",
+    "posicao": "Estimou 150 a 200 pacientes com necessidade da combinação na saúde suplementar e pediu reconsideração.",
+    "ts": "0:51:16"
+   },
+   {
+    "quem": "AstraZeneca (diretora médica de Oncologia)",
+    "posicao": "Disse haver necessidade médica não atendida, pois os esquemas já incorporados não foram estudados nessa população.",
+    "ts": "0:52:02"
+   },
+   {
+    "quem": "Bayer",
+    "posicao": "Defendeu a darolutamida, dizendo que a cobertura atual de terapia hormonal com docetaxel deixa oportunidade de melhora.",
+    "ts": "1:34:55"
+   },
+   {
+    "quem": "Sociedade Brasileira de Oncologia Clínica",
+    "posicao": "Falou pela terapia tríplice no câncer de próstata, que classificou como inovadora.",
+    "ts": "2:00:25"
+   }
+  ],
+  "encaminhamentos": [
+   "Consulta pública nº 107 aberta até 21/03/2023",
+   "Relatório da audiência a ser publicado na página da ANS",
+   "Após a consulta, a área técnica elabora relatório e o tema volta à reunião da Cosaúde antes da decisão final"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Carla Soares abriu a sessão como diretora-adjunta de Normas e Habilitação dos Produtos; não era diretora na data (data/mandatos.json), por isso a fala não entra em falas_diretores.",
+  "Leitura por janelas do resumo e pela abertura das falas dos inscritos, não pela sessão inteira; a apresentação técnica da UAT 74 e parte dos argumentos não foram lidas.",
+  "Quem conduziu o encerramento não se identifica no texto; não é possível dizer se foi Carla Soares ou outra servidora.",
+  "Nomes de medicamentos e entidades foram normalizados a partir de legenda com erros (ex.: «Olá Paribe», «astrogênica»).",
+  "A data vem dos metadados do vídeo; o número da audiência é citado na sessão."
+ ]
+}

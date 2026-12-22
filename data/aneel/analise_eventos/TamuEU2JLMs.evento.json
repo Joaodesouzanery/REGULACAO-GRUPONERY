@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "video_id": "TamuEU2JLMs",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "039/2010",
+  "titulo": "Reunião de Esclarecimento da Audiência Pública ANEEL 039/2010: desvinculação e venda de bens",
+  "data": "2018-11-13",
+  "local": "presencial; cidade não declarada",
+  "objeto": "Esclarecimentos sobre a minuta de resolução que substitui a Resolução 20 e trata da desvinculação, retirada e venda de bens vinculados às outorgas de energia elétrica",
+  "processo": null,
+  "tema": [
+   "bens vinculados e reversíveis",
+   "regulação normativa",
+   "produção independente de energia",
+   "fiscalização econômico-financeira",
+   "sucata e alienação de ativos"
+  ],
+  "presidiu": "Diretor-relator do processo, não nomeado na legenda (declara «na qualidade de relator»)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "Copel",
+   "Brennand Energia",
+   "CPFL",
+   "EDP",
+   "Eletronorte",
+   "Furnas",
+   "Light",
+   "Celg",
+   "Tractebel Energia",
+   "Duke Energy",
+   "Apine (grafia provável)"
+  ],
+  "resumo": "Reunião técnica, sem exposições formais, em que o relator, não nomeado, pediu que o público se limitasse a dúvidas e deixasse teses, como a natureza pública ou privada dos bens, para as contribuições escritas. A área de fiscalização econômico-financeira explicou o conceito de bem desnecessário, mais amplo que inservível, e a diferença entre bens vinculados e sucata. Agentes questionaram a aplicação a produtores independentes, a transferência entre empresas do mesmo grupo, a troca de cabos por material novo, a doação, o tratamento do produto da venda como obrigação especial e a falta de prazo para anuência prévia. A maioria dos pontos foi recebida como sugestão a formalizar por escrito. O relator anunciou segunda fase com minuta aprimorada.",
+  "posicoes": [
+   {
+    "quem": "Copel",
+    "posicao": "Perguntou por que trocar «inservível» por «desnecessário» e sustentou que esses bens são privados, já fora do serviço público",
+    "ts": "0:08:53"
+   },
+   {
+    "quem": "Brennand Energia",
+    "posicao": "Apontou que a minuta dificulta a transferência de equipamentos entre usinas do mesmo grupo e sugeriu excluí-la da regra",
+    "ts": "0:14:17"
+   },
+   {
+    "quem": "CPFL",
+    "posicao": "Pediu clareza no termo «delegatárias», usado ora só para serviço público, ora para todos os outorgados",
+    "ts": "0:20:27"
+   },
+   {
+    "quem": "Eletronorte",
+    "posicao": "Pediu que a resolução seja autoexplicativa, sem depender da nota técnica",
+    "ts": "0:40:21"
+   },
+   {
+    "quem": "Copel",
+    "posicao": "Perguntou se fica proibida a troca de sucata de cabos e transformadores por desconto em material novo",
+    "ts": "0:43:28"
+   },
+   {
+    "quem": "Furnas",
+    "posicao": "Sugeriu prever venda direta com base na Lei 9.648/1998",
+    "ts": "0:56:11"
+   },
+   {
+    "quem": "Light",
+    "posicao": "Pediu que o artigo 10 deixe claro que o valor da venda é líquido de custos e tributos",
+    "ts": "0:58:01"
+   },
+   {
+    "quem": "Celg",
+    "posicao": "Alertou para o conflito entre a doação após venda frustrada e a Lei 8.666",
+    "ts": "1:08:00"
+   },
+   {
+    "quem": "Procuradoria ou área técnica da ANEEL (falante não identificado)",
+    "posicao": "Disse que prazo para anuência prévia foi considerado ilegal na Resolução 22, pois o silêncio da agência não pode aprovar o ato",
+    "ts": "1:17:55"
+   }
+  ],
+  "encaminhamentos": [
+   "Contribuições por escrito no prazo já fixado, sem mudança da minuta antes do fim da primeira fase (0:41:41)",
+   "Segunda fase da audiência pública com minuta aprimorada (1:37:24)"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Data do evento não aparece no texto: 2018-11-13 é a data de publicação do vídeo no canal, não a da sessão. O ano 2010 vem do título.",
+  "Legenda automática, sem identificação de falantes; nomes próprios, siglas e números podem estar errados e as trocas de falante foram inferidas pelo contexto.",
+  "Quem conduz fala como diretor-relator («no voto que eu na qualidade de relator vou ter que submeter diretoria», 0:06:34), mas o nome não aparece na legenda. Para não atribuir a fala a alguém por dedução, falas_diretores ficou vazio.",
+  "data/mandatos.json não cobre a diretoria de 2010, o que impede conferir o relator pelo cadastro.",
+  "O vídeo começa sem fala até 0:05:41. A sessão foi percorrida por trechos, não palavra a palavra; nas respostas da mesa nem sempre é possível separar relator, procuradoria e área técnica."
+ ]
+}

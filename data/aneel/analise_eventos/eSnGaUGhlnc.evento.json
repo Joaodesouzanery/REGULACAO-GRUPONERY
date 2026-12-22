@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "video_id": "eSnGaUGhlnc",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": "1º",
+  "titulo": "1º Workshop Inventários Hidrelétricos Participativos (parte 1 de 3)",
+  "data": "2018-09-20",
+  "local": "auditório da ANEEL, com transmissão pela internet (cidade não dita na legenda)",
+  "objeto": "Como ampliar a participação de órgãos ambientais, comunidades tradicionais e indígenas, empreendedores e órgãos públicos na elaboração dos inventários hidrelétricos",
+  "processo": null,
+  "tema": [
+   "geração hidrelétrica",
+   "inventários hidrelétricos",
+   "participação social",
+   "licenciamento ambiental",
+   "pesquisa e desenvolvimento"
+  ],
+  "presidiu": "não houve presidência formal; mestre de cerimônias (não identificado) conduziu e o diretor Sandoval Feitosa abriu o evento",
+  "diretores_presentes": [
+   "Sandoval Feitosa"
+  ],
+  "participantes_externos": [
+   "Hélvio Guerra (superintendente de Concessões e Autorizações de Geração da ANEEL, não diretor na data)",
+   "Jerson Kelman (COPPE/UFRJ, ex-diretor-geral da ANEEL e ex-presidente da ANA)",
+   "EDF Norte Fluminense",
+   "PSR",
+   "TNC"
+  ],
+  "resumo": "O diretor Sandoval Feitosa abriu o workshop defendendo mudar a forma de elaborar os inventários hidrelétricos, com participação das organizações sociais, e citou como precedente a reformulação da análise de PCHs iniciada em 2015. O superintendente Hélvio Guerra explicou o objetivo do evento: envolver outros órgãos já na fase de inventário. Jerson Kelman fez a palestra de abertura, a favor de discutir com municípios e comunidades indígenas antes da divisão de quedas. EDF Norte Fluminense, PSR e TNC apresentaram o projeto de pesquisa e desenvolvimento de uma ferramenta computacional para inventários (na legenda, «era»), com módulos de engenharia, ambiental e de otimização.",
+  "posicoes": [
+   {
+    "quem": "Hélvio Guerra (superintendente da ANEEL)",
+    "posicao": "Os órgãos ambientais e de recursos hídricos só conhecem o empreendimento na hora de licenciar; é preciso trazê-los para a elaboração do inventário",
+    "ts": "0:13:24"
+   },
+   {
+    "quem": "Jerson Kelman (COPPE/UFRJ, ex-diretor-geral da ANEEL)",
+    "posicao": "Discutir com prefeitos e municípios da bacia antes de fazer a divisão de quedas",
+    "ts": "0:34:30"
+   },
+   {
+    "quem": "Jerson Kelman (COPPE/UFRJ, ex-diretor-geral da ANEEL)",
+    "posicao": "Criticou processar técnicos de licenciamento por decisões tomadas de boa-fé e defendeu aperfeiçoar a legislação",
+    "ts": "0:42:17"
+   },
+   {
+    "quem": "Equipe do projeto (PSR)",
+    "posicao": "A ferramenta deve servir ao diálogo com as partes interessadas, com análise de alternativas em tempo real",
+    "ts": "3:05:01"
+   }
+  ],
+  "encaminhamentos": [
+   "Hélvio Guerra disse esperar desdobramentos em um segundo e um terceiro workshop, sem datas",
+   "Sandoval Feitosa colocou a diretoria à disposição para agenda permanente de diálogo com o setor"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:03:49",
+   "tema": [
+    "inventários hidrelétricos",
+    "geração hidrelétrica"
+   ],
+   "tipo": "abertura",
+   "resumo": "Disse que há grande potencial hidrelétrico a explorar, mas que os novos paradigmas precisam ser compreendidos e superados para viabilizá-lo.",
+   "trecho": "hoje novos paradigmas são enfrentados e outros surgirão mas que devem ser compreendidos e superados",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:05:20",
+   "tema": [
+    "pequenas centrais hidrelétricas",
+    "eficiência administrativa"
+   ],
+   "tipo": "outro",
+   "resumo": "Apontou a redução do prazo de análise de projeto básico de PCH, de cerca de cinco anos até 2014 para 25 dias, sem estoque, e creditou a mudança à equipe de Hélvio Guerra.",
+   "trecho": "hoje levamos 25 dias e não temos mais nenhum estoque",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:06:47",
+   "tema": [
+    "inventários hidrelétricos",
+    "participação social"
+   ],
+   "tipo": "crítica",
+   "resumo": "Criticou o modelo vigente de inventário por não privilegiar a participação das organizações sociais que deveriam estar no planejamento.",
+   "trecho": "não privilegia a participação das várias organizações sociais que de alguma forma deveria estar envolvida neste planejamento",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:08:14",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "compromisso",
+   "resumo": "Em nome da diretoria, colocou a agência à disposição para diálogo permanente com o setor.",
+   "trecho": "à total disposição para uma agenda permanente de diálogo com o setor",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática, sem identificação de falantes; nomes próprios e números podem estar errados.",
+  "A análise cobre a abertura, janelas do resumo, trechos pontuais e o encerramento, não a sessão inteira.",
+  "Sandoval Feitosa era diretor (não diretor-geral) na data: primeiro mandato iniciado em 30/05/2018 conforme data/mandatos.json. A fala dele é identificada pelo anúncio do cerimonial.",
+  "Hélvio Guerra só se tornou diretor em 2020; suas falas não entram em falas_diretores.",
+  "Na apresentação da ferramenta, a divisão das falas entre os integrantes da equipe é incerta."
+ ]
+}
