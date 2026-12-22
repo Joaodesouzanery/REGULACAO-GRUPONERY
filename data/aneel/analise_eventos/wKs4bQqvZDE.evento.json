@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "video_id": "wKs4bQqvZDE",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop de encerramento do PDI «Sistema Inteligente para Diagnóstico Operativo de Isoladores»",
+  "data": "2025-07-10",
+  "local": "sede da ANEEL, com transmissão pela internet (híbrido)",
+  "objeto": "Resultados do projeto de PDI da Argo Energia com a USP: sensor com inteligência artificial para medir a poluição em isoladores de transmissão e orientar a manutenção preventiva",
+  "processo": null,
+  "tema": [
+   "PDI / inovação",
+   "transmissão",
+   "manutenção preventiva",
+   "participação social"
+  ],
+  "presidiu": "Daniel Danna (diretor substituto) abriu; Paulo Luciano (servidor da ANEEL, nome conforme a legenda) conduziu a sessão e as perguntas",
+  "diretores_presentes": [
+   "Daniel Danna"
+  ],
+  "participantes_externos": [
+   "Argo Energia",
+   "USP"
+  ],
+  "resumo": "Workshop de encerramento do projeto de PDI da Argo Energia com a USP. O diretor Danna abriu, destacando o papel da ANEEL no fomento à inovação. A Argo relatou que a poluição causou desligamentos logo após a entrada em operação da Argo 1, em 2019, e apresentou o sensor e a plataforma de diagnóstico. A USP listou a produção acadêmica e as patentes. Servidores da ANEEL perguntaram sobre os resultados da implantação, o uso em outras regiões e outros ativos, e a chegada ao mercado.",
+  "posicoes": [
+   {
+    "quem": "Argo Energia (Lucas)",
+    "posicao": "Agradece o espaço e diz que o projeto, feito com a USP, levou 5 anos e custou cerca de R$ 4,8 milhões (valor da legenda).",
+    "ts": "0:22:15"
+   },
+   {
+    "quem": "Argo Energia (Beatriz, Superintendência de Operação e Manutenção)",
+    "posicao": "Justifica o projeto: não há no Brasil mapa de poluição nem metodologia eficaz para manutenção preditiva de isoladores.",
+    "ts": "0:38:54"
+   },
+   {
+    "quem": "Argo Energia (Beatriz)",
+    "posicao": "A RAP teto do leilão não contempla os reinvestimentos em isoladores, o que é um desafio para o empreendedor diante da degradação acelerada.",
+    "ts": "2:45:24"
+   },
+   {
+    "quem": "USP (professor Ivan)",
+    "posicao": "O projeto gerou dissertação, teses e duas patentes em preparação, e a solução pode ser aplicada a todo o setor elétrico.",
+    "ts": "2:48:19"
+   },
+   {
+    "quem": "Argo Energia (Beatriz)",
+    "posicao": "Sensores instalados nas cinco substações da Argo 1; desde 2020 não houve reincidência de desligamentos nessa concessão.",
+    "ts": "2:55:50"
+   },
+   {
+    "quem": "Argo Energia (Lucas)",
+    "posicao": "Patentes em fase de depósito; a replicação para outros ativos de transmissão é uma ideia ainda não estruturada em projeto.",
+    "ts": "3:04:00"
+   }
+  ],
+  "encaminhamentos": [
+   "Argo: campanha de medição de vento em concessão em Rondônia até meados de novembro de 2025",
+   "Argo e USP: concluir o depósito das duas patentes"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Daniel Danna",
+   "ts": "0:16:23",
+   "tema": [
+    "PDI / inovação",
+    "transmissão"
+   ],
+   "tipo": "abertura",
+   "resumo": "Abre o workshop, agradece à equipe da ANEEL e à USP e diz que a agência tem o dever de fomentar pesquisa e desenvolvimento tecnológico no setor.",
+   "trecho": "temos o compromisso e o dever de fomentar o desenvolvimento tecnológico e a pesquisa",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Daniel Danna",
+   "ts": "0:17:44",
+   "tema": [
+    "PDI / inovação",
+    "transmissão",
+    "manutenção preventiva"
+   ],
+   "tipo": "abertura",
+   "resumo": "Apresenta o sensor com inteligência artificial como marco e aponta manutenção preventiva mais precisa, menos interrupções e menor custo operacional.",
+   "trecho": "os benefícios e impactos do sensor com inteligência artificial são significativos e permitem realizar manutenções preventivas de forma muito mais precisa e eficiente",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Daniel Danna",
+   "ts": "0:18:49",
+   "tema": [
+    "PDI / inovação",
+    "regulação normativa"
+   ],
+   "tipo": "outro",
+   "resumo": "Diz que os resultados orientam iniciativas futuras e podem eventualmente se desdobrar em regulamentos da agência.",
+   "trecho": "eventualmente até se desdobrando em regulamentos aqui da própria agência",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Daniel Danna",
+   "ts": "0:18:53",
+   "tema": [
+    "PDI / inovação",
+    "sustentabilidade"
+   ],
+   "tipo": "compromisso",
+   "resumo": "Afirma que a ANEEL continuará a apoiar iniciativas de inovação e sustentabilidade no setor elétrico.",
+   "trecho": "Pode ter certeza que a ANE continuará a apoiar iniciativas que promovam",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "Data de 10/7/2025 tirada do título do outro vídeo do mesmo evento; o cadastro deste traz 11/7/2025, que é a data de envio. A sessão começa por volta de 0:14:36.",
+  "Mesmo evento do vídeo 8pdFomXV5NY (falas iguais, outro envio): não somar as falas dos dois vídeos.",
+  "Danna identificado pela legenda («o diretor Dana»), dita pelo orador seguinte e repetida pela Argo; ele votava como diretor substituto nas reuniões de julho de 2025 da base, mas não consta em data/mandatos.json e o ato de designação não foi conferido.",
+  "Lidos a abertura, as janelas do resumo, as conclusões e as perguntas; a parte técnica do meio (modelo computacional, sensor, correlações) não foi lida.",
+  "Legenda automática: nomes de participantes, valores e siglas podem estar errados."
+ ]
+}

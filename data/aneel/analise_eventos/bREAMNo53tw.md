@@ -1,0 +1,24 @@
+# Audiência Pública ANEEL 011/2017 Parte 4 - Revisão Tarifária Eletrocar — 2018-11-13 — audiencia — bREAMNo53tw
+duração aproximada: 0:15:05; janelas: abertura, menções a diretores (n=0), encerramento
+
+
+--- trecho 0:00:00 a 0:15:05 ---
+
+[0:00:02] juntos eles possuem duas ou a i e ii a organização da prova é bom complementar o chefe do jornal quando eu quero fernando jorge viana ac também com aproveitaram e olhos funcionários presentes na hora combinada 
+[0:00:51] meus colegas mesmo conceito de consumidor ao nosso presidente falar mas o conselho que sempre seguiu o conselho tem 15 anos no cargo diversas e na seguinte disso as tarifas de energia social ou muito complexo e 
+[0:01:37] difícil é de membro e que para o consumidor final principalmente o mais leigo ou seja é essencial fica difícil fazer questionamentos se a metodologia está correta digo isto hoje o conselho é nestas audiências relativas a diferença rivas que mesmo com questionamentos e posicionamentos diversos órgãos 
+[0:02:22] realmente aqui em brasília não foi obtido e fala em outra coisa que não seja imposta e paga pelos consumidores devem trocar na revisão da lei válida é o conceito mesmo sendo construtivo exemplo diversas classes de consumo é chamado para reuniões o anel para ações nas tarifas na hora que tenha a sensação de que não teria uma obscenidade e até ae 
+[0:03:08] os morosos e até mesmo porque os conselhos são os consumidores pelas informações preliminares os judeus o aumento previsto de mais de 20 por cento para os consumidores atendidos em alta de quase 1 75 em média menos energia a cobrança que gera um aumento real 
+[0:03:56] os altistas no co há diversos quem suporta do lixo a colocação de 300 é é com esta complexidade nos autos com usam veículos submarinos e outras coisas não temos certeza é que está sendo cobrado é realmente é realmente o valor correto as tabelas e anelka e informou que está aí é quando uma revolução tem valores cobrados a maior acordo de nós 
+[0:04:43] é o caos pois tentamos fazer um trabalho representam os consumidores finais e aqui cabe uma parte que sempre tivemos uma coisa melhorará em nossos sempre nos reunimos discutimos questões relativas à água e nada nos serviços nos mesmos problemas mas a grande discussão é sobre o valor da qual o conselho ordem de fevereiro na rússia mas nos parece que estamos 
+[0:05:32] cumprindo tabela ou seja o jornal sons nosso efetivo tudo já está decidido é isto não incentiva neste mundo é que os conceitos passa sua arte no processo porque queremos e hora da raiva justa para o público que estamos pagando mais clareza é mais simplicidade e principalmente em seus ouvidos o exemplo da área o seu melhor onde toda 
+[0:06:17] a manifestação não ter nenhum resultado esperamos que esse processo seja efetivamente participar de certeza isoppo é eu consulto o estilo de alguém é todo mundo que tem razão tá palavras para a disposição em qualquer um que 
+[0:07:03] tiver interesse em se manifestar  bom em um ano enquanto o início do universo eu vou fazer com suas operações é que frisou é é é é isso 
+[0:08:17]  dona excelente ela é um usurpador de novela com ótimo momento é eu acho importante é ressaltar a fim que foi roubada quando voltar àquela aquela que quer unibes naquele que se fala cada parcela a partir daí que respondeu que vinte e cinco reais e vinte e cinco reais e 50 centavos a fazer todos os dela é que ela não tem nenhuma 
+[0:09:24] ingerência não tem como fazer na assembleia com certeza é uma punição direta no final do mês porque é ela e os guardas detalhados e se nós observarmos direito ricardinho foi a história é muito difícil né que são na islândia e sombra baixa a chave ainda é política é do carvão nos propomos e eu todos dentro dessa conta de desenvolvimento elétrico locado na 
+[0:10:10] tocar com isso houve uma onda de 100 reais correspondem 10 reais já a maneira primeira neste momento há um ódio e nojo   lindomar toque sobrenatural para ajudar e com um sistema ligado à é nós estamos 
+[0:10:56] antes um símbolo de sorte é que é o lançamento de energia mas merece que 98 parece agora que alegam que inclusive nomes mas há três anos que repetidamente o mundo não está sendo 14 o utilitário reduzido  
+[0:11:43]  inovando na califa e gosto de dor existencial tá é é importante ea gente é estragar esse nome porque queria parecendo que é a assinatura do rio gravataí com varela a maior parte de um filme com ela segura na verdade é o caixa ea relação dos 10 né ah ah ah ah 
+[0:12:42]  em todo o sistema é como ela é 
+[0:13:33] nenhuma preocupação em se tiver a invocar para incluir que esse é o papel da mãe ela tem que ser mais transparente movimentações neste momento também reconheceu ter iniciado de 3 foi lançado mas no final o que é é um processo que 
+[0:14:32] tinham porque é meu e novos processos já pediu mais 15 vezes em casa eu só não quero é fiel o índice do dna de mais um fórum sobre o natureza quer colocar toda a é

@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "video_id": "uUYgwc0GXQ8",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Horizonte Renovável: a era dos data centers no Brasil",
+  "data": "2025-09-04",
+  "local": "Brasília/DF, auditório da CNI, com transmissão ao vivo",
+  "objeto": "Inserção de data centers no sistema elétrico brasileiro: transformação digital, conexão e acesso à rede, planejamento, operação e regulação",
+  "processo": null,
+  "tema": [
+   "data centers",
+   "acesso à rede de transmissão",
+   "planejamento da expansão",
+   "tarifas dinâmicas",
+   "armazenamento / baterias",
+   "cortes de geração",
+   "governança setorial"
+  ],
+  "presidiu": "mestre de cerimônias não identificada; encerramento por Carlos Mattar (superintendente da STD/ANEEL)",
+  "diretores_presentes": [
+   "Sandoval Feitosa"
+  ],
+  "participantes_externos": [
+   "ONS",
+   "EPE",
+   "Anatel",
+   "Ministério de Minas e Energia",
+   "Huawei",
+   "Voltalia",
+   "Casa dos Ventos",
+   "Scala Data Centers",
+   "CPFL"
+  ],
+  "resumo": "Workshop da ANEEL sobre data centers, com abertura de Anatel, EPE, ONS e do diretor-geral Sandoval Feitosa. O primeiro painel tratou do papel dos data centers na transformação digital, da tributação (Redata) e do consumo de energia e água. O segundo discutiu os desafios de conexão, com ONS, geradores e a Scala. O terceiro abordou a expansão da rede, com MME, EPE, ONS, CPFL e ANEEL, incluindo o papel das baterias. O superintendente Carlos Mattar encerrou o evento.",
+  "posicoes": [
+   {
+    "quem": "Anatel (Gustavo Santana Borges, superintendente executivo)",
+    "posicao": "Defendeu data centers mais baratos e mais descentralizados para a transformação digital do país.",
+    "ts": "0:20:31"
+   },
+   {
+    "quem": "EPE (Thiago Prado, presidente)",
+    "posicao": "Apontou oportunidade para o Brasil pela matriz renovável e defendeu olhar normativo específico para data centers flexíveis, capazes de reduzir carga.",
+    "ts": "0:27:43"
+   },
+   {
+    "quem": "Huawei (Luciano Santos)",
+    "posicao": "Disse que o Brasil tem energia e conectividade e que falta tratar a tributação dos equipamentos importados, tema do Redata.",
+    "ts": "1:24:23"
+   },
+   {
+    "quem": "ONS (Gustavo Rodrigues, assessor executivo)",
+    "posicao": "Informou mais de 40 solicitações de acesso de data centers, com mais de 30 processadas e 2,5 GW de acesso concedido.",
+    "ts": "2:00:22"
+   },
+   {
+    "quem": "Scala Data Centers (Luciano Fialho)",
+    "posicao": "Relatou que conectou o campus de Tamboré à rede básica em 24 meses e que encontrou parceria no regulador e no operador.",
+    "ts": "2:35:03"
+   },
+   {
+    "quem": "ANEEL (servidor no painel 3)",
+    "posicao": "Disse que a falta de regra específica não impede baterias na transmissão se o planejamento indicar a necessidade e que a CP 39 estava em fase final.",
+    "ts": "5:17:17"
+   }
+  ],
+  "encaminhamentos": [
+   "Conclusão da consulta pública 39, sobre baterias no segmento de geração, anunciada como próxima",
+   "Estudo da bateria como ativo de transmissão e de distribuição, já determinado na ANEEL"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:37:39",
+   "tema": [
+    "data centers",
+    "soberania digital"
+   ],
+   "tipo": "abertura",
+   "resumo": "Disse que os data centers trazem carga ao sistema, mas também soberania de dados e investimento externo.",
+   "trecho": "nós possamos ter a soberania de termos os nossos dados eh processados dentro do território nacional",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:39:10",
+   "tema": [
+    "data centers",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Explicou que o evento nasceu das repetidas discussões sobre conexões não viabilizadas e que era hora de reunir todos os agentes.",
+   "trecho": "é a hora de nós colocarmos todos na mesa e possamos juntos encontrar um caminho",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:43:13",
+   "tema": [
+    "cortes de geração",
+    "data centers"
+   ],
+   "tipo": "abertura",
+   "resumo": "Ligou a entrada de grandes cargas à sobreoferta renovável e aos cortes de geração: data centers ajudariam a absorver energia.",
+   "trecho": "a inserção de grandes blocos de carga, como os data centers, torna-se especialmente oportuna",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:44:06",
+   "tema": [
+    "tarifas dinâmicas",
+    "planejamento da expansão"
+   ],
+   "tipo": "abertura",
+   "resumo": "Defendeu flexibilidade para modular tarifas de forma dinâmica, com sinais de preço que evitem expandir a rede só para o pico.",
+   "trecho": "para que nós possamos modular as tarifas de forma dinâmica para responder rapidamente",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:45:52",
+   "tema": [
+    "acesso à rede de transmissão",
+    "garantias"
+   ],
+   "tipo": "abertura",
+   "resumo": "Defendeu o novo marco de acesso, que cobra previsibilidade de quem pede conexão, para que os custos de rede sejam cobertos se o projeto não for adiante.",
+   "trecho": "fazermos expansões sem termos a garantia de que os custos de rede serão reembolsados caso esses projetos não sejam viabilizados",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:46:44",
+   "tema": [
+    "governança setorial"
+   ],
+   "tipo": "abertura",
+   "resumo": "Defendeu o respeito aos papéis de cada instituição do setor elétrico para enfrentar os desafios.",
+   "trecho": "O respeito a essa governança nos dará força suficiente",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:48:56",
+   "tema": [
+    "data centers",
+    "regulação normativa"
+   ],
+   "tipo": "abertura",
+   "resumo": "Concluiu que a transformação digital depende de energia confiável, redes resilientes e sinais regulatórios.",
+   "trecho": "Não há transformação digital sem energia confiável, redes resilientes e sinais regulatórios que orientem capital e inovação",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, valores e unidades podem estar errados.",
+  "Análise feita por janelas; boa parte dos painéis 2 e 3 não foi lida.",
+  "A posição de Sandoval Feitosa sobre baterias é citada por terceiros no painel 3 e não foi registrada como fala dele.",
+  "O servidor da ANEEL que falou de baterias no painel 3 não se identifica no trecho lido; provavelmente Renato Abdala, anunciado como painelista da agência."
+ ]
+}

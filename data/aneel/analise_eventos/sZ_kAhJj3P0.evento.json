@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "video_id": "sZ_kAhJj3P0",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": "TS 22/2024",
+  "titulo": "Workshop SIASE-T Nodal",
+  "data": "2024-12-12",
+  "local": "ANEEL, presencial com participação online e transmissão no YouTube",
+  "objeto": "Troca do programa Nodal pela ferramenta Nodal SIASE-T (em Python, código aberto) no cálculo da tarifa de uso do sistema de transmissão (TUST), em discussão na Tomada de Subsídios 22/2024",
+  "processo": null,
+  "tema": [
+   "tarifa de transmissão (TUST)",
+   "programa Nodal",
+   "pesquisa, desenvolvimento e inovação",
+   "transparência",
+   "participação social"
+  ],
+  "presidiu": "Camila (servidora da ANEEL; sobrenome e cargo não ditos no trecho lido)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "ISA CTEEP (ISA Energia)",
+   "Instituto ABRATE",
+   "ABIAPE",
+   "Consórcio executor do projeto (Daimon, MRTS, Instituto Atlântico e CPQD)"
+  ],
+  "resumo": "Workshop da Tomada de Subsídios 22/2024, aberta até 13 de janeiro, sobre a substituição do programa Nodal pelo Nodal SIASE-T, desenvolvido em projeto de PDI de 13 transmissoras. Segundo os apresentadores, muda a ferramenta e a publicação passa a ter duas casas decimais, sem alterar a metodologia de cálculo. A equipe do projeto comparou os dois programas e concluiu que os resultados são equivalentes. O código fonte do Nodal vigente, do CEPEL, não foi disponibilizado ao projeto; o novo código é aberto. Participantes elogiaram a transparência.",
+  "posicoes": [
+   {
+    "quem": "Camila (ANEEL)",
+    "posicao": "Defendeu a ferramenta de código aberto em Python como passo para dar transparência ao cálculo da tarifa",
+    "ts": "0:22:09"
+   },
+   {
+    "quem": "ISA CTEEP",
+    "posicao": "Disse que o projeto agrega transparência e que as próximas etapas devem trazer ganhos de eficiência",
+    "ts": "0:25:46"
+   },
+   {
+    "quem": "ISA CTEEP (gestor do projeto)",
+    "posicao": "Informou investimento da ordem de R$ 14,1 milhões, cerca de 80% de evolução física e 13 transmissoras patrocinadoras",
+    "ts": "0:27:21"
+   },
+   {
+    "quem": "Instituto ABRATE",
+    "posicao": "Destacou a cooperação entre transmissoras e citou novos projetos (capacidade do sistema, banco de preços, vida útil, resiliência climática)",
+    "ts": "0:31:28"
+   },
+   {
+    "quem": "Equipe executora do projeto",
+    "posicao": "Concluiu que o Nodal oficial e o Nodal SIASE produzem resultados equivalentes, com diferenças não significativas",
+    "ts": "2:26:15"
+   },
+   {
+    "quem": "ABIAPE",
+    "posicao": "Elogiou a transparência e a possibilidade de os associados eletrointensivos fazerem suas próprias simulações",
+    "ts": "2:34:50"
+   }
+  ],
+  "encaminhamentos": [
+   "Tomada de Subsídios 22/2024 aberta a contribuições até 13 de janeiro de 2025; contribuições do evento também devem ser feitas por escrito",
+   "Expectativa da área técnica de usar a nova ferramenta no ciclo tarifário 2025-2026, após avaliar as contribuições e decidir com a diretoria colegiada"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor da ANEEL foi identificado: os trechos lidos só têm servidores, transmissoras e executores do projeto, e a busca por nomes de diretores na legenda não teve resultado.",
+  "Lidos a abertura, o início da contextualização, os resultados comparativos e o encerramento; a parte de 0:39 a 2:13 não foi lida.",
+  "A legenda começa em 0:20:37. Data do evento tomada da data de publicação do vídeo.",
+  "Siglas corrigidas a partir da legenda (ABIAPE, ISA CTEEP, Daimon, MRTS, CPQD); valores e percentuais sujeitos a erro da legenda."
+ ]
+}
