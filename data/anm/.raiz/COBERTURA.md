@@ -1,31 +1,25 @@
-# Cobertura da base (atualizado em 2026-12-13)
+# Cobertura da base (atualizado em 2026-12-22)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 5 | 0 | 0 |
-| 2026 | workshop | 1 | 1 | 0 |
-| 2026 | participativa | 2 | 2 | 1 |
-| 2026 | diretoria | 11 | 11 | 11 |
-| 2026 | audiencia | 2 | 2 | 2 |
+| sem data | workshop | 1 | 1 | 1 |
+| sem data | participativa | 9 | 9 | 9 |
+| sem data | diretoria | 98 | 93 | 93 |
+| sem data | audiencia | 8 | 8 | 8 |
 | 2025 | participativa | 2 | 2 | 2 |
-| 2025 | diretoria | 14 | 14 | 14 |
-| 2025 | audiencia | 2 | 2 | 2 |
 | 2024 | participativa | 1 | 1 | 1 |
-| 2024 | diretoria | 20 | 20 | 20 |
-| 2024 | audiencia | 3 | 3 | 3 |
-| 2023 | participativa | 7 | 7 | 7 |
-| 2023 | diretoria | 12 | 12 | 12 |
-| 2023 | audiencia | 3 | 3 | 3 |
-| 2022 | participativa | 1 | 1 | 1 |
-| 2022 | diretoria | 16 | 16 | 16 |
+| 2024 | audiencia | 1 | 1 | 1 |
+| 2023 | participativa | 1 | 1 | 1 |
+| 2023 | audiencia | 1 | 1 | 1 |
+| 2022 | diretoria | 6 | 6 | 6 |
 | 2022 | audiencia | 3 | 3 | 3 |
-| 2021 | diretoria | 17 | 16 | 16 |
+| 2021 | diretoria | 6 | 6 | 6 |
 | 2021 | audiencia | 6 | 6 | 6 |
-| 2020 | diretoria | 22 | 22 | 22 |
+| 2020 | diretoria | 10 | 10 | 10 |
 | 2020 | audiencia | 1 | 1 | 1 |
-| 2019 | diretoria | 7 | 7 | 7 |
+| 2019 | diretoria | 3 | 3 | 3 |
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
