@@ -75,6 +75,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `exportar_iris.py` | Pacote «gostinho» para o app IRIS Regulação (Supabase): SÓ deliberações + votos, de um ano (padrão 2026). Uso: python3 pipeline/exportar_iris.py [--ano 2026] [--com-pdfs] --com-pdfs: inclui… |
 | `faltantes.py` | O que falta coletar/analisar em TODOS os canais: por agência, tipo e ano — no canal / com texto / analisado — e a lista dos vídeos de diretoria sem texto. Uso: python3 pipeline/faltantes.py →… |
 | `fila_whisper.py` | Fila de reuniões de diretoria (2018+) sem texto utilizável, para o Whisper no Mac: mais recentes primeiro, sem privadas nem duplicatas. Uso: fila_whisper.py → «agencia id» por linha fila_whisper.py… |
+| `fotos_mac.py` | MAC: baixa em alta resolução as fotos oficiais (Flickr de órgãos públicos) que a nuvem não alcança. Não recorta nem troca nada: grava em data/<ag>/dirigentes/brutas/<slug>.jpg; a nuvem confere a… |
 | `guias_documentos.py` | Gera os guias organizados de cada documento e de cada etapa da jornada do cliente: documentos/jornada/<NN_etapa>.md e documentos/pacote/<documento>.md (+ README de cada pasta). Fonte única: as… |
 | `indexar_leis.py` | Indexa docs/leis/**/*.md em data/leis.db (tabela leis + FTS5 leis_fts), quebrando por artigo. Cabeçalho esperado no .md: linhas «# <nome>» e «URL: <url>». Artigos começam com «Art. N». Uso: python3… |
 | `iniciar_agencia.py` | Começa uma agência nova em 1 sessão: pasta, raiz virtual, config a partir do modelo, prompts de análise/evento. Uso: python3 pipeline/iniciar_agencia.py <sigla> @Canal "Nome da agência" [--simular]… |
@@ -135,6 +136,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `relatorio_nery.py` | Relatório da EMPRESA no padrão Grupo Nery (azul + lilás; brochura com divisores de seção e páginas técnicas brancas). Mesmo conteúdo do relatorio_painel.py, mais as narrativas analíticas… |
 | `relatorio_painel.py` | Relatório da EMPRESA em formato PAINEL (produto B, design 2026-11): capa com a foto do cliente (sem corte do assunto), painel-resumo (processos · calendário · desfechos · risco por diretor),… |
 | `relatorio_v2.py` | Relatório «Circle» (v2): apresentação 16:9, uma ideia por página. Uso: python3 pipeline/relatorio_v2.py <pasta> --titulo "..." [--subtitulo "..."] [--agencia antt] [--sem-marca] [--anexo] v3: capa +… |
+| `restaurar_datas.py` | Recoloca em videos.jsonl datas, duração e marca de duplicata que uma coleta apagou, usando um commit de referência. Uso: restaurar_datas.py [commit] (padrão 67f58084, última versão íntegra de… |
 | `retiradas.py` | Indicador de retirada de pauta (Radar de Previsibilidade Regulatória). Só FATOS: quem retirou, motivo dito na sessão (resultado/resumo), quantas vezes, dias até voltar, desfecho quando voltou, e taxa… |
 | `revisar_portugues.py` | Revisão de português dos documentos (skill revisao-portugues): acentuação, crase óbvia, espaços, aspas e travessão. Não altera falas literais da legenda (entre «»). Uso: python3… |
 | `screenshots_relatorio.js` | — |

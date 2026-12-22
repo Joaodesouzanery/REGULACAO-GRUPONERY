@@ -35,3 +35,5 @@ Releitura cega de todas as menções a empate na transcrição, duas revisões i
 - Limites: sem atas da ANEEL; legenda automática; placar deduzido em três empates; algumas gravações ainda sem análise.
 
 **22/12/2026, atualização:** a 593ª reunião da ANS (14/08/2023, 5 presentes) entrou na base depois da auditoria. O total passa de 888 para 889 sessões; a transcrição não traz empate, desempate nem quórum, e nenhum caso muda.
+
+**22/12/2026, segunda atualização: 890 sessões.** Saem 2 da ANVISA (uma parte reservada da 22ª reunião de 2022 estava com a data de publicação do vídeo, janeiro de 2023; outra parte reservada, da 18ª de 2023, contava em dobro em 2024; a da 2ª de 2023 também foi unida à sessão certa) e um vídeo sem deliberação. Entram 2 da ANEEL (dezembro de 2026) e 1 da ANTAQ (10/12/2026), já analisadas em 14/12 e fora do banco usado antes. Nenhuma das acrescentadas tem empate nem falta de quórum. ANVISA 77, ANEEL 196, ANTAQ 45; demais sem mudança.
