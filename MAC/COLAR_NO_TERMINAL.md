@@ -2,8 +2,8 @@
 
 Cole **um bloco por vez** (cada bloco é uma linha só, sem senha). Funciona em zsh e bash. Ordem: **0 → 1 → 2 → escreva «mandei» no chat.**
 
-## TEXTOS) Vídeos bloqueados: copiar pelo navegador, sem espera
-Feche antes a janela que está «Dormindo 3h» (Ctrl+C). O script abre cada vídeo; no YouTube clique em **«...mais» → «Mostrar transcrição»**, selecione o texto do painel do começo ao fim, **Cmd+C**, volte ao Terminal e aperte Enter.
+## TEXTOS) Gravações que faltam (baixa sozinho, sem copiar e sem login)
+Também baixa as fotos oficiais que faltam. Se o YouTube bloquear, ele para; cole de novo mais tarde.
 ```bash
 cd ~/REGULACAO-GRUPONERY ; git merge --abort 2>/dev/null ; git add -A ; git commit -qm "Mac: salva coleta local" ; git pull --no-edit -X theirs ; python3 pipeline/colar_transcricao.py
 ```
