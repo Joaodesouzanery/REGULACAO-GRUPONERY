@@ -12,5 +12,5 @@
 | ANS | 04/11/2026 | duas gravações sem texto |
 | ANA | 03/11/2026 | páginas de atas não abriram |
 | ANAC | 06/10/2026 | |
-| ANPD | atas de votações eletrônicas | três votações de dezembro ainda sem ata |
+| ANPD | atas de votações eletrônicas | quatro votações de dezembro a janeiro: a de 15/12 encerrada sem ata, três ainda abertas em 22/12 |
 | ANCINE | não lida | páginas de atas e pautas não abriram |
