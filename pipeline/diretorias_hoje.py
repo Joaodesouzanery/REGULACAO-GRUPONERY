@@ -83,7 +83,7 @@ def vaga_linha(v):
 
 out = [f"# Diretorias hoje ({fmt(HOJE)})", "",
        "Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (com ato do DOU onde conferido) e, para agências sem arquivo próprio, da tabela IRIS em `data/mandatos_agencias.json`; "
-       "vagas de `data/<ag>/vacancias.json` quando tem registros (início da vaga = dia seguinte ao fim do mandato), senão da tabela IRIS. "
+       "vagas de `data/<ag>/vacancias.json` quando tem registros (início da vaga = dia seguinte ao fim do mandato), senão da tabela IRIS (que mostra o último dia do mandato; a vaga começa no dia seguinte). "
        "Diretor-Geral/Presidente primeiro (sem titular no cargo, a vaga da presidência e quem a exerce vêm primeiro). "
        "Coluna **Ato**: tipo e data como no `ato_dou`, link e se o texto foi lido; **ato a confirmar** quando `ato_dou` é null. **Regerar sempre que um mandato mudar.**", ""]
 alertas, resumo, checks = [], [], []

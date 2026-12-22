@@ -38,7 +38,9 @@ vot = lambda a: T[a]["T"] + T[a]["S"]
 # ---- mandatos e fotos ----
 def base(a): return "data/" if a == "antt" else f"data/{a}/"
 MD = {a: {m["diretor"]: m for m in json.load(open(base(a) + "mandatos.json"))} for a in AG}
+PRZ = C["prazos"]; CHAVE = {"Luiz Paniago": "Luís Paniago"}
 def m_de(a, n):
+    n = CHAVE.get(n, n)
     k = d_norm(n); return next((m for x, m in MD[a].items() if d_norm(x) == k), None)
 def d_norm(s): return re.sub(r"[^a-z]", "", unicodedata.normalize("NFD", (s or "").lower()).encode("ascii", "ignore").decode())
 FOTO, CRED = {}, {}
@@ -46,7 +48,7 @@ for f in glob.glob("data/dirigentes/*.jpg") + glob.glob("data/*/dirigentes/*.jpg
     a = f.split("/")[1] if f.count("/") == 3 else "antt"; FOTO[a, d_norm(os.path.basename(f)[:-4])] = f
 SEM_FOTO = []
 def retrato(a, n):
-    f = FOTO.get((a, d_norm(n)))
+    f = FOTO.get((a, d_norm(CHAVE.get(n, n))))
     if not f:
         SEM_FOTO.append(f"{n} ({NM(a)})"); p = [w for w in n.replace("'", " ").split() if w[0].isupper()]
         return f'<div class="rt ini">{p[0][0]}{p[-1][0]}</div>'
@@ -100,7 +102,7 @@ P.append(pg("Resumo", "Falta de diretor já parou processos, e pode voltar a par
     f'<p class="lead">O caso claro é o da <b>ANEEL em 2024</b>: com uma cadeira vaga, a votação terminava em 2 a 2 e ninguém tinha o voto de desempate. Hoje, <b>{SEM} das {NC} cadeiras</b> das 12 agências não têm titular, e <b>{S["V"]}</b> não têm nem substituto.</p>'
     + d.numeros([(N_V, "processos sem decisão na ANEEL por causa da cadeira vaga"), (N_M, "outros na ANEEL, em que a vaga se somou à ausência de um diretor"), (soma(ANV), "caso na ANVISA, em 2025, com só três diretores"), (0, "casos por cadeira vaga nas outras oito agências analisadas")])
     + f'<div class="duas"><div><h3>O que os dados mostram</h3><ul><li>Dos {N_V} processos da ANEEL, localizamos a decisão de {N_D}. A espera foi de {MIN} a {MAX} dias, com mediana de {MED}.</li><li>A própria agência contou {L19} processos empatados por falta de quórum. Todos estão na nossa lista.</li><li>Na ANM, cinco votações empataram com o diretor afastado pela Justiça. Todas saíram na hora, pelo voto de desempate do Diretor-Geral.</li></ul></div>'
-      f'<div><h3>Onde o risco é maior agora</h3><ul><li><b>ANPD:</b> {vot("anpd")} votantes em 5 cadeiras.</li><li><b>ANM:</b> {vot("anm")} votantes, com a direção-geral vaga desde 05/12/2026.</li><li><b>ANA:</b> {vot("ana")} votantes; a interinidade de Ana Paula Fioreze vai até 01/01/2027.</li><li><b>ANEEL:</b> completa com uma substituta, cujo prazo termina em 08/01/2027.</li></ul></div></div>',
+      f'<div><h3>Onde o risco é maior agora</h3><ul><li><b>ANPD:</b> {vot("anpd")} votantes em 5 cadeiras.</li><li><b>ANM:</b> {vot("anm")} votantes, com a direção-geral vaga desde 05/12/2026.</li><li><b>ANA:</b> {vot("ana")} votantes; a interinidade de Ana Paula Fioreze vai até 01/01/2027.</li><li><b>ANCINE:</b> {vot("ancine")} votantes em 4 cadeiras; o prazo de um substituto terminaria em 30/12/2026 (ato a confirmar).</li><li><b>ANEEL:</b> completa com uma substituta, cujo prazo termina em 08/01/2027.</li></ul></div></div>',
     "Contagem mínima: pode haver casos não localizados. Não há dado público comparável sobre processos que nem chegaram à pauta."))
 # quem vota hoje
 def linha(a):
@@ -144,6 +146,7 @@ P.append(pg("Regras", "O que acontece quando a votação empata", '<div style="d
 def fimtxt(a, n, tipo):
     m = m_de(a, n)
     if not m: raise SystemExit(f"sem mandato: {a} {n}")
+    if n in PRZ: return PRZ[n]["txt"]
     f = m.get("fim_legal") or m.get("fim"); return ("mandato até " if tipo == "T" else "prazo até ") + br(f) if f else "prazo a confirmar"
 def cartao(a, x):
     t, n, cargo = x[:3]
@@ -155,19 +158,19 @@ def bloco(a):
     return f'<div class="ag"><div class="agh">{f"<img src={chr(34)}{d.b64(lg)}{chr(34)}>" if lg else ""}<b>{NM(a)}</b><span>{E(AG[a]["nome"])}</span><em>{vot(a)} de {len(AG[a]["cadeiras"])} podem votar</em></div><div class="cds">{"".join(cartao(a, x) for x in AG[a]["cadeiras"])}</div></div>'
 G = [("Energia, petróleo, mineração e águas", ["aneel", "anp", "anm", "ana"]), ("Transportes e telecomunicações", ["antt", "antaq", "anac", "anatel"]), ("Saúde, cultura e dados", ["anvisa", "ans", "ancine", "anpd"])]
 for t, L in G:
-    P.append(pg("Diretorias", t, "".join(bloco(a) for a in L), "Primeiro, quem exerce a direção-geral ou a presidência. «Prazo a confirmar»: a data de término não consta do ato lido. A ANCINE tem quatro cadeiras." if "ancine" in L else "Primeiro, quem exerce a direção-geral ou a presidência. «Prazo a confirmar»: a data de término não consta do ato lido."))
+    P.append(pg("Diretorias", t, "".join(bloco(a) for a in L), "Primeiro, quem exerce a direção-geral ou a presidência. «Prazo a confirmar»: o ato não traz a data de término. «Ato não lido»: convocação conhecida por outra fonte. A ANCINE tem quatro cadeiras." if "ancine" in L else "Primeiro, quem exerce a direção-geral ou a presidência. «Prazo a confirmar»: o ato não traz a data de término. «Ato não lido»: convocação conhecida por outra fonte."))
 # prazos
 pz = []
 for a, v in AG.items():
     for x in v["cadeiras"]:
         if x[0] == "V": continue
-        f = m_de(a, x[1]).get("fim_legal") or m_de(a, x[1]).get("fim")
+        f = PRZ.get(x[1], {}).get("fim") or m_de(a, x[1]).get("fim_legal") or m_de(a, x[1]).get("fim")
         if f and f <= (HOJE + dt.timedelta(days=366)).isoformat(): pz.append((f, x[1], a, x[0]))
 pz.sort()
 def depois(a, f): return vot(a) - sum(1 for q in pz if q[2] == a and q[0] <= f)
-P.append(pg("Próximos prazos", "Quem sai nos próximos doze meses", '<div style="display:grid;grid-template-columns:1.25fr 1fr;gap:.45in"><div>' + d.tabela(["Término", "Nome", "Agência", "Situação", "Votantes depois"], [[f"<b>{br(f)}</b>", E(n), NM(a), "titular" if t == "T" else "substituto ou interino", f"{depois(a, f)} de {len(AG[a]['cadeiras'])}"] for f, n, a, t in pz], ["17%", "31%", "13%", "23%", "16%"]) + '</div><div>'
-    '<div class="risco"><b class="n">ANEEL: 08/01/2027</b><p>Sem nova convocação, a agência volta a ter quatro votantes, como em 2024, e sem voto de desempate localizado.</p></div><div class="risco"><b class="n">ANA: 01/01/2027</b><p>Sem substituto, ficam três votantes, o mínimo para abrir a sessão. A agência registrou a despedida da diretora interina na reunião de 15/12/2026.</p></div><div class="risco"><b class="n">ANPD: sem data</b><p>Dois votantes. O decreto pede maioria absoluta dos membros; se a base forem as cinco cadeiras, são três votos. Não achamos decisão tomada por só dois diretores.</p></div><div class="risco"><b class="n">ANM: sem data</b><p>Três votantes. Se a norma exigir três votos, uma ausência ou divergência basta para parar o processo.</p></div></div></div>',
-    "«Votantes depois» supõe que ninguém seja nomeado ou convocado até lá; não é previsão. Só entram términos com data escrita: há substitutos com prazo a confirmar."))
+P.append(pg("Próximos prazos", "Quem sai nos próximos doze meses", '<div style="display:grid;grid-template-columns:1.25fr 1fr;gap:.45in"><div>' + d.tabela(["Término", "Nome", "Agência", "Situação", "Votantes depois"], [[f"<b>{br(f)}</b>", E(n), NM(a), "titular" if t == "T" else ("substituto (a confirmar)" if PRZ.get(n, {}).get("conf") else "substituto"), f"{depois(a, f)} de {len(AG[a]['cadeiras'])}"] for f, n, a, t in pz], ["17%", "31%", "13%", "23%", "16%"]) + '</div><div>'
+    '<div class="risco"><b class="n">ANEEL: 08/01/2027</b><p>Sem nova convocação, a agência volta a ter quatro votantes, como em 2024, e sem voto de desempate localizado.</p></div><div class="risco"><b class="n">ANA: 01/01/2027</b><p>Sem substituto, ficam três votantes, o mínimo para abrir a sessão. A agência registrou a despedida da diretora interina na reunião de 15/12/2026.</p></div><div class="risco"><b class="n">ANPD: sem data</b><p>Dois votantes. O decreto pede maioria absoluta dos membros; se a base forem as cinco cadeiras, são três votos. Não achamos decisão tomada por só dois diretores.</p></div><div class="risco"><b class="n">ANM: 28/05/2027</b><p>Três votantes hoje, dois deles convocados por até 180 dias. Sem nomeação até lá, sobra um diretor.</p></div></div></div>',
+    "«Votantes depois» supõe que ninguém seja nomeado ou convocado até lá; não é previsão. Só entram términos com data escrita: a lei limita a substituição a 180 dias seguidos (Lei 9.986/2000, art. 10), e por essa conta também venceriam em 2027 os prazos de substitutos de ANATEL, ANS, ANP, ANCINE e ANTAQ. Na ANAC e na ANVISA, os 180 dias já teriam passado, e não localizamos prorrogação."))
 # método
 lst = " · ".join(f"{NM(a)} {SES[a]['sessoes']}" for a in sorted(SES, key=lambda a: -SES[a]["sessoes"]))
 P.append("@@METODO@@")
@@ -176,7 +179,7 @@ def metodo():
         "Documento informativo, sem valor de parecer jurídico.")
 def CREDITOS():
     c = json.load(open("data/quorum_mosaico_creditos.json")) if os.path.exists("data/quorum_mosaico_creditos.json") else []
-    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros). Setores: " + ("; ".join(c) + "; imagens recortadas" if c else "a completar") + "."
+    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros); os de Symone Araújo, Julio Nishida, Amanda Gondim e Felipe Queiroz têm origem a confirmar. Setores: " + ("; ".join(c) + "; imagens recortadas" if c else "a completar") + "."
     if SEM_FOTO: s += f" Sem retrato oficial em boa resolução, mostrados com as iniciais: {', '.join(dict.fromkeys(SEM_FOTO))}."
     return s
 P[-1] = metodo()
