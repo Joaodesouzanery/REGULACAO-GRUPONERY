@@ -43,4 +43,4 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 - 2026-09-28 · Board Meeting No. 1042 - 09/28/2026 · `6A8-zT0Sipw`
 
-Vídeos sem legenda registrados: 372 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 373 (ver `data/sem_legenda.jsonl`).
