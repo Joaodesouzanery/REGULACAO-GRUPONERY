@@ -9,6 +9,11 @@ cd ~/REGULACAO-GRUPONERY ; git config http.version HTTP/1.1 ; git merge --abort 
 ```
 No fim aparece um RESUMO. Escreva «mandei» no chat. Os blocos abaixo só servem para rodar uma parte isolada.
 
+## FOTOS) Retratos oficiais em alta (depois que o bloco ÚNICO terminar; 1 minuto)
+```bash
+cd ~/REGULACAO-GRUPONERY ; git pull --no-edit ; python3 pipeline/fotos_mac.py ; git add data ; git commit -m "Mac: fotos oficiais" ; git pull --no-edit ; git push
+```
+
 ## 0) Destrava o Mac (cole uma vez; também se aparecer «PUSH FALHOU» ou «rejected»)
 Guarda o que está só no seu Mac, funde com o GitHub (em conflito de dados vale o GitHub) e empurra. Traz de volta os scripts novos.
 ```bash

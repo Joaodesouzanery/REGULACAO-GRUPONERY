@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "video_id": "fRGEfO9iVI8",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Comunicação de Incidentes",
+  "data": "2024-04-04",
+  "local": "híbrido (sede da ANP e transmissão remota)",
+  "objeto": "Desafios da comunicação de incidentes em exploração e produção e proposta de revisão do manual (Anexo 1 da Resolução ANP 882/2022)",
+  "processo": null,
+  "tema": [
+   "segurança operacional",
+   "comunicação de incidentes",
+   "exploração e produção",
+   "fiscalização e sanções",
+   "participação social"
+  ],
+  "presidiu": "Condução pela equipe da coordenação de incidentes da ANP (Danile, estagiária, como apresentadora; Elson Menezes Correia, coordenador-geral); abertura do diretor Daniel Maia",
+  "diretores_presentes": [
+   "Daniel Maia"
+  ],
+  "participantes_externos": [
+   "IBP (Instituto Brasileiro de Petróleo e Gás)",
+   "Petrobras",
+   "Equinor",
+   "Luiz Henrique Bispo (superintendente de Segurança Operacional da ANP)",
+   "Elson Menezes Correia (coordenador-geral de incidentes da ANP)"
+  ],
+  "resumo": "Workshop de dia inteiro sobre a comunicação de incidentes em exploração e produção. O diretor Daniel Maia abriu a sessão e tratou do volume e da qualidade dos comunicados, da redução de reuniões com os agentes e do desejo de um novo sistema (SISO 2.0). A equipe técnica apresentou a correção de dados históricos, os painéis de verificação e as mudanças no sistema. IBP e Petrobras expuseram dificuldades de prazo, de sistema e de informação inicial. À tarde discutiu-se a revisão do manual, com destaque para mancha de origem indeterminada, queda de objetos e degradação de elemento crítico por mais de 30 dias.",
+  "posicoes": [
+   {
+    "quem": "IBP",
+    "posicao": "Colocou a entidade à disposição para ajudar no desenvolvimento do SISO 2.0, inclusive com apoio institucional ou convênios.",
+    "ts": "1:28:19"
+   },
+   {
+    "quem": "IBP",
+    "posicao": "Apontou que a rapidez da comunicação inicial às vezes conflita com a qualidade da informação e que avaliar todas as consequências potenciais logo no início é complexo.",
+    "ts": "1:32:12"
+   },
+   {
+    "quem": "Petrobras",
+    "posicao": "Pediu ajustes no SISO: menor tempo de abertura do registro, mais disponibilidade, alerta de pendências, arquivos maiores e registros acessíveis para retificação.",
+    "ts": "1:42:51"
+   },
+   {
+    "quem": "Petrobras",
+    "posicao": "Defendeu prazo para o especialista levantar informações complementares, lembrando que o manual anterior previa 5 dias.",
+    "ts": "1:48:42"
+   },
+   {
+    "quem": "Petrobras",
+    "posicao": "Sugeriu não classificar o descarte de água produzida como dano ambiental, por já ser monitorado e reportado ao órgão ambiental.",
+    "ts": "4:04:14"
+   },
+   {
+    "quem": "Petrobras",
+    "posicao": "Propôs distinguir perda de posicionamento (embarcações de posicionamento dinâmico) de falha de ancoragem (embarcações ancoradas).",
+    "ts": "4:05:36"
+   },
+   {
+    "quem": "Equinor",
+    "posicao": "Perguntou se a degradação de procedimento crítico, e não só de equipamento, também deve ser comunicada.",
+    "ts": "4:59:23"
+   },
+   {
+    "quem": "Elson Menezes Correia (coordenador-geral, ANP)",
+    "posicao": "Informou que foi recusado o pedido de tratar mancha de origem indeterminada como quase acidente, por entender que a lei considera acidente o óleo no mar em qualquer quantidade.",
+    "ts": "4:36:26"
+   }
+  ],
+  "encaminhamentos": [
+   "A equipe da ANP disse que responderá às perguntas do chat e às contribuições recebidas",
+   "A equipe seguirá recebendo dúvidas e sugestões sobre a revisão do manual",
+   "No encerramento foi dito que não haverá, em 2024, revisão pontual da resolução de incidentes, porque a prioridade é consolidar a revisão dos regulamentos do SGSO",
+   "No encerramento foi dito que o SISO 2.0 depende de orçamento hoje indisponível e que o sistema atual continuará em uso",
+   "Será tentado, com a área de tecnologia, aumento do tamanho de arquivo aceito pelo SISO"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:04:01",
+   "tema": [
+    "fiscalização e sanções"
+   ],
+   "tipo": "abertura",
+   "resumo": "Agradeceu em nome da diretoria colegiada e disse que ela tem dado ênfase e apoio às atividades de fiscalização.",
+   "trecho": "a gente tem tentado sim D muita dá muita ênfase e muito Apoio às atividades",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:05:35",
+   "tema": [
+    "segurança operacional"
+   ],
+   "tipo": "abertura",
+   "resumo": "Ligou a prevenção de acidentes à imagem da indústria do petróleo e à manutenção da licença social.",
+   "trecho": "É sim muito importante essa atividade pra gente de fato manter a nossa licença social cada vez mais né difícil",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:06:42",
+   "tema": [
+    "comunicação de incidentes"
+   ],
+   "tipo": "abertura",
+   "resumo": "Citou 2.400 comunicados recebidos em 2023 e disse que o desafio é receber esse volume com qualidade.",
+   "trecho": "é um volume de informação muito grande né E o nosso desafio de fato é receber esse volume com qualidade",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:07:06",
+   "tema": [
+    "comunicação de incidentes",
+    "qualidade de dados"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Informou que a correção de dados errados reduziu em mais de 160 m³ o volume de derramamento registrado em instalações terrestres.",
+   "trecho": "a gente na verdade reduziu em mais de 160 m c a a o volume né de derramamento e instalações terrestres basicamente corrigindo dados errados",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:08:11",
+   "tema": [
+    "comunicação de incidentes",
+    "sistemas da agência"
+   ],
+   "tipo": "outro",
+   "resumo": "Manifestou o desejo de chegar a um SISO 2.0, ressalvando o aspecto orçamentário; não assumiu prazo.",
+   "trecho": "partir para um Ciso 2.0 é um desejo é muito importante é lógico que tem todo o aspecto orçamentário envolvido com isso",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:08:47",
+   "tema": [
+    "comunicação de incidentes",
+    "custo regulatório"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Disse que a agência mudou a sistemática e cortou em mais de 80% as horas de reunião com agentes para entender comunicados.",
+   "trecho": "reduzimos em mais de 80% a hora dedicada a a essas reuniões para entender os comunicados",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:09:23",
+   "tema": [
+    "comunicação de incidentes"
+   ],
+   "tipo": "abertura",
+   "resumo": "Definiu como meta o equilíbrio entre quantidade e qualidade da informação, conforme a capacidade de processamento da agência e dos agentes.",
+   "trecho": "Isso é o que nós buscamos esse equilíbrio de quantidade e qualidade da informação",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:10:28",
+   "tema": [
+    "segurança operacional"
+   ],
+   "tipo": "abertura",
+   "resumo": "Afirmou que segurança operacional talvez seja o assunto que mais conecta regulador e regulado.",
+   "trecho": "o assunto que mais conecta regulador e regulado",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "A análise cobre a abertura, as janelas do resumo e trechos escolhidos da transcrição, não as 5h31 inteiras.",
+  "Data: a publicação do vídeo é de 08/04/2024; adotou-se 04/04/2024, data anunciada no vídeo de convite (zAkEyvUq_sY). A data não é dita nos trechos lidos.",
+  "Daniel Maia só tem fala identificada na abertura (0:01 a 0:11). Menções posteriores a «o diretor» são de terceiros.",
+  "Luiz Henrique Bispo é apresentado como superintendente; pelo cadastro de mandatos, sua substituição na diretoria terminou em 31/01/2024, por isso não consta como diretor. A fala de encerramento parece ser dele, mas a legenda não identifica o falante.",
+  "A legenda grafa o sistema SISO como «Ciso», «sis» ou «siso». Falantes do IBP e da Petrobras foram identificados pela apresentação feita antes de cada palestra."
+ ]
+}

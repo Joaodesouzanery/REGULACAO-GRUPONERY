@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "zAkEyvUq_sY",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Convite do diretor Daniel Maia para o Workshop sobre Comunicação de Incidentes em E&P",
+  "data": "2024-03-21",
+  "local": "virtual (vídeo gravado)",
+  "objeto": "Chamada para o workshop de 4 de abril sobre o manual de comunicação de incidentes e a revisão do Anexo 1 da Resolução ANP 882/2022",
+  "processo": null,
+  "tema": [
+   "segurança operacional",
+   "comunicação de incidentes",
+   "exploração e produção",
+   "participação social"
+  ],
+  "presidiu": null,
+  "diretores_presentes": [
+   "Daniel Maia"
+  ],
+  "participantes_externos": [],
+  "resumo": "Vídeo curto de convite, sem debate. Anuncia o workshop de 4 de abril, em formato híbrido, sobre o manual de comunicação de incidentes em exploração e produção. Informa que a proposta de revisão do Anexo 1 da Resolução ANP 882/2022 está no site para contribuições.",
+  "posicoes": [],
+  "encaminhamentos": [
+   "Workshop em 4 de abril, com participação presencial ou por Teams",
+   "Inscrições e contribuições até 25 de março"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:00:27",
+   "tema": [
+    "segurança operacional",
+    "comunicação de incidentes"
+   ],
+   "tipo": "outro",
+   "resumo": "Convidou para o workshop de 4 de abril sobre o manual de comunicação de incidentes, para debater os desafios com as empresas de exploração e produção.",
+   "trecho": "faremos no dia 4 de abril workshop sobre o manual de comunicação de incidentes com foco em exploração e produção",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Daniel Maia",
+   "ts": "0:00:49",
+   "tema": [
+    "comunicação de incidentes",
+    "participação social"
+   ],
+   "tipo": "outro",
+   "resumo": "Anunciou que o workshop discutiria a revisão do Anexo 1 da Resolução ANP 882/2022, aberta a contribuições no site.",
+   "trecho": "no workshop também será discutida a proposta de revisão do anexo 1 orientações para comunicação de incidentes de exploração e produção",
+   "confianca": "media"
+  }
+ ],
+ "limites_da_analise": [
+  "O vídeo não é um evento: é uma chamada de 1min43 para o workshop (vídeo fRGEfO9iVI8).",
+  "O falante foi identificado pelo título do vídeo; ele não se apresenta na legenda. Daniel Maia era diretor na data, conforme data/mandatos.json.",
+  "A data é a de publicação do vídeo."
+ ]
+}

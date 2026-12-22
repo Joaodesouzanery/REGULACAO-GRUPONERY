@@ -2,8 +2,8 @@
   "meta": {"video_id": "CDAdf_A3XpA", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
   "reuniao": {
     "numero": "851", "data": "2022-08-02", "formato": "reunião deliberativa (transmitida)",
-    "presidente_da_sessao": "Marcelo Cruz",
-    "diretores_presentes": ["Marcelo Cruz", "Filipe Sampaio", "Mauricio Abijaodi", "Vitor Saback"],
+    "presidente_da_sessao": "Veronica Sánchez (Diretora-Presidente)",
+    "diretores_presentes": ["Veronica Sánchez", "Filipe Sampaio", "Mauricio Abijaodi", "Vitor Saback"],
     "ausentes": [],
     "observacoes": ["Aberta às 14h39; ata da reunião 850 aprovada com dispensa de leitura; sem comunicados.", "3 itens deliberativos, todos aprovados.", "Secretário-geral: Rogério (Menescal, pela lista); procurador: Luiz Carlos."]
   },
@@ -19,7 +19,7 @@
         {"diretor": "Vitor Saback", "voto": "relator, aprova a emissão do CERTOH", "ts": "0:13:02", "justificativa": "relevância da regularização de vazão do rio para abastecimento de Cuité e Nova Floresta no semiárido; manifestações da área técnica", "confianca": "alta"},
         {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:13:50", "justificativa": "importância do certificado para a região, conhecida em visita ao comitê da bacia Piancó-Piranhas-Açu", "confianca": "media"},
         {"diretor": "Mauricio Abijaodi", "voto": "acompanha o relator", "ts": "0:14:25", "justificativa": "observou que o relatório basta para entender o processo", "confianca": "media"},
-        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:14:30", "confianca": "media"}
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:14:30", "confianca": "media"}
       ]
     },
     {
@@ -33,7 +33,7 @@
         {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova a outorga, acolhendo a sugestão de telemetria", "ts": "0:23:20", "justificativa": "demandas compatíveis com o porte; disponibilidade hídrica; acolhe orientação à área técnica sobre medição automática", "confianca": "alta"},
         {"diretor": "Vitor Saback", "voto": "acompanha o relator; sugere incluir telemetria na condicionante", "ts": "0:20:55", "justificativa": "analogia com declaração de uso (imposto de renda das águas); telemetria dispensa o usuário de medições frequentes e dá monitoramento automático à ANA", "confianca": "media"},
         {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:26:30", "confianca": "media"},
-        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator; reforça a telemetria", "ts": "0:22:10", "justificativa": "vazão equivale a um oitavo da transposição do São Francisco; agência precisa de informação em tempo real sobre a vazão do rio", "confianca": "media"}
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator; reforça a telemetria", "ts": "0:22:10", "justificativa": "vazão equivale a um oitavo da transposição do São Francisco; agência precisa de informação em tempo real sobre a vazão do rio", "confianca": "media"}
       ]
     },
     {
@@ -47,15 +47,15 @@
         {"diretor": "Mauricio Abijaodi", "voto": "relator, aprova a renovação da DRDH", "ts": "0:35:20", "justificativa": "manifestações da área técnica; acata ajuste sobre a resolução conjunta", "confianca": "alta"},
         {"diretor": "Vitor Saback", "voto": "acompanha o relator; levantou telemetria na outorga futura", "ts": "0:36:30", "confianca": "media"},
         {"diretor": "Filipe Sampaio", "voto": "acompanha o relator", "ts": "0:36:40", "justificativa": "chamou atenção à resolução conjunta recém-atualizada, que cobre o porte do empreendimento", "confianca": "media"},
-        {"diretor": "Marcelo Cruz", "voto": "acompanha o relator", "ts": "0:36:45", "confianca": "baixa"}
+        {"diretor": "Veronica Sánchez", "voto": "acompanha o relator", "ts": "0:36:45", "confianca": "baixa"}
       ]
     }
   ],
   "retirados": [],
   "limites_da_analise": [
     "Legenda automática muito ruidosa: nomes (Saback aparece como Victor sabaki/vidro), números de processo e interessado do item 3 incertos.",
-    "Presidente da sessão: Marcelo Cruz abre e conduz a reunião (voto por último; atribuído com confiança media).",
-    "Ts de votos são aproximados; no item 2 a ordem das falas de Saback e Cruz foi inferida; só Filipe e Maurício têm voto explícito no item 1, e no item 2 só Filipe.",
-    "Item 3: nomes de Saback e Cruz como votantes inferidos pela frase acompanho o relator sem identificação; confiança baixa para Cruz."
+    "Presidente da sessão: Veronica Sánchez abre e conduz a reunião (voto por último); não nomeada na legenda, identificada pelo cargo («diretora Presidente», 0:25:13) e pelo mandato.",
+    "Ts de votos são aproximados; no item 2 a ordem das falas de Saback e Sánchez foi inferida; só Filipe e Maurício têm voto explícito no item 1, e no item 2 só Filipe.",
+    "Item 3: nomes de Saback e Sánchez como votantes inferidos pela frase acompanho o relator sem identificação; confiança baixa para Sánchez."
   ]
 }

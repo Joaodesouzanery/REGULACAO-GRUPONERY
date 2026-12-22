@@ -11,7 +11,6 @@
   "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido de mandatos.json)",
   "diretores_presentes": [
    "Paulo Rebello",
-   "Lenise Secchin",
    "Eliane Medeiros",
    "Maurício Nunes",
    "Alexandre Fioranelli",
@@ -36,13 +35,13 @@
     "inovação",
     "planos de saúde"
    ],
-   "relator": "Lenise Secchin",
+   "relator": "Paulo Rebello",
    "resultado": "aprovado",
    "unanime": true,
-   "resumo_voto": "Relatora submeteu a aprovação do relatório da consulta pública 138 e da minuta de RN do sandbox regulatório; consulta de 9/10 a 22/11, 159 contribuições, cerca de 50% acatadas total ou parcialmente. Aprovada por todos os diretores.",
+   "resumo_voto": "Relator submeteu a aprovação do relatório da consulta pública 138 e da minuta de RN do sandbox regulatório; consulta de 9/10 a 22/11, 159 contribuições, cerca de 50% acatadas total ou parcialmente. Aprovada por todos os diretores.",
    "votos": [
     {
-     "diretor": "Lenise Secchin",
+     "diretor": "Paulo Rebello",
      "voto": "relator, aprova",
      "ts": "0:25:40",
      "justificativa": "Voto pela aprovação do relatório da CP 138 (nota técnica 14) e da proposta de RN conforme minuta; apresentação feita pela equipe técnica (Juliana Dibe).",
@@ -75,13 +74,6 @@
      "ts": "0:29:00",
      "justificativa": "Disse que desde o ingresso sonhavam com um ambiente controlado para inovações; apreciado e aprovado.",
      "confianca": "media"
-    },
-    {
-     "diretor": "Paulo Rebello",
-     "voto": "acompanha o relator",
-     "ts": "0:29:40",
-     "justificativa": "Presidente da sessão; conduziu e agradeceu a equipe, sem manifestação formal de voto registrada; aprovado sem oposição (inferido).",
-     "confianca": "baixa"
     }
    ]
   },
@@ -144,7 +136,7 @@
  "retirados": [],
  "limites_da_analise": [
   "Presidente não nomeado na legenda: atribuído a Paulo Rebello (Diretor-Presidente até 21/12/2024) com confiança media/baixa.",
-  "Lenise Secchin aparece como relatora do item 1 (a legenda diz «Lenise»), mas não consta nos mandatos de 2024 em mandatos.json; presença e relatoria inferidas pelo contexto.",
+  "Lenise Secchin só apresentou o tema do item 1 (não era diretora em 2024); quem submeteu e votou foi o presidente da sessão (0:25:40, «é como voto»), atribuído a Paulo Rebello.",
   "Número de processo não dito na legenda; item 2 citado como «311 79 724» (ilegível).",
   "Legenda automática: nomes (Dibe, Rosana, Daniel Tostes, Abrange) podem estar errados; ts de quem acompanha são aproximados."
  ]

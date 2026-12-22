@@ -3,7 +3,7 @@
   "reuniao": {
     "numero": "6ª Reunião Extraordinária", "data": "2019-08-22", "formato": "presencial",
     "presidente_da_sessao": "Leonardo Euler (Presidente do Conselho Diretor)",
-    "diretores_presentes": ["Leonardo Euler", "Juarez Quadros", "Aníbal Diniz", "Moisés Moreira", "Vicente Aquino"],
+    "diretores_presentes": ["Leonardo Euler", "Emmanoel Campelo", "Aníbal Diniz", "Moisés Moreira", "Vicente Aquino"],
     "ausentes": [],
     "observacoes": ["Sessão extraordinária convocada a pedido do relator Vicente Aquino, com subscrição de Aníbal Diniz (art. 24, par. 2º do Regimento Interno), para um único processo: operação Warner Media (AT&T) e Sky.", "Houve sustentação oral da Sky Serviços de Banda Larga (15 min); ABERT e NeoTV são terceiras interessadas.", "Moisés Moreira pediu vista; presidente concedeu. Próxima reunião ordinária anunciada para 5 de setembro."]
   },
@@ -20,7 +20,7 @@
         {"diretor": "Aníbal Diniz", "voto": "acompanha o relator integralmente (a atribuição da fala ao diretor é inferida)", "ts": "3:24:41", "justificativa": "destaca remédios do CADE (separação estrutural Sky/programadoras, tratamento isonômico, consultor independente) e pede que conste em ata; diz que a decisão fortalece a competição", "confianca": "baixa"},
         {"diretor": "Moisés Moreira", "voto": "pede vista", "ts": "3:33:56", "justificativa": "o voto é extenso e não conseguiria apreciar de forma açodada, pois na manhã houve reunião com 62 itens", "confianca": "media"},
         {"diretor": "Leonardo Euler", "voto": "favorável ao voto do relator, consignado antecipadamente; concede vista", "ts": "3:34:10", "justificativa": "declara que, havendo pedido de vista, fica consignado seu voto favorável ao relator, e lembra que ele e o relator podem mudar de posição após o voto de Moisés Moreira", "confianca": "media"},
-        {"diretor": "Juarez Quadros", "voto": "não identificado", "ts": "3:36:00", "justificativa": "manifestação não localizada na legenda", "confianca": "baixa"}
+        {"diretor": "Emmanoel Campelo", "voto": "não identificado", "ts": "3:36:00", "justificativa": "manifestação não localizada na legenda", "confianca": "baixa"}
       ]
     }
   ],
@@ -28,7 +28,7 @@
   "limites_da_analise": [
     "Presidente da sessão não nomeado na legenda; atribuído a Leonardo Euler (Presidente do Conselho Diretor de 05/11/2018 a 04/11/2021, conforme mandatos.json), confiança média.",
     "O cabeçalho de falantes inferidos lista Vinícius Caram, que não consta como presente em 2019-08-22; ignorado.",
-    "A legenda não separa os falantes: a fala dos remédios do CADE foi atribuída a Aníbal Diniz por inferência (baixa); Juarez Quadros não aparece com manifestação identificável.",
+    "A legenda não separa os falantes: a fala dos remédios do CADE foi atribuída a Aníbal Diniz por inferência (baixa); Emmanoel Campelo (citado pelo relator como «conselheiro Manoel») não aparece com manifestação identificável.",
     "O voto consignado antes da vista foi atribuído ao presidente pela sequência da fala (seguida de «vistas concedidas»); incerto.",
     "Número do processo e valores lidos da legenda automática; podem estar incorretos.",
     "Resultado: sessão encerrada com vista ao conselheiro Moisés Moreira; deliberação final não ocorreu nesta reunião."

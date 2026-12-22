@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "video_id": "cLd4UWbSwBo",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop: Substituição do Aplicativo i-SIMP",
+  "data": "2025-07-16",
+  "local": "virtual (Teams)",
+  "objeto": "Troca da forma de envio das declarações do SIMP à ANP: sai o aplicativo i-SIMP e entra o sistema web DPP",
+  "processo": null,
+  "tema": [
+   "SIMP (movimentação de produtos)",
+   "sistemas e dados",
+   "distribuição de combustíveis",
+   "obrigações de informação"
+  ],
+  "presidiu": "Diogo Valério (superintendente de Distribuição e Logística)",
+  "diretores_presentes": [],
+  "participantes_externos": [],
+  "resumo": "Workshop técnico da ANP para agentes regulados sobre a nova porta de entrada do SIMP. O superintendente Diogo Valério abriu dizendo que o encontro foi motivado por dúvidas e informações desencontradas no setor. Lúcia, da área de tecnologia (STI), explicou que regras, validações e conjunto de informações não mudam. Além do arquivo TXT, passam a ser aceitos planilha Excel, web service e formulário web. As dúvidas foram tratadas pelo chat e remetidas aos canais das áreas.",
+  "posicoes": [
+   {
+    "quem": "Diogo Valério (superintendente, ANP)",
+    "posicao": "A declaração do SIMP não muda; muda a janela de entrada da informação, com mais meios de declaração.",
+    "ts": "0:01:39"
+   },
+   {
+    "quem": "Lúcia (STI/ANP)",
+    "posicao": "O envio por TXT foi mantido para uma transição mais suave, e as validações continuam as mesmas.",
+    "ts": "0:05:41"
+   }
+  ],
+  "encaminhamentos": [
+   "31/07/2025: último dia de envio pelo sistema antigo",
+   "A partir de 04/08/2025: envio somente pelo sistema DPP, inclusive movimentos em atraso",
+   "Ambiente de homologação segue disponível para testes depois de 04/08/2025",
+   "Gravação e apresentação a serem disponibilizadas no site da ANP"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor aparece como falante ou presente nas janelas lidas; por isso falas_diretores está vazio.",
+  "Lidas a abertura (0:00:00 a 0:15:00) e o encerramento (0:47:22 a 0:52:22); a demonstração do sistema e as perguntas entre esses pontos não foram analisadas.",
+  "A data é a de publicação do vídeo. Nomes de servidores vêm da legenda automática."
+ ]
+}

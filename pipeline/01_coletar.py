@@ -73,6 +73,14 @@ naplaylist = {v["id"] for v in vistos.values() if any(str(f).startswith("playlis
 if naplaylist:
     fora = [v for v in vistos.values() if v["tipo"] == "diretoria" and v["id"] not in naplaylist]
     print(f"playlist informada: {len(naplaylist)} vídeos; reuniões de diretoria FORA dela no canal: {len(fora)}")
+# reaproveita o que já se sabia (data, duplicata): o YouTube às vezes não devolve a data, e o vazio apagava a antiga (ANM, 22/12/2026)
+ANTIGOS = {o["id"]: o for o in map(json.loads, open("data/videos.jsonl"))} if os.path.exists("data/videos.jsonl") else {}
+for v in vistos.values():
+    o = ANTIGOS.get(v["id"], {})
+    if o.get("data") and (not v["data"] or o.get("data_fonte") == "sessao_conferida"):
+        v["data"] = o["data"]
+        if o.get("data_fonte"): v["data_fonte"] = o["data_fonte"]
+    if v["duracao"] is None: v["duracao"] = o.get("duracao")
 # data real (upload_date) só para os sem data no título e que não são «outro»
 for v in vistos.values():
     if v["data"] or v["tipo"] == "outro": continue
@@ -94,6 +102,8 @@ for v in vistos.values():
 for grupo in por_num.values():
     grupo.sort(key=lambda v: bool(re.search(r"board|extraordinary", v["titulo"], re.I)))  # PT primeiro
     for v in grupo[1:]: v["duplicata_de"] = grupo[0]["id"]
+for v in vistos.values():
+    if not v.get("duplicata_de") and ANTIGOS.get(v["id"], {}).get("duplicata_de"): v["duplicata_de"] = ANTIGOS[v["id"]]["duplicata_de"]
 if os.path.exists("data/duplicatas_manuais.json"):  # duplicatas confirmadas à mão (mesma reunião em dois vídeos)
     for k, alvo in json.load(open("data/duplicatas_manuais.json")).items():
         if k in vistos: vistos[k]["duplicata_de"] = alvo
