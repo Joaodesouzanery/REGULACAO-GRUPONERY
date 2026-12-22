@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "video_id": "t3eqI4TVf6I",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": "8º workshop ANA-USACE",
+  "titulo": "Workshop: Ruptura de Barragens em Cascata, a Experiência Americana (áudio em inglês)",
+  "data": "2024-02-06",
+  "local": "virtual",
+  "objeto": "Modelagem de ruptura de barragens, com foco em ruptura em cascata, segundo as diretrizes do Corpo de Engenheiros do Exército dos EUA (USACE)",
+  "processo": null,
+  "tema": [
+   "segurança de barragens",
+   "cooperação internacional",
+   "capacitação técnica"
+  ],
+  "presidiu": "Abertura por «Felipe» (provavelmente o diretor Filipe Sampaio); condução por «Alen/Ellen Lopez», cargo não dito",
+  "diretores_presentes": [
+   "Filipe Sampaio"
+  ],
+  "participantes_externos": [
+   "USACE (Corpo de Engenheiros do Exército dos EUA)"
+  ],
+  "resumo": "Oitavo workshop da parceria entre a ANA e o USACE, firmada no fim de 2021. Na abertura foram lembrados os sete seminários anteriores e a semelhança do tema com problemas brasileiros. O engenheiro do USACE explicou por que e como se modela a ruptura de barragens: estimativa de consequências, mapas de inundação de emergência e classificação de risco. Também tratou da modelagem em cascata e, nas respostas, do critério de cinco pés de galgamento para as barragens a jusante.",
+  "posicoes": [
+   {
+    "quem": "USACE",
+    "posicao": "A modelagem de ruptura é necessária para estimar consequências, mapear inundações de emergência e apoiar a classificação de risco",
+    "ts": "0:10:07"
+   },
+   {
+    "quem": "USACE",
+    "posicao": "O gatilho de ruptura por cinco pés de galgamento vale só para as barragens a jusante, para manter a abordagem consistente",
+    "ts": "2:03:10"
+   }
+  ],
+  "encaminhamentos": [
+   "Gravação em português e em inglês a ser disponibilizada no canal da ANA no YouTube",
+   "ANA estuda como seguir com as atividades de capacitação em 2024"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Filipe Sampaio",
+   "ts": "0:04:51",
+   "tema": [
+    "segurança de barragens",
+    "cooperação internacional"
+   ],
+   "tipo": "abertura",
+   "resumo": "Na abertura, disse que barragens em cascata são comuns no Brasil e que saber agir em casos de ruptura é muito relevante.",
+   "trecho": "cascading dams and is something very common to us and know how to act in these breach cas cases that is extremely relevant",
+   "confianca": "baixa"
+  }
+ ],
+ "limites_da_analise": [
+  "O falante da abertura só é identificado pelo prenome, quando o seguinte diz «thank you Felipe» (0:05:21); a atribuição a Filipe Sampaio, diretor na data, é inferência",
+  "O áudio é a interpretação simultânea para o inglês: o trecho é a fala do intérprete, não as palavras originais em português",
+  "Leitura por janelas: abertura, primeiros minutos da palestra e encerramento; a parte central da palestra e das perguntas não foi lida",
+  "O nome do palestrante varia na legenda (James Low, Andy, Andrew); não foi fixado"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "re9sf5bwawo",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Inventory of Dams and Levees: The United States Experience (06/12/2024) - English / Workshop",
+  "data": "2024-06-12",
+  "local": "virtual",
+  "objeto": "Inventários nacionais de barragens (NID) e de diques (NLD) dos EUA, na parceria ANA-USACE",
+  "processo": null,
+  "tema": [
+   "segurança de barragens",
+   "diques",
+   "cadastro e dados",
+   "mapas de inundação",
+   "cooperação internacional",
+   "capacitação"
+  ],
+  "presidiu": "Rogério Menescal (coordenador de segurança de barragens da ANA; condução inferida da legenda «rerio»)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "Corpo de Engenheiros do Exército dos EUA (USACE)",
+   "Órgão estadual regulador de barragens da Paraíba (pergunta por escrito)"
+  ],
+  "resumo": "Nono workshop da parceria ANA-USACE, em versão com áudio em inglês. As equipes do USACE apresentaram o inventário nacional de barragens, com quase 92 mil estruturas, e o banco nacional de diques, com visualizadores públicos, mapas de inundação e estimativas de consequência. O debate tratou da frequência de atualização, de quem insere os dados, das barragens sem dono conhecido, da reação do público aos mapas e da integração dos dois cadastros. O condutor da ANA comparou com o Brasil, que tem cerca de 26 mil barragens no sistema, cadastro obrigatório e ainda incompleto, e nenhum cadastro próprio de diques.",
+  "posicoes": [
+   {
+    "quem": "USACE (inventário de barragens)",
+    "posicao": "Mais de 60% das barragens do inventário são privadas e menos de 5% são do governo federal",
+    "ts": "0:07:04"
+   },
+   {
+    "quem": "USACE (inventário de barragens)",
+    "posicao": "O USACE reúne e publica os dados, mas não fiscaliza as inspeções dos outros órgãos",
+    "ts": "0:49:19"
+   },
+   {
+    "quem": "USACE (inventário de barragens)",
+    "posicao": "A divulgação dos mapas de inundação de barragens não gerou reação negativa",
+    "ts": "0:51:40"
+   },
+   {
+    "quem": "USACE (banco de diques)",
+    "posicao": "Nos diques a reação é mista, porque o mapa pode afetar o seguro contra inundação e o valor dos imóveis",
+    "ts": "0:52:27"
+   },
+   {
+    "quem": "USACE (banco de diques)",
+    "posicao": "Integrar barragens, diques e outras obras de controle de cheias em uma só base traria ganhos de eficiência",
+    "ts": "1:04:39"
+   },
+   {
+    "quem": "Condutor da ANA (servidor, não diretor)",
+    "posicao": "O Brasil tem cerca de 26 mil barragens no sistema e dificuldade de completar o cadastro, apesar da obrigação legal",
+    "ts": "1:23:21"
+   }
+  ],
+  "encaminhamentos": [
+   "Material a ser publicado no YouTube em inglês e português",
+   "Workshop específico sobre ferramentas de triagem de risco de diques, com informações a serem enviadas"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor da ANA foi identificado como presente ou falante nos trechos lidos; falas_diretores vazio.",
+  "Data ajustada para 12/06/2024: o título em inglês usa mês/dia (06/12/2024), a versão em português do mesmo evento (vídeo vvlyYCBsaGM) traz 12/06/2024 e este é o 9º workshop, anterior ao 10º. O cadastro videos.jsonl traz 2024-12-06.",
+  "Quem abre a sessão é chamado de «Bruno» na legenda; cargo e sobrenome não são ditos no trecho, e nenhum diretor da ANA com esse nome consta em data/mandatos.json.",
+  "Rogério Menescal conduziu como coordenador de segurança de barragens; foi diretor interino só de 18/01 a 12/04/2022 (data/mandatos.json), por isso suas falas não entram como fala de diretor.",
+  "Áudio em inglês, em parte de intérprete; posições resumidas em português.",
+  "Análise pela janela do resumo (abertura e encerramento) e por trechos selecionados das perguntas; a sessão inteira não foi lida.",
+  "Legenda automática: nomes próprios e números podem estar errados."
+ ]
+}

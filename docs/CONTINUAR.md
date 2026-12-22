@@ -140,3 +140,6 @@ Legenda automática (erros de nomes/números), falantes inferidos, minuto aproxi
 - **ANS:** 100 reuniões de 2018–2022 analisadas; 193 no total. Conferência cega `ans_2018_22`: relator e resultado 80% (16/20); voto 87% quando audível (40/46). 2018–2019 votam em coro: não usar para perfil individual.
 - **ANPD:** 176 circuitos deliberativos de 2021–2026 lidos das atas oficiais; ver `agencias/anpd/qualidade/conferencia_atas_cd.md`. Atualizar: `python3 pipeline/baixar_atas_anpd.py`, `python3 pipeline/atas_anpd_para_analise.py`, `bash pipeline/ag.sh anpd python3 pipeline/05_indexar.py`.
 - **Falta:** ANTT `6A8-zT0Sipw` (Whisper no Mac); atas da ANEEL (site bloqueado daqui); razões de voto da ANPD.
+
+## Eventos, 22/12/2026
+Os 541 eventos da fila foram analisados (0 pendentes). Conferência cega: ANEEL 18/20, ANP 20/20, ANS/ANA/ANAC/ANVISA/ANTAQ 18/20 (as 2 divergências foram relidas e a análise ficou). Falas literais e minuto: `pipeline/checar_eventos.py <ag>` = 0 problema em todas. Eventos em dois vídeos: `pipeline/eventos_repetidos.py`. Datas e mandatos: `pipeline/checar_datas_mandatos.py`. Coleta que apaga data: `pipeline/restaurar_datas.py`. Quórum: 890 sessões desde 2023.

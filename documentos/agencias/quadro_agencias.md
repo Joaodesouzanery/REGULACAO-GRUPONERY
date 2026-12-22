@@ -6,30 +6,23 @@ Gerado por `python3 pipeline/quadro_agencias.py` (skill **quadro-agencias**). Re
 
 | Agência | Diretoria | com texto | analisadas | **falta analisar** | sem texto | Eventos | com texto | analisados | **falta analisar** | Último vídeo | Última coleta | Próxima reunião | Anos sem análise | Mandatos sem DOU | Alertas |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|---|---:|---|
-| ANTT | 289 | 286 | 285 | 1 | 3 | 276 | 265 | 264 | 1 | 2026-12-15 | 2026-12-13 | não localizada | — | 15/20 | ok |
-| ANEEL | 657 | 635 | 635 | 0 | 22 | 200 | 190 | 5 | 185 | 2026-12-12 | 2026-12-13 | não localizada | — | 4/12 | ok |
-| ANTAQ | 118 | 113 | 113 | 0 | 5 | 143 | 140 | 137 | 3 | 2026-12-10 | 2026-12-13 | não localizada | — | 12/18 | ok |
-| ANM | 124 | 118 | 118 | 0 | 6 | 34 | 34 | 34 | 0 | 2026-12-07 | 2026-12-13 | não localizada | — | 9/18 | ok |
-| ANP | 243 | 240 | 240 | 0 | 3 | 224 | 214 | 0 | 214 | 2026-12-04 | 2026-12-13 | 2027-01-22 | — | 21/22 | ok |
-| ANA | 156 | 152 | 152 | 0 | 4 | 24 | 24 | 0 | 24 | 2026-09-14 | 2026-12-13 | não localizada | — | 25/25 | sem vídeo novo desde 2026-09-14 |
-| ANAC | 199 | 187 | 187 | 0 | 12 | 23 | 23 | 0 | 23 | 2026-08-17 | 2026-12-13 | não localizada | — | 14/17 | sem vídeo novo desde 2026-08-17 |
-| ANATEL | 146 | 133 | 133 | 0 | 13 | 71 | 70 | 70 | 0 | 2026-12-03 | 2026-12-13 | não localizada | — | 14/19 | ok |
-| ANVISA | 298 | 288 | 288 | 0 | 10 | 24 | 23 | 0 | 23 | 2026-11-25 | 2026-12-13 | não localizada | — | 20/20 | ok |
-| ANS | 197 | 193 | 193 | 0 | 4 | 69 | 69 | 1 | 68 | 2026-12-07 | 2026-12-13 | não localizada | — | 17/18 | ok |
+| ANTT | 290 | 286 | 285 | 1 | 4 | 276 | 262 | 262 | 0 | 2026-12-16 | 2026-12-22 | não localizada | — | 15/20 | ok |
+| ANEEL | 668 | 635 | 635 | 0 | 33 | 177 | 167 | 167 | 0 | 2026-12-12 | 2026-12-22 | não localizada | — | 4/12 | ok |
+| ANTAQ | 118 | 112 | 112 | 0 | 6 | 136 | 133 | 133 | 0 | 2026-12-04 | 2026-12-22 | não localizada | — | 12/18 | ok |
+| ANM | 123 | 118 | 118 | 0 | 5 | 34 | 34 | 34 | 0 | 2026-12-07 | 2026-12-22 | não localizada | — | 9/18 | ok |
+| ANP | 245 | 240 | 240 | 0 | 5 | 223 | 211 | 211 | 0 | 2026-12-04 | 2026-12-13 | 2027-01-22 | — | 21/22 | ok |
+| ANA | 156 | 152 | 152 | 0 | 4 | 24 | 24 | 24 | 0 | 2026-09-14 | 2026-12-13 | não localizada | — | 25/25 | sem vídeo novo desde 2026-09-14 |
+| ANAC | 199 | 187 | 187 | 0 | 12 | 23 | 23 | 23 | 0 | 2026-08-17 | 2026-12-13 | não localizada | — | 14/17 | sem vídeo novo desde 2026-08-17 |
+| ANATEL | 146 | 133 | 133 | 0 | 13 | 70 | 69 | 69 | 0 | 2026-12-03 | 2026-12-13 | não localizada | — | 14/19 | ok |
+| ANVISA | 298 | 288 | 288 | 0 | 10 | 24 | 23 | 23 | 0 | 2026-11-25 | 2026-12-13 | não localizada | — | 20/20 | ok |
+| ANS | 197 | 193 | 193 | 0 | 4 | 67 | 67 | 67 | 0 | 2026-12-07 | 2026-12-13 | não localizada | — | 17/18 | ok |
 | ANPD | 0 | 0 | 0 | 0 | 0 | 20 | 20 | 20 | 0 | 2026-12-10 | 2026-12-13 | não localizada | — | 0/7 | ok |
 | ARTESP | — | — | — | — | — | — | — | — | — | — | — | — | — | —/— | sem coleta ainda |
 
-**Totais:** diretoria 2427 vídeos, 2345 com texto, 2344 analisadas, **1 faltam analisar**, 82 sem texto; eventos 1108, 531 analisados, **541 faltam analisar**.
+**Totais:** diretoria 2440 vídeos, 2344 com texto, 2343 analisadas, **1 faltam analisar**, 96 sem texto; eventos 1074, 1033 analisados, **0 faltam analisar**.
 
 ## Fila de análise (prioridade comercial e custo)
 
 | Ordem | Agência | Reuniões de diretoria a analisar | Eventos a analisar |
 |---:|---|---:|---:|
-| 1 | ANEEL | 0 | 185 |
-| 2 | ANP | 0 | 214 |
-| 3 | ANTAQ | 0 | 3 |
-| 4 | ANTT | 1 | 1 |
-| 5 | ANAC | 0 | 23 |
-| 6 | ANA | 0 | 24 |
-| 7 | ANS | 0 | 68 |
-| 8 | ANVISA | 0 | 23 |
+| 1 | ANTT | 1 | 0 |

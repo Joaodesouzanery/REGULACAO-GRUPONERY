@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "video_id": "f_F8SXIkhV0",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Diário de Bordo Eletrônico: experiências e perspectivas futuras",
+  "data": "2023-03-17",
+  "local": "São Paulo/SP (presencial, com gravação)",
+  "objeto": "Uso do diário de bordo eletrônico por pilotos e operadores aéreos: regras (Resoluções 457 e 458), benefícios, dificuldades de adesão e experiência de desenvolvedores de aplicativos",
+  "processo": null,
+  "tema": [
+   "diário de bordo eletrônico",
+   "transformação digital",
+   "inovação",
+   "regulação responsiva",
+   "aviação geral",
+   "segurança operacional"
+  ],
+  "presidiu": "Mestre de cerimônias da ANAC (nome não identificado com segurança)",
+  "diretores_presentes": [
+   "Tiago Pereira",
+   "Benevides"
+  ],
+  "participantes_externos": [
+   "desenvolvedora «Plate/planid» (grafia da legenda)",
+   "Aero House TSA (grafia da legenda)"
+  ],
+  "resumo": "Os diretores Rogério Benevides e Tiago Pereira, este como diretor-presidente substituto, abriram o evento em defesa do diário de bordo eletrônico. Servidores da ANAC trataram da digitalização de registros, da integração com a caderneta digital do piloto e das dificuldades de adesão, inclusive o medo de multa. Duas empresas desenvolvedoras mostraram seus sistemas. Na rodada de perguntas, a equipe falou de proteção de dados, aceitação no exterior e homologação dos sistemas.",
+  "posicoes": [
+   {
+    "quem": "Oscar (servidor da área de padrões operacionais)",
+    "posicao": "Diz que há diretriz interna para autuar erro no diário de bordo só com evidência de vantagem ilícita, não por engano",
+    "ts": "0:45:26"
+   },
+   {
+    "quem": "Desenvolvedora «Plate/planid»",
+    "posicao": "Apresenta solução voltada a operadores privados da aviação geral e oferece conta aberta para teste",
+    "ts": "1:03:56"
+   },
+   {
+    "quem": "Aero House TSA",
+    "posicao": "Apresenta sistema com rastreamento e diário de bordo usado pela Polícia Militar de Minas Gerais e alerta de acidentes",
+    "ts": "1:27:54"
+   },
+   {
+    "quem": "José Assunção (superintendente de tecnologia da informação)",
+    "posicao": "Afirma que a lei de proteção de dados se aplica ao diário eletrônico e que o compartilhamento com a ANAC não é obrigatório",
+    "ts": "1:44:06"
+   }
+  ],
+  "encaminhamentos": [
+   "Integração automática entre o diário eletrônico e a caderneta digital do piloto em implementação, sem data anunciada",
+   "ANAC tenta unificar as duas etapas de homologação: software e operador",
+   "Dúvidas não respondidas a serem enviadas aos canais da agência"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Benevides",
+   "ts": "0:04:05",
+   "tema": [
+    "diário de bordo eletrônico",
+    "transformação digital",
+    "segurança operacional"
+   ],
+   "tipo": "abertura",
+   "resumo": "Diz que sistematizar e tornar os registros mais confiáveis é oportunidade para uma aviação melhor e mais segura.",
+   "trecho": "uma grande oportunidade de fazer o quê uma aviação melhor esse é o ponto e mais importante do que uma aviação melhor é uma aviação mais segura",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Benevides",
+   "ts": "0:04:42",
+   "tema": [
+    "regulação responsiva"
+   ],
+   "tipo": "abertura",
+   "resumo": "Defende a regulação responsiva: parceria entre regulado e regulador, com tratamento diferente para o regulado parceiro.",
+   "trecho": "aquele regulado que ele é nosso parceiro ele tem que ser olhado diferente",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Benevides",
+   "ts": "0:06:15",
+   "tema": [
+    "diário de bordo eletrônico",
+    "transformação digital"
+   ],
+   "tipo": "abertura",
+   "resumo": "Aposta na adesão voluntária do setor e classifica o projeto como um dos mais importantes que vê.",
+   "trecho": "esse é um dos projetos mais importantes que eu vejo é um projeto de parceria",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Tiago Pereira",
+   "ts": "0:08:35",
+   "tema": [
+    "diário de bordo eletrônico",
+    "transformação digital",
+    "atuação internacional"
+   ],
+   "tipo": "abertura",
+   "resumo": "Afirma que a ANAC adota postura menos conservadora que a de outras autoridades nas discussões internacionais e quer levar os resultados do projeto a esse debate.",
+   "trecho": "nós temos adotado uma postura muito menos conservadora do que as outras autoridades",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Tiago Pereira",
+   "ts": "0:10:12",
+   "tema": [
+    "diário de bordo eletrônico",
+    "transformação digital"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Esclarece que o objetivo do projeto é facilitar a vida de quem opera, não controlar.",
+   "trecho": "não é um projeto destinada controle é um projeto destinado a facilitação",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Tiago Pereira",
+   "ts": "0:11:18",
+   "tema": [
+    "diário de bordo eletrônico",
+    "transformação digital",
+    "simplificação de processos"
+   ],
+   "tipo": "outro",
+   "resumo": "Vê oportunidade de usar o diário eletrônico para simplificar certificação de pessoas, renovação de licenças e validação de aeronaves.",
+   "trecho": "processo de certificação de pessoas processos de renovação de licenças processos de validação de aeronave tudo é um mar de oportunidade",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "As falas foram atribuídas pela apresentação do cerimonial e pelo conteúdo: o primeiro orador parabeniza o «diretor Thiago», logo é Benevides; o segundo é Tiago Pereira.",
+  "Fora da abertura, os trechos lidos não trazem outra fala de diretor; servidores e superintendentes não foram registrados como diretores.",
+  "Data do cadastro do vídeo (data de publicação); a data da sessão não é dita nos trechos lidos.",
+  "O local foi tirado de menções a São Paulo no encerramento.",
+  "Os nomes das duas desenvolvedoras estão na grafia da legenda e precisam de conferência.",
+  "A análise cobre as janelas do resumo e parte das perguntas, não a sessão inteira."
+ ]
+}

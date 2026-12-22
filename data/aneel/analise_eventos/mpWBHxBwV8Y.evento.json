@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "video_id": "mpWBHxBwV8Y",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "008/2017",
+  "titulo": "Audiência Pública 008/2017 (parte 1): revisão tarifária da Uhenpal (Nova Palma Energia)",
+  "data": "2018-11-13",
+  "local": "área de concessão da Nova Palma Energia, RS (município não confirmado no texto)",
+  "objeto": "Proposta de revisão tarifária periódica da distribuidora Uhenpal (Nova Palma Energia) e indicadores de qualidade do serviço",
+  "processo": null,
+  "tema": [
+   "revisão tarifária",
+   "distribuição de energia",
+   "qualidade do serviço",
+   "tributos na conta de luz",
+   "geração distribuída",
+   "participação social"
+  ],
+  "presidiu": "André Pepitone (diretor), inferido da menção a «diretor andré»",
+  "diretores_presentes": [
+   "André Pepitone"
+  ],
+  "participantes_externos": [
+   "Conselho de Consumidores da Nova Palma Energia"
+  ],
+  "resumo": "Sessão presencial sobre a revisão tarifária da Nova Palma Energia. Quem preside explicou o papel da ANEEL e das instituições do setor; servidores apresentaram a pesquisa de satisfação dos consumidores e o cálculo tarifário, com proposta de redução próxima de 9%. O conselho de consumidores mostrou preocupação com indicadores de interrupção, carga tributária e subsídios cruzados. Consumidores elogiaram o atendimento da empresa e pediram melhor informação na fatura de quem gera energia solar. O vídeo termina durante a resposta às manifestações.",
+  "posicoes": [
+   {
+    "quem": "Conselho de Consumidores da Nova Palma Energia",
+    "posicao": "Preocupação com o aumento dos indicadores de interrupção.",
+    "ts": "1:04:39"
+   },
+   {
+    "quem": "Conselho de Consumidores da Nova Palma Energia",
+    "posicao": "Criticou o peso da carga tributária na fatura e a existência de subsídios cruzados.",
+    "ts": "1:06:14"
+   },
+   {
+    "quem": "Consumidora",
+    "posicao": "Elogiou o atendimento da distribuidora e pediu a continuidade de projetos sociais e culturais.",
+    "ts": "1:10:08"
+   },
+   {
+    "quem": "Consumidor com geração fotovoltaica",
+    "posicao": "Pediu informação completa na fatura sobre leitura, energia injetada e créditos, e questionou o custo de disponibilidade.",
+    "ts": "1:20:55"
+   }
+  ],
+  "encaminhamentos": [
+   "Deliberação da diretoria e novas tarifas previstas para meados de abril, conforme a apresentação técnica"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "André Pepitone",
+   "ts": "0:21:36",
+   "tema": [
+    "participação social",
+    "transparência"
+   ],
+   "tipo": "abertura",
+   "resumo": "Destaca o valor que a agência dá à transparência e explica as formas de contribuir: documental e presencial.",
+   "trecho": "dá a a transparência para uma participação de todos os envolvidos",
+   "confianca": "media"
+  },
+  {
+   "diretor": "André Pepitone",
+   "ts": "0:19:18",
+   "tema": [
+    "revisão tarifária",
+    "distribuição de energia",
+    "qualidade do serviço"
+   ],
+   "tipo": "abertura",
+   "resumo": "Descreve como papel da agência assegurar a qualidade do serviço, ao lado de práticas eficientes que levem ao menor custo.",
+   "trecho": "nosso papel também assegurar a qualidade do serviço",
+   "confianca": "media"
+  },
+  {
+   "diretor": "André Pepitone",
+   "ts": "1:31:21",
+   "tema": [
+    "revisão tarifária",
+    "distribuição de energia"
+   ],
+   "tipo": "resposta",
+   "resumo": "Responde às manifestações: a proposta é de redução e não guarda relação com índices de inflação, pois reflete o custo de distribuir energia na área.",
+   "trecho": "a proposta tarifária não guarda nenhuma relação com os indicadores de inflação",
+   "confianca": "baixa"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda muito ruidosa, com longos trechos ininteligíveis; percentuais, valores e datas são aproximados.",
+  "O diretor é inferido: o servidor Marcelo cita «diretor andré» (0:42:58) ao retomar a fala de abertura; o sobrenome não aparece e o mandato de diretor anterior a agosto de 2018 não consta em data/mandatos.json.",
+  "A resposta de 1:31:21 pode ser do servidor que apresentou o cálculo, não do diretor.",
+  "A data registrada é a de publicação do vídeo; pelo número e pelo conteúdo a sessão é de 2017, antes de abril, mas o dia não aparece no texto.",
+  "Faxinal é citado por um consumidor, mas o texto não confirma o município da sessão.",
+  "É a parte 1; a continuação está em outro vídeo (YbIV8K1-2U8), não analisado aqui."
+ ]
+}

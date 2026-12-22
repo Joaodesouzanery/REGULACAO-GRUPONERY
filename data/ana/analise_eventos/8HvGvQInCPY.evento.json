@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "video_id": "8HvGvQInCPY",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Dam Screening Tool (USACE)",
+  "data": "2026-09-02",
+  "local": "virtual",
+  "objeto": "Capacitação no uso do Dam Screening Tool (DST), ferramenta web do Corpo de Engenheiros do Exército dos EUA (USACE) para modelagem hidráulica de ruptura de barragens e estimativa de consequências (danos e perda de vidas)",
+  "processo": null,
+  "tema": [
+   "segurança de barragens",
+   "modelagem hidráulica",
+   "análise de risco",
+   "cooperação internacional",
+   "diques"
+  ],
+  "presidiu": "Calvin (condutor do lado do USACE; sobrenome e cargo não confirmados na legenda)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "USACE Risk Management Center (Corpo de Engenheiros do Exército dos EUA)"
+  ],
+  "resumo": "Workshop em inglês, conduzido por especialistas do Risk Management Center do USACE, sobre o Dam Screening Tool. A agenda anunciada incluiu modelagem hidráulica com exercício prático, módulo de consequências (danos a propriedades, evacuação e perda potencial de vidas), aplicação a diques e evolução futura da ferramenta. Foi citado um inventário nacional de estruturas do Brasil, desenvolvido para a ferramenta e para os trabalhos da ANA, e a importação automática do modelo de terreno da ANA. Não há fala de diretor da ANA identificada no texto lido.",
+  "posicoes": [
+   {
+    "quem": "Paul Risher (USACE, engenheiro hidráulico)",
+    "posicao": "Ter população em risco não equivale ao potencial de perda de vidas; por isso as consequências devem ser modeladas diretamente.",
+    "ts": "0:11:11"
+   },
+   {
+    "quem": "Woody Fields (USACE, especialista em consequências)",
+    "posicao": "O inventário nacional de estruturas do Brasil não é perfeito, mas é ponto de partida para avaliação de risco.",
+    "ts": "1:37:36"
+   },
+   {
+    "quem": "Paul Risher (USACE, engenheiro hidráulico)",
+    "posicao": "A ferramenta pode ser usada para diques, com ressalvas: as equações de regressão de brecha de barragens não valem para diques.",
+    "ts": "2:35:29"
+   }
+  ],
+  "encaminhamentos": [
+   "USACE prevê versão alfa com a equação completa de risco até o fim do mês do evento, para teste interno",
+   "Versão beta para público mais amplo prevista até meados do ano seguinte e substituição do DST atual até o fim do ano seguinte"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor da ANA é citado ou identificado como falante; falas_diretores fica vazio.",
+  "Legenda automática em inglês; as partes em português saem ilegíveis («Muto Brigato», «Foreign speech»), inclusive a despedida de quem falou pela organização brasileira, cuja identidade não foi confirmada.",
+  "Análise cobre abertura, encerramento e trechos pontuais do meio; os exercícios práticos não foram lidos por inteiro.",
+  "Nomes dos apresentadores conforme a legenda; a atribuição dos trechos do meio a Paul ou Woody segue a agenda e o contexto. Formato virtual inferido do uso de chat e compartilhamento de tela."
+ ]
+}

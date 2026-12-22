@@ -100,10 +100,10 @@ for v in vistos.values():
         parte = (re.search(r"parte\s*(\d+)|part\s*(\d+)", v["titulo"], re.I) or [None])[0]  # «Parte 1» e «Parte 2» não são duplicatas
         por_num.setdefault((n, extra, (parte or "").lower().replace("part ", "parte ")), []).append(v)
 for grupo in por_num.values():
-    grupo.sort(key=lambda v: bool(re.search(r"board|extraordinary", v["titulo"], re.I)))  # PT primeiro
+    grupo.sort(key=lambda v: (not os.path.exists(f"data/analise/{v['id']}.analise.json"), bool(re.search(r"board|extraordinary", v["titulo"], re.I))))  # o já analisado primeiro, depois PT
     for v in grupo[1:]: v["duplicata_de"] = grupo[0]["id"]
 for v in vistos.values():
-    if not v.get("duplicata_de") and ANTIGOS.get(v["id"], {}).get("duplicata_de"): v["duplicata_de"] = ANTIGOS[v["id"]]["duplicata_de"]
+    if not v.get("duplicata_de") and (alvo := ANTIGOS.get(v["id"], {}).get("duplicata_de")) and not vistos.get(alvo, {}).get("duplicata_de"): v["duplicata_de"] = ANTIGOS[v["id"]]["duplicata_de"]
 if os.path.exists("data/duplicatas_manuais.json"):  # duplicatas confirmadas à mão (mesma reunião em dois vídeos)
     for k, alvo in json.load(open("data/duplicatas_manuais.json")).items():
         if k in vistos: vistos[k]["duplicata_de"] = alvo

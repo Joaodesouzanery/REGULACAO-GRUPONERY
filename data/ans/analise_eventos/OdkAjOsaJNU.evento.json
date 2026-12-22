@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "video_id": "OdkAjOsaJNU",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "35/2023",
+  "titulo": "Audiência Pública nº 35: transferência de dados assistenciais na portabilidade",
+  "data": "2023-10-11",
+  "local": "presencial, em espaço cedido pela Confederação Nacional do Comércio (cidade não dita na parte lida); gravada, sem transmissão ao vivo",
+  "objeto": "Possibilidade de o beneficiário levar seus dados assistenciais ao mudar de operadora por portabilidade de carências; debate inicial, sem proposta de norma desenhada",
+  "processo": null,
+  "tema": [
+   "portabilidade de carências",
+   "dados assistenciais / TISS",
+   "proteção de dados (LGPD)",
+   "RNDS / interoperabilidade",
+   "atenção primária e coordenação do cuidado",
+   "participação social"
+  ],
+  "presidiu": "Mesa da DIDES: Maurício Nunes (diretor) abriu; Angélica (integrante da mesa, cargo não dito na parte lida) leu o regimento e chamou os inscritos",
+  "diretores_presentes": [
+   "Maurício Nunes"
+  ],
+  "participantes_externos": [
+   "ABRH",
+   "Abramge",
+   "FenaSaúde",
+   "Fiocruz/Abrasco",
+   "Idec",
+   "Sinog",
+   "Conselho Federal de Odontologia",
+   "Alice Saúde",
+   "Lapin / Coalizão Direitos na Rede",
+   "Aqualtune Lab",
+   "ANAHP (nome inferido da legenda)"
+  ],
+  "resumo": "A ANS ouviu o setor sobre a transferência de dados assistenciais do beneficiário que muda de operadora por portabilidade. A mesa disse que não havia proposta desenhada e que o objetivo era melhorar a coordenação do cuidado. Celina, da área técnica, apresentou o padrão TISS e sua governança. Operadoras e contratantes apoiaram a ideia com ressalvas de LGPD, custos e prazo de adaptação. Idec e entidades da Coalizão Direitos na Rede cobraram proteção de dados e criticaram o formato só presencial; o diretor Maurício Nunes rebateu a crítica de cerceamento e negou relação com o Open Health.",
+  "posicoes": [
+   {
+    "quem": "Abramge",
+    "posicao": "Apoia a proposta como primeiro passo para a interoperabilidade; pede que só circulem informações que acrescentem à jornada do paciente",
+    "ts": "0:34:03"
+   },
+   {
+    "quem": "ABRH",
+    "posicao": "Defende enfrentar os desafios de LGPD e segurança para reduzir a assimetria de informação",
+    "ts": "0:46:27"
+   },
+   {
+    "quem": "FenaSaúde",
+    "posicao": "Pede cuidado com dados sensíveis e consentimento, avaliação de custos, prazo de adaptação e grupo de trabalho",
+    "ts": "1:00:44"
+   },
+   {
+    "quem": "Fiocruz/Abrasco",
+    "posicao": "Pede mais representação dos beneficiários e que eles escolham quais dados compartilhar",
+    "ts": "1:08:32"
+   },
+   {
+    "quem": "Idec",
+    "posicao": "Defende reforçar a proteção e a segurança dos dados antes de discutir a transferência; sugere formato online",
+    "ts": "1:19:46"
+   },
+   {
+    "quem": "Sinog",
+    "posicao": "Pergunta quem transferiria os dados (ANS ou operadora) e em que momento",
+    "ts": "1:34:12"
+   },
+   {
+    "quem": "Conselho Federal de Odontologia",
+    "posicao": "Apoia a ideia e relata trabalho sobre prontuário digital odontológico",
+    "ts": "1:58:49"
+   },
+   {
+    "quem": "Lapin / Coalizão Direitos na Rede",
+    "posicao": "Critica a pouca antecedência e o formato estritamente presencial; pede retomar o histórico do Open Health",
+    "ts": "2:12:13"
+   },
+   {
+    "quem": "Aqualtune Lab",
+    "posicao": "Reforça a crítica à falta de participação síncrona a distância",
+    "ts": "2:28:21"
+   }
+  ],
+  "encaminhamentos": [
+   "Formulário por QR Code aberto por 15 dias a partir da divulgação do vídeo",
+   "Relatório da audiência a publicar no site da ANS",
+   "Depois do relatório, desenhar projeto e formar grupo de trabalho"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Vídeo duplicado: mesma gravação de pl7StyYxpKM (texto da legenda praticamente idêntico). Há falas do diretor Maurício Nunes, registradas só em pl7StyYxpKM.evento.json para não contar em dobro.",
+  "A data é a de publicação do vídeo; a data da sessão não é dita na parte lida.",
+  "Legenda automática sem identificação de falantes; nomes de pessoas e entidades podem ter erro de grafia.",
+  "Análise cobre abertura, janelas do resumo, trechos consultados e encerramento, não a sessão inteira."
+ ]
+}

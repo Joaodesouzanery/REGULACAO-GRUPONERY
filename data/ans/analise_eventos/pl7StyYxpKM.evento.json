@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "video_id": "pl7StyYxpKM",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "35/2023",
+  "titulo": "Audiência Pública nº 35: transferência de dados assistenciais na portabilidade",
+  "data": "2023-10-11",
+  "local": "presencial, em espaço cedido pela Confederação Nacional do Comércio (cidade não dita na parte lida); gravada, sem transmissão ao vivo",
+  "objeto": "Possibilidade de o beneficiário levar seus dados assistenciais ao mudar de operadora por portabilidade de carências; debate inicial, sem proposta de norma desenhada",
+  "processo": null,
+  "tema": [
+   "portabilidade de carências",
+   "dados assistenciais / TISS",
+   "proteção de dados (LGPD)",
+   "RNDS / interoperabilidade",
+   "atenção primária e coordenação do cuidado",
+   "participação social"
+  ],
+  "presidiu": "Mesa da DIDES: Maurício Nunes (diretor) abriu; Angélica (integrante da mesa, cargo não dito na parte lida) leu o regimento e chamou os inscritos",
+  "diretores_presentes": [
+   "Maurício Nunes"
+  ],
+  "participantes_externos": [
+   "ABRH",
+   "Abramge",
+   "FenaSaúde",
+   "Fiocruz/Abrasco",
+   "Idec",
+   "Sinog",
+   "Conselho Federal de Odontologia",
+   "Alice Saúde",
+   "Lapin / Coalizão Direitos na Rede",
+   "Aqualtune Lab",
+   "ANAHP (nome inferido da legenda)"
+  ],
+  "resumo": "A ANS ouviu o setor sobre a transferência de dados assistenciais do beneficiário que muda de operadora por portabilidade. A mesa disse que não havia proposta desenhada e que o objetivo era melhorar a coordenação do cuidado. Celina, da área técnica, apresentou o padrão TISS e sua governança. Operadoras e contratantes apoiaram a ideia com ressalvas de LGPD, custos e prazo de adaptação. Idec e entidades da Coalizão Direitos na Rede cobraram proteção de dados e criticaram o formato só presencial; o diretor Maurício Nunes rebateu a crítica de cerceamento e negou relação com o Open Health.",
+  "posicoes": [
+   {
+    "quem": "Abramge",
+    "posicao": "Apoia a proposta como primeiro passo para a interoperabilidade; pede que só circulem informações que acrescentem à jornada do paciente",
+    "ts": "0:34:03"
+   },
+   {
+    "quem": "ABRH",
+    "posicao": "Defende enfrentar os desafios de LGPD e segurança para reduzir a assimetria de informação",
+    "ts": "0:46:27"
+   },
+   {
+    "quem": "FenaSaúde",
+    "posicao": "Pede cuidado com dados sensíveis e consentimento, avaliação de custos, prazo de adaptação e grupo de trabalho",
+    "ts": "1:00:44"
+   },
+   {
+    "quem": "Fiocruz/Abrasco",
+    "posicao": "Pede mais representação dos beneficiários e que eles escolham quais dados compartilhar",
+    "ts": "1:08:32"
+   },
+   {
+    "quem": "Idec",
+    "posicao": "Defende reforçar a proteção e a segurança dos dados antes de discutir a transferência; sugere formato online",
+    "ts": "1:19:46"
+   },
+   {
+    "quem": "Sinog",
+    "posicao": "Pergunta quem transferiria os dados (ANS ou operadora) e em que momento",
+    "ts": "1:34:12"
+   },
+   {
+    "quem": "Conselho Federal de Odontologia",
+    "posicao": "Apoia a ideia e relata trabalho sobre prontuário digital odontológico",
+    "ts": "1:58:49"
+   },
+   {
+    "quem": "Lapin / Coalizão Direitos na Rede",
+    "posicao": "Critica a pouca antecedência e o formato estritamente presencial; pede retomar o histórico do Open Health",
+    "ts": "2:12:13"
+   },
+   {
+    "quem": "Aqualtune Lab",
+    "posicao": "Reforça a crítica à falta de participação síncrona a distância",
+    "ts": "2:28:21"
+   }
+  ],
+  "encaminhamentos": [
+   "Formulário por QR Code aberto por 15 dias a partir da divulgação do vídeo",
+   "Relatório da audiência a publicar no site da ANS",
+   "Depois do relatório, desenhar projeto e formar grupo de trabalho"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "0:01:34",
+   "tema": [
+    "portabilidade de carências",
+    "dados assistenciais / TISS"
+   ],
+   "tipo": "abertura",
+   "resumo": "Apresenta a audiência como debate inicial, sem proposta desenhada, para ouvir a sociedade sobre levar os dados do beneficiário à nova operadora.",
+   "trecho": "então a proposta dessa audiência é um debate Inicial não se tem uma uma proposta desenhada ainda é uma audiência pública para ouvir a sociedade",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "0:40:37",
+   "tema": [
+    "portabilidade de carências",
+    "dados assistenciais / TISS",
+    "atenção primária e coordenação do cuidado"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Sustenta que não há cuidado sem informação e que o histórico se perde quando o beneficiário troca de operadora.",
+   "trecho": "Qual é a essência cuidar de pessoas e como cuidar de pessoas sem informação Então acho que o o insumo fundamental para para cuidar de alguém é ter informação",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "0:44:03",
+   "tema": [
+    "portabilidade de carências",
+    "dados assistenciais / TISS"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Diz que a transferência evita desperdício com exames repetidos, que virar norma ainda é ideia embrionária e que haveria prazo, com discussão no COPISS.",
+   "trecho": "se tornar uma Norma ainda é muito embrionário a gente ainda tá debatendo mas caso venha né se tornar uma regra a gente vai dar um prazo",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "1:17:08",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Afirma que a CAMSS é o principal espaço de debate do setor e que todas as suas entidades foram convidadas.",
+   "trecho": "só reforçar que hoje a o principal espaço de debate da Saúde suplementar é a câmara a câmara de saúde suplementar",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "1:42:24",
+   "tema": [
+    "portabilidade de carências",
+    "dados assistenciais / TISS",
+    "concorrência"
+   ],
+   "tipo": "resposta",
+   "resumo": "Em resposta à Sinog, diz que iriam só dados assistenciais, sem valores, por ser questão concorrencial, e que o prazo pode ser discutido em grupo de trabalho.",
+   "trecho": "seriam apenas dados assistenciais não entrar dados eh valores porque isso tem uma questão concorrencial Isso é uma questão comercial envolvida",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "2:07:37",
+   "tema": [
+    "proteção de dados (LGPD)"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Defende que a LGPD seja observada, mas não sirva de bloqueio a uma medida que melhore o cuidado do beneficiário.",
+   "trecho": "lgpd não pode ser um um um meio de se bloquear uma ação mais benéfica aos beneficiários",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "2:20:16",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "resposta",
+   "resumo": "Rebate a crítica de cerceamento de participação: a diretoria colegiada aprovou a audiência, os prazos legais foram cumpridos e faltou contrato para transmitir.",
+   "trecho": "falar em cerceamento de participação eu achei um pouco ao que a palavra até peço desculpa mas achei um pouco exagerado",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "2:21:26",
+   "tema": [
+    "Open Health",
+    "dados assistenciais / TISS"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Nega que a audiência trate de Open Health; o debate é usar dados das operadoras para melhorar o cuidado.",
+   "trecho": "Open Health a gente não está discutindo aqui Open Health não é o o que a gente tá discutindo aqui é uma outra proposta",
+   "confianca": "media"
+  },
+  {
+   "diretor": "Maurício Nunes",
+   "ts": "3:20:15",
+   "tema": [
+    "portabilidade de carências",
+    "dados assistenciais / TISS"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Agradece, diz que é o primeiro debate sobre o assunto e encerra a audiência.",
+   "trecho": "dizer que esse é um primeiro debate sobre esse assunto e a gente ainda vai avançar nesse na discussão então muito obrigado a todos declaro a audiência pública encerrada",
+   "confianca": "baixa"
+  }
+ ],
+ "limites_da_analise": [
+  "A data é a de publicação do vídeo; a data da sessão não é dita na parte lida.",
+  "Legenda automática sem identificação de falantes; nomes de pessoas e entidades podem ter erro de grafia.",
+  "Análise cobre abertura, janelas do resumo, trechos consultados e encerramento, não a sessão inteira.",
+  "Maurício foi identificado por ser chamado pelo nome por Angélica, Celina e participantes; é diretor da DIDES na data segundo data/mandatos.json. O sobrenome e o cargo não são ditos na parte lida.",
+  "O encerramento (3:20:15) é atribuído a Maurício por inferência; pode ser de Angélica.",
+  "Angélica e Celina atuam pela área técnica e não constam como diretoras na data; as falas delas não foram registradas como de diretor. Alexandre Fioranelli foi citado como ausente (3:16:30).",
+  "Vídeo duplicado: OdkAjOsaJNU contém a mesma gravação; as falas estão registradas só aqui, para não contar em dobro."
+ ]
+}

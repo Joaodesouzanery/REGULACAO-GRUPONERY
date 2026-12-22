@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "video_id": "B5RdiJeMsNc",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": "sem número",
+  "titulo": "Workshop Gestão de Riscos de Inundações: Novas Tecnologias, Áreas Vulneráveis e Adaptação a Mudanças",
+  "data": "2024-02-29",
+  "local": "virtual",
+  "objeto": "Troca de experiências sobre gestão de riscos de inundações, para subsidiar a atualização do Atlas de Vulnerabilidade a Inundações da ANA",
+  "processo": null,
+  "tema": [
+   "inundações e eventos críticos",
+   "Atlas de Vulnerabilidade a Inundações",
+   "sensoriamento remoto",
+   "mudanças climáticas",
+   "cooperação técnica"
+  ],
+  "presidiu": "Alan Lopes (superintendente adjunto de Operações e Eventos Críticos)",
+  "diretores_presentes": [
+   "Filipe Sampaio"
+  ],
+  "participantes_externos": [
+   "Comissão Europeia (centro de pesquisa conjunto)",
+   "Universidade Técnica de Viena",
+   "MapBiomas",
+   "USGS (Serviço Geológico dos Estados Unidos)",
+   "CPRM (Serviço Geológico do Brasil)",
+   "CEMADEN"
+  ],
+  "resumo": "Workshop técnico com instituições nacionais e estrangeiras sobre identificação de áreas inundáveis e adaptação. Filipe Sampaio, apresentado como diretor-presidente (interino, segundo um servidor), fez a abertura. O superintendente Joaquim Gondim contextualizou as inundações no país e o papel da ANA; a equipe explicou que o novo Atlas terá foco nas áreas urbanas e usará bancos de dados de desastres, hidrologia e imagens de satélite. Seguiram-se apresentações sobre satélites, urbanização em áreas de risco, elevação do nível do mar, mapeamento de suscetibilidade e população em áreas de risco.",
+  "posicoes": [
+   {
+    "quem": "Joaquim Gondim (superintendente de Operações e Eventos Críticos da ANA)",
+    "posicao": "Disse que o desafio é evitar que eventos críticos se transformem em crises, com várias estratégias simultâneas.",
+    "ts": "0:13:15"
+   },
+   {
+    "quem": "Vinícius Roman (coordenador de eventos críticos da ANA; grafia incerta)",
+    "posicao": "Explicou que o novo Atlas focará a área urbana e passará de qualitativo a mais quantitativo.",
+    "ts": "0:24:22"
+   },
+   {
+    "quem": "MapBiomas (Júlio Pedrassoli)",
+    "posicao": "Apresentou o mapeamento de áreas urbanizadas e afirmou que a área ocupada por favelas vem dobrando a cada 20 anos.",
+    "ts": "1:41:01"
+   },
+   {
+    "quem": "CEMADEN (Mariana)",
+    "posicao": "Apresentou metodologia, feita com o IBGE, para caracterizar a população em áreas de risco e propôs integração com a ANA.",
+    "ts": "3:45:14"
+   }
+  ],
+  "encaminhamentos": [
+   "Atualização do Atlas prevista no Plano Nacional de Recursos Hídricos até 2026; a equipe pretende antecipar, por regiões, começando pelo Sul",
+   "ANA e CEMADEN manifestaram intenção de unir esforços na atualização do Atlas"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Filipe Sampaio",
+   "ts": "0:01:07",
+   "tema": [
+    "inundações e eventos críticos",
+    "mudanças climáticas"
+   ],
+   "tipo": "abertura",
+   "resumo": "Abriu o workshop afirmando que cheias e inundações têm aumentado por efeito das mudanças climáticas e que detectar áreas vulneráveis é passo importante para planos de adaptação.",
+   "trecho": "a detecção de áreas vulneráveis e a inundações é um passo importante para desenvolver planos de adaptação",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Filipe Sampaio",
+   "ts": "0:02:23",
+   "tema": [
+    "Atlas de Vulnerabilidade a Inundações"
+   ],
+   "tipo": "abertura",
+   "resumo": "Disse que as discussões são importantes para a ANA atualizar o Atlas de Vulnerabilidade, que mapeia rios e áreas sujeitas a inundações.",
+   "trecho": "para a Ana para poder atualizar o nosso Atlas de vulnerabilidade",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem identificação de falantes; o diretor aparece como «Felipe Sampaio» na legenda (nome canônico: Filipe Sampaio).",
+  "A leitura cobriu as janelas do resumo e buscas pontuais na transcrição, não a sessão inteira.",
+  "Parte do áudio parece ser tradução simultânea: a fala do diretor pode ser a do intérprete, não as palavras originais.",
+  "A data é a de publicação do vídeo; um palestrante se refere a «esse ano de 2023», o que indica que o evento pode ter ocorrido em 2023.",
+  "Joaquim Gondim falou como superintendente, não como diretor; por isso não entra em falas_diretores.",
+  "Há apresentações de outros órgãos estrangeiros (gestão regional na Flórida, entre outras) não detalhadas aqui; a lista de participantes pode estar incompleta."
+ ]
+}

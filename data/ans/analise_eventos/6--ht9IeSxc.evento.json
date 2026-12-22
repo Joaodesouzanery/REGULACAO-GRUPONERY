@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "video_id": "6--ht9IeSxc",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "22/2022",
+  "titulo": "Audiência Pública nº 22/2022: recomendações preliminares de não incorporação ao rol",
+  "data": "2022-06-10",
+  "local": "virtual (Microsoft Teams, com transmissão no YouTube)",
+  "objeto": "Recomendação preliminar de não incorporação ao rol de ofatumumabe (esclerose múltipla recorrente, primeira linha, UAT 6), lorlatinibe (câncer de pulmão não pequenas células ALK positivo, UAT 27) e abemaciclibe (câncer de mama precoce, adjuvante, UAT 28)",
+  "processo": null,
+  "tema": [
+   "rol de procedimentos",
+   "avaliação de tecnologias em saúde",
+   "medicamentos oncológicos",
+   "participação social",
+   "esclerose múltipla"
+  ],
+  "presidiu": "Marly Peixoto (gerente de cobertura assistencial e incorporação de tecnologias em saúde; grafia incerta), com abertura e encerramento de Carla Soares (diretora-adjunta de normas e habilitação dos produtos)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "Novartis",
+   "Associação Brasileira de Esclerose Múltipla (ABEM)",
+   "Amigos Múltiplos pela Esclerose",
+   "Pfizer",
+   "Eli Lilly do Brasil"
+  ],
+  "resumo": "Audiência sobre três medicamentos com recomendação preliminar de não incorporação. A área técnica apontou, entre outros motivos, alinhamento com a recomendação inicial negativa da Conitec (ofatumumabe), ensaio de fase 2 sem comparador (lorlatinibe) e benefício clínico discreto (abemaciclibe). Fabricantes, médicos e pacientes que falaram nas partes lidas pediram a revisão. No encerramento, a diretora-adjunta Carla Soares disse que a recomendação é de fato preliminar, citou casos revertidos após consulta e audiência e negou ter havido reunião privada com um demandante em São Paulo.",
+  "posicoes": [
+   {
+    "quem": "Área técnica da ANS (Carlos Rezende, coordenador de gestão de tecnologias em saúde)",
+    "posicao": "Ofatumumabe: recomendação preliminar alinhada à recomendação inicial negativa da Conitec.",
+    "ts": "0:19:59"
+   },
+   {
+    "quem": "Amigos Múltiplos pela Esclerose",
+    "posicao": "Criticou o cálculo do impacto orçamentário do ofatumumabe, que não considera custos como os de internação.",
+    "ts": "0:40:21"
+   },
+   {
+    "quem": "Associação Brasileira de Esclerose Múltipla (ABEM)",
+    "posicao": "Contrária à recomendação inicial desfavorável ao ofatumumabe.",
+    "ts": "0:43:45"
+   },
+   {
+    "quem": "Novartis (demandante)",
+    "posicao": "Defendeu tratamento mais eficaz desde o início e a robustez da metanálise apresentada.",
+    "ts": "0:50:01"
+   },
+   {
+    "quem": "Pfizer (demandante)",
+    "posicao": "Pediu a revisão da recomendação negativa sobre o lorlatinibe.",
+    "ts": "1:35:43"
+   },
+   {
+    "quem": "Eli Lilly do Brasil (demandante)",
+    "posicao": "Contestou a crítica de haver apenas um estudo do abemaciclibe, citando o número de pacientes e o registro priorizado na Anvisa.",
+    "ts": "2:22:09"
+   },
+   {
+    "quem": "Carla Soares (diretora-adjunta de normas e habilitação dos produtos, não diretora)",
+    "posicao": "Afirmou que a recomendação é preliminar, que a votação na Cosaúde é um dos elementos da decisão e que não houve reunião privada com o demandante.",
+    "ts": "2:40:19"
+   }
+  ],
+  "encaminhamentos": [
+   "Consulta pública nº 97 aberta de 01/06 a 20/06/2022.",
+   "Contribuições serão analisadas em nota técnica a ser publicada na página da ANS.",
+   "A área técnica disse que vai estudar a ampliação da divulgação nas redes sociais.",
+   "6ª reunião da Cosaúde na semana seguinte."
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Carla Soares discursa como diretora-adjunta de normas e habilitação dos produtos; não era diretora na data (data/mandatos.json só a registra como diretora interina a partir de 31/01/2025), por isso falas_diretores está vazio.",
+  "Legenda automática: nomes de falantes, medicamentos, entidades e valores podem estar errados; grafias foram normalizadas pelo contexto.",
+  "Leitura das janelas do resumo e de trechos pontuais; parte das manifestações sobre lorlatinibe e abemaciclibe não foi lida por inteiro.",
+  "O regimento lido na abertura cita consulta até 20 de julho, mas a área técnica informa 1º a 20 de junho; foi adotada a segunda data."
+ ]
+}
