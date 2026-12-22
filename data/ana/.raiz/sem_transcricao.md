@@ -9,4 +9,4 @@ Total: **6** · sem /diretoria: 2; 2024/diretoria: 1; 2022/diretoria: 1; 2021/di
 - 2021-04-12 · diretoria · 819ª Reunião Deliberativa da Diretoria Colegiada - 12 de abril de 2021 · https://www.youtube.com/watch?v=k89N8KqeT4o · **legenda desativada/inexistente no YouTube**
 - 2017-03-09 · audiencia · Audiência pública sobre renovação da Outorga do Sistema Cantareira - 09/03/2017  · https://www.youtube.com/watch?v=pWf5Q6g_zHA · **ainda não baixado (rodar a coleta no Mac)**
 - s/data · diretoria · NA · https://www.youtube.com/watch?v=Ka02N326m2I · **privado**
-- s/data · diretoria · 964ª Reunião Deliberativa Ordinária da Diretoria Colegiada - 15 de dezembro de 2 · https://www.youtube.com/watch?v=o801H9GPIuM · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · 964ª Reunião Deliberativa Ordinária da Diretoria Colegiada - 15 de dezembro de 2 · https://www.youtube.com/watch?v=o801H9GPIuM · **bloqueio temporário do YouTube (tentar de novo)**
