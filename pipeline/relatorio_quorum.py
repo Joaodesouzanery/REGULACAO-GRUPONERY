@@ -55,7 +55,9 @@ def retrato(a, n):
 
 # ---- capa em mosaico ----
 SET = ["energia", "petroleo_gas", "mineracao", "agua", "rodovias", "portos", "aviacao", "telecom", "vigilancia_sanitaria", "saude_suplementar", "cinema", "dados"]
+OPC = {"aviacao": "aviacao_civil_1", "saude_suplementar": "saude_suplementar_1", "vigilancia_sanitaria": "vigilancia_sanitaria_1", "cinema": "cinema_1", "dados": "protecao_dados_1"}
 def img_setor(s):
+    if s in OPC: return f"docs/marca/setores/opcoes/{OPC[s]}.jpg"
     for p in (f"docs/marca/setores/kit/{s}_capa.jpg", f"docs/marca/setores/{s}.jpg"):
         if os.path.exists(p): return p
 FALTA = [s for s in SET if not img_setor(s)]
@@ -174,7 +176,7 @@ def metodo():
         "Documento informativo, sem valor de parecer jurídico.")
 def CREDITOS():
     c = json.load(open("data/quorum_mosaico_creditos.json")) if os.path.exists("data/quorum_mosaico_creditos.json") else []
-    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros). Setores: " + ("; ".join(c) if c else "a completar") + "."
+    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros). Setores: " + ("; ".join(c) + "; imagens recortadas" if c else "a completar") + "."
     if SEM_FOTO: s += f" Sem retrato oficial em boa resolução, mostrados com as iniciais: {', '.join(dict.fromkeys(SEM_FOTO))}."
     return s
 P[-1] = metodo()
