@@ -12,7 +12,7 @@ A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravaç
 | ANA | 101 | 101 | 34 | 48 | 18 | 1 | 49 (49%) |
 | ANAC | 64 | 64 | 8 | 46 | 10 | 0 | 46 (72%) |
 | ANATEL | 45 | 45 | 35 | 10 | 0 | 0 | 10 (22%) |
-| ANEEL | 307 | 196 | 70 | 87 | 38 | 1 | 87 (44%) |
+| ANEEL | 307 | 169 | 61 | 76 | 31 | 1 | 76 (45%) |
 | ANM | 58 | 55 | 29 | 24 | 1 | 1 | 25 (45%) |
 | ANP | 93 | 91 | 53 | 33 | 5 | 0 | 33 (36%) |
 | ANS | 93 | 93 | 60 | 25 | 7 | 1 | 26 (28%) |
@@ -59,16 +59,17 @@ Até a decisão: mediana de 308 dias, de 308 a 308 (1 de 1 com decisão rastread
 |---|---|---|---|---|---|---:|---|
 | ANVISA | [26/03/2025](https://www.youtube.com/watch?v=KlH1Km6FSAk&t=10542s) | RDC 660/2022 (importação de produtos de cannabis) | Incluir a mudança da norma na consulta pública da RDC 327 (a consulta pública principal foi aprovada; só esse ponto ficou suspenso até a recomposição do quórum; o colegiado voltou a cinco em setembro de 2025) | sem três votos (três diretores, duas cadeiras vagas) | [28/01/2026](https://www.youtube.com/watch?v=P23Ig88vx_k&t=10783s): aberto o processo de revisão, por unanimidade | 308 | só vídeo |
 
-### Vaga somada à ausência de um diretor (só três presentes): 5 processos
+### Vaga somada à ausência de um diretor (só três presentes): 7 processos
 
 Mesmo período; a mesa citou a ausência, mas com a cadeira ocupada haveria quatro votos.
 
-Até a decisão: mediana de 14 dias, de 7 a 126 (4 de 5 com decisão rastreada).
+Até a decisão: mediana de 10.5 dias, de 7 a 126 (6 de 7 com decisão rastreada).
 
 | Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
 |---|---|---|---|---|---|---:|---|
+| ANEEL | [12/11/2024](https://www.youtube.com/watch?v=Dn7JfPVjIic&t=3205s) | Comercializadoras do grupo Âmbar (2 processos) | Intimação de comercializadoras (itens 21 e 22 do bloco) (Diretor-Geral ausente e um diretor suspeito, com a quinta cadeira vaga) | só dois votos (faltou o 3º voto) | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=2130s): aprovados com o voto que faltava | 7 | só vídeo |
 | ANEEL | [13/08/2024](https://www.youtube.com/watch?v=uz86LqeSd9U&t=3105s) | PCH Lúcia Cherobim | Excludente de responsabilidade | 2 x 1 (faltou o 3º voto) | [20/08/2024](https://www.youtube.com/watch?v=gYVnjL9-Y90&t=839s): provido em parte, 3 x 1 | 7 | só vídeo |
-| ANEEL | [30/07/2024](https://www.youtube.com/watch?v=98fX2CP7x-Q&t=6948s) | Azulão Geração (UTE Jaguatirica II) | Excludente de responsabilidade | provável 2 x 1 | [03/12/2024](https://www.youtube.com/watch?v=EXzAaDz1x-I&t=6363s): provido em parte por unanimidade | 126 | só vídeo |
+| ANEEL | [30/07/2024](https://www.youtube.com/watch?v=98fX2CP7x-Q&t=6948s) | Azulão Geração (UTE Jaguatirica II) | Excludente de responsabilidade (placar confirmado na sessão de 03/12/2024; parte da espera foi pedido de vista de 20/08/2024) | 2 x 1 (faltou o 3º voto) | [03/12/2024](https://www.youtube.com/watch?v=EXzAaDz1x-I&t=6363s): provido em parte por unanimidade | 126 | só vídeo |
 | ANEEL | [09/07/2024](https://www.youtube.com/watch?v=VJKFCjhb-9Q&t=9714s) | Petrobras (UTE Nova Piratininga) | Custos da usina em 2021 (em 16/07/2024 houve pedido de vista; decisão posterior (Despacho 1798/2025) sem data rastreada) | 1 x 2 (faltou o 3º voto) | não rastreada |  | só vídeo |
 | ANEEL | [09/07/2024](https://www.youtube.com/watch?v=VJKFCjhb-9Q&t=29464s) | Consulta Pública 3/2024 | Regras do Minha Casa Minha Vida (retirado em 16/07/2024) | 1 x 1 x 1 | [23/07/2024](): aprovado por unanimidade | 14 | só vídeo |
 | ANEEL | [02/07/2024](https://www.youtube.com/watch?v=VK7QoNG4WJ4&t=9666s) | Dunamis | Cronograma de usinas fotovoltaicas | 2 x 1 (faltou o 3º voto) | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=12213s): negado por maioria | 14 | só vídeo |
