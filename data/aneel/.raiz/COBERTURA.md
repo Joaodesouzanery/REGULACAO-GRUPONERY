@@ -4,12 +4,10 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | workshop | 3 | 3 | 3 |
-| sem data | diretoria | 24 | 10 | 10 |
-| sem data | audiencia | 2 | 2 | 2 |
-| 2026 | workshop | 13 | 13 | 13 |
-| 2026 | diretoria | 40 | 38 | 38 |
-| 2026 | audiencia | 4 | 4 | 4 |
+| sem data | diretoria | 13 | 0 | 0 |
+| 2026 | workshop | 16 | 16 | 16 |
+| 2026 | diretoria | 51 | 48 | 48 |
+| 2026 | audiencia | 6 | 6 | 6 |
 | 2025 | workshop | 9 | 8 | 8 |
 | 2025 | diretoria | 84 | 82 | 82 |
 | 2025 | audiencia | 9 | 9 | 9 |

@@ -19,12 +19,12 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | 2023 | workshop | 16 | 16 | 16 |
 | 2023 | diretoria | 22 | 22 | 22 |
 | 2023 | audiencia | 16 | 16 | 16 |
-| 2022 | workshop | 11 | 11 | 11 |
+| 2022 | workshop | 9 | 9 | 9 |
 | 2022 | diretoria | 34 | 34 | 34 |
 | 2022 | audiencia | 25 | 25 | 25 |
 | 2021 | workshop | 20 | 17 | 17 |
 | 2021 | diretoria | 46 | 46 | 46 |
-| 2021 | audiencia | 23 | 23 | 23 |
+| 2021 | audiencia | 22 | 22 | 22 |
 | 2020 | workshop | 10 | 10 | 10 |
 | 2020 | diretoria | 26 | 26 | 26 |
 | 2020 | audiencia | 18 | 16 | 16 |
