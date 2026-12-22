@@ -92,8 +92,8 @@ def pg(sec, tit, corpo, rod="", z=None):
 bol = lambda t: f'<span class="bol b{t}"></span>'
 LEG = f'<div class="lg">{bol("T")}titular {bol("S")}substituto ou interino, que também vota {bol("V")}cadeira sem ninguém</div>'
 P = []
-P.append(d.capa(MOS, "50% 50%", "Agências reguladoras federais", "Diretorias incompletas", "Processos parados por falta de diretor e quem pode votar hoje",
-    f"Composição das 12 agências até {HOJE:%d/%m/%Y}", [(f"{SEM} de {NC}", "cadeiras sem titular"), (N_V + N_M, "processos travados na ANEEL em 2024"), (f"{MED} dias", "espera mediana até a decisão"), (TOT, "sessões analisadas desde 2023")]))
+P.append(d.capa(MOS, "50% 50%", "Agências reguladoras federais", "Diretorias incompletas", "Processos parados por falta de diretor e quem vota hoje",
+    f"Composição das 12 agências até {HOJE:%d/%m/%Y}", [(f"{SEM} de {NC}", "cadeiras sem titular"), (N_V + N_M, "processos travados na ANEEL em 2024"), (f"{MED} dias", "espera mediana nos casos de cadeira vaga"), (TOT, "sessões analisadas desde 2023")]))
 # resumo
 pior = sorted(AG, key=lambda a: vot(a))
 P.append(pg("Resumo", "Falta de diretor já parou processos, e pode voltar a parar",
