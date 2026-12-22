@@ -16,7 +16,7 @@ A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravaç
 | ANM | 58 | 55 | 29 | 24 | 1 | 1 | 25 (45%) |
 | ANP | 93 | 91 | 53 | 33 | 5 | 0 | 33 (36%) |
 | ANS | 93 | 93 | 60 | 25 | 7 | 1 | 26 (28%) |
-| ANTAQ | 44 | 44 | 33 | 9 | 2 | 0 | 9 (20%) |
+| ANTAQ | 45 | 45 | 34 | 9 | 2 | 0 | 9 (20%) |
 | ANVISA | 82 | 77 | 40 | 22 | 15 | 0 | 22 (29%) |
 
 ## 2. Processos sem decisão por empate ou falta do terceiro voto, por causa
@@ -136,7 +136,7 @@ Critério estrito: retirado de pauta, vista pedida ou concedida, adiado, sobrest
 | ANM | 1283 | 16% | 685 | 7% |
 | ANP | 469 | 17% | 285 | 11% |
 | ANS | 459 | 3% | 127 | 2% |
-| ANTAQ | 1041 | 10% | 230 | 11% |
+| ANTAQ | 1079 | 10% | 230 | 11% |
 | ANVISA | 500 | 8% | 202 | 5% |
 
 Leitura: n pequeno (< 30 itens) não permite comparar; vista e retirada têm várias causas, não só a composição do colegiado.
