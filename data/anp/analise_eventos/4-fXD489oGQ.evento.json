@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "video_id": "4-fXD489oGQ",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "04/2022",
+  "titulo": "Audiência Pública ANP nº 4/2022: Livro de Movimentação de Combustíveis (LMC)",
+  "data": "2022-04-08",
+  "local": "virtual",
+  "objeto": "Minuta de resolução sobre o Livro de Movimentação de Combustíveis (LMC) do revendedor varejista, que atualiza a Portaria DNC nº 26/1992 e admite a escrituração digital",
+  "processo": null,
+  "tema": [
+   "distribuição e revenda de combustíveis",
+   "livro de movimentação de combustíveis (LMC)",
+   "fiscalização e sanções",
+   "simplificação regulatória",
+   "regulação normativa",
+   "participação social"
+  ],
+  "presidiu": "Francisco Nelson Castro Neves (superintendente de Fiscalização do Abastecimento)",
+  "diretores_presentes": [
+   "Cláudio Jorge"
+  ],
+  "participantes_externos": [
+   "Instituto Combustível Legal (ICL)",
+   "Abrilivre",
+   "Sindicombustíveis Resan",
+   "Fecombustíveis",
+   "IBP"
+  ],
+  "resumo": "O diretor Cláudio Jorge abriu a sessão e disse que a minuta atualiza a portaria de 1992 sem criar custo nem obrigação nova. A área técnica informou 23 sugestões na consulta pública, feita de 7 de fevereiro a 23 de março de 2022. ICL, Abrilivre e IBP defenderam o livro eletrônico, com envio de dados à ANP. O Resan quis manter a opção do impresso e, com a Fecombustíveis, tratou dos prazos para apresentar o livro à fiscalização. O superintendente disse que a ANP busca há tempos o acompanhamento em tempo real, mas com o cuidado de não onerar os agentes.",
+  "posicoes": [
+   {
+    "quem": "Instituto Combustível Legal (ICL)",
+    "posicao": "Defendeu o LMC eletrônico, com monitoramento integrado de compras e vendas, para reduzir desvios operacionais e tributários.",
+    "ts": "0:34:42"
+   },
+   {
+    "quem": "Abrilivre",
+    "posicao": "Defendeu o LMC só digital, sem o meio físico, com transferência de dados em linha.",
+    "ts": "0:41:57"
+   },
+   {
+    "quem": "Abrilivre",
+    "posicao": "Criticou a falta de penalidades mais severas e pediu sanção também para bomba adulterada.",
+    "ts": "0:43:33"
+   },
+   {
+    "quem": "Sindicombustíveis Resan",
+    "posicao": "Pediu manter a escolha entre livro eletrônico e impresso.",
+    "ts": "0:47:38"
+   },
+   {
+    "quem": "Sindicombustíveis Resan",
+    "posicao": "Pediu ampliar de 48 para 72 horas o prazo para apresentar material impresso à fiscalização.",
+    "ts": "0:48:12"
+   },
+   {
+    "quem": "Fecombustíveis",
+    "posicao": "Pediu que a falta do livro ou de escrituração na fiscalização gere notificação para regularizar em 48 horas.",
+    "ts": "0:50:51"
+   },
+   {
+    "quem": "Fecombustíveis",
+    "posicao": "Pediu admitir outro método de medição do estoque em situações excepcionais, como defeito do equipamento.",
+    "ts": "0:51:57"
+   },
+   {
+    "quem": "IBP",
+    "posicao": "Pediu a escrituração eletrônica como padrão, com prazo de tolerância em caso de dificuldade.",
+    "ts": "0:53:34"
+   },
+   {
+    "quem": "IBP",
+    "posicao": "Pediu envio sistemático dos dados da revenda à ANP, com entrada em vigor escalonada.",
+    "ts": "0:55:27"
+   }
+  ],
+  "encaminhamentos": [
+   "A área técnica fará a minuta final, que segue para a Procuradoria e para a diretoria.",
+   "A Procuradoria se manifestará sobre a versão definitiva da minuta."
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Cláudio Jorge",
+   "ts": "0:09:46",
+   "tema": [
+    "distribuição e revenda de combustíveis",
+    "regulação normativa",
+    "simplificação regulatória"
+   ],
+   "tipo": "abertura",
+   "resumo": "Disse que o texto não traz custo nem obrigação nova: só atualiza a forma de registrar a movimentação de produtos.",
+   "trecho": "texto proposto não inclui custos nem obrigações novas aos agentes apenas atualiza e moderniza a forma de se fazer os registros",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Cláudio Jorge",
+   "ts": "0:10:32",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Defendeu o debate com agentes regulados e com os indiretamente afetados como parte do processo regulatório.",
+   "trecho": "ouvir a sociedade é fundamental para o aperfeiçoamento do processo regulatório",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Cláudio Jorge",
+   "ts": "0:10:57",
+   "tema": [
+    "distribuição e revenda de combustíveis",
+    "regulação normativa",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Informou 23 contribuições de seis organizações na consulta e disse que o texto final irá à diretoria colegiada.",
+   "trecho": "recebida 23 contribuições enviadas por seis organizações hoje Tais temas serão amplamente debatidos",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Cláudio Jorge era diretor substituto na data (01/02 a 17/04/2022, segundo data/mandatos.json); a posse como titular é posterior. A legenda o apresenta como «diretor da área de fiscalização».",
+  "A fala do diretor se limita à abertura.",
+  "A legenda deforma a sigla LMC e nomes de entidades; ICL, Resan e Abrilivre foram identificados pelo contexto."
+ ]
+}

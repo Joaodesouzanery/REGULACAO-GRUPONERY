@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "-ht_Og0u3QE",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "19/2021",
+  "titulo": "Audiência Pública nº 19/2021: padrão de formatação e entrega de dados sísmicos",
+  "data": "2022-01-12",
+  "local": "virtual (Teams)",
+  "objeto": "Revisão do padrão ANP de formatação e entrega de dados sísmicos (padrão vigente citado como de 2005)",
+  "processo": null,
+  "tema": [
+   "dados técnicos de exploração e produção",
+   "dados sísmicos",
+   "exploração e produção",
+   "regulação normativa",
+   "simplificação regulatória",
+   "participação social"
+  ],
+  "presidiu": "Cláudio Jorge (superintendente de Dados Técnicos)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "Shell (contribuição escrita)",
+   "Petrobras (contribuição escrita)",
+   "PGS (contribuição escrita)"
+  ],
+  "resumo": "A Superintendência de Dados Técnicos (SDT) apresentou a revisão do padrão de formatação e entrega de dados sísmicos e o parecer sobre as contribuições da consulta pública, que durou 45 dias a partir de 19 de outubro de 2021. A área acolheu a entrega de relatórios finais em inglês e a entrega de dados de velocidade também em formato VELF, e preferiu não vincular o texto a versões específicas de normas do IBGE, para evitar obsolescência. Recusou ampliar para 60 caracteres a nomenclatura dos programas sísmicos, mantendo 45. Na fase aberta, um participante perguntou quando entregar VELF ou SEG-Y, e a área respondeu que a escolha é da empresa.",
+  "posicoes": [
+   {
+    "quem": "Cláudio Jorge (superintendente de Dados Técnicos)",
+    "posicao": "Disse que o padrão está defasado, sem atualização desde 2005, e defendeu simplificação e flexibilização da entrega de arquivos.",
+    "ts": "0:12:41"
+   },
+   {
+    "quem": "Coordenação da SDT (expositor)",
+    "posicao": "Arquivos intermediários só serão pedidos se já tiverem sido gerados; a intenção é desonerar as empresas.",
+    "ts": "0:27:21"
+   },
+   {
+    "quem": "Petrobras (contribuição escrita, relatada pela SDT)",
+    "posicao": "Pediu manter a possibilidade de entregar arquivos de velocidade em formato VELF; a área acolheu.",
+    "ts": "0:36:35"
+   },
+   {
+    "quem": "Petrobras (contribuição escrita, relatada pela SDT)",
+    "posicao": "Pediu 60 caracteres na nomenclatura dos programas; a área indeferiu e manteve 45.",
+    "ts": "0:37:06"
+   },
+   {
+    "quem": "Leandro Belarmino (participante, entidade não identificada)",
+    "posicao": "Considerou a entrega em VELF um retrocesso e perguntou em que casos ela é devida e se exige SEG-Y junto.",
+    "ts": "0:48:39"
+   }
+  ],
+  "encaminhamentos": [
+   "Contribuições de quem teve problema técnico: por e-mail, em até dois dias úteis após a audiência",
+   "Minuta segue para aprovação da Diretoria Colegiada",
+   "Publicação prevista em resolução consolidada dos padrões de dados técnicos"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhuma fala de diretor. Cláudio Jorge presidiu como superintendente de Dados Técnicos; só passou a diretor substituto em 01/02/2022 e a titular em 18/04/2022 (data/mandatos.json), por isso não foi registrado como diretor.",
+  "A legenda grafa o presidente também como «Pedro Jorge» e o formato VELF como «velf», «Health», «Delphi»; as siglas foram inferidas pelo contexto.",
+  "Número do processo não é citado de forma legível. Foram lidos o resumo e janelas da exposição, não a sessão inteira."
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "tgCRS6nFsLU",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "13/2020",
+  "titulo": "Audiência Pública ANP nº 13/2020: revisão do padrão de formatação e entrega de dados multifísicos",
+  "data": "2020-12-07",
+  "local": "virtual (Microsoft Teams, com transmissão no YouTube)",
+  "objeto": "Minuta de revisão do padrão ANP para formatação e entrega de dados multifísicos ao Banco de Dados de Exploração e Produção (BDEP), cuja última versão publicada é de 2004",
+  "processo": null,
+  "tema": [
+   "exploração e produção",
+   "dados técnicos",
+   "dados multifísicos",
+   "regulação normativa",
+   "participação social"
+  ],
+  "presidiu": "Cláudio Jorge (superintendente de Dados Técnicos)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "Shell Brasil (propostas escritas na consulta)",
+   "Petrobras (propostas escritas na consulta)"
+  ],
+  "resumo": "A Superintendência de Dados Técnicos apresentou a revisão do padrão de entrega de dados multifísicos, discutida em workshop de 23/11/2018 e submetida a consulta pública de 45 dias a partir de 21/09/2020. Foram recebidas 20 propostas de alteração, da Shell Brasil e da Petrobras, e a equipe expôs uma a uma o texto original, a proposta e a posição da agência. Várias foram aceitas, no todo ou em parte (nome do levantamento com 45 caracteres em vez dos 60 pedidos, ordem livre dos parâmetros, coordenadas projetadas); entre as recusadas estão a unificação dos mnemônicos com os do padrão da própria empresa e a exclusão da projeção policônica. A área técnica disse que incluirá dispositivo que permita aceitar formatos fora do padrão em situações específicas. Não houve expositor inscrito nem manifestação do público.",
+  "posicoes": [
+   {
+    "quem": "Petrobras",
+    "posicao": "Propôs ampliar de 30 para 60 caracteres o nome do levantamento; a ANP aceitou parcialmente, com 45 (posição lida pela área técnica)",
+    "ts": "0:15:54",
+    "trecho": "entendendo que 45 caracteres é o suficiente"
+   },
+   {
+    "quem": "Shell Brasil",
+    "posicao": "Sugeriu usar o ponto decimal para separar as casas decimais das coordenadas; aceito (posição lida pela área técnica)",
+    "ts": "0:21:21",
+    "trecho": "fica sugerido utilizar o ponto decimal também para separar as casas decimais"
+   },
+   {
+    "quem": "Superintendência de Dados Técnicos da ANP",
+    "posicao": "Recusou a proposta de unificar os mnemônicos com os do padrão da empresa proponente, por exigir debate mais amplo",
+    "ts": "0:23:26",
+    "trecho": "primeira proposta que declinamos da aceitação"
+   },
+   {
+    "quem": "Superintendência de Dados Técnicos da ANP",
+    "posicao": "Aceitou incluir novas projeções, mas não excluir a policônica",
+    "ts": "0:31:55",
+    "trecho": "aceito parcialmente porque acataremos a proposta de inclusão mas a de exclusão não foi aceito"
+   }
+  ],
+  "encaminhamentos": [
+   "Prazo de dois dias úteis após a audiência para sugestões adicionais por e-mail institucional",
+   "Revisão final da minuta e submissão à aprovação da Diretoria Colegiada",
+   "Gravação a ser disponibilizada no site da ANP"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor falou. Cláudio Jorge presidiu como superintendente de Dados Técnicos; só foi diretor substituto a partir de 01/02/2022 e titular a partir de 18/04/2022 (data/anp/mandatos.json), por isso suas falas não foram registradas como de diretor.",
+  "O apresentador da área técnica tem o nome ilegível na legenda (algo como «ilderson» ou «Wilson»); não foi citado.",
+  "O número do processo SEI estava na tela e a legenda só traz fragmento. A autoria (Shell ou Petrobras) de várias das 20 propostas não é dita na fala.",
+  "Legenda automática, sem identificação de falantes: nomes, siglas e números podem estar errados."
+ ]
+}
