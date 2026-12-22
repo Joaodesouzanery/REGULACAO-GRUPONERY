@@ -8,11 +8,12 @@
   "numero": "7",
   "data": "2018-03-20",
   "formato": "presencial",
-  "presidente_da_sessao": "William Dib (Diretor-Presidente, inferido por mandatos.json)",
+  "presidente_da_sessao": "Jarbas Barbosa (Diretor-Presidente; citado entre os presentes em 0:00:34)",
   "diretores_presentes": [
+   "Jarbas Barbosa",
+   "Fernando Garcia",
    "William Dib",
    "Renato Porto",
-   "Fernando Garcia",
    "Alessandra Soares"
   ],
   "ausentes": [],
@@ -29,44 +30,51 @@
    "ts": "0:01:15",
    "processo": "",
    "interessado": "Anvisa (área técnica)",
-   "assunto": "Apreciação de requerimentos: aplicação da RDC 220 (prazos de sustentação oral e manifestação oral), mantido em pauta o item 3.3.8.2 por pedido intempestivo e pedidos de apreciação em sigilo",
+   "assunto": "Apreciação de requerimentos: aplicação da RDC 220 (prazos de sustentação oral e manifestação oral), requerimento intempestivo no item 3.3.8.2 (mantido em pauta) e pedidos de apreciação em sigilo",
    "tema": [
     "procedimento da reunião",
     "sustentação oral",
     "sigilo",
     "recursos administrativos"
    ],
-   "relator": "William Dib",
-   "resultado": "Pedidos tempestivos aceitos; item 3.3.8.2 mantido em pauta; sigilo negado para os itens 3.1.1.7.x e discutido para 3.3.7.3 e 3.4.1.7.1",
-   "resumo_voto": "Presidente informa a RDC 220 (inscrições até 2 dias úteis antes) e aceita como tempestivas as já feitas. Relator Dib mantém o item 3.3.8.2 em pauta. Sobre sigilo, o relator do 3.1.1.7.x nega por tratar de infração sanitária sem segredo industrial; Alessandra, Fernando e Renato acompanham os relatores nos pedidos seguintes.",
+   "relator": "vários (cada relator se posiciona sobre os requerimentos do seu processo)",
+   "resultado": "Pedidos tempestivos aceitos; item 3.3.8.2 mantido em pauta; por unanimidade, sigilo negado para os itens 3.1.7.x (Jarbas Barbosa) e 3.4.1.7.1 (Fernando Garcia) e concedido para o 3.3.7.3 (William Dib)",
+   "resumo_voto": "O presidente informa a RDC 220 (inscrições até 2 dias úteis antes) e aceita como tempestivas as já feitas. William Dib, relator, mantém o 3.3.8.2 em pauta. Sobre sigilo, Jarbas Barbosa nega nos itens de sua relatoria (infração sanitária, sem segredo industrial), Dib acata no 3.3.7.3 e Fernando Garcia nega no 3.4.1.7.1, mantendo a manifestação oral; os demais acompanham cada relator.",
    "votos": [
     {
-     "diretor": "William Dib",
-     "voto": "relator, decide",
-     "ts": "0:06:22",
-     "justificativa": "Posição de não conceder apreciação em sigilo: tema é infração sanitária e descumprimento de prazo, sem segredo industrial. Mantém o item 3.3.8.2 em pauta para reunião posterior.",
-     "confianca": "media"
+     "diretor": "Jarbas Barbosa",
+     "voto": "relator, nega o sigilo (3.1.7.x); acompanha os relatores nos demais",
+     "ts": "0:06:19",
+     "justificativa": "Itens de sua relatoria: tratam de infração sanitária e descumprimento de prazo, sem segredo industrial nem dado protegido da empresa.",
+     "confianca": "alta"
     },
     {
      "diretor": "Alessandra Soares",
      "voto": "acompanha o relator",
-     "ts": "0:07:27",
-     "justificativa": "Acompanha o relator nos pedidos de sigilo e sustentação oral (3.3.7.3).",
+     "ts": "0:06:52",
+     "justificativa": "Acompanha os relatores nos três pedidos de sigilo.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "relator, nega o sigilo (3.4.1.7.1); acompanha os relatores nos demais",
+     "ts": "0:06:55",
+     "justificativa": "Relator do 3.4.1.7.1: não concede o sigilo, mas mantém a manifestação oral (0:07:59).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "relator, concede o sigilo (3.3.7.3) e mantém o 3.3.8.2 em pauta; acompanha os relatores nos demais",
+     "ts": "0:06:58",
+     "justificativa": "Pediu para manter o 3.3.8.2 em pauta para a próxima reunião (0:05:48); acatou sustentação oral e sigilo no 3.3.7.3 (0:07:25); acompanhou Jarbas Barbosa nos 3.1.7.x.",
      "confianca": "media"
     },
     {
      "diretor": "Renato Porto",
      "voto": "acompanha o relator",
-     "ts": "0:07:30",
-     "justificativa": "Acompanha o relator nos pedidos de sigilo.",
+     "ts": "0:07:01",
+     "justificativa": "Acompanha os relatores nos pedidos de sigilo.",
      "confianca": "media"
-    },
-    {
-     "diretor": "Fernando Garcia",
-     "voto": "relator, acompanha",
-     "ts": "0:07:49",
-     "justificativa": "Como relator do item 3.4.1.7.1 consultado sobre sigilo; os demais acompanham.",
-     "confianca": "baixa"
     }
    ]
   },
@@ -105,15 +113,22 @@
      "diretor": "Fernando Garcia",
      "voto": "acompanha o relator",
      "ts": "0:19:42",
-     "justificativa": "Acompanha o relator; considera a iniciativa muito relevante.",
+     "justificativa": "Acompanha o relator.",
      "confianca": "alta"
     },
     {
      "diretor": "William Dib",
      "voto": "acompanha o relator",
-     "ts": "0:20:01",
-     "justificativa": "Presidente da sessão; voto não nomeado na legenda, inferido pelo resultado proclamado.",
+     "ts": "0:19:45",
+     "justificativa": "Acompanha o relator (na legenda, «ele é todo ele compõe o relator»).",
      "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "0:19:47",
+     "justificativa": "Presidente da sessão; vota depois de os outros quatro diretores serem nomeados. Considera a proposta de iniciativa muito relevante e elogia o trabalho da GGREG.",
+     "confianca": "alta"
     }
    ]
   },
@@ -151,15 +166,15 @@
     {
      "diretor": "Fernando Garcia",
      "voto": "acompanha o relator",
-     "ts": "0:40:45",
-     "justificativa": "Acompanha o relator nos dois itens e parabeniza a GGREG; cita o Decreto 9.094 e a retirada de exigências excessivas.",
-     "confianca": "alta"
+     "ts": "0:40:34",
+     "justificativa": "Acompanha o relator nos dois itens.",
+     "confianca": "media"
     },
     {
-     "diretor": "William Dib",
+     "diretor": "Jarbas Barbosa",
      "voto": "acompanha o relator",
-     "ts": "0:42:38",
-     "justificativa": "Presidente declara aprovado por unanimidade e o despacho do item 2.4.1.",
+     "ts": "0:40:36",
+     "justificativa": "Presidente da sessão; parabeniza a equipe da GGREG, defende acelerar o Decreto 9.094 e retirar exigências excessivas (declarações da própria Anvisa, cópias autenticadas) e proclama a unanimidade.",
      "confianca": "media"
     }
    ]
@@ -197,10 +212,10 @@
      "confianca": "media"
     },
     {
-     "diretor": "William Dib",
+     "diretor": "Jarbas Barbosa",
      "voto": "concorda com a retirada",
-     "ts": "1:06:02",
-     "justificativa": "Considera prudente; declara retirada a proposta e devolvido o processo à diretoria de origem. Voto inferido pela condução.",
+     "ts": "1:05:14",
+     "justificativa": "Presidente da sessão; considera prudente a retirada: havendo desacordo com o art. 21 do decreto, isso deve ser levado oficialmente a quem de direito. Declara retirada a proposta e devolvido o processo.",
      "confianca": "media"
     }
    ]
@@ -239,16 +254,23 @@
     {
      "diretor": "Fernando Garcia",
      "voto": "acompanha o relator",
-     "ts": "1:11:35",
+     "ts": "1:11:26",
      "justificativa": "Acompanha o relator.",
      "confianca": "alta"
     },
     {
      "diretor": "William Dib",
      "voto": "acompanha o relator",
-     "ts": "1:12:00",
-     "justificativa": "Presidente defende a entrada do Brasil no ICH e aprova; voto inferido.",
+     "ts": "1:11:29",
+     "justificativa": "Acompanha o relator (na legenda, «diretor livre»).",
      "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:11:32",
+     "justificativa": "Presidente da sessão; vota depois de os outros quatro diretores serem nomeados. Lembra que a entrada no ICH foi aprovada por 3 a 2 e a considera prova de maturidade da agência, com mais harmonização e convergência.",
+     "confianca": "alta"
     }
    ]
   },
@@ -286,15 +308,22 @@
     {
      "diretor": "William Dib",
      "voto": "acompanha o relator",
-     "ts": "1:15:48",
-     "justificativa": "Declara aprovado por unanimidade; voto inferido.",
+     "ts": "1:15:44",
+     "justificativa": "Chamado nominalmente (na legenda, «diretor dia bem»); a proclamação é por unanimidade.",
      "confianca": "media"
     },
     {
      "diretor": "Renato Porto",
      "voto": "acompanha o relator",
-     "ts": "1:15:52",
+     "ts": "1:15:48",
      "justificativa": "Acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:15:52",
+     "justificativa": "Presidente da sessão; vota depois de os outros quatro diretores serem nomeados. Proclama a unanimidade.",
      "confianca": "alta"
     }
    ]
@@ -332,18 +361,25 @@
      "confianca": "alta"
     },
     {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "1:45:35",
+     "justificativa": "Acompanha o relator (na legenda, «ele todo dia bem»).",
+     "confianca": "media"
+    },
+    {
      "diretor": "Fernando Garcia",
      "voto": "acompanha o relator",
-     "ts": "1:45:38",
-     "justificativa": "Acompanha o relator e parabeniza a área; norma simplifica e atualiza regulamento antigo.",
+     "ts": "1:45:40",
+     "justificativa": "Acompanha o relator.",
      "confianca": "alta"
     },
     {
-     "diretor": "William Dib",
+     "diretor": "Jarbas Barbosa",
      "voto": "acompanha o relator",
-     "ts": "1:45:52",
-     "justificativa": "Declara aprovado por unanimidade; voto inferido.",
-     "confianca": "media"
+     "ts": "1:45:43",
+     "justificativa": "Presidente da sessão; vota depois de os outros quatro diretores serem nomeados. Parabeniza a área; a norma simplifica e atualiza um regulamento antigo.",
+     "confianca": "alta"
     }
    ]
   },
@@ -379,17 +415,24 @@
      "confianca": "alta"
     },
     {
-     "diretor": "Renato Porto",
-     "voto": "acompanha o relator",
-     "ts": "1:57:05",
-     "justificativa": "Acompanha o relator; destaca que a regulamentação traz regras claras para a reavaliação.",
-     "confianca": "alta"
-    },
-    {
      "diretor": "William Dib",
      "voto": "acompanha o relator",
-     "ts": "1:57:30",
-     "justificativa": "Declara aprovado nos termos do relator; voto inferido.",
+     "ts": "1:56:55",
+     "justificativa": "Acompanha o relator (na legenda, «dia todo dia vem acompanhado»).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Renato Porto",
+     "voto": "acompanha o relator",
+     "ts": "1:56:58",
+     "justificativa": "Chamado nominalmente; acompanha o relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jarbas Barbosa",
+     "voto": "acompanha o relator",
+     "ts": "1:57:02",
+     "justificativa": "Presidente da sessão; parabeniza a GGTOX e o relator, destaca que a reavaliação precisava de regras claras e critérios técnicos, e proclama a aprovação.",
      "confianca": "media"
     }
    ]
@@ -402,14 +445,16 @@
   },
   {
    "id": "3.3.8.2",
-   "motivo": "mantido em pauta para reunião posterior (pedido intempestivo)"
+   "motivo": "mantido em pauta para reunião posterior a pedido do relator, William Dib (requerimento de sustentação oral intempestivo)"
   }
  ],
  "limites_da_analise": [
   "Legenda automática: sem marcadores de tempo por turno; ts obtidos por busca de trechos no JSON de transcrição e aproximados para quem só acompanha o relator.",
-  "Presidente não nomeado na legenda: William Dib inferido por mandatos.json (Diretor-Presidente desde out/2018); votos dele marcados confiança media.",
-  "A legenda cita Jarbas Barbosa na abertura, mas seu mandato terminou em 07/2018; tratado como ruído de legenda e não incluído.",
-  "Quem dissentiu no item 2.1.3 é inferido como Fernando Garcia (Renato o chama pelo nome na resposta); Alessandra Soares não tem voto registrado nesse item.",
+  "Presidente da sessão: Jarbas Barbosa. A abertura lista os presentes: Renato Porto, William Dib (na legenda, «ele é medido»), Fernando Mendes Garcia Neto, Alessandra Bastos Soares e Jarbas Barbosa da Silva Júnior (0:00:26 a 0:00:34); quem conduz chama os outros quatro na terceira pessoa. O mandato dele ia até 19/07/2018.",
+  "Correção de 22/12/2026: a versão anterior supunha William Dib na presidência, por causa da data de publicação do vídeo. Os votos do presidente passaram a Jarbas Barbosa e os de Dib seguem a chamada nominal.",
+  "Item 2.1.2 e 2.4.1: William Dib não é chamado de forma audível na legenda; voto dele não identificado (proclamada unanimidade).",
+  "Item 2.1.3: quem votou contra é inferido como Fernando Garcia (Renato o chama pelo nome na resposta); William Dib e Alessandra Soares não têm voto identificado nesse item.",
+  "Item 2.3.2: a legenda junta a resposta de Renato Porto e a do presidente; o comentário sobre regras claras foi atribuído a Jarbas Barbosa por emendar na proclamação do resultado.",
   "Itens 3.x (recursos administrativos e sustentações orais) ocorrem após o almoço, na parte 2.",
   "Nomes e números da legenda podem estar errados.",
   "Data corrigida em 22/12/2026: 2018-11-14 era a publicação do vídeo; 7ª ROP de 2018, mesma sessão de h7gKUznfAP8."
