@@ -8,7 +8,7 @@ Total: **33** · sem /diretoria: 29; 2018/workshop: 3; 2016/diretoria: 1
 - 2018-05-29 · workshop · Workshop de Regulação e Concorrência - ANTAQ e CADE - 16 de maio de 2018 · https://www.youtube.com/watch?v=gn55JbGyLk4 · **legenda desativada/inexistente no YouTube**
 - 2018-05-29 · workshop · Workshop de Regulação e Concorrência - ANTAQ e CADE - 14 de maio de 2018 · https://www.youtube.com/watch?v=owmozgvRKJo · **legenda desativada/inexistente no YouTube**
 - 2016-06-02 · diretoria · 405a Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=an9nZb5BdrM · **legenda desativada/inexistente no YouTube**
-- s/data · diretoria · 625ª Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=KB_HF5zfVDQ · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · 625ª Reunião Ordinária de Diretoria · https://www.youtube.com/watch?v=KB_HF5zfVDQ · **bloqueio temporário do YouTube (tentar de novo)**
 - s/data · diretoria · 502ª Reunião Ordinária da Diretoria · https://www.youtube.com/watch?v=9stykwmjzeI · **legenda desativada/inexistente no YouTube**
 - s/data · diretoria · 475ª Reunião Ordinária da Diretoria · https://www.youtube.com/watch?v=xli1Kp1oxZU · **legenda desativada/inexistente no YouTube**
 - s/data · diretoria · 457ª Reunião Ordinária da Diretoria · https://www.youtube.com/watch?v=gVYIqDwaaj8 · **legenda desativada/inexistente no YouTube**
