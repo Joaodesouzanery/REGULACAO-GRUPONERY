@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "S67-eOY293A",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop de apresentação do Projeto PD-10307-223/23",
+  "data": "2025-11-14",
+  "local": "ANEEL, reunião presencial com transmissão",
+  "objeto": "Projeto de PDI de monitoramento inteligente de bancos de capacitores série em linhas de transmissão, com sensores e software",
+  "processo": null,
+  "tema": [
+   "pesquisa, desenvolvimento e inovação (PDI)",
+   "transmissão de energia",
+   "gestão de ativos",
+   "projetos cooperados"
+  ],
+  "presidiu": "Representante da área técnica da ANEEL («minha equipe da STE»; nome não identificado na legenda)",
+  "diretores_presentes": [],
+  "participantes_externos": [
+   "State Grid",
+   "Paranaíba Transmissora (João Batista Guimarães Ferreira da Silva, diretor técnico)",
+   "Matrinchã Transmissora",
+   "Teles Pires (citada)",
+   "Radice Tecnologia (Marcos Alves)",
+   "Tritec (grupo da Radice)"
+  ],
+  "resumo": "Apresentação à área técnica da ANEEL de projeto de PDI cooperado de transmissoras do grupo State Grid, executado pela Radice. O produto usa sensores não invasivos com comunicação sem fio e software para detectar cedo capacitores defeituosos e evitar desligamentos. Debateram-se custo, robustez, relação com fabricantes, internacionalização e projetos cooperados para transmissoras pequenas. A fase 2 proposta prevê reduzir custo e instalar cabeça de série em campo. Não há fala de diretor da ANEEL.",
+  "posicoes": [
+   {
+    "quem": "Paranaíba Transmissora (João Batista)",
+    "posicao": "Relata desligamentos repetidos por desbalanço no banco de capacitores série, com parcela variável, e a falta de monitoramento on-line no mercado",
+    "ts": "0:08:14"
+   },
+   {
+    "quem": "Radice (Marcos Alves)",
+    "posicao": "A proteção atual só atua com o defeito já evoluído; o projeto busca diagnóstico, prognóstico e prescrição da manutenção",
+    "ts": "0:13:44"
+   },
+   {
+    "quem": "Radice (Marcos Alves)",
+    "posicao": "Estima custo, em produção industrial, inferior a 1% do valor do banco de capacitores",
+    "ts": "1:23:14"
+   },
+   {
+    "quem": "Paranaíba Transmissora (João Batista)",
+    "posicao": "Defende que a ANEEL incentive projetos de PDI cooperados",
+    "ts": "1:50:09"
+   },
+   {
+    "quem": "Área técnica da ANEEL (servidora ou servidor não identificado)",
+    "posicao": "Aponta poucos projetos e investimentos efetivados na transmissão frente à obrigação do segmento e vê potencial em projetos cooperados",
+    "ts": "1:51:52"
+   }
+  ],
+  "encaminhamentos": [
+   "Fase 2 em conversa entre as empresas: redução de custo, preparação para produção industrial e cabeça de série em campo",
+   "Auditoria do projeto prevista para a semana seguinte ao workshop",
+   "Área técnica da ANEEL pede, na etapa seguinte, a quantificação do benefício da tecnologia"
+  ]
+ },
+ "falas_diretores": [],
+ "limites_da_analise": [
+  "Nenhum diretor da ANEEL aparece como presente ou falante no texto lido; «diretor técnico» refere-se à transmissora Paranaíba.",
+  "Os servidores da ANEEL que conduziram e perguntaram não se identificam com clareza na legenda.",
+  "Foram lidos o resumo e trechos do debate e da conclusão; a parte técnica do desenvolvimento (cerca de 0:15 a 1:20) foi vista só por amostra e por busca da palavra «diretor».",
+  "Data conforme cadastro do vídeo (data de envio ao YouTube). Nomes e siglas podem estar errados na legenda; os minutos das posições são aproximados."
+ ]
+}

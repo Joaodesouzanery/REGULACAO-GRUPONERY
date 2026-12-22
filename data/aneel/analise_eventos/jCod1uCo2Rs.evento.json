@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "video_id": "jCod1uCo2Rs",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "028/2021",
+  "titulo": "Audiência Pública 028/2021 - Norma de Cooperativas de Eletrificação Rural",
+  "data": "2021-10-29",
+  "local": "virtual",
+  "objeto": "Minuta de resolução normativa que consolida os atos normativos sobre cooperativas de eletrificação rural (atividade 14 da Agenda Regulatória 2021/2022)",
+  "processo": null,
+  "tema": [
+   "cooperativas de eletrificação rural",
+   "consolidação normativa",
+   "distribuição de energia",
+   "agenda regulatória",
+   "participação social"
+  ],
+  "presidiu": "Hélvio Guerra (diretor)",
+  "diretores_presentes": [
+   "Hélvio Guerra"
+  ],
+  "participantes_externos": [
+   "Grupo Energisa"
+  ],
+  "resumo": "A área técnica (SCT) apresentou a consolidação das normas sobre cooperativas de eletrificação rural: revogar os regulamentos de regularização como permissionárias, cujos efeitos se exauriram, e manter as regras das cooperativas autorizadas. O único expositor foi o Grupo Energisa, que apontou conflito entre a minuta e a da segunda fase da Consulta Pública 18/2021. O diretor que presidiu disse que as áreas técnicas avaliariam o ponto antes da emissão da norma.",
+  "posicoes": [
+   {
+    "quem": "SCT/ANEEL (Jesus Roberto, especialista)",
+    "posicao": "Propôs revogar os regulamentos de regularização de cooperativas como permissionárias e manter, consolidadas, as regras para cooperativas autorizadas",
+    "ts": "0:16:44"
+   },
+   {
+    "quem": "Grupo Energisa",
+    "posicao": "Apontou que a minuta da segunda fase da CP 18/2021 veda o compartilhamento de instalações de cooperativas autorizadas, em conflito com a minuta em debate",
+    "ts": "0:21:20"
+   },
+   {
+    "quem": "Grupo Energisa",
+    "posicao": "Sugeriu alterar o inciso 2 do artigo 114 da minuta da CP 18/2021, limitando a vedação a instalações de outra concessionária ou permissionária",
+    "ts": "0:21:36"
+   }
+  ],
+  "encaminhamentos": [
+   "Áreas técnicas avaliarão a possível incongruência apontada pela Energisa antes da emissão da norma",
+   "Apresentações e documentos serão analisados para a tomada de decisão"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Hélvio Guerra",
+   "ts": "0:06:22",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Apresenta-se como diretor da agência e informa que presidirá a audiência.",
+   "trecho": "esta reunião virtual Ela será conduzida por mim é o Guerra sou diretor da agência",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Hélvio Guerra",
+   "ts": "0:09:38",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Diz que a audiência pública é consulta ampla à sociedade e apoia o processo decisório da agência.",
+   "trecho": "importância para anel da realização da audiência pública e ela é uma consulta Ampla a sociedade que é um instrumento importante de apoio ao processo decisório",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Hélvio Guerra",
+   "ts": "0:23:32",
+   "tema": [
+    "cooperativas de eletrificação rural",
+    "consolidação normativa"
+   ],
+   "tipo": "compromisso",
+   "resumo": "Em resposta à Energisa, afirma que a possível incongruência entre as normas será avaliada pelas áreas técnicas antes da emissão da norma.",
+   "trecho": "técnicas vão avaliar e a isso será considerado antes da a missão da nossa Norma da consolidação das normas",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Hélvio Guerra",
+   "ts": "0:25:19",
+   "tema": [
+    "participação social"
+   ],
+   "tipo": "encerramento",
+   "resumo": "Agradece as contribuições e encerra a audiência.",
+   "trecho": "Então declaro a encerrada nesta reunião virtual Tenham todos um bom dia e bom final de semana",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "A legenda traz só «Guerra» na apresentação do diretor; identificado como Hélvio Guerra, diretor na data segundo data/mandatos.json",
+  "A legenda não identifica falantes; as falas do presidente foram atribuídas pelo contexto da condução",
+  "Trechos entre 0:15:00 e 0:16:40 (apresentação técnica) e entre 0:19:32 e 0:20:25 (Energisa) não foram lidos"
+ ]
+}

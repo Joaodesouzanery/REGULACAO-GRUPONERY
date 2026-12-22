@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "BuMRgS0Bmp8",
+  "fonte": "legenda do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "audiencia",
+  "numero": "001/2019",
+  "titulo": "ANEEL Explica: Micro e Minigeração Distribuída: Proposta em Audiência Pública",
+  "data": "2019-01-23",
+  "local": "virtual (vídeo gravado)",
+  "objeto": "Revisão da Resolução Normativa 482/2012 (Sistema de Compensação de Energia Elétrica da micro e minigeração distribuída)",
+  "processo": null,
+  "tema": [
+   "geração distribuída",
+   "micro e minigeração",
+   "sistema de compensação de energia",
+   "regulação normativa",
+   "participação social"
+  ],
+  "presidiu": "Não houve sessão: vídeo apresentado por Rodrigo Limp (diretor) com especialistas em regulação da ANEEL",
+  "diretores_presentes": [
+   "Rodrigo Limp"
+  ],
+  "participantes_externos": [],
+  "resumo": "Vídeo explicativo da série ANEEL Explica sobre a Audiência Pública 001/2019, apresentado pelo diretor Rodrigo Limp e pelos especialistas Lívia Raggi, Daniel Vieira e Djane Melo. Resume a compensação integral vigente e o impasse entre distribuidoras e instaladores ou consumidores com geração própria. A equipe técnica descreve as alternativas 0 a 5 da Análise de Impacto Regulatório, que vão da compensação integral ao aproveitamento de cerca de 37% da energia injetada. A proposta mantém a regra atual até cerca de 3,4 GW na geração local, passando depois à Alternativa 1. Na geração remota, passa à Alternativa 1 com 1,25 GW e à Alternativa 3 com 2,13 GW.",
+  "posicoes": [
+   {
+    "quem": "Distribuidoras (posição relatada pela ANEEL no vídeo)",
+    "posicao": "Alegam que o sistema de compensação atual impede a remuneração adequada do uso da rede.",
+    "ts": "0:03:12"
+   },
+   {
+    "quem": "Instaladores e consumidores com geração própria (posição relatada pela ANEEL no vídeo)",
+    "posicao": "Destacam os benefícios da geração distribuída e querem manter o modelo atual para consolidar o mercado.",
+    "ts": "0:03:30"
+   },
+   {
+    "quem": "Equipe técnica da ANEEL (Daniel Vieira, especialista em regulação)",
+    "posicao": "Concluiu que manter a compensação atual por tempo indeterminado aumentaria a tarifa dos consumidores sem geração própria.",
+    "ts": "0:07:40"
+   },
+   {
+    "quem": "Equipe técnica da ANEEL (Daniel Vieira, especialista em regulação)",
+    "posicao": "Para a geração local, propôs manter a regra atual até cerca de 3,4 GW instalados e depois adotar a Alternativa 1 (aproveitamento de cerca de 72%).",
+    "ts": "0:08:00"
+   },
+   {
+    "quem": "Equipe técnica da ANEEL (Daniel Vieira, especialista em regulação)",
+    "posicao": "Para a geração remota, propôs a Alternativa 1 a partir de 1,25 GW e a Alternativa 3 (aproveitamento de cerca de 59%) a partir de 2,13 GW.",
+    "ts": "0:08:59"
+   }
+  ],
+  "encaminhamentos": [
+   "Contribuições à Audiência Pública 001/2019 pelo portal da ANEEL (o vídeo não informa o prazo)"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Rodrigo Limp",
+   "ts": "0:00:20",
+   "tema": [
+    "geração distribuída",
+    "micro e minigeração",
+    "participação social"
+   ],
+   "tipo": "abertura",
+   "resumo": "Apresenta-se como diretor da ANEEL na abertura do vídeo sobre a audiência pública de revisão da Resolução Normativa 482/2012.",
+   "trecho": "Olá! Eu sou Rodrigo Limp, um dos diretores da Agência Nacional de Energia Elétrica.",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "O vídeo não é a sessão da audiência pública: é uma peça explicativa gravada (série ANEEL Explica), sem manifestações de participantes externos.",
+  "Só a apresentação de Rodrigo Limp (0:00:20) tem autoria expressa. A legenda não identifica quem narra o restante; ele pode ter lido outros trechos, que não foram atribuídos a ele.",
+  "A parte técnica foi atribuída a Daniel Vieira porque ele é anunciado em 0:04:04; a troca de apresentador depois disso não é marcada na legenda.",
+  "Rodrigo Limp era diretor na data segundo data/mandatos.json (05/2018 a 03/2020, datas aproximadas, não conferidas no DOU).",
+  "A data 2019-01-23 é a de publicação do vídeo, não a de uma sessão."
+ ]
+}

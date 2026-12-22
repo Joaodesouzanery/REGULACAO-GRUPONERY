@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "video_id": "DsuXyOlsNrA",
+  "fonte": "legenda automática do YouTube",
+  "versao_esquema": 1
+ },
+ "evento": {
+  "tipo": "workshop",
+  "numero": null,
+  "titulo": "Workshop Inteligência Analítica na Fiscalização Tarifária no Setor Elétrico",
+  "data": "2023-08-03",
+  "local": "Brasília/DF, auditório da ANEEL, com transmissão ao vivo",
+  "objeto": "Uso de análise de dados e automação na fiscalização econômico-financeira da ANEEL, em especial na validação da base de remuneração",
+  "processo": null,
+  "tema": [
+   "fiscalização econômico-financeira",
+   "base de remuneração",
+   "inteligência analítica",
+   "revisão tarifária",
+   "inovação",
+   "fiscalização responsiva"
+  ],
+  "presidiu": "Maria Luiza Caldwell (superintendente de Fiscalização Econômica, Financeira e de Mercado, SFF)",
+  "diretores_presentes": [
+   "Sandoval Feitosa",
+   "Agnes da Costa"
+  ],
+  "participantes_externos": [
+   "Romeu Rufino (ex-diretor-geral da ANEEL)",
+   "Energisa",
+   "Enel",
+   "CPFL",
+   "Equatorial",
+   "empresas avaliadoras e credenciadas"
+  ],
+  "resumo": "O diretor-geral Sandoval Feitosa e a diretora Agnes da Costa abriram o workshop. Ex-superintendentes da SFF, entre eles o ex-diretor-geral Romeu Rufino, contaram a evolução da fiscalização da base de remuneração. A SFF apresentou a ferramenta em Python que automatiza a validação. À tarde, Energisa, Enel, CPFL e Equatorial relataram a experiência com a ferramenta, seguidas por avaliadoras e credenciadas, que apontaram ganhos de agilidade e pontos a melhorar.",
+  "posicoes": [
+   {
+    "quem": "Romeu Rufino (ex-diretor-geral da ANEEL e primeiro superintendente da SFF)",
+    "posicao": "Defendeu que a base de remuneração seja validada ao longo do ciclo, e não só no momento do processo tarifário.",
+    "ts": "0:48:07"
+   },
+   {
+    "quem": "Camila Bomfim (superintendente de Gestão Tarifária e Regulação Econômica, ANEEL)",
+    "posicao": "Destacou a adoção da fiscalização responsiva na SFF e a preparação para o volume de revisões de 2023.",
+    "ts": "1:42:06"
+   },
+   {
+    "quem": "Maria Luiza Caldwell (superintendente da SFF, ANEEL)",
+    "posicao": "Disse ver o monitoramento como chave para alimentar a fiscalização e reduzir o intervalo entre as verificações da base.",
+    "ts": "2:57:41"
+   },
+   {
+    "quem": "Energisa",
+    "posicao": "Viu a automação de forma positiva, com cálculo mais ágil e uniforme; pediu testes segregados e revisão do vínculo entre nota fiscal e bens de massa.",
+    "ts": "5:47:48"
+   },
+   {
+    "quem": "Enel (André Sampaio)",
+    "posicao": "Elogiou a informatização, disse que o sistema ainda precisa de melhoria e citou o modelo britânico como referência futura.",
+    "ts": "6:00:56"
+   },
+   {
+    "quem": "CPFL",
+    "posicao": "Apontou transparência, previsibilidade, padronização e governança dos dados como princípios da fiscalização e destacou o crescimento do volume de registros.",
+    "ts": "6:15:27"
+   },
+   {
+    "quem": "Equatorial (Diego Carneiro Fontes)",
+    "posicao": "Disse que a ferramenta em Python trouxe padronização e permitiu antecipar entregas na fiscalização.",
+    "ts": "6:33:08"
+   },
+   {
+    "quem": "Avaliadora (painel das credenciadas, empresa não identificada na legenda)",
+    "posicao": "Reconheceu ganho de agilidade, mas alertou que a padronização não pode eliminar a discussão das particularidades de cada empresa.",
+    "ts": "8:03:09"
+   }
+  ],
+  "encaminhamentos": [
+   "Material do workshop disponível no site do evento a partir do dia seguinte",
+   "A SFF pretende fazer outros workshops, aprimorar o banco de preços e desenvolver os cálculos da transmissão",
+   "A SFF pretende ouvir os credenciados nos meses seguintes para melhorar a ferramenta"
+  ]
+ },
+ "falas_diretores": [
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:18:33",
+   "tema": [
+    "análise de dados",
+    "gestão da agência"
+   ],
+   "tipo": "abertura",
+   "resumo": "Disse que a ANEEL superou barreiras tecnológicas do passado e tem hoje um padrão diferenciado de análise e tratamento de dados.",
+   "trecho": "ela tem hoje uma um padrão de análise e tratamento de dados diferenciado nós somos inclusive referência em diversos órgãos do estado brasileiro",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:20:12",
+   "tema": [
+    "fiscalização responsiva"
+   ],
+   "tipo": "esclarecimento",
+   "resumo": "Contou que recomendou, com apoio da diretoria, que a primeira grande entrega da SFF fosse adotar a fiscalização responsiva.",
+   "trecho": "foi uma recomendação minha e a diretoria catou que uma primeira e grande entrega da área fosse a adoção do modelo de fiscalização responsiva como método de trabalho",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:22:44",
+   "tema": [
+    "orçamento da agência",
+    "servidores"
+   ],
+   "tipo": "outro",
+   "resumo": "Citou o aumento do orçamento obtido no ano anterior como o maior da história da agência.",
+   "trecho": "conseguimos a maior elevação orçamentária da história da agência e isso nos permitiu dar mais tranquilidade na forma de nosso trabalho",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:25:05",
+   "tema": [
+    "base de remuneração",
+    "revisão tarifária"
+   ],
+   "tipo": "outro",
+   "resumo": "Listou o que espera da ferramenta: ativos adequadamente remunerados e fiscalização mais econômica, rápida, transparente e uniforme.",
+   "trecho": "ter a certeza que os ativos que foram integralizados pelas empresas nas suas bases estão sendo adequadamente remunerados",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:27:25",
+   "tema": [
+    "poder de mercado",
+    "gestão da agência"
+   ],
+   "tipo": "outro",
+   "resumo": "Disse que a reestruturação deu à SFF a competência de acompanhar poder de mercado, prevista em lei e até então não exercida.",
+   "trecho": "eram aspectos que estão na nossa previsão legal mas de alguma forma não estava sendo tratado não tava sendo feito",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Sandoval Feitosa",
+   "ts": "0:28:11",
+   "tema": [
+    "gestão da agência",
+    "simplificação"
+   ],
+   "tipo": "outro",
+   "resumo": "Relatou a revisão dos grupos de trabalho no início do mandato: de 78 para pouco mais de 30.",
+   "trecho": "nós temos 78 grupos de trabalho que foram criados ao longo da história da Anel",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Agnes da Costa",
+   "ts": "0:29:51",
+   "tema": [
+    "padronização",
+    "previsibilidade"
+   ],
+   "tipo": "abertura",
+   "resumo": "Valorizou a padronização, para que o funcionamento da agência seja mais previsível a quem está de fora.",
+   "trecho": "para que seja mais previsível para quem está de fora como as coisas funcionam aqui dentro",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Agnes da Costa",
+   "ts": "0:30:10",
+   "tema": [
+    "gestão da informação",
+    "dados abertos"
+   ],
+   "tipo": "outro",
+   "resumo": "Contou que se candidatou a presidir a comissão de gestão da informação para ajudar no tema dos dados.",
+   "trecho": "eu me candidatei para presidência da comissão de gestão da informação para tentar ajudar",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Agnes da Costa",
+   "ts": "0:31:24",
+   "tema": [
+    "diálogo com agentes",
+    "inovação"
+   ],
+   "tipo": "outro",
+   "resumo": "Defendeu espaços de troca com os agentes, porque muitas soluções vêm deles.",
+   "trecho": "a gente precisa ter esses espaços para essas trocas de informação para a gente ver o que que a gente não tá vendo",
+   "confianca": "alta"
+  },
+  {
+   "diretor": "Agnes da Costa",
+   "ts": "0:32:53",
+   "tema": [
+    "planejamento estratégico",
+    "monitoramento de mercado"
+   ],
+   "tipo": "outro",
+   "resumo": "Disse que o setor se pulverizou em 20 anos, com mais agentes e serviços, e que o planejamento estratégico ajudará a agência a acompanhar isso.",
+   "trecho": "o planejamento estratégico realmente é uma ferramenta que vai ajudar a gente",
+   "confianca": "alta"
+  }
+ ],
+ "limites_da_analise": [
+  "Evento de 8h45: análise pelo resumo, pela abertura completa e por trechos dos painéis; a apresentação técnica da ferramenta e as perguntas foram lidas só em parte.",
+  "Os dois diretores falaram apenas na abertura (0:13 a 0:33). Romeu Rufino era ex-diretor-geral na data e por isso não entra em falas_diretores.",
+  "Legenda automática: nomes de avaliadoras e de alguns painelistas estão truncados e não foram registrados.",
+  "Os números ditos pelos diretores (78 grupos, maior elevação orçamentária) não foram conferidos em outra fonte."
+ ]
+}

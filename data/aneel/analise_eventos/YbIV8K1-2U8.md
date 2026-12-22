@@ -1,0 +1,37 @@
+# Audiência Pública ANEEL 008/2017 Parte 2 - Revisão Tarifária Uhenpal — 2018-11-13 — audiencia — YbIV8K1-2U8
+duração aproximada: 1:04:40; janelas: abertura, menções a diretores (n=2), encerramento
+
+
+--- trecho 0:00:00 a 0:15:00 ---
+
+[0:00:24] ah  
+[0:01:09]  a atividade da bolsa de pagar egípcios e tirou a roupa voluntário tinha que pagar o imposto o que gerou de energia na forma um time que tá gostoso você consumiu e não um encontro de contas e aí nós atuamos bastante conseguir sensibilizar quão fácil fazer um encontro de contas isto agora ostentava apenas pelo ritual a geração a partir do consumo e se paga o imposto a pagar duas 
+[0:01:55] vezes um dia você também tome a sua equipe e responder uma pergunta ao liberato falou ao topo com relação ao pib sorriso sobre essa demanda e saiu recentemente eu quero dizer a todos os consumidores que a nova palma em 2008 já entramos na justiça por não achar mais justo o valor desse fosso e com isso os consumidores já temos depositar em uma conta judicial o equivalente a quase dois milhões de reais que não estão corrigidos e teremos 
+[0:02:43] queriam que eu atingir cinco anos para trás com isso os nossos consumidores se foram consolidadas sei que já entraram com um agravo regimental contra essa decisão mas se for um solicitado um consumidor não dá uma energia terá sim pelo ouvido esse valor que será um benefício natalino muito obrigado com isso não é só uma amante onde a todos como cumprimento começa na figura do diretor andré cumprimento dos demais 
+[0:03:29] presentes a romã é ó jesus ou a quantidade era se eu gostaria de dar uma informação a respeito das informações que podemos melhorar os consumidores têm em relação à servidora caminho no entendimento então o primeiro passo é informar diretamente a servidora segundo passo a ouvidoria da servidora e no terceiro passo neste lindo a ouvidoria da dieta com 19 também aguardamos os caso e providenciamos a resposta não gostaria de deixar o nosso zero hora de ser registrado caso você sinta necessidade da necessidade que a demanda não seja 
+[0:04:15] resolvida nessas duas primeiras etapas entre em contato conosco nós estamos as coisas aula então nosso 10 800 é o 0800 727 0 16 07 2010 porque todos lesionados outra para o momento de começar uma obra dia eu quero aproveitar esse momento pra informar que a gente está fazendo um vamos implementar os sistemas para melhorar a nossa comunicação com o consumidor por 
+[0:05:01] meio de aplicativo do android conhece e também o sms então a utilizar esse serviço de sms para uma falta de energia a situação nem o povo no parlamento então eu queria aproveitar para conversar quem puder não tivermos um telefone celular atualizada formado nos carros da concessionária quer contar pra gente poder disponibilizar essa comunicação mais me já os consumidores os senhores estão novamente só até tanto na próxima terça feira vai haver uma decisão que vai captar uma redução de tarifa significativo ela e falei para o mês de abril a devolver todo aquele que 
+[0:05:48] você é carioca de angra 3 ea imagem da então volta ao normal é só colocar pra vocês que a tarifa nós estamos liberando é nessa audiência pública vai vigorar a partir de 22 de maio isso deve-se é provavelmente liberada pela meo na reunião de diretoria de 16 de maio senão vou ter essa audiência pública que são médicos na região 80 é de 960 9% sendo 97 a 72 especial 93 do consumidor de alta tem alta tensão a gente é agradece a presença de todos 
+[0:06:34] vocês pela transmissão de receber dentro ela conta que nessa audiência pública de pedra nessa disposição dos senhores presencialmente por meio da nossa gente em brasília ou então pela internet que pode nosso endereço eletrônico www.oab.org.br ou aquele está também por meio da jéssica é nossa conveniada nossa parceira é o brasil de lula aqui estava branco do sul e nós temos os números da ouvidoria é verdade isso colocou em liberdade antes que o 0800 727 067 e uma vez contactada adiante pode computar taió pelo 16 cef 
+[0:07:20] então agradeço a presença de todos e é importante exercício de cidadania que cada um de vocês exerceu revoltar se um dia não é mais incidente de hoje e teclar os errada a sessão presencial da audiência pública 08 2017 a gestação de energia elétrica muito obrigado a participação de todos 
+[0:08:11]   o pior   
+[0:09:02]    
+[0:10:15]  
+[0:11:44] o 
+[0:13:59] páscoa é cobrar dependência consumo não sei que o edson me faz com 51 não faço entre isso pra que time numerado e porque a gente tá lá na sua residência você pode acessar qualquer momento e para ver chegar à sua residência do músico agora esse custo não está sendo remunerado de forma adequada então para aqueles que estão um painel fotovoltaico esse custo sem piloto agora não rever a reforma da quadra pelo menos à noite mas aquele foi um praticamente nós temos 82 milhões de consumidores e 10 mil ton adotando essa prática é um urso polar taticamente nó é um subsídio cruzado que deve durar até é ainda 2010 
+[0:14:46] e 2019 o consumidor que é caso queira e acesso somente para pagar um curso do filme para fazer seria um papel do armazenamento hoje a rede elétrica funciona como o
+
+--- trecho 0:41:01 a 0:43:31 ---
+
+[0:41:11] os países que morram é consuma a um comitê de coordenação local e um homem decente que possui vemos suas alianças com uma âncora é conhecida por únicas ao sul de ouro um relógio a é realizado em você é macho levantar a ameaça recorda e diversificação sem educação sem experiência na evolução com os amigos na 
+[0:42:11] sede do ministério ainda nesta tarde e aí a tua mesa diretora a amazona copa andamos outras ações que o governo mercosul negros noesis a coisa o projeto escola música de ponteira nisso o rosan e as escolas há uma fronteira no brasil o atacante mas o objetivo é que o projeto seja ampliado é mais famílias a exemplo a integração com ela nessa na 
+[0:42:57] massa e inicia no fim da escola como essa as escolas se a organizar joã o andar os ministros ainda sam anunciam a crescer com o que para tirar o sangue
+
+--- trecho 0:59:40 a 1:04:40 ---
+
+[0:59:52] ok mercosul educação um círculo íntimo do casal - 17 através do núcleo de estudos e pesquisas em educação superior ué nesta tem uma visão nova está na integração da polícia sobre um papel 
+[1:00:40] estratégico de ouro desenvolve na sociedade do conhecimento sobre a educação especial que com um olhar integrado os países que o amor é a fumar 
+[1:01:27] o governo de trípoli ao local e um homem decente que possui menos duas alianças com uma é conhecida a única droga você é macho denominar a ameaça recorda e diversificação de educação sem uma referência na hora em evolução com essa espera pela publicação na sede do 
+[1:02:26] ministério ainda saúde e beleza na zona da copa andamos outras ações que movimentou os joelhos ao s está coisa o projeto escola mundo de fronteira nisso o rosan e as escolas na fronteira do brasil com a arte mas o chute é que o projeto seja ampliar mais ainda a integração com essa raça ele no final voltar com essa escola 
+[1:03:19]   o ovo ans o andor da água os ministros da educação anuncia a criação com o que para tirar um samba de madeira que dá sobre direitos humanos assim o cachorro com o irã e graça estabelecendo executando políticas educativas que barrou uma se dá a uma cultura de paz eo 
+[1:04:05] respeito aos direitos humanos no nome do governo os professores é a minha  usa ozanan o quórum bm é né é acima do rio sandi mais ofensivo em usa ian real e avós
