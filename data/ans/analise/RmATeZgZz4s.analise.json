@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "RmATeZgZz4s", "fonte": "legenda automática do YouTube; falantes inferidos pelo contexto; ts = tempo do vídeo", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "8ª Extraordinária", "data": "2021-11-05", "formato": "videoconferência",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Bruno Rodrigues", "Maurício Nunes", "Cesar Serra"],
+    "ausentes": [],
+    "observacoes": [
+      "Reunião extraordinária de item único, com apresentação técnica feita por servidora chamada de Marli na legenda.",
+      "Por volta de 0:10:30 a sessão foi interrompida por aviso de que o YouTube não estava transmitindo o som; decidiu-se prosseguir, com a gravação interna."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:00:10",
+      "processo": "", "interessado": "ANS (proposta normativa interna)",
+      "assunto": "Proposta de resolução normativa para incorporar ao Rol de Procedimentos e Eventos em Saúde a cirurgia antiglaucomatosa via angular com implante de stent de drenagem por técnica minimamente invasiva, em cumprimento à Medida Provisória 1.067/2021",
+      "tema": ["rol de procedimentos", "regulação normativa", "incorporação de tecnologias em saúde (Conitec)", "dispensa de AIR e de participação social"],
+      "relator": "Paulo Rebello", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova a nota técnica nº 4/2021 e a resolução normativa que inclui o procedimento no Rol, com dispensa de análise de impacto regulatório (art. 4º, II, do Decreto 10.411), de sumário executivo e de participação social, por não haver alternativa regulatória à norma federal. A MP 1.067/2021 incluiu no art. 10 da Lei 9.656 a incorporação, em até 30 dias, das tecnologias recomendadas pela Conitec e com decisão de incorporação ao SUS publicada. Segundo a área técnica, das três decisões publicadas entre 3/9 e 28/10/2021, duas eram de medicamentos orais fora da cobertura legal (epilepsia e hipertireoidismo) e só o implante era elegível. Diretriz de utilização: glaucoma primário de ângulo aberto leve a moderado, com falha de pelo menos um colírio para redução da pressão intraocular. Não foram feitas análise de impacto orçamentário nem verificação da capacidade instalada.",
+      "votos": [
+        {"diretor": "Paulo Rebello", "voto": "relator, aprova", "ts": "0:14:30", "justificativa": "cumprimento da MP 1.067/2021; o prazo de 30 dias não permite análise técnica e jurídica aprofundada, AIR nem sumário executivo; não há alternativa regulatória; registra preocupação com o cenário de instabilidade, pois a MP ainda depende do Congresso, e com o potencial impacto no mercado", "tom": "crítico ao prazo da medida provisória", "confianca": "alta"},
+        {"diretor": "Bruno Rodrigues", "voto": "acompanha o relator", "ts": "0:16:01", "justificativa": "a incorporação é imposta pela medida provisória, em prazo que considera inexequível para qualquer avaliação; não houve tempo para as análises que o órgão técnico entende necessárias", "tom": "crítico ao prazo da medida provisória", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:18:17", "justificativa": "primeira incorporação pelo novo fluxo da MP 1.067/2021; o § 8º do art. 10 da Lei 9.656 diz que as tecnologias «serão incluídas» no rol, sem discricionariedade para manifestação contrária; resta cumprir a norma", "confianca": "alta"},
+        {"diretor": "Cesar Serra", "voto": "acompanha o relator", "ts": "0:19:22", "justificativa": "aprova a nota técnica, a resolução e as dispensas, por não haver alternativa regulatória senão a incorporação determinada pela medida provisória", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda não nomeia por completo quem preside e relata: é tratado como «Paulo» e «Presidente»; identificado como Paulo Rebello, Diretor-Presidente em 05/11/2021 segundo mandatos.json. O arquivo de leitura rotula toda a fala como Cesar Serra, o que é erro da inferência automática.",
+    "Bruno, Maurício e César são chamados pelo primeiro nome (ou «Maurício Serra», na chamada de Cesar Serra); nomes completos atribuídos por mandatos.json.",
+    "Número do processo não citado na sessão. Quinta cadeira da diretoria não mencionada; nenhuma ausência foi anunciada.",
+    "A legenda deforma números da MP, da Lei e do Decreto; adotados os valores repetidos de forma coerente (MP 1.067/2021, Lei 9.656, Decreto 10.411). O nome do procedimento foi reconstruído («vi angular» lido como «via angular»).",
+    "No encerramento a legenda registra «8ª reunião ordinária»; o título e a abertura indicam extraordinária."
+  ]
+}

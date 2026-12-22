@@ -1,0 +1,628 @@
+{
+ "meta": {
+  "video_id": "oG25qjRNFks",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "582",
+  "data": "2022-12-12",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [
+   "Eliane Medeiros"
+  ],
+  "observacoes": [
+   "Ausência de Eliane Medeiros justificada na abertura; no item 10 o presidente menciona atestado médico.",
+   "Data de 12/12/2022 dita na abertura; o cabeçalho do vídeo traz 13/12/2022 (data de publicação).",
+   "Itens 6 e 12 estavam em fase de apreciação, não de aprovação final."
+  ]
+ },
+ "itens": [
+  {
+   "id": "2",
+   "ts": "0:07:53",
+   "processo": "",
+   "interessado": "Condomínio do Edifício Barão de Mauá (sede da ANS); APSA (síndica)",
+   "assunto": "Informe da Presidência sobre autorização para convocar assembleia geral extraordinária destinada à destituição da empresa síndica do Condomínio Edifício Barão de Mauá",
+   "tema": [
+    "institucional",
+    "gestão administrativa",
+    "imóveis da agência"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "informe, sem votação nominal na sessão",
+   "resumo_voto": "Servidor Fabiano informa que a ANS assumirá a gestão condominial do edifício: a APSA deixaria de ser síndica e seguiria como administradora. O prédio é quase todo da agência, com parte da SPU já cedida à ANS e uma loja do Banco do Brasil.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:09:46",
+   "processo": "",
+   "interessado": "Salutar Saúde",
+   "assunto": "Relatório conclusivo do inquérito administrativo sobre as causas da liquidação extrajudicial da ex-operadora Salutar Saúde; encaminhamento ao Ministério Público e ao Tribunal de Justiça (Rio de Janeiro)",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "liquidação extrajudicial",
+    "responsabilização de administradores"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade (apreciado)",
+   "unanime": true,
+   "resumo_voto": "Relatório identifica os responsáveis pela gestão nos cinco anos anteriores à liquidação, mantém as conclusões do relatório preliminar, responsabiliza os administradores listados no item 18 da análise jurídica e sugere remeter o inquérito ao MP e ao TJ (Rio de Janeiro).",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova o encaminhamento",
+     "ts": "0:10:58",
+     "justificativa": "Mantém as conclusões do relatório preliminar e propõe remeter o inquérito ao Ministério Público e ao Tribunal de Justiça.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:11:09",
+     "justificativa": "Dá por apreciado, sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:11:20",
+     "justificativa": "Dá por apreciado, sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:11:27",
+     "justificativa": "Só a saudação é audível; o presidente segue adiante sem registrar divergência.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:11:34",
+   "processo": "",
+   "interessado": "União Saúde Ltda",
+   "assunto": "Relatório conclusivo do inquérito administrativo sobre as causas da liquidação extrajudicial da ex-operadora União Saúde Ltda; encaminhamento ao Ministério Público e ao Tribunal de Justiça (Santa Catarina)",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "liquidação extrajudicial",
+    "responsabilização de administradores"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade (apreciado)",
+   "unanime": true,
+   "resumo_voto": "Relatório identifica os responsáveis pela gestão nos cinco anos anteriores à liquidação, mantém as conclusões do relatório preliminar, responsabiliza os administradores listados no item 18 da análise jurídica e sugere remeter o inquérito ao MP e ao TJ (Santa Catarina).",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova o encaminhamento",
+     "ts": "0:12:03",
+     "justificativa": "Mantém as conclusões do relatório preliminar e propõe remeter o inquérito ao Ministério Público e ao Tribunal de Justiça.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:12:19",
+     "justificativa": "Dá por apreciado, sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:12:21",
+     "justificativa": "Dá por apreciado, sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:12:23",
+     "justificativa": "Dá por apreciado, sem fundamentação adicional.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:12:28",
+   "processo": "",
+   "interessado": "Clássicos Administradora de Benefícios Eireli (nome conforme a legenda)",
+   "assunto": "Relatório conclusivo do inquérito administrativo sobre as causas da liquidação extrajudicial da ex-operadora Clássicos Administradora de Benefícios Eireli (nome conforme a legenda); encaminhamento ao Ministério Público e ao Tribunal de Justiça (Rio de Janeiro)",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "liquidação extrajudicial",
+    "responsabilização de administradores"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade (apreciado)",
+   "unanime": true,
+   "resumo_voto": "Relatório identifica os responsáveis pela gestão nos cinco anos anteriores à liquidação, mantém as conclusões do relatório preliminar, responsabiliza os administradores listados no item 20 da análise jurídica e sugere remeter o inquérito ao MP e ao TJ (Rio de Janeiro).",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova o encaminhamento",
+     "ts": "0:12:57",
+     "justificativa": "Mantém as conclusões do relatório preliminar e propõe remeter o inquérito ao Ministério Público e ao Tribunal de Justiça.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:13:17",
+     "justificativa": "Dá por apreciado, sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:13:20",
+     "justificativa": "Voto não audível na legenda; o presidente agradece e segue.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:13:21",
+     "justificativa": "Voto não audível na legenda; sem divergência registrada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:13:31",
+   "processo": "33910.024522/2012-15 (como na legenda; ano incerto)",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Proposta de resolução normativa sobre os critérios de definição do capital regulatório (inclusão do risco de mercado no capital baseado em riscos) e relatório da Consulta Pública 102",
+   "tema": [
+    "regulação normativa",
+    "capital regulatório",
+    "capital baseado em riscos",
+    "consulta pública",
+    "regulação prudencial"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "apreciado por unanimidade, com ressalva de Maurício Nunes; relatório da Consulta Pública 102 aprovado",
+   "unanime": true,
+   "resumo_voto": "Fase de apreciação. A consulta pública teve 92 contribuições; foram acolhidas mudanças na definição de risco de mercado, na matriz de correlação entre riscos, no rol de contas (saem depósitos judiciais e tributos e encargos a recolher) e a criação de quadro auxiliar. Segundo a área técnica, o risco de mercado precisa estar normatizado até 31/12/2022. A proposta da DIDES sobre incentivos será juntada ao processo para análise posterior.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, dá por apreciado",
+     "ts": "0:28:12",
+     "justificativa": "Ressalta a importância da medida, que refina a ação regulatória financeira. Alinha-se depois à preocupação de Maurício com os incentivos, a avaliar como adequar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha com ressalva (apreciado)",
+     "ts": "0:33:32",
+     "justificativa": "Propõe estender os fatores reduzidos do capital regulatório a programas de promoção e prevenção (Promoprev), certificação em atenção primária e Parto Adequado, porque o incentivo atual, atrelado à margem de solvência, termina no fim do ano; encaminhará a proposta à DIOPE no processo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator; aprova o relatório da consulta pública e dá a proposta por apreciada",
+     "ts": "0:34:14",
+     "justificativa": "Parabeniza o relator; sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "0:35:05",
+     "justificativa": "Reconhece a importância da proposta de Maurício, mas preocupa-se com o cumprimento do cronograma até o fim de dezembro; sugere tratar o tema com Jorge Aquino.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:36:18",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde (54 com envio pendente)",
+   "assunto": "Referendo da decisão ad referendum que prorrogou até 12/12/2022 o prazo de envio dos arquivos do SIP e nova prorrogação até 30/12/2022, por problema de TI da ANS",
+   "tema": [
+    "regulação normativa",
+    "prazos regulatórios",
+    "sistemas de informação (SIP)",
+    "referendo"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade (decisão referendada e prazo prorrogado até 30/12/2022)",
+   "unanime": true,
+   "resumo_voto": "Falha técnica na recepção e no processamento dos arquivos; cerca de 94% das operadoras já enviaram e 54 têm pendência. Referenda-se a prorrogação até 12/12 e publica-se novo ato com prazo até 30/12.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:40:04",
+     "justificativa": "A dificuldade técnica da ANS persiste; o prazo maior permite receber os arquivos das 54 operadoras pendentes.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator (referenda e aprova a prorrogação)",
+     "ts": "0:40:35",
+     "justificativa": "Referenda a decisão e aprova o encaminhamento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:40:43",
+     "justificativa": "Aprova, com o prazo até 30/12.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:40:50",
+     "justificativa": "Voto pouco audível na legenda; sem divergência registrada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8, 9 e 15",
+   "ts": "0:40:56",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Itens 8, 9 e 15, votados em conjunto: consolidação do estoque regulatório da DIPRO, com 49 atos normativos reunidos em 17 (registro de produto, contratação, doença ou lesão preexistente, cancelamento, adaptação e migração, reajuste, faixa etária, substituição de rede, garantia de atendimento)",
+   "tema": [
+    "regulação normativa",
+    "consolidação normativa",
+    "reajuste",
+    "registro de produtos",
+    "garantia de atendimento"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Consolidação temática sem alteração de mérito, em cumprimento ao decreto de revisão normativa, com parecer da Procuradoria e sugestões formais acatadas; vigência em fevereiro. A resolução normativa 59 é reclassificada como não passível de consolidação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:52:05",
+     "justificativa": "Aprova todos os normativos apresentados; destaca a importância da consolidação e o trabalho das equipes.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:52:55",
+     "justificativa": "Acompanha nos três itens.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:53:02",
+     "justificativa": "Aprova os três itens.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:53:10",
+     "justificativa": "Acompanha nos três itens.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:53:15",
+   "processo": "",
+   "interessado": "Unimed Cuiabá Cooperativa de Trabalho Médico (registro ANS 34208-4)",
+   "assunto": "Petição da compromissária Unimed Cuiabá para desconstituir decisão da Diretoria Colegiada de 13/10/2021 (pedido de revisão administrativa)",
+   "tema": [
+    "termo de compromisso",
+    "recursos administrativos",
+    "revisão administrativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "pedido de revisão conhecido e indeferido (aprovado o voto do relator), com impedimento de Maurício Nunes",
+   "resumo_voto": "Aprova o Despacho 141/2022: conhece e indefere o pedido de revisão, mantendo a decisão anterior da colegiada. O presidente chegou a cogitar retirar o processo por falta de quórum, mas a votação prosseguiu após esclarecimento.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, conhece e indefere o pedido de revisão",
+     "ts": "0:53:56",
+     "justificativa": "Mantém o entendimento já fixado pela Diretoria Colegiada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "impedido (não vota)",
+     "ts": "0:54:36",
+     "justificativa": "Declara-se impedido por ter proferido decisão em primeira instância.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:55:20",
+     "justificativa": "Vota pela aprovação do item.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:55:23",
+     "justificativa": "Voto não verbalizado de forma clara; inferido do prosseguimento da pauta após a dúvida sobre quórum.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:55:24",
+   "processo": "",
+   "interessado": "ANS / União",
+   "assunto": "Celebração de contrato de cessão de uso gratuito de imóvel da União para instalar o núcleo da ANS em Cuiabá",
+   "tema": [
+    "institucional",
+    "gestão administrativa",
+    "imóveis da agência"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aproveita espaço do Governo Federal, conforme decreto, para reduzir gastos com imóveis ociosos.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:56:41",
+     "justificativa": "Otimiza espaços e reduz gastos, em linha com decreto do Governo Federal.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:56:49",
+     "justificativa": "Acompanha o voto do presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:56:52",
+     "justificativa": "Acompanha o voto do presidente pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:57:01",
+     "justificativa": "Voto curto e pouco nítido na legenda («também da melhor»).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:57:04",
+   "processo": "(número ilegível na legenda)",
+   "interessado": "Operadoras de planos de saúde e administradoras de benefícios",
+   "assunto": "Proposta de resolução normativa com medidas de simplificação da regulação prudencial (ativos garantidores, autorização de livre movimentação e planos de adequação), após a Audiência Pública 25",
+   "tema": [
+    "regulação normativa",
+    "regulação prudencial",
+    "ativos garantidores",
+    "simplificação regulatória",
+    "audiência pública"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "apreciado por unanimidade; segue para a Procuradoria",
+   "unanime": true,
+   "resumo_voto": "Concessão automática da livre movimentação de ativos garantidores a operadoras que cumpram os requisitos (cerca de 420 a mais), prazo dos planos de adequação de até 60 meses (hoje 36), dispensa de ativo garantidor para administradoras de benefícios e operadoras do segmento S4 e ajustes na PESL SUS e no pós-pagamento. A audiência pública teve 32 contribuições.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, dá por apreciado",
+     "ts": "1:07:42",
+     "justificativa": "Encaminha para apreciação e posterior envio à Procuradoria; elogia a equipe técnica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "1:08:24",
+     "justificativa": "Considera a proposta oportuna diante dos resultados do setor no terceiro trimestre.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator (vota pela aprovação)",
+     "ts": "1:08:45",
+     "justificativa": "Destaca a importância do projeto para todo o setor.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator (apreciado)",
+     "ts": "1:09:22",
+     "justificativa": "Lembra que o estudo já vinha sendo desenvolvido na DIOPE há tempo e acompanha os movimentos do mercado.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:09:29",
+   "processo": "",
+   "interessado": "Operadoras, beneficiários e sociedade civil",
+   "assunto": "Comunicado com esclarecimentos sobre a continuidade do uso da telessaúde na saúde suplementar após o encerramento da emergência em saúde pública da covid-19",
+   "tema": [
+    "telessaúde",
+    "cobertura assistencial",
+    "garantia de atendimento",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Telessaúde é modalidade de atendimento, não procedimento novo; oferta facultativa, mas de cobertura obrigatória se houver prestador apto na rede e o beneficiário desejar; valem os prazos da RN 259 e o atendimento presencial continua obrigatório quando solicitado.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:16:47",
+     "justificativa": "Aprova o comunicado diante do encerramento da emergência em saúde pública.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:17:02",
+     "justificativa": "Elogia a clareza da apresentação e acompanha.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não identificado (voto não audível na legenda)",
+     "ts": "1:17:09",
+     "justificativa": "A legenda não registra a chamada nem o voto; sem divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:20:30",
+     "justificativa": "Aprova; antes pergunta sobre beneficiários que esperam horas no aplicativo e sugere avaliar esclarecimento à sociedade. A área responde que essa espera equivale à sala de espera e não é regulamentada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:20:33",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Resolução normativa sobre o rito processual de atualização do Rol de Procedimentos e Eventos em Saúde, com a Nota Técnica 41 e o relatório da Consulta Pública 99",
+   "tema": [
+    "rol de procedimentos",
+    "regulação normativa",
+    "consulta pública",
+    "COSAÚDE"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Adequa o rito à Lei 14.307/2022: submissão contínua, prazo de 180 dias prorrogável por 90 (120 mais 60 para antineoplásicos), incorporação em até 60 dias das tecnologias aprovadas pela Conitec, COSAÚDE e participação social ampliada. Altera as RN 259 e 465 e revoga as RN 470 e 474. A consulta pública teve 338 contribuições.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:41:09",
+     "justificativa": "Aprova a nota técnica, o relatório da consulta pública e a resolução; destaca a importância do Rol.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:41:57",
+     "justificativa": "Parabeniza a área e o relator; aprova.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:42:16",
+     "justificativa": "Vota pela aprovação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, com ressalva de forma",
+     "ts": "1:42:47",
+     "justificativa": "Segue integralmente o voto; pede cuidado na publicação porque o art. 39 altera a RN 259, recém-consolidada na mesma sessão.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "1:44:33",
+   "processo": "177 processos administrativos",
+   "interessado": "Operadoras (diversas)",
+   "assunto": "Bloco de 177 processos administrativos: 77 sancionadores, 98 de ressarcimento ao SUS, 1 de taxa de saúde suplementar e 1 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "vários",
+   "resultado": "aprovado por unanimidade (ressalvados os impedimentos)",
+   "unanime": true,
+   "resumo_voto": "Cada diretor aprova os processos em que não tenha impedimento; os processos não são identificados individualmente.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "1:44:52",
+     "justificativa": "Aprova os que não decidiu em primeira instância nem relatou em segunda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "1:45:00",
+     "justificativa": "Legenda registra só «primeira instância»; ressalva inferida.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "1:45:09",
+     "justificativa": "Aprova aqueles em que não tem impedimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova (exceto impedimentos)",
+     "ts": "1:45:13",
+     "justificativa": "Aprova todos os que não tenham impedimento.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1 (assunto não informado)",
+   "relator": "não identificado",
+   "motivo": "Retirado pelo presidente na abertura para um pequeno ajuste; assunto não informado (0:07:44)."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes de empresas, siglas e números podem estar errados («Clássicos Administradora» e processos dos itens 6 e 12 são incertos).",
+  "O presidente não é nomeado como tal na legenda; Paulo Rebello foi identificado por mandatos.json e pela menção a «Dr. Paulo» no item 13.",
+  "Numeração dos itens 4 a 7 deduzida da sequência da pauta; a legenda diz «item 5» no referendo do SIP, tratado aqui como 7.",
+  "Votos de Jorge Aquino nos itens 3, 5, 7 e 13 e de Alexandre Fioranelli no item 5 não são audíveis na legenda; no item 13 o voto de Jorge ficou como não identificado.",
+  "Item 10: a aprovação e o voto de Paulo Rebello são inferidos; houve dúvida de quórum e a legenda é confusa nesse trecho. A decisão anterior é da reunião de 13/10/2021, cujo número está ilegível.",
+  "Item 2 foi apresentado como informe, sem coleta de votos.",
+  "Itens 8, 9 e 15 foram relatados e votados juntos; a legenda não separa quais normas cabem a cada item.",
+  "O bloco de 177 processos não identifica processos, relatores nem impedimentos individuais.",
+  "O vídeo aRXelV3OTDs é duplicata desta reunião."
+ ]
+}

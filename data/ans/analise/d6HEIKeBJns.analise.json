@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "video_id": "d6HEIKeBJns",
+  "fonte": "legenda automática do YouTube; falantes inferidos pelo contexto; ts = tempo do vídeo (sessão começa em 0:20:21)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "2ª Reunião Extraordinária de 2021",
+  "data": "2021-03-25",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Cesar Serra",
+   "Maurício Nunes",
+   "Bruno Rodrigues",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Pauta única: Nota Técnica Conjunta nº 1/2021 sobre os prazos máximos de atendimento da RN 259/2011 na pandemia de covid-19.",
+   "A presidência leu a nota técnica quase na íntegra (de 0:20:21 a cerca de 1:25:37) antes de votar.",
+   "No encerramento, a presidência pediu o envio da nota aos membros da Câmara de Saúde Suplementar e aos Ministérios Públicos que oficiaram a agência, a publicação na página da ANS e comunicado às operadoras (a partir de 1:50:33).",
+   "A presidência agradeceu às equipes técnicas, citando Carla Soares, que não votou nesta reunião."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:20:21",
+   "processo": null,
+   "interessado": "Operadoras de planos de saúde (setor); 60 cartas de operadoras e entidades recebidas até 15/03/2021",
+   "assunto": "Nota Técnica Conjunta nº 1/2021 (DIPRO, DIFIS e DIDES): manutenção dos prazos máximos de atendimento da RN 259/2011 diante do agravamento da pandemia, com tratamento excepcional para procedimentos eletivos reagendados com concordância do beneficiário",
+   "tema": [
+    "prazos de atendimento (RN 259/2011)",
+    "garantia de atendimento",
+    "covid-19",
+    "cirurgias eletivas",
+    "fiscalização e sanções (NIP)",
+    "regulação normativa"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Mantidos os prazos do art. 3º da RN 259/2011, sem suspensão nacional das cirurgias eletivas. Excepcional e transitoriamente, se a operadora não puder garantir a cobertura no prazo e comprovar o agendamento, mesmo em data futura, com ciência e concordância expressa do beneficiário (e sem prejuízo à saúde, segundo o médico assistente), a demanda será classificada como inexistência de infração (art. 14, XI, da RN 388/2015). Não vale para procedimentos de covid-19, inclusive testagem, nem para urgência e emergência. Decretos locais, determinações judiciais e falta comprovada de leitos ou insumos serão avaliados no caso concreto; o ônus da prova é da operadora e não se admitem negativas generalizadas. Recomenda-se realizar eletivos apenas quando o adiamento prejudicar a saúde do paciente.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova",
+     "ts": "1:25:37",
+     "justificativa": "Aprova e encaminha a nota técnica: prazos mantidos, ressalvada a impossibilidade de cobertura com agendamento comprovado e concordância expressa do beneficiário; uma suspensão nacional não consideraria as condições sanitárias locais nem as necessidades individuais, e cabe ao médico assistente avaliar o adiamento.",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "acompanha o relator",
+     "ts": "1:33:59",
+     "justificativa": "A interferência da ANS deve ser a última opção, com estabilidade das regras e respeito aos contratos; a nota permite à operadora negociar o adiamento voluntário com beneficiário e médico e protege o consumidor ao exigir concordância. Destaca a demonstração de esforços, a análise com parcimônia e o ônus da prova da operadora.",
+     "tom": "sereno, conciliador",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:41:34",
+     "justificativa": "Momento mais crítico desde março de 2020, com risco de falta de oxigênio, insumos, leitos e profissionais; a NIP só registra casos concretos e não capta riscos futuros. A nota ajuda as operadoras a priorizar e organizar os recursos assistenciais, e a ANS seguirá monitorando o setor.",
+     "tom": "preocupado, técnico",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "1:41:48",
+     "justificativa": "As particularidades de cada localidade e o papel central do médico devem ser considerados; manter os prazos induz a busca da melhor gestão da assistência pelas operadoras, e é adequado avaliar, na NIP, fatores extraordinários comprovados por elas.",
+     "tom": "técnico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:47:18",
+     "justificativa": "A decisão foi precedida de reuniões com todos os atores do setor, preserva o melhor para a sociedade e está centrada no paciente e na conduta médica; a agência continuará reavaliando a cada fato novo.",
+     "tom": "conciliador",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A transcrição preparada atribui a fala de abertura a Carla Soares; é erro de inferência. Quem preside e relata é chamado de «Rogério» e de «diretor-presidente substituto» pelos colegas, o que coincide com Rogério Scarabel em mandatos.json.",
+  "Cesar Serra não é nomeado ao receber a palavra: o segundo voto (fala a partir de cerca de 1:27:50) foi atribuído a ele por eliminação entre os cinco diretores em exercício e pela menção de Paulo Rebello ao voto de «Dr. César»; confiança média.",
+  "Maurício Nunes foi identificado pela frase «e depois Maurício», pela ordem das falas e por eliminação; confiança média.",
+  "O voto de Bruno Rodrigues está truncado na legenda («eu volto e é por volta dela»); a aprovação decorre do conjunto da fala, favorável à nota. O ts dele marca o início da fala; a conclusão ocorre pouco antes de 1:44:59.",
+  "Número do processo não citado. Legenda automática: siglas, datas e números podem estar errados; as siglas das diretorias (DIPRO, DIFIS, DIDES) foram reconstruídas pelo contexto."
+ ]
+}

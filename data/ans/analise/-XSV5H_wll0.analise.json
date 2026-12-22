@@ -1,0 +1,43 @@
+{
+ "meta": {"video_id": "-XSV5H_wll0", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "18ª Extraordinária",
+  "data": "2022-08-19",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido por mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Eliane Medeiros", "Jorge Aquino"],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão de item único, da Diretoria de Normas e Habilitação dos Produtos (DIPRO).",
+   "Maurício Nunes era diretor na data, mas não é citado nem votou na legenda; ausência não anunciada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:55",
+   "processo": "",
+   "interessado": "Hospital Alemão Oswaldo Cruz (HAOC)",
+   "assunto": "Prestação de contas anual de 2021 do projeto de Padronização e Qualificação dos Dados Assistenciais da Saúde Suplementar (PQDS), no âmbito do PROADI-SUS, executado pelo Hospital Alemão Oswaldo Cruz",
+   "tema": ["PROADI-SUS", "prestação de contas", "dados assistenciais", "institucional"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado",
+   "resumo_voto": "Acolhe integralmente a nota técnica da área que avaliou o relatório anual e a prestação de contas do projeto; vota pela aprovação das contas do HAOC referentes a 2021 no âmbito do PROADI-SUS.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:05:26", "confianca": "alta", "justificativa": "Relatório anual e prestação de contas foram avaliados pela área técnica; acolhe integralmente a nota técnica e aprova as contas de 2021."},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:05:55", "confianca": "alta", "justificativa": "Diante da análise da DIPRO, vota com o relator."},
+    {"diretor": "Jorge Aquino", "voto": "não captado", "ts": "0:06:01", "confianca": "baixa", "justificativa": "Presença citada na saudação do relator; a legenda está ininteligível no trecho em que provavelmente votou."},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:06:11", "confianca": "media", "justificativa": "Da mesma forma, acompanha e encerra a pauta pela aprovação."}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda; atribuído a Paulo Rebello por mandatos.json (Diretor-Presidente de 12/07/2021 a 21/12/2024). Como Maurício Nunes, substituto eventual, também não é citado, não se exclui que ele tenha presidido.",
+  "Entre 0:06:01 e 0:06:11 a legenda é confusa («o catador de fotografia a presidente também acompanha o voto do diretor da tipo Dr Alexandre»): a fala de acompanhamento pode ser de Jorge Aquino dirigindo-se ao presidente. Voto de Jorge Aquino mantido como não captado; o do presidente apoia-se em «e também da mesma forma» e na proclamação pela aprovação.",
+  "Unanimidade não afirmada, porque um voto não foi captado; nenhuma divergência é audível na legenda.",
+  "Número do processo incompleto na legenda («33 910 04131 2020 31»), por isso omitido; números do voto, da nota técnica, dos ofícios e do despacho também incertos.",
+  "A legenda diz «2002» para o ano; adotada a data 19/08/2022 do cabeçalho, coerente com o dia e o mês falados.",
+  "No dispositivo, o relator menciona também atividades de «avaliação de tecnologias em saúde»; a descrição do item segue a denominação lida no relatório (PQDS)."
+ ]
+}

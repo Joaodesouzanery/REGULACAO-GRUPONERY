@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "video_id": "OZBqEaoppME",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "15ª Extraordinária",
+  "data": "2020-08-04",
+  "formato": "reunião por videoconferência, transmitida",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto; inferido por mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Maurício Nunes",
+   "Bruno Rodrigues",
+   "Paulo Rebello"
+  ],
+  "ausentes": [
+   "Rodrigo Aguiar (férias)"
+  ],
+  "observacoes": [
+   "Pauta de item único, trazido pela Diretoria de Fiscalização (DIFIS).",
+   "Apresentação técnica de Gustavo Junqueira (DIFIS) e esclarecimentos jurídicos de Daniel Tostes (Procuradoria), cuja conexão caiu durante a fala e foi retomada antes da proclamação."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:37",
+   "processo": "",
+   "interessado": "ANS / operadoras de planos de saúde",
+   "assunto": "Aprovação da Nota Técnica nº 27/2020 da DIFIS: prorrogação excepcional e transitória dos prazos de contraditório e ampla defesa dos agentes regulados em processos administrativos sancionadores, após a perda de eficácia da MP 928/2020 (pandemia de covid-19)",
+   "tema": [
+    "fiscalização e sanções",
+    "processo administrativo sancionador",
+    "prazos processuais",
+    "covid-19",
+    "regulação normativa"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a Nota Técnica 27/2020: prorroga os prazos de defesa e recurso iniciados ou finalizados entre 21/07 e 18/09/2020 (60 dias), com devolução integral a partir do primeiro dia útil subsequente a 18/09/2020. Não se aplica a quem praticar o ato voluntariamente no período, inclusive para pagar multa com desconto. A NIP, as respostas a ofícios e requisições e os atos da própria administração seguem o fluxo normal.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:23:42",
+     "confianca": "alta",
+     "justificativa": "A MP 928 perdeu eficácia em 20/07/2020, mas o estado de calamidade segue até 31/12/2020; a Procuradoria opinou pela viabilidade jurídica de tratar o tema de forma excepcional; invoca segurança jurídica e boa-fé dos administrados, o impacto da pandemia nas operadoras e a ausência de prejuízo ao beneficiário, pois a NIP não é alcançada."
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "acompanha o relator",
+     "ts": "0:26:54",
+     "confianca": "media",
+     "justificativa": "Perguntou se a petição antecipada da operadora faria correr o prazo antes dos 60 dias; esclarecido, avaliou que não há prejuízo ao consumidor nem ao fluxo interno e que os dois meses dão previsibilidade às operadoras. Voto confirmado na proclamação (0:33:43)."
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:31:26",
+     "confianca": "media",
+     "justificativa": "Apontou inconsistências na motivação do prazo de 60 dias e preocupação com a suspensão dos prazos processual e prescricional; pediu a manifestação da Procuradoria e, afirmada a inexistência de óbice jurídico, acompanhou. Voto confirmado na proclamação (0:33:46)."
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "0:33:48",
+     "confianca": "media",
+     "justificativa": "Proclamou o resultado declarando que também acompanha o relator; sem fundamentação própria."
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na legenda; Rogério Scarabel foi inferido por mandatos.json (Diretor-Presidente Substituto de 03/06/2019 a 26/08/2021).",
+  "A legenda não separa falantes; entre 0:31:03 e 0:32:20 as falas de Bruno Rodrigues e Paulo Rebello se misturam. A atribuição dos questionamentos segue as chamadas nominais do presidente (0:23:57 e 0:27:33). Os votos de todos são confirmados na proclamação final (0:33:38 a 0:33:50).",
+  "A marcação automática {Rodrigo Aguiar} no início do .md está errada: a fala é de quem preside e informa que Rodrigo Aguiar está de férias.",
+  "A legenda traz distorcida a data de retomada dos prazos («contatos do dia 2019 2020 primeiro dia útil subsequente à 1829 2020»); registrou-se só «primeiro dia útil subsequente a 18/09/2020».",
+  "O sobrenome do procurador Daniel Tostes e o número dos pareceres citados vêm da legenda automática e não foram conferidos. Número do processo não captado."
+ ]
+}

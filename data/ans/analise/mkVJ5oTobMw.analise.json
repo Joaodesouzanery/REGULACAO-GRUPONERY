@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "video_id": "mkVJ5oTobMw",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo, aproximado para quem só acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "512",
+  "data": "2019-07-30",
+  "formato": "não captado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente; inferido por data/ans/mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Presença inferida: Rodrigo, Paulo e Rogério são citados no debate; Simone é citada no pedido de vista do item 4; Leandro não é nomeado. Nenhuma ausência é anunciada na legenda.",
+   "A legenda diz 2009, mas o título e o número da reunião confirmam 2019.",
+   "Dois pedidos de vista: item 2 (Rodrigo Aguiar) e item 4 (Simone Freire)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:16",
+   "processo": "não captado",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Aprovação da minuta de ata da 511ª Reunião Ordinária da Diretoria Colegiada, de 16/07/2019",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Ata submetida pelo condutor da sessão e aprovada sem discussão.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "Conduz a sessão (inferência) e submete a ata; a legenda não separa o voto próprio das demais aprovações.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:46",
+   "processo": "não captado",
+   "interessado": "ANS / DIPRO; operadoras de planos de saúde",
+   "assunto": "Apreciação de proposta de alteração da Instrução Normativa 48, de 2015 (DIPRO), sobre a base de cálculo das demandas NIP usadas no monitoramento da garantia de atendimento, após a RN 444 ter alterado a RN 388",
+   "tema": [
+    "normas",
+    "regulação normativa",
+    "monitoramento da garantia de atendimento",
+    "NIP",
+    "suspensão de comercialização de planos"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "não votado: vista do diretor Rodrigo Aguiar",
+   "resumo_voto": "A DIPRO sustenta que a mudança é só de nomenclatura e mantém a base de cálculo, contando as demandas não resolvidas até a data do processamento, mesmo que ainda possam passar pela classificação residual do fiscal (três dias úteis a partir da captura). A Fiscalização contesta a premissa de dois momentos de finalização da NIP e a falta de dados, pois a norma vigia desde 6 de maio. Também se discutiu o risco de suspender produtos com base em demanda ainda reclassificável. As áreas ficaram de rever texto, data de corte e extração de dados.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, submete a proposta à apreciação e aceita rever o texto",
+     "ts": "0:00:55",
+     "justificativa": "Diz que a proposta foi trazida para discussão, que o texto pode ser mudado e as áreas podem se reunir; a suspensão é medida acautelatória e o monitoramento usa o retrato da operadora na data de corte. Parte das falas é atribuída por contexto.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pede vista",
+     "ts": "1:04:33",
+     "justificativa": "Vista anunciada pelo condutor: «processo seguiu para vistas do diretor rodrigo». No debate, falas atribuídas a ele por contexto apontam o risco de suspender a comercialização com base em demanda que ainda pode ser reclassificada na fase pré-processual e propõem trazer dados adicionais.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não votou (vista); crítica à proposta no debate",
+     "ts": "0:07:05",
+     "justificativa": "Fala atribuída por contexto à diretora de Fiscalização: «premissas que estão incorretas»; não existem dois momentos de finalização da NIP, faltam dados e a RN 444 tinha cerca de 60 dias de vigência, o que geraria insegurança jurídica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não votou (vista); sugere nova redação",
+     "ts": "0:05:22",
+     "justificativa": "Sugere texto mais direto, sem a ressalva de exceção: demandas classificadas como reparação voluntária e eficaz ou como não resolvidas. A autoria é confirmada por falas posteriores («a redação que o paulo propôs»).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:04:33",
+     "justificativa": "Conduz a sessão (inferência) e registra a vista; não houve votação de mérito.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:04:36",
+   "processo": "não captado",
+   "interessado": "ANS / DIPRO; proponentes de tecnologias em saúde",
+   "assunto": "Aprovação da nota técnica de elegibilidade das propostas de atualização do Rol de Procedimentos e Eventos em Saúde, ciclo 2019/2020",
+   "tema": [
+    "rol",
+    "rol de procedimentos",
+    "normas",
+    "participação social"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por unanimidade (anunciado pelo condutor)",
+   "resumo_voto": "Terceira etapa do cronograma do rol, apresentada pela área técnica (a legenda registra «carla suárez»). De 1.137 formulários recebidos, 459 passaram pela triagem; 215 foram considerados elegíveis e 244 não elegíveis por descumprir requisitos documentais do artigo 9º da norma (a legenda sugere a RN 439). Não houve análise de mérito. Dos 150 pedidos de medicamentos, 116 são elegíveis e 34 não. Não há recurso previsto; a motivação de cada recusa consta do anexo. Próximo passo: análise técnica e discussão no Cosaúde.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, submete a nota técnica à aprovação",
+     "ts": "1:04:46",
+     "justificativa": "Apresenta o cronograma do ciclo, iniciado em dezembro de 2018, e passa a exposição à área técnica. O voto próprio não é individualizado na legenda.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:18:02",
+     "justificativa": "O condutor anuncia aprovação à unanimidade, mas a legenda não permite atribuir a fala de voto a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:18:02",
+     "justificativa": "O condutor anuncia aprovação à unanimidade, mas a legenda não permite atribuir a fala de voto a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:18:02",
+     "justificativa": "O condutor anuncia aprovação à unanimidade, mas a legenda não permite atribuir a fala de voto a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:18:07",
+     "justificativa": "«de minha parte também está provado que foi aprovado à unanimidade». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente na data por inferência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:18:14",
+   "processo": "não captado",
+   "interessado": "ANS / DIPRO",
+   "assunto": "Proposta de instrução normativa da DIPRO (objeto não captado pela legenda)",
+   "tema": [
+    "normas",
+    "regulação normativa"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "não votado: vista da diretora Simone Freire",
+   "resumo_voto": "Item anunciado e logo encaminhado para vista, sem exposição do conteúdo.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "pede vista",
+     "ts": "1:18:32",
+     "justificativa": "Vista registrada pelo condutor: «ok de vistas da diretora simone». Motivo não captado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:18:16",
+     "justificativa": "Proposta da DIPRO, relatoria inferida pela diretoria de origem; não houve votação de mérito.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:18:32",
+     "justificativa": "Item com vista; não houve votação de mérito.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:18:32",
+     "justificativa": "Item com vista; não houve votação de mérito.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:18:32",
+     "justificativa": "Item com vista; não houve votação de mérito.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:19:02",
+   "processo": "não captado",
+   "interessado": "operadora não identificada na legenda",
+   "assunto": "Celebração de termos de compromisso de ajuste de conduta (TCAC) por infrações dos artigos 62 (ingresso de beneficiário em plano), 71 (mecanismos de regulação) e 82 / 82-A (suspensão ou rescisão unilateral de contrato), em processo do programa Olho Vivo",
+   "tema": [
+    "sanções",
+    "fiscalização e sanções",
+    "TCAC",
+    "rescisão unilateral de contrato",
+    "mecanismos de regulação"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Análise da Procuradoria com sugestões em parte acatadas. Obrigações: cessar a conduta e comunicar os beneficiários; no artigo 71, atingir faixa melhor ou igual a 2 no acompanhamento da garantia de atendimento e pagar R$ 25 mil; no artigo 82-A, rever o modelo de comunicado, elaborar manual, capacitar equipe, oferecer reativação do plano, indenizar os consumidores em R$ 2 mil e, de forma subsidiária, recolher R$ 8 mil por beneficiário não notificado ou não pago, com vigência de 12 meses e pagamento de R$ 76.800 (10% da multa). Valores conforme a legenda.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova a celebração",
+     "ts": "1:22:28",
+     "justificativa": "Explica que o processo vem do Olho Vivo, programa antigo de grandes fiscalizações nas operadoras, hoje encaminhado por negociação de TCAC. Fala atribuída pela titularidade da DIFIS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:22:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:22:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:22:33",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:22:37",
+     "justificativa": "«aprovação também de minha parte». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente na data por inferência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:22:43",
+   "processo": "não captado",
+   "interessado": "Unimed Cuiabá",
+   "assunto": "Celebração de TCAC por infração ao artigo 66 (garantias legais): inscrição automática de beneficiários em serviço de pré-atendimento médico por telefone",
+   "tema": [
+    "sanções",
+    "fiscalização e sanções",
+    "TCAC",
+    "cobrança indevida"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "A operadora deixa de inscrever automaticamente beneficiários no serviço, cancela a inscrição de quem não manifestar intenção expressa e devolve em dobro os valores cobrados; subsidiariamente, recolhe R$ 800 por beneficiário não ressarcido. Vigência de nove meses e pagamento de R$ 36.989,88 (10% da multa). Cumprimento verificado por amostra. Minuta aprovada pela Procuradoria com considerações e aceita pela operadora.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova a celebração",
+     "ts": "1:24:50",
+     "justificativa": "Cessação da conduta e devolução em dobro aos beneficiários; a operadora concordou com as alterações da minuta. Fala atribuída pela titularidade da DIFIS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:25:00",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:25:00",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:25:00",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:25:04",
+     "justificativa": "«aprovação minha parte também». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente na data por inferência.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:25:13",
+   "processo": "não captado",
+   "interessado": "administradora de benefícios (a legenda registra «uniban»; nome incerto)",
+   "assunto": "Termo de compromisso com administradora de benefícios, com base na Instrução Normativa 13 da DIFIS, para informar a quantidade de vidas administradas",
+   "tema": [
+    "fiscalização e sanções",
+    "sanções",
+    "administradora de benefícios",
+    "termo de compromisso"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "A administradora passa a informar à ANS a quantidade de vidas administradas, para uso exclusivo da fiscalização em matéria de multas.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:25:33",
+     "justificativa": "Informação de uso exclusivo da fiscalização. Fala atribuída pela titularidade da DIFIS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:25:36",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:25:36",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:25:36",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:25:36",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:25:52",
+   "processo": "não captado",
+   "interessado": "operadora com nome incerto (a legenda registra «vigiam médio» e «virgin»)",
+   "assunto": "Declaração de cumprimento integral de TCAC",
+   "tema": [
+    "sanções",
+    "fiscalização e sanções",
+    "TCAC"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "A área técnica da DIFIS verificou o cumprimento das obrigações assumidas perante a ANS; votado em conjunto com o item 9.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova a declaração de cumprimento integral",
+     "ts": "1:26:16",
+     "justificativa": "A área técnica identificou cumprimento integral e correto. Fala atribuída pela titularidade da DIFIS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:26:35",
+   "processo": "não captado",
+   "interessado": "operadora não identificada na legenda",
+   "assunto": "Declaração de cumprimento integral de TCAC (segundo termo, votado em conjunto com o item 8)",
+   "tema": [
+    "sanções",
+    "fiscalização e sanções",
+    "TCAC"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Mesma situação do item 8: cumprimento integral do termo firmado.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova a declaração de cumprimento integral",
+     "ts": "1:26:49",
+     "justificativa": "«em ambos os casos o cumprimento integral dos dois». Fala atribuída pela titularidade da DIFIS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:27:01",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:27:17",
+   "processo": "não captado",
+   "interessado": "Ministério Público de Pernambuco",
+   "assunto": "Aditivo ao instrumento de parceria entre a ANS e o Ministério Público de Pernambuco",
+   "tema": [
+    "institucional",
+    "cooperação institucional",
+    "fiscalização"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Renovação da parceria, com prazo um pouco maior, segundo a legenda.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova o aditivo",
+     "ts": "1:27:39",
+     "justificativa": "Manter o Ministério Público de Pernambuco como parceiro importante, com várias ações já feitas. Fala atribuída pela titularidade da DIFIS.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:27:46",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:27:46",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:27:46",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:27:46",
+     "justificativa": "Ouvem-se manifestações de aprovação sem nome; a legenda não permite atribuir a fala a este diretor. Nenhuma divergência registrada.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:27:57",
+   "processo": "não captado",
+   "interessado": "diversas operadoras (não nomeadas)",
+   "assunto": "Julgamento em bloco de 214 processos: 112 sancionadores, 93 de ressarcimento ao SUS, 2 de taxa de saúde suplementar e 7 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "recursos administrativos"
+   ],
+   "relator": "diversos (não individualizados)",
+   "resultado": "aprovado em bloco, com ressalva dos impedimentos de cada diretor",
+   "resumo_voto": "Votação conjunta, sem leitura individual. Os diretores ressalvam os processos em que decidiram em primeira instância ou têm impedimento.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova os processos em que não está impedida; relatora em parte deles",
+     "ts": "1:28:27",
+     "justificativa": "Vota nos processos em que não proferiu decisão de primeira instância. Fala atribuída pelo uso de «votei como relatora», única diretora na data.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:28:14",
+     "justificativa": "Há votos de aprovação com ressalva de impedimento, sem nome; a legenda não permite atribuí-los a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:28:14",
+     "justificativa": "Há votos de aprovação com ressalva de impedimento, sem nome; a legenda não permite atribuí-los a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:28:14",
+     "justificativa": "Há votos de aprovação com ressalva de impedimento, sem nome; a legenda não permite atribuí-los a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova, exceto os processos em que tem impedimento",
+     "ts": "1:28:37",
+     "justificativa": "«minha parte também aprovado todos». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente na data por inferência.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Condutor da sessão não nomeado: votos atribuídos a Leandro Fonseca, Diretor-Presidente na data (mandatos.json), com confiança média.",
+  "A legenda não separa falantes: a maior parte dos votos de acompanhamento ficou como «não captado», sem presumir adesão.",
+  "Relatoria dos itens 5 a 10 atribuída a Simone Freire por ser a titular da DIFIS, que apresentou os itens; no debate do item 2, a autoria de várias falas é inferida pelo contexto.",
+  "No item 4 a legenda não capta o objeto da instrução normativa; a relatoria de Rogério Scarabel é inferida pela diretoria de origem.",
+  "Nomes incertos ou ausentes: operadora do item 5 e do item 9 não captadas; «uniban» (item 7) e «vigiam médio» / «virgin» (item 8) podem estar errados.",
+  "No item 5 o pagamento referente ao artigo 62 sai como «4 reais», valor claramente truncado, e foi omitido; os demais valores vêm da legenda automática.",
+  "Números de processo não são ditos na sessão. Os 214 processos do bloco não são individualizados, nem os impedimentos.",
+  "A numeração dos itens 1 a 4 e 11 é inferida pela ordem; os itens 5 a 10 são numerados na fala."
+ ]
+}

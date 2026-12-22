@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "video_id": "BE_f5hUmi_A",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; a gravação disponível começa com a reunião em andamento",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "577",
+  "data": "2022-08-29",
+  "formato": "não identificado na legenda; transmitida pelo YouTube",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "O vídeo começa durante a votação do item 3; os itens 1 e 2 e a abertura não foram captados.",
+   "Só quatro diretores são chamados a votar. Maurício Nunes (titular na data, segundo mandatos.json) não é chamado nem ouvido; o motivo não aparece no trecho disponível.",
+   "No item 5, o presidente da sessão critica o projeto de lei 2033 (rol de procedimentos), que segundo ele estava em apreciação no Senado durante a reunião (0:27:00 a 0:30:25)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "3",
+   "ts": "0:00:06",
+   "processo": null,
+   "interessado": "Ministério Público do Rio de Janeiro",
+   "assunto": "Celebração de acordo de cooperação entre a ANS e o Ministério Público do Rio de Janeiro, no âmbito do programa Parceiros da Cidadania",
+   "tema": [
+    "institucional / cooperação",
+    "Ministério Público",
+    "defesa do consumidor de planos de saúde"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado (voto da relatora não captado; os três demais votos foram favoráveis)",
+   "resumo_voto": "A apresentação e o voto da relatora ficaram fora da gravação. Os demais diretores aprovaram a celebração do acordo e elogiaram a iniciativa.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado (apresentou a matéria; o voto não aparece na legenda)",
+     "ts": "0:00:06",
+     "justificativa": "O início da gravação está cortado; os demais diretores declaram-se de acordo com ela",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:00:52",
+     "justificativa": "Diz estar tudo de acordo com a doutora Eliane",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:00:59",
+     "justificativa": "Cumprimenta a diretora Eliane pela grande iniciativa e vota pela aprovação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:01:06",
+     "justificativa": "Vota pela celebração do acordo; parabeniza a iniciativa e defende expandir o programa",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:01:41",
+   "processo": "33910.018565/2019-58",
+   "interessado": "ANS / DIOPE",
+   "assunto": "Proposta de resolução normativa que consolida a RN 85/2004 e alterações (autorização de funcionamento de operadoras e registro de produtos)",
+   "tema": [
+    "regulação normativa",
+    "consolidação normativa (Decreto 10.139)",
+    "autorização de funcionamento de operadoras",
+    "registro de produtos"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado o texto da DIOPE, com correção de erro material no art. 23, § 3º; sugestão da DIFIS para o art. 27, § 3º encaminhada à Procuradoria (voto de Eliane Medeiros não captado com clareza)",
+   "resumo_voto": "Consolidação sem alteração de mérito, com correção da remissão do art. 23, § 3º (do art. 24 para o art. 25). Eliane Medeiros sugeriu limitar às informações periódicas a regra do art. 27, § 3º, sobre não lavrar representação após o cancelamento da autorização ou do registro. O procurador não viu óbice, mas a DIPRO apontou efeito sobre as representações de rede, e os diretores preferiram manter o texto e tratar a sugestão pelo fluxo regulatório normal.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova o texto como apresentado",
+     "ts": "0:13:55",
+     "justificativa": "Recomendou análise mais cautelosa da sugestão, com envio à Procuradoria; em razão dos prazos da revisão normativa, propôs aprovar o texto como está",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado (propôs nova redação para o art. 27, § 3º)",
+     "ts": "0:14:11",
+     "justificativa": "Sugeriu restringir o dispositivo às representações sobre informações periódicas; consultada ao final sobre manter o texto, a resposta é ininteligível na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova, com a correção apenas do erro material",
+     "ts": "0:14:39",
+     "justificativa": "Por segurança, a DIPRO é favorável à manutenção do texto, dada a repercussão nas representações sobre rede",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, com encaminhamento da sugestão de Eliane Medeiros à Procuradoria",
+     "ts": "0:14:52",
+     "justificativa": "Receia que a mudança seja de mérito e gere insegurança frente ao Decreto 10.139; considera a sugestão razoável, mas pelo fluxo regulatório normal",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:15:47",
+   "processo": null,
+   "interessado": "ANS / DIPRO",
+   "assunto": "Nota técnica de recomendação final (NT 24/2022) e proposta de resolução normativa de atualização do rol de procedimentos: UATs 14, 24, 32, 33, 34 e 35",
+   "tema": [
+    "rol de procedimentos",
+    "avaliação de tecnologias em saúde",
+    "incorporação de medicamentos e procedimentos",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade dos quatro votantes",
+   "resumo_voto": "Recomendação favorável: sistema intrauterino liberador de levonorgestrel para menorragia idiopática (UAT 14), olaparibe em duas indicações de câncer de ovário (UATs 32 e 33) e radioembolização hepática para carcinoma hepatocelular (UAT 34). Desfavorável: implante subdérmico hormonal para contracepção (UAT 24), pelo alto impacto orçamentário, e radioembolização para câncer colorretal metastático (UAT 35), por limitações do estudo. Inclui também a pesquisa de mutação somática de BRCA1 e BRCA2.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:24:32",
+     "justificativa": "Acolhe integralmente a nota técnica 24/2022; vota pelos relatórios da participação social (consulta pública 98 e audiência pública 23) e da Cosaúde e pela resolução normativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:25:38",
+     "justificativa": "Sem justificativa captada; a legenda traz só «companhia», com ruído",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator na integralidade",
+     "ts": "0:25:49",
+     "justificativa": "Elogia o trabalho técnico como sólido e robusto e rebate as críticas ao rol, que considera infundadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova conforme o voto do relator",
+     "ts": "0:30:25",
+     "justificativa": "Defende a avaliação de tecnologias feita pela ANS; critica a tramitação célere do projeto de lei sobre o rol e prevê prejuízo à sustentabilidade do setor e aos beneficiários",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:30:36",
+   "processo": null,
+   "interessado": "ANS / DIPRO",
+   "assunto": "Proposta de resolução normativa que altera a RN 465/2021 (rol), com recomendações preliminares sobre as UATs 25, 50, 54 e 56; autorização de consulta pública e de audiência pública",
+   "tema": [
+    "rol de procedimentos",
+    "avaliação de tecnologias em saúde",
+    "consulta pública",
+    "audiência pública",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade dos quatro votantes: consulta pública de 1 a 20/09/2022 e audiência pública em 15/09/2022",
+   "resumo_voto": "Recomendação preliminar favorável a dupilumabe para asma grave (UAT 25) e niraparibe para carcinoma de ovário (UAT 54); desfavorável a pembrolizumabe mais axitinibe (UAT 50) e cabozantinibe mais nivolumabe (UAT 56), ambos para carcinoma de células renais. O voto inclui dispensa de AIR e exclusão do prazo de 7 dias da RN 242/2010.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:33:48",
+     "justificativa": "Acolhe integralmente a nota técnica 23/2022; dispensa de AIR com base no Decreto 10.411/2020 e audiência pública por haver recomendação preliminar de não incorporação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:37:43",
+     "justificativa": "Fala sobre incorporação de tecnologia em saúde e a sociedade, em trecho muito truncado na legenda",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:38:08",
+     "justificativa": "Elogia o trabalho e a competência dos técnicos da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:38:31",
+     "justificativa": "Reitera os termos do voto: dispensa de AIR, consulta pública por 20 dias e exclusão do prazo de 7 dias",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-1",
+   "ts": "0:38:57",
+   "processo": "33910.024520/2022-15",
+   "interessado": "ANS / DIOPE",
+   "assunto": "Proposta de resolução normativa sobre capital regulatório (risco de mercado no capital baseado em riscos) e autorização de consulta pública",
+   "tema": [
+    "capital regulatório",
+    "regulação prudencial",
+    "capital baseado em riscos",
+    "administradoras de benefícios",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade dos quatro votantes (extrapauta)",
+   "resumo_voto": "Completa o modelo de capital baseado em riscos com o risco de mercado, a regulamentar até 31/12/2022, usando dados já disponíveis na ANS. Propõe ainda extinguir a exigência de ativos garantidores das administradoras de benefícios, por duplicidade com o risco de crédito, e reinserir a matriz de correlação no risco de subscrição. Segundo a área técnica, a transição reduz a exigência para a maior parte das operadoras e a eleva para as administradoras.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:56:54",
+     "justificativa": "Vincula a proposta ao zelo da agência pela sustentação econômica que viabiliza o atendimento contratado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova (declara a matéria apreciada)",
+     "ts": "0:57:43",
+     "justificativa": "Sem justificativa captada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:58:00",
+     "justificativa": "Considera a proposta parte do aprimoramento da regulação prudencial e reconhece a urgência e a relevância da extrapauta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova (declara a matéria apreciada)",
+     "ts": "0:58:30",
+     "justificativa": "Justifica a urgência: há cronograma a seguir e aguardar mais duas semanas seria prejudicial",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:58:50",
+   "processo": null,
+   "interessado": "Diversos",
+   "assunto": "Votação em bloco de processos administrativos: sancionadores, de ressarcimento ao SUS e de parcelamento de débito de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "parcelamento de débito",
+    "recursos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, com ressalva de impedimentos",
+   "resumo_voto": "A legenda registra 151 processos sancionadores, 102 de ressarcimento ao SUS e 4 de parcelamento. Os processos não são individualizados.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova, exceto processos em que já proferiu decisão",
+     "ts": "0:59:16",
+     "justificativa": "Ressalva os processos em que decidiu em instância anterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova, exceto processos com eventual conflito de interesse",
+     "ts": "0:59:27",
+     "justificativa": "Ressalva eventual conflito de interesse",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova, exceto processos em que já proferiu voto ou decisão",
+     "ts": "0:59:37",
+     "justificativa": "Ressalva os processos em que já atuou em instância anterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto processos com impedimento",
+     "ts": "0:59:44",
+     "justificativa": "Ressalva os processos em que haja impedimento",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A gravação disponível começa no fim do item 3: abertura, itens 1 e 2 e voto da relatora do item 3 não foram captados.",
+  "O presidente da sessão não é nomeado na legenda; seus votos foram atribuídos a Paulo Rebello (Diretor-Presidente na data, segundo mandatos.json), com confiança média.",
+  "A relatoria de Eliane Medeiros no item 3 é inferida das falas dos colegas, que a cumprimentam pela iniciativa.",
+  "Item 4: a resposta final de Eliane Medeiros sobre manter o texto é ininteligível; voto registrado como não captado.",
+  "Maurício Nunes era diretor titular na data, mas não é chamado nas votações; a ausência não é declarada no trecho disponível.",
+  "Os números dos processos do item 4 e da extrapauta foram reconstruídos de dígitos truncados na legenda; conferir na pauta ou na ata. Os dos demais itens não foram ditos.",
+  "Bloco: a legenda diz 157 processos administrativos, mas as parcelas (151, 102 e 4) somam 257; provável erro da legenda no total.",
+  "Nomes de medicamentos e números de normas foram normalizados a partir de legenda com erros. Os minutos dos votos são aproximados."
+ ]
+}

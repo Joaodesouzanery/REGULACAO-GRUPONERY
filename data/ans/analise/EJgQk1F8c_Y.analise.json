@@ -1,0 +1,46 @@
+{
+  "meta": {"video_id": "EJgQk1F8c_Y", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "8ª Extraordinária",
+    "data": "2022-04-29",
+    "formato": "reunião transmitida por videoconferência",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido por mandatos.json, não nomeado como presidente na legenda)",
+    "diretores_presentes": ["Paulo Rebello", "Eliane Medeiros", "Maurício Nunes"],
+    "ausentes": [],
+    "observacoes": [
+      "Sessão de cerca de 7 minutos com item único: consolidação de atos normativos da Diretoria de Normas e Habilitação das Operadoras (DIOPE).",
+      "A matéria havia sido retirada da pauta da reunião ordinária anterior (nº 571, segundo leitura da legenda «nº 57 um») por ajustes pedidos por outras diretorias.",
+      "Apresentação técnica do servidor Samir; o presidente cita também a presença do procurador Daniel.",
+      "Alexandre Fioranelli e Jorge Aquino, nomeados em 25/04/2022 segundo mandatos.json, não são chamados a votar nem citados; a legenda não explica o motivo."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1",
+      "ts": "0:00:16",
+      "processo": "",
+      "interessado": "ANS (Diretoria de Normas e Habilitação das Operadoras, DIOPE)",
+      "assunto": "Aprovação das propostas de consolidação de atos normativos de competência da Diretoria de Normas e Habilitação das Operadoras (resoluções normativas, instruções normativas, súmula e RDC 39)",
+      "tema": ["regulação normativa", "consolidação de normas", "normas de operadoras", "contabilização de depósito judicial"],
+      "relator": "Paulo Rebello",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Adota como fundamento o relatório e a fundamentação dos despachos 41 e 42 da área técnica e vota pela aprovação das propostas que consolidam as normas listadas, relendo a lista inteira, inclusive as já aprovadas na reunião ordinária, para não haver prejuízo. Na apresentação, a área técnica informou ter respondido aos questionamentos do diretor Maurício, ter esclarecido na nova versão a contabilização em caso de depósito judicial do valor integral cobrado pela ANS e ter superado a dúvida sobre a inclusão da RDC 39.",
+      "votos": [
+        {"diretor": "Paulo Rebello", "voto": "relator, aprova", "ts": "0:04:14", "justificativa": "Adota o relatório e a fundamentação dos despachos 41 e 42 da área técnica; lê todas as propostas para deixar claro o que já havia sido aprovado e o que estava pendente.", "confianca": "media"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha o relator, pela aprovação", "ts": "0:05:44", "justificativa": "Vota pela aprovação, sem fundamentação adicional captada.", "confianca": "media"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:06:22", "justificativa": "Lembra que levantou pontos sobre algumas normas na última reunião colegiada, em especial os que poderiam implicar alteração de mérito; com as dúvidas respondidas pela equipe técnica, acompanha pela aprovação.", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão e relator não nomeado na legenda; atribuído a Paulo Rebello por mandatos.json (Diretor-Presidente de 12/07/2021 a 21/12/2024), com confiança média. Quem lê o voto conduz a sessão e é tratado por «Presidente».",
+    "Voto de Eliane Medeiros: a legenda só traz «pela aprovação Presidente», seguido de «Obrigado diretora»; atribuído a ela por ser a única diretora chamada; confiança média.",
+    "Unanimidade inferida dos três votos captados; o presidente não a proclama expressamente.",
+    "Lista de normas consolidadas lida em sequência e com siglas distorcidas («s&op», «Heliópolis», «ele op»); os números não foram transcritos item a item por serem incertos. Os números dos despachos (41 e 42) e da RDC 39 vêm da legenda.",
+    "A legenda registra o ano como «2002»; a data 29/04/2022 vem do título do vídeo.",
+    "Número do processo não captado.",
+    "A legenda não informa quais normas já tinham sido aprovadas na reunião ordinária e quais ficaram pendentes.",
+    "Ausência de Alexandre Fioranelli e Jorge Aquino não é declarada na sessão; nenhum voto deles foi captado nem presumido."
+  ]
+}

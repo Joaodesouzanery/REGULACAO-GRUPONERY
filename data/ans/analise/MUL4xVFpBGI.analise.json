@@ -1,0 +1,418 @@
+{
+ "meta": {
+  "video_id": "MUL4xVFpBGI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos coletivos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "503",
+  "data": "2019-03-11",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido por data/ans/mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Rodrigo Aguiar (presença não confirmada pela legenda)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 2 da pauta foi um informe sem deliberação (0:00:42): a chefe de gabinete Lenise Secchin apresentou o projeto de saúde digital do Ministério da Saúde.",
+   "Nenhuma ausência é anunciada; Rodrigo Aguiar tinha mandato na data, mas não é citado.",
+   "O TCAC da Unimed Porto Alegre ficou com pedido de vista."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:19",
+   "processo": "não informado na legenda",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 502ª reunião ordinária da Diretoria Colegiada (26/02/2019)",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "Ata submetida pelo condutor e aprovada sem debate.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:35",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:35",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:00:35",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:00:35",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:40",
+     "justificativa": "«de minha parte também aprovada a ata»; atribuído a quem conduz a sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:05:18",
+   "processo": "não informado na legenda",
+   "interessado": "ANS (Auditoria Interna)",
+   "assunto": "Apreciação do relatório anual de auditoria interna de 2018 (RAINT), para encaminhamento à Controladoria-Geral da União",
+   "tema": [
+    "institucional",
+    "auditoria interna",
+    "governança e controle"
+   ],
+   "relator": "não identificado",
+   "resultado": "apreciado (o condutor esclarece que a Diretoria não aprova o relatório, apenas aprecia)",
+   "resumo_voto": "O auditor-chefe, chamado de Dr. Carlos, apresentou estrutura, atuação, recomendações pendentes, benefícios financeiros e autoavaliação de maturidade em nível intermediário (integrado). Informou que os itens previstos no plano anual foram cumpridos. Não houve questionamentos.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:11:50",
+     "justificativa": "Ouvem-se manifestações de «apreciado» sem identificação de quem fala; nenhuma objeção captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:11:50",
+     "justificativa": "Ouvem-se manifestações de «apreciado» sem identificação de quem fala; nenhuma objeção captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:11:50",
+     "justificativa": "Ouvem-se manifestações de «apreciado» sem identificação de quem fala; nenhuma objeção captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:11:50",
+     "justificativa": "Ouvem-se manifestações de «apreciado» sem identificação de quem fala; nenhuma objeção captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia o relatório",
+     "ts": "0:11:59",
+     "justificativa": "«de minha parte também apreciado»; atribuído a quem conduz a sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:12:06",
+   "processo": "não informado na legenda",
+   "interessado": "Unimed Porto Alegre",
+   "assunto": "Declaração de cumprimento de Termo de Compromisso de Ajuste de Conduta (TCAC) firmado entre a ANS e a Unimed Porto Alegre, sobre cláusulas contratuais em desacordo com a regulação",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso de ajuste de conduta",
+    "contratos de planos de saúde"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "pedido de vista (Paulo Rebello)",
+   "resumo_voto": "A área técnica informou que a operadora alterou todas as cláusulas irregulares, comunicou contratantes e beneficiários, cumpriu as obrigações extras e o fez de forma tempestiva. A relatora votou de acordo com a área técnica. O Diretor de Gestão pediu vista para consultar a procuradoria sobre a necessidade de levar à Diretoria Colegiada a reconsideração parcial da multa feita depois da aprovação da minuta. A relatora contestou a dúvida, mas não se opôs à vista, e pediu que a ata indicasse o autor do pedido.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, declara cumprido o TCAC",
+     "ts": "0:13:32",
+     "justificativa": "Acompanha a área técnica. Sustenta que a reconsideração em primeira instância é competência legal sua, que os sancionadores só param com a assinatura do termo e que voltar à mesa a cada mudança de valor inviabilizaria os TCACs.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "pede vista",
+     "ts": "0:17:08",
+     "justificativa": "Entende que o acolhimento parcial da reconsideração, posterior à aprovação da minuta pela Diretoria Colegiada, deveria ser submetido a ela. Aguarda resposta da procuradoria sobre questão igual em outro TCAC (Odontoprev) e quer evitar divergência de entendimento.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:20:51",
+     "justificativa": "Item suspenso por pedido de vista; nenhum voto deste diretor captado.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:20:51",
+     "justificativa": "Item suspenso por pedido de vista; nenhum voto deste diretor captado.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "0:20:51",
+     "justificativa": "Item suspenso por pedido de vista; nenhum voto deste diretor captado.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:20:56",
+   "processo": "não informado na legenda",
+   "interessado": "Club Care (administradora de benefícios; grafia da legenda)",
+   "assunto": "Celebração de termo de compromisso para envio trimestral do número de vidas administradas, para fins de ações fiscalizatórias",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "Termo de compromisso com base em instrução normativa de 2016; segundo a área técnica, seria o 38º do tipo. Condução pela assinatura.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova a celebração",
+     "ts": "0:21:36",
+     "justificativa": "Conduz pela assinatura do termo após a exposição da área técnica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:21:46",
+     "justificativa": "Perguntado pelo nome, consta a resposta «sem questionamento»; a aprovação seguinte não é individualizada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:21:58",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:21:58",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:22:01",
+     "justificativa": "«aprovado de minha parte também»; atribuído a quem conduz a sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:22:04",
+   "processo": "não informado na legenda",
+   "interessado": "Administradora de benefícios sem registro na ANS (nome incerto: a legenda traz «BP», «aarp» e «abcp»)",
+   "assunto": "Celebração de Termo de Compromisso de Ajuste de Conduta (TCAC) com empresa que atuava como administradora de benefícios sem autorização de funcionamento",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso de ajuste de conduta",
+    "administradora de benefícios",
+    "autorização de funcionamento"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado com ajustes de redação nas cláusulas terceira e sexta e com a cláusula quinta mantida, mas limitada a informação única aos beneficiários",
+   "resumo_voto": "A empresa se compromete a buscar a regularização, sem novos contratos nem novos titulares até obter a autorização, e a cumprir depois exigências econômico-financeiras. Leandro Fonseca propôs nova redação para as cláusulas terceira e sexta, aceita pela relatora, e a supressão da cláusula quinta (discriminação da taxa de administração nos boletos). A relatora e Rogério Scarabel defenderam manter a quinta. O consenso foi mantê-la com informação prestada uma única vez, nos moldes da cláusula sexta; a versão final das três cláusulas circularia entre os diretores.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova o TCAC com ajustes; mantém a cláusula quinta, limitada a uma única informação",
+     "ts": "0:24:19",
+     "justificativa": "A empresa atuava à margem da regulação e por isso pode receber tratamento mais severo; aceita as novas redações das cláusulas terceira e sexta e propõe que a informação ao beneficiário seja feita uma vez, para não ser excessiva.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova com ajustes; diverge quanto à cláusula quinta (propõe suprimir) e adere à solução de consenso",
+     "ts": "0:34:04",
+     "justificativa": "A RN 171 trata de reajuste e não de informação mensal; a obrigação caberia às operadoras; exigir de uma só administradora fere a isonomia e impõe desvantagem competitiva. Nas cláusulas terceira e sexta, busca clareza sobre a vedação de expansão e uma data de corte para fiscalizar.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora na manutenção da cláusula quinta",
+     "ts": "0:47:13",
+     "justificativa": "O TCAC é instrumento particular, aceito pela outra parte e sem efeito sobre terceiros; a isonomia e a transparência ao beneficiário merecem discussão, inclusive sobre a interrupção posterior da informação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:51:17",
+     "justificativa": "O condutor cita «Dr. Paulo» ao colher o consenso, e ouve-se «de acordo», mas a legenda não permite dizer quem o disse.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:51:17",
+     "justificativa": "Ouvem-se manifestações de «de acordo» sem identificação de quem fala; nenhuma fala atribuível a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:51:44",
+   "processo": "não informado na legenda",
+   "interessado": "Defensoria Pública do Estado do Rio de Janeiro",
+   "assunto": "Termo aditivo ao acordo de cooperação técnica entre a ANS e a Defensoria Pública do Estado do Rio de Janeiro",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "A relatora propôs o aditivo antes do vencimento do acordo, para que a parceria não se interrompa.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova o aditivo",
+     "ts": "0:52:10",
+     "justificativa": "A Defensoria é uma das grandes parceiras da ANS e leva o tema a sério; convém renovar antes do vencimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:52:19",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:52:19",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:52:19",
+     "justificativa": "Ouvem-se manifestações curtas de aprovação sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:52:25",
+     "justificativa": "«aprovado de minha parte também»; atribuído a quem conduz a sessão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:52:39",
+   "processo": "não informado na legenda",
+   "interessado": "Operadoras de planos de saúde (diversas, não nomeadas)",
+   "assunto": "Julgamento em bloco de 307 processos: 263 administrativos sancionadores, 26 de ressarcimento ao SUS, 8 de taxa de saúde suplementar e 10 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "processo administrativo sancionador",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos de cada diretor",
+   "resumo_voto": "Bloco submetido pelo condutor e aprovado sem leitura individual, após a retirada de dois processos sancionadores. Há ressalvas de impedimento, sem indicação dos processos afetados.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:53:27",
+     "justificativa": "Ouvem-se aprovações com ressalva de impedimento, sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:53:27",
+     "justificativa": "Ouvem-se aprovações com ressalva de impedimento, sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:53:27",
+     "justificativa": "Ouvem-se aprovações com ressalva de impedimento, sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:53:27",
+     "justificativa": "Ouvem-se aprovações com ressalva de impedimento, sem identificação de quem fala; nenhuma divergência captada.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:53:37",
+     "justificativa": "«de minha parte também aprovados»; atribuído a quem conduz a sessão",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "8-r1",
+   "ts": "0:52:51",
+   "processo": "33910.027... (número incompleto na legenda)",
+   "assunto": "Processo administrativo sancionador retirado do bloco; motivo não informado"
+  },
+  {
+   "id": "8-r2",
+   "ts": "0:52:58",
+   "processo": "«33910 0223 23/2017 tr05» (como na legenda; número incerto)",
+   "assunto": "Processo administrativo sancionador retirado do bloco; motivo não informado"
+  }
+ ],
+ "limites_da_analise": [
+  "O condutor é tratado por «Dr. Leandro»; a condição de Presidente interino vem de data/ans/mandatos.json. Seus votos finais foram atribuídos por inferência, com confiança média.",
+  "As votações são coletivas e sem nomes. Votos não individualizados estão como «não captado», o que não indica abstenção nem divergência.",
+  "Presença de Rodrigo Aguiar não confirmada: ele não é citado, e na aprovação da ata ouvem-se cerca de quatro manifestações para cinco diretores com mandato.",
+  "O pedido de vista foi atribuído a Paulo Rebello porque Simone Freire diz que o autor é o Diretor de Gestão, cargo dele segundo data/ans/mandatos.json; o nome não é dito nesse trecho.",
+  "No item 6, a fala atribuída a Rogério Scarabel (0:47:13) não é nomeada; a inferência vem da menção seguinte de Simone Freire ao mesmo argumento. A sugestão de avisar antes os beneficiários (cerca de 0:44:02) não tem autor identificado e não foi acolhida.",
+  "Nomes incertos: Club Care e a empresa do item 6. Números de processo quase nunca são ditos; os dos retirados estão truncados.",
+  "A numeração dos itens segue a ordem da pauta; só o item 6 é anunciado pelo número. O total de 307 processos é soma das quatro parcelas ditas."
+ ]
+}

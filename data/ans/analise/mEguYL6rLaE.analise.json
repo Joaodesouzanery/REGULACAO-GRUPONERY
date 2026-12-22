@@ -1,0 +1,633 @@
+{
+ "meta": {
+  "video_id": "mEguYL6rLaE",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "575",
+  "data": "2022-07-18",
+  "formato": "videoconferência (inferido: participantes compartilham tela)",
+  "presidente_da_sessao": "Maurício Nunes (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Maurício Nunes",
+   "Eliane Medeiros",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [
+   "Paulo Rebello (férias)"
+  ],
+  "observacoes": [
+   "Maurício Nunes informou conduzir a sessão como diretor-presidente substituto, por férias do titular.",
+   "As apresentações técnicas foram feitas por Marli (DIPRO), Alexandre Fiori e Samira (DIOPE; nome conforme a legenda) e Vinícius Mariz (DIFIS). Alexandre Fiori não é o diretor Alexandre Fioranelli."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:03:27",
+   "processo": "não informado",
+   "interessado": "Diretoria Colegiada",
+   "assunto": "Aprovação das minutas de ata da reunião ordinária realizada em 24/06/2022 (574ª, número truncado na legenda) e da 14ª e da 15ª reuniões extraordinárias",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "não se aplica",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Minutas das três atas aprovadas sem observações.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:04:11",
+     "justificativa": "Sem observação, pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:04:16",
+     "justificativa": "De acordo; chamado pelo presidente logo antes (legenda: «Presidente Fiore»).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:04:24",
+     "justificativa": "«Também pela aprovação»; falante inferido por exclusão.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:04:32",
+     "justificativa": "Da sua parte também vota pela aprovação das três atas.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:04:37",
+   "processo": "não informado (a legenda traz «C 24 22 3376», truncado)",
+   "interessado": "DIPRO",
+   "assunto": "Extrapauta: proposta de resolução normativa sobre o rito processual de atualização do Rol de Procedimentos e Eventos em Saúde, em cumprimento à Lei 14.307/2022, com revogação das RN 470/2021 e 474/2021; dispensa de AIR e autorização de consulta pública",
+   "tema": [
+    "rol de procedimentos",
+    "regulação normativa (resolução normativa)",
+    "consulta pública",
+    "análise de impacto regulatório"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "apreciado e aceito, segundo a proclamação («a matéria também está apreciada»); votos de dois diretores não captados",
+   "unanime": null,
+   "resumo_voto": "O relator votou pela aprovação da nota técnica nº 20 e pela apreciação da proposta de RN, com dispensa de AIR, autorização de consulta pública e exclusão do prazo de sete dias previsto na RN 242/2010. Segundo a apresentação da servidora Marli, a submissão, a análise e a decisão passam a ser contínuas; prazos de 180 dias prorrogáveis por 90 e, para câncer, 120 mais 60; tecnologias recomendadas pela Conitec entram no rol em 60 dias.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:13:52",
+     "justificativa": "Diante da apresentação técnica, vota pela nota técnica nº 20, pela proposta de RN, pela dispensa de AIR e pela realização de consulta pública.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:15:02",
+     "justificativa": "Parabeniza a apresentação de Marli e acompanha. Falante inferido pela ordem de votação (antes de Aquino ser chamado).",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:15:06",
+     "justificativa": "Chamado a votar; a legenda só registra «quero agradecer», sem o voto e sem certeza de quem fala.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "0:15:22",
+     "justificativa": "Proclama «a matéria também está apreciada»; voto próprio não aparece na legenda.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:15:26",
+   "processo": "não informado",
+   "interessado": "DIOPE",
+   "assunto": "Proposta de resolução normativa que consolida as normas de provisões técnicas (RN 393, 442 e 476), com remessa posterior à Procuradoria Federal junto à ANS, e aprovação do relatório da Consulta Pública 93",
+   "tema": [
+    "provisões técnicas / garantias financeiras",
+    "regulação normativa (resolução normativa)",
+    "consulta pública",
+    "operadoras de planos de saúde"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado",
+   "unanime": null,
+   "resumo_voto": "Consolidação decorrente do Decreto 10.139, com incorporação ao texto de alterações já deliberadas pela Diretoria: cálculo do fator da provisão de insuficiência de contribuições com dados de 12 ou 24 meses, o que for menor, e reescalonamento da PEONA SUS até o fim de 2022. A Consulta Pública 93 (21/02 a 07/04/2022) recebeu 37 contribuições, segundo a legenda. Apresentação técnica de Alexandre Fiori.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator (voto oral não captado)",
+     "ts": "0:16:21",
+     "justificativa": "Apresenta a proposta por meio da equipe da DIOPE; a legenda não registra a leitura do voto.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:23:08",
+     "justificativa": "Acompanha. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:23:21",
+     "justificativa": "Parabeniza a apresentação e o trabalho da equipe de Jorge Aquino. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:23:31",
+     "justificativa": "Agradece a Alexandre Fiori e à equipe da DIOPE; da sua parte também, e proclama aprovado o relatório da consulta pública.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:23:43",
+   "processo": "não informado",
+   "interessado": "DIOPE / PREVIC",
+   "assunto": "Proposta de resolução normativa conjunta ANS/PREVIC sobre a execução das atribuições legais das duas entidades quanto a planos privados de assistência à saúde operados por entidades fechadas de previdência complementar",
+   "tema": [
+    "regulação normativa (resolução conjunta)",
+    "entidades fechadas de previdência complementar / autogestão",
+    "revisão do estoque regulatório"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado",
+   "unanime": null,
+   "resumo_voto": "A norma substitui a instrução normativa conjunta nº 1 SPC/ANS de 2008. Por orientação da Procuradoria, não há mudança de mérito na cooperação: apenas técnica legislativa e atualização de referências, com a PREVIC no lugar da antiga Secretaria de Previdência Complementar. O início de vigência será ajustado à data de assinatura.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator (voto oral não captado)",
+     "ts": "0:24:22",
+     "justificativa": "Apresenta a proposta por meio da equipe da DIOPE; a legenda não registra a leitura do voto.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:28:24",
+     "justificativa": "Agradece a apresentação e vota com o relator. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:28:32",
+     "justificativa": "«Eu também voto com o relator». Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:28:44",
+     "justificativa": "Da sua parte também; proclama a matéria aprovada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:28:48",
+   "processo": "não informado (relatório nº 661, ano incerto na legenda)",
+   "interessado": "DIPRO / DIDES",
+   "assunto": "Proposta de alteração dos indicadores do mapeamento do risco assistencial e respectivas fichas técnicas (RN 479 e IN 58 da DIPRO); retorno após pedido de vista",
+   "tema": [
+    "mapeamento do risco assistencial",
+    "qualificação de operadoras",
+    "atenção primária à saúde",
+    "regulação normativa"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado nos termos do voto-vista, pelos votos captados (proclamação não captada)",
+   "unanime": true,
+   "resumo_voto": "Maurício Nunes, em voto complementar após vista, destacou a importância de reuniões técnicas entre as duas diretorias para uma proposta conjunta que aproxime o mapeamento do risco assistencial dos indicadores de qualificação de operadoras. Os demais acompanharam.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "voto-vista: propõe reuniões técnicas entre DIPRO e DIDES para proposta conjunta de indicadores",
+     "ts": "0:29:14",
+     "justificativa": "A proposta conjunta pode dar convergência entre o mapeamento do risco assistencial e a qualificação de operadoras, estimulando boas práticas de gestão assistencial, como a atenção primária à saúde.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:30:40",
+     "justificativa": "Acompanha. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:30:48",
+     "justificativa": "Em nome da DIPRO, aceita a sugestão e fará reuniões para melhorar os indicadores.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o voto-vista",
+     "ts": "0:31:01",
+     "justificativa": "De acordo com o voto do presidente, no esforço de integração permanente. Falante inferido por exclusão.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:31:13",
+   "processo": "não informado",
+   "interessado": "Tribunal de Justiça do Estado de Mato Grosso",
+   "assunto": "Celebração de acordo de cooperação técnica com o Tribunal de Justiça de Mato Grosso no programa Parceiros da Cidadania",
+   "tema": [
+    "acordo de cooperação técnica",
+    "programa Parceiros da Cidadania",
+    "fiscalização",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "voto da relatora pela aprovação, com um acompanhamento captado; proclamação não captada",
+   "unanime": null,
+   "resumo_voto": "Acordo com vigência de 36 meses, sem transferência de recursos financeiros, para aprimorar a comunicação e o intercâmbio de informações técnicas sobre a saúde suplementar.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:32:22",
+     "justificativa": "O acordo estreita laços e aprimora canais de comunicação; não há transferência de recursos e o tribunal manifestou-se favorável.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:32:49",
+     "justificativa": "Acompanha o voto da doutora Eliane. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:32:49",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "0:32:49",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:33:27",
+   "processo": "não informado",
+   "interessado": "Defensoria Pública do Estado de São Paulo",
+   "assunto": "Celebração de novo acordo de cooperação técnica com a Defensoria Pública do Estado de São Paulo no programa Parceiros da Cidadania",
+   "tema": [
+    "acordo de cooperação técnica",
+    "programa Parceiros da Cidadania",
+    "fiscalização",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "unanime": null,
+   "resumo_voto": "A parceria anterior começou em outubro de 2017 e chegou ao limite de 60 meses, daí novo acordo em vez de prorrogação; vigência de 36 meses, sem transferência de recursos.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:34:01",
+     "justificativa": "Novo acordo necessário porque o anterior atingiu o limite de 60 meses; sem transferência de recursos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:34:19",
+     "justificativa": "De acordo com a doutora Eliane. Falante inferido: fala antes de Aquino ser chamado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:34:24",
+     "justificativa": "Chamado a votar (legenda: «Joaquina»); o voto não aparece na legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha a relatora",
+     "ts": "0:34:33",
+     "justificativa": "Da sua parte também; proclama a matéria aprovada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:34:41",
+   "processo": "não informado",
+   "interessado": "Procon Carioca",
+   "assunto": "Celebração de acordo de cooperação técnica com o Procon Carioca no programa Parceiros da Cidadania",
+   "tema": [
+    "acordo de cooperação técnica",
+    "programa Parceiros da Cidadania",
+    "fiscalização",
+    "institucional",
+    "defesa do consumidor"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "unanime": null,
+   "resumo_voto": "Acordo com vigência de 24 meses, sem transferência de recursos financeiros, a partir de interesse manifestado pelo Procon Carioca.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:35:17",
+     "justificativa": "Registra satisfação com o empenho da equipe da DIFIS em manter um fórum permanente de colaboração sobre a saúde suplementar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:35:57",
+     "justificativa": "Elogia o esforço e o trabalho de Eliane e do time. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:36:02",
+     "justificativa": "Pode ser dele o trecho «parabenizar mais uma vez»; voto não identificável na legenda.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha a relatora",
+     "ts": "0:36:14",
+     "justificativa": "Da sua parte também; proclama a matéria aprovada.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:36:18",
+   "processo": "número truncado na legenda («19862/2018 54»)",
+   "interessado": "Santa Rita Sistemas de Saúde Ltda.",
+   "assunto": "Declaração de cumprimento ou descumprimento do TCAC nº 005/2021, relativo ao envio irregular de dados TISS (troca de informações na saúde suplementar)",
+   "tema": [
+    "TCAC (termo de compromisso de ajustamento de conduta)",
+    "fiscalização e sanções",
+    "envio de informações (TISS)",
+    "multa"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "voto da relatora pelo descumprimento da cláusula terceira; votos dos demais e proclamação não captados",
+   "unanime": null,
+   "resumo_voto": "A operadora cumpriu a cláusula quarta e descumpriu a terceira, por não enviar os dados ao longo da vigência. Consequências: revogação da suspensão dos autos, multa total de 12.320 (valor conforme a legenda) e vedação de novo TCAC por dois anos a contar de 17/04/2022.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, declara cumprida a cláusula quarta e descumprida a terceira, com multa",
+     "ts": "0:38:38",
+     "justificativa": "A área técnica constatou que os dados necessários não foram enviados durante a vigência do termo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "não captado",
+     "ts": "0:39:16",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:39:16",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "0:39:16",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:39:40",
+   "processo": "não informado",
+   "interessado": "Associação de Seguridade Social dos Servidores Públicos Nacionais (sigla incerta; legenda: «a cena»)",
+   "assunto": "Declaração de descumprimento do TCAC nº 004/2020, pelo qual a associação se obrigou a deixar de operar plano de saúde sem autorização de funcionamento",
+   "tema": [
+    "TCAC (termo de compromisso de ajustamento de conduta)",
+    "fiscalização e sanções",
+    "operação sem autorização de funcionamento",
+    "multa"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "voto da relatora pelo descumprimento da cláusula quarta; votos dos demais e proclamação não captados",
+   "unanime": null,
+   "resumo_voto": "Cumpridas as cláusulas terceira, quinta, sexta e sétima; descumprida a quarta, porque a alteração do estatuto não foi feita no prazo de 60 dias. Consequências: revogação da suspensão dos autos, multa total de 40 mil reais e vedação de novo TCAC por dois anos.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, declara descumprida a cláusula quarta, com multa",
+     "ts": "0:41:54",
+     "justificativa": "A alteração estatutária que excluiria a atuação na saúde suplementar não foi promovida no prazo regular.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "não captado",
+     "ts": "0:42:29",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:42:29",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "0:42:29",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:43:34",
+   "processo": "não informado",
+   "interessado": "Backup Corretora de Seguros Ltda.",
+   "assunto": "Declaração de cumprimento do TCAC nº 001/2021, pelo qual a empresa se obrigou a deixar de atuar sem autorização de funcionamento",
+   "tema": [
+    "TCAC (termo de compromisso de ajustamento de conduta)",
+    "fiscalização e sanções",
+    "administradora de benefícios",
+    "operação sem autorização de funcionamento"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado conforme o voto da relatora, pelos votos captados (proclamação não captada)",
+   "unanime": true,
+   "resumo_voto": "Obrigações cumpridas integralmente: a empresa cessou as operações de forma ordenada e não atua mais como administradora de benefícios. Extinção dos autos objeto do termo.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, declara cumprimento integral",
+     "ts": "0:45:13",
+     "justificativa": "A compromissária prestou os esclarecimentos no prazo e a contento e encerrou as operações de forma ordenada.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:45:31",
+     "justificativa": "De acordo com a relatora. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha a relatora",
+     "ts": "0:45:37",
+     "justificativa": "Também acompanha. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha a relatora",
+     "ts": "0:45:41",
+     "justificativa": "Também acompanha o voto da relatora. Falante inferido: vota por último.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:45:56",
+   "processo": "006479/2022-06 (prefixo não captado; número conforme a legenda)",
+   "interessado": "Hospital de Caridade São Vicente de Paulo",
+   "assunto": "Celebração de TCAC para corrigir o envio irregular de dados ao Sistema de Informações de Beneficiários (SIB)",
+   "tema": [
+    "TCAC (termo de compromisso de ajustamento de conduta)",
+    "fiscalização e sanções",
+    "envio de informações (SIB)"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "voto da relatora pela aprovação, com um acompanhamento captado; proclamação não captada",
+   "unanime": null,
+   "resumo_voto": "Minuta padrão, com manifestação favorável da Procuradoria Federal e recomendações pontuais acolhidas pela DIFIS.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:47:41",
+     "justificativa": "A Procuradoria foi favorável e todas as recomendações pontuais foram acolhidas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "0:47:59",
+     "justificativa": "De acordo com a relatoria. Falante inferido pela ordem de votação.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "não captado",
+     "ts": "0:47:59",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "0:47:59",
+     "justificativa": "A legenda não registra a manifestação deste diretor no item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:48:10",
+   "processo": "bloco de processos (números não lidos)",
+   "interessado": "diversos",
+   "assunto": "Julgamento em bloco: 105 processos sancionadores, 420 processos de espécie não captada, 2 de doença ou lesão preexistente e 2 de parcelamento",
+   "tema": [
+    "processos em bloco",
+    "fiscalização e sanções",
+    "doença ou lesão preexistente",
+    "parcelamento"
+   ],
+   "relator": "diversos (não informados)",
+   "resultado": "julgado em bloco conforme os relatores, pelos votos captados (proclamação não captada)",
+   "unanime": null,
+   "resumo_voto": "Dois diretores acompanharam os relatores, ressalvados os processos em que tenham impedimento ou conflito de interesse. Os números do bloco vêm da legenda.",
+   "votos": [
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator, salvo impedimento",
+     "ts": "0:48:43",
+     "justificativa": "Ressalva os processos em que tenha qualquer tipo de impedimento.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "não identificado",
+     "voto": "acompanha o relator, salvo impedimento",
+     "ts": "0:48:54",
+     "justificativa": "Ressalva os processos em que haja impedimento ou conflito de interesse.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem identificação de falantes e com lacunas: muitos votos de acompanhamento foram atribuídos pela ordem de votação (Eliane Medeiros, Alexandre Fioranelli, Jorge Aquino e, por último, Maurício Nunes), com confiança media ou baixa.",
+  "Votos que a legenda não registra estão como «não captado», sem presunção de acompanhamento: itens 2, 6, 7, 8, 9, 10 e 12. No item 13 os dois votantes não foram identificados e os outros dois votos não aparecem.",
+  "Nos itens 3 e 4 a leitura do voto do relator Jorge Aquino não foi captada; só a apresentação da equipe.",
+  "Nos itens 5, 6, 9, 10, 11, 12 e 13 a proclamação do resultado não aparece na legenda.",
+  "Presidente da sessão não se nomeia: é chamado de «Maurício» no item 2 e consta em mandatos.json como Diretor-Presidente Substituto. O ausente Paulo Rebello foi inferido do cargo.",
+  "Item 5: relator original não informado; a fala «em nome da DIPRO» sugere que a proposta era da diretoria de Alexandre Fioranelli.",
+  "A data 2022-07-18 é a do envio do vídeo; a data da sessão não é dita na legenda. O número da reunião vem do título.",
+  "Números de processo, valores de multa e nomes de interessados vêm da legenda automática e podem conter erro."
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "meta": {"video_id": "i6Jxq11bWkQ", "fonte": "legenda automática do YouTube; falantes inferidos pela ordem de chamada; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "20ª Extraordinária", "data": "2022-09-30", "formato": "extraordinária, transmitida por vídeo",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": ["Paulo Rebello", "Eliane Medeiros", "Maurício Nunes", "Jorge Aquino", "Alexandre Fioranelli"],
+  "ausentes": [],
+  "observacoes": ["Pauta de três itens, todos da DIPRO e relatados por Alexandre Fioranelli, sobre atualização do rol de procedimentos e eventos em saúde.", "Apresentações técnicas de Carlos (item 1) e Marli (itens 2 e 3), servidores citados só pelo primeiro nome.", "Nenhuma divergência ou pedido de vista captado na legenda."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:04:51", "processo": "", "interessado": "DIPRO/ANS",
+   "assunto": "Recomendação final e proposta de resolução normativa para incluir no rol o transplante hepático (UAT 22) e o regorafenibe para câncer colorretal avançado ou metastático (UAT 47), após a Consulta Pública nº 100/2022",
+   "tema": ["rol de procedimentos", "incorporação de tecnologias", "regulação normativa", "consulta pública", "transplante", "oncologia"],
+   "relator": "Alexandre Fioranelli", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe integralmente a Nota Técnica nº 27/2022: aprecia o relatório da Consulta Pública nº 100 (3 a 22 de agosto de 2022) e os relatórios finais da Cosaúde e aprova a resolução normativa que atualiza o rol. Segundo a área técnica, estudos observacionais apontam benefício do transplante hepático na sobrevida, e o regorafenibe promove ganho de sobrevida global e livre de progressão, com eventos adversos manejáveis. A proposta técnica também cria dois procedimentos de acompanhamento clínico do transplante hepático e estende ao fígado os testes de citomegalovírus e vírus Epstein-Barr após transplante.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:16:41", "justificativa": "acolhe integralmente a Nota Técnica nº 27/2022; destaca a busca de eficácia e segurança para os pacientes no processo do rol", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:17:40", "justificativa": "acompanha integralmente; elogia a equipe pelo cuidado com o beneficiário da saúde suplementar", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:18:31", "justificativa": "acompanha na integralidade; sugere divulgar material que oriente o beneficiário sobre o fluxo da fila única de transplantes", "confianca": "alta"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:20:45", "justificativa": "como médico e ex-coordenador de central de transplante, ressalta que não há terapia substitutiva para a função hepática e que o monitoramento de infecções virais oportunistas passa a ter cobertura; declara o item «aprovado com louvor»", "tom": "elogioso", "confianca": "alta"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:21:28", "justificativa": "acompanha integralmente; considera a incorporação um avanço e informa que a divulgação do fluxo da fila já foi tratada com a comunicação", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:21:39", "processo": "", "interessado": "DIPRO/ANS",
+   "assunto": "Recomendação preliminar favorável e abertura de consulta pública por 20 dias para incluir no rol o certolizumabe pegol para psoríase em placas moderada a grave em adultos",
+   "tema": ["rol de procedimentos", "incorporação de tecnologias", "regulação normativa", "consulta pública", "dispensa de AIR"],
+   "relator": "Alexandre Fioranelli", "resultado": "aprovado (sem divergência captada; votos de Maurício Nunes e Jorge Aquino não captados)",
+   "resumo_voto": "Acolhe integralmente a Nota Técnica nº 26/2022; aprecia a proposta de resolução que altera a RN 465/2021; dispensa a AIR com base no art. 4º do Decreto 10.411; autoriza consulta pública de 5 a 24 de outubro de 2022; e exclui o prazo de sete dias da RN 242/2010. A área técnica esclareceu que outra tecnologia, para dermatite atópica grave, não vai à consulta de outubro porque a discussão interna ainda será aprofundada, com prazo até março de 2023.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova a consulta pública", "ts": "0:25:16", "justificativa": "acolhe integralmente a Nota Técnica nº 26/2022, com dispensa de AIR e consulta pública de 20 dias", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:26:25", "justificativa": "acompanha integralmente", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "não captado", "ts": "0:26:33", "justificativa": "chamado a votar; a legenda registra só «agradecer»", "confianca": "baixa"},
+    {"diretor": "Jorge Aquino", "voto": "não captado", "ts": "0:26:47", "justificativa": "a legenda não registra a fala; minuto aproximado", "confianca": "baixa"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:26:50", "justificativa": "acompanha integralmente o voto do relator", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:27:00", "processo": "", "interessado": "DIPRO/ANS",
+   "assunto": "Inclusão no rol de tecnologias recomendadas pela Conitec e incorporadas ao SUS (7 de maio a 22 de agosto de 2022): novo procedimento «terapia medicamentosa injetável ambulatorial», com diretriz de utilização para quatro medicamentos",
+   "tema": ["rol de procedimentos", "incorporação de tecnologias", "Conitec / SUS", "regulação normativa", "dispensa de AIR"],
+   "relator": "Alexandre Fioranelli", "resultado": "aprovado (sem divergência captada; voto de Maurício Nunes não captado)",
+   "resumo_voto": "Acolhe a nota técnica da área (nº 17 na legenda) e aprova a resolução que atualiza os Anexos I e II da RN 465/2021 para cobertura ambulatorial de voriconazol (aspergilose invasiva), anfotericina B (mucormicose rino-órbito-cerebral), isavuconazol (consolidação em mucormicose) e anidulafungina (candidemia e outras candidíases invasivas). Dispensa AIR, análise de impacto orçamentário e participação social, pois o § 10 do art. 10 da Lei 9.656/1998, inserido pela Lei 14.307/2022, determina a incorporação em até 60 dias. Não incorpora as demais tecnologias: segundo a área técnica, são de uso domiciliar, excluído por lei, ou já têm cobertura no rol.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:34:48", "justificativa": "incorporação decorre de comando legal (§ 10 do art. 10 da Lei 9.656/1998), sem alternativa regulatória, o que dispensa AIR, impacto orçamentário e participação social", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:37:28", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "não captado", "ts": "0:37:32", "justificativa": "a legenda não registra a fala entre os votos de Eliane Medeiros e Jorge Aquino; minuto aproximado", "confianca": "baixa"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:37:44", "justificativa": "a legenda capta só o trecho final, «da integralidade»", "confianca": "media"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:37:52", "justificativa": "acompanha o voto do relator na integralidade", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na legenda; atribuído a Paulo Rebello, Diretor-Presidente na data segundo data/ans/mandatos.json (confiança media).",
+  "Votos não captados: Maurício Nunes e Jorge Aquino no item 2; Maurício Nunes no item 3. Não foram presumidos, embora o presidente tenha dado sequência à pauta sem registrar divergência.",
+  "No item 3, o voto de Jorge Aquino foi captado só em parte.",
+  "A data vem dos metadados do vídeo (data de publicação); a legenda da abertura omite o dia e registra apenas setembro de 2022.",
+  "Os números de processo não são ditos de forma inteligível.",
+  "Nomes de medicamentos foram reconstituídos da legenda pela indicação clínica (regorafenibe, certolizumabe pegol, anfotericina B, isavuconazol, anidulafungina); a formulação da anfotericina B está ilegível.",
+  "No item 2, o relator cita o número 48, provavelmente a unidade de análise técnica, mas a legenda diz nota técnica; no item 3, o número 17 da nota técnica vem só da legenda. Conferir na ata.",
+  "O período do item 3 aparece truncado na fala do relator; adotado o da apresentação técnica (7 de maio a 22 de agosto)."
+ ]
+}

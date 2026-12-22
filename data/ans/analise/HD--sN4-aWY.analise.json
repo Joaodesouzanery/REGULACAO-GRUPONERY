@@ -1,0 +1,36 @@
+{
+ "meta": {"video_id": "HD--sN4-aWY", "fonte": "legenda automática do YouTube; falantes inferidos pela condução da sessão; ts = tempo do vídeo", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "10ª Extraordinária", "data": "2020-05-14", "formato": "videoconferência (inferido do áudio: microfones a desbloquear)",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": ["Rogério Scarabel", "Bruno Rodrigues", "Paulo Rebello", "Rodrigo Aguiar", "Simone Freire"],
+  "ausentes": [],
+  "observacoes": ["Reunião de item único, com cerca de 28 minutos.", "A matéria foi apenas APRECIADA (não aprovada): o texto segue para ajustes e para análise da Procuradoria Federal, com aprovação posterior.", "Apresentação técnica feita por Teófilo (sobrenome e cargo não ditos na legenda)."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:00:02",
+   "processo": "33910.009636/2020-65", "interessado": "ANS (proposta da área técnica; setor de operadoras de planos de saúde)",
+   "assunto": "Apreciação de proposta de resolução normativa para incorporar extraordinariamente ao Rol de Procedimentos e Eventos em Saúde a cobertura obrigatória e a utilização de testes diagnósticos ligados à infecção pelo coronavírus (SARS-CoV-2 / Covid-19)",
+   "tema": ["rol de procedimentos", "regulação normativa (resolução)", "cobertura assistencial", "Covid-19"],
+   "relator": "Rogério Scarabel", "resultado": "apreciada por unanimidade; segue para ajustes e análise da Procuradoria antes da aprovação", "unanime": true,
+   "resumo_voto": "Proposta de alterar a diretriz de utilização do dímero D, já no rol, e de incluir procalcitonina, pesquisa rápida e PCR em tempo real para outro vírus (nome ilegível na legenda) e para vírus sincicial respiratório, em pacientes graves com quadro suspeito ou confirmado de Covid-19. No debate, os diretores discutiram se a incorporação seria temporária; por sugestão de Rodrigo Aguiar, a manutenção ou retirada dos exames será decidida junto com a atualização ordinária do rol, sem prazo fixo. Também se pediu deixar mais claras as segmentações de cobertura e o conceito de unidade de emergência. A minuta vai à Procuradoria Federal, com pedido de rapidez.",
+   "votos": [
+    {"diretor": "Rogério Scarabel", "voto": "relator, voto condutor pela apreciação da proposta", "categoria": "relator", "ts": "0:25:49", "justificativa": "Incorporação extraordinária, como a do teste de Covid, com análise posterior de impacto e da permanência no rol; aceita vincular a decisão à atualização ordinária; elogia a equipe técnica e pede à Procuradoria análise rápida.", "confianca": "media"},
+    {"diretor": "Bruno Rodrigues", "voto": "acompanha, apreciada", "categoria": "acompanha", "ts": "0:25:22", "justificativa": "Sem ressalvas; após a apresentação disse manter sua posição.", "confianca": "media"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha, apreciada", "categoria": "acompanha", "ts": "0:25:27", "justificativa": "Parabeniza o trabalho; no debate perguntou se a incorporação valeria só durante a pandemia e por que outros exames citados na nota não foram incluídos.", "confianca": "alta"},
+    {"diretor": "Rodrigo Aguiar", "voto": "acompanha, aprecia a matéria com sugestões", "categoria": "acompanha", "ts": "0:25:33", "justificativa": "Sugeriu reavaliar os exames na decisão do rito ordinário do rol e explicitar as segmentações de cobertura ou conceituar unidade de emergência, para evitar insegurança na aplicação; elogiou a celeridade.", "confianca": "alta"},
+    {"diretor": "Simone Freire", "voto": "acompanha, apreciada", "categoria": "acompanha", "ts": "0:25:47", "justificativa": "Trabalho extremamente complexo; é necessário que todos intervenham e coloquem preocupações, para proteger a equipe de questionamentos futuros.", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa; diretores são chamados só pelo primeiro nome (Rogério, Bruno, Paulo, Rodrigo, Simone) e foram identificados por data/ans/mandatos.json na data da reunião.",
+  "Relatoria de Rogério Scarabel inferida: ele conduz a sessão, defende a proposta e fala em «nosso voto condutor»; a legenda não anuncia formalmente o relator.",
+  "Número do processo reconstruído do áudio («33 900 e 1000 9636 2020 é 65») com o prefixo habitual da ANS; conferir na ata.",
+  "O nome do vírus da outra pesquisa rápida/PCR está ilegível na legenda; não foi presumido.",
+  "Parte do debate sobre prazo (0:10:05 a 0:10:59 e 0:16:12 a 0:16:49, inclusive a defesa de vigência até 31 de dezembro) tem falante incerto e não foi atribuída a nenhum diretor.",
+  "A decisão foi de apreciação, não de aprovação da norma; a aprovação final não está neste vídeo."
+ ]
+}

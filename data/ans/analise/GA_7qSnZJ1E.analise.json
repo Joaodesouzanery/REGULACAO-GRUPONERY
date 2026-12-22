@@ -1,0 +1,446 @@
+{
+ "meta": {
+  "video_id": "GA_7qSnZJ1E",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos curtos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "484",
+  "data": "2018-04-11",
+  "formato": "reunião ordinária",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Karla Coelho",
+   "Simone Freire",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quatro diretores em exercício na data, conforme mandatos.json; os quatro são citados pelo nome durante a sessão.",
+   "Dois informes sem deliberação (itens 4 e 7), um tema retirado (item 3) e um item extrapauta (item 9).",
+   "Perto de 0:58:56 menciona-se possível interrupção da transmissão; a legenda prossegue."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:03",
+   "processo": "",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Aprovação das atas: 483ª reunião ordinária (28/03/2018) e 1ª reunião extraordinária de 2018, por manifestação eletrônica (03/04/2018)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "",
+   "resultado": "aprovado",
+   "resumo_voto": "Atas submetidas em bloco e aprovadas sem observações.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova",
+     "ts": "0:00:49",
+     "justificativa": "sem fundamentação oral; três manifestações de aprovação audíveis, vozes não identificadas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:00:49",
+     "justificativa": "sem fundamentação oral; três manifestações de aprovação audíveis, vozes não identificadas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:49",
+     "justificativa": "sem fundamentação oral; três manifestações de aprovação audíveis, vozes não identificadas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:57",
+     "justificativa": "sem fundamentação oral («de minha parte também aprovado»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:18",
+   "processo": "",
+   "interessado": "Diretoria de Normas e Habilitação das Operadoras (DIOPE)",
+   "assunto": "Autorização para realizar audiência pública sobre boas práticas de governança corporativa para modelo de capital baseado em risco na saúde suplementar",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "governança corporativa",
+    "capital baseado em risco / solvência",
+    "acreditação de operadoras"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "aprovado, com ajuste na apresentação da audiência pública",
+   "resumo_voto": "Leandro Fonseca propõe a audiência para colher subsídios sobre diretrizes de governança, gestão de riscos e controles internos, como base para uma nova regra de capital baseado em risco. Rodrigo Aguiar concorda com a audiência, mas se opõe a tratar nela de certificação por organismo externo, que entende ser matéria do programa de acreditação da Diretoria de Desenvolvimento Setorial (DIDES), já em revisão. Após debate longo, aprova-se a audiência com ajuste: a apresentação passa a abrir todas as opções sobre como verificar os requisitos (recursos internos, auditores independentes, certificação, acreditação). Leandro Fonseca assume o compromisso de buscar integração, mas recusa vincular-se de antemão à proposta de acreditação ainda não apresentada.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, aprova com ajuste na apresentação",
+     "ts": "0:55:07",
+     "justificativa": "a regra de capital vigente não reflete o risco de cada operadora; inquéritos indicam má gestão como causa das quebras; modelos próprios de capital exigem segurança sobre a governança; a audiência apenas colhe subsídios, não há minuta de norma; governança consta da agenda regulatória sob coordenação da DIOPE",
+     "tom": "firme na defesa da competência da DIOPE, conciliador no desfecho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova a audiência, com ressalva: não tratar do conteúdo de certificação, que cabe ao programa de acreditação",
+     "ts": "0:45:43",
+     "justificativa": "reconhece a competência da DIOPE sobre governança e solvência; receia programas paralelos com critérios distintos, sobreposição e desgaste da imagem da ANS; pede alinhamento prévio entre as diretorias",
+     "tom": "crítico, busca de convergência",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:56:50",
+     "justificativa": "voto não identificável no fecho («também ok», voz não identificada); no debate, a fala que cita os outros três diretores, atribuída a ela por exclusão, pergunta por que não aproveitar o trabalho já feito pela DIDES e aponta retrabalho e custo desnecessário",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "0:56:50",
+     "justificativa": "voto não identificável no fecho («também ok», voz não identificada); no debate, fala que lhe é atribuída por inferência pede avaliar o impacto e o custo da certificação para as operadoras",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:57:14",
+   "processo": "",
+   "interessado": "DIOPE e Diretoria de Normas e Habilitação dos Produtos (DIPRO)",
+   "assunto": "Autorização para realizar audiência pública sobre a revisão da Instrução Normativa Conjunta DIOPE/DIPRO nº 7/2012 (redução da margem de solvência como incentivo a programas de promoção da saúde e prevenção de doenças)",
+   "tema": [
+    "regulação normativa",
+    "audiência pública",
+    "margem de solvência",
+    "promoção da saúde e prevenção de doenças"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "retirado de pauta (deliberação adiada para a reunião seguinte, com manifestação formal da DIPRO)",
+   "resumo_voto": "Leandro Fonseca propõe a audiência: a redução de 10% da exigência de margem de solvência ligada ao investimento nos programas teve pouca adesão, e convém discutir incentivos ligados a resultado em saúde. Karla Coelho pede ampliar os indicadores (doenças crônicas, atenção primária) e casar o trabalho com a DIPRO, que tem nota técnica própria. A fala atribuída a Simone Freire sustenta que a norma é conjunta e que a proposta precisa ser construída e apresentada pelas duas diretorias. Leandro Fonseca considera mais prudente não decidir na sessão e voltar com a nota da DIPRO.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, retira o tema para voltar na próxima reunião",
+     "ts": "1:22:07",
+     "justificativa": "acolhe a integração com a DIPRO; prefere deliberar já com a manifestação formal daquela diretoria no processo",
+     "tom": "conciliador, após defender a audiência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "pede alinhamento prévio com a DIPRO e concorda em trazer o material na próxima reunião",
+     "ts": "1:20:25",
+     "justificativa": "a DIPRO monitora cerca de 1.700 programas e tem indicadores próprios; as propostas internas devem ser fechadas antes da discussão externa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "propõe suspender para construção conjunta das duas diretorias",
+     "ts": "1:13:17",
+     "justificativa": "a instrução é conjunta e proposta isolada teria vício de origem, já apontado pela Procuradoria em 2012; o foco é assistencial e o incentivo financeiro é acessório; quer ler a nota técnica antes de autorizar a audiência",
+     "tom": "firme",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:23:01",
+     "justificativa": "nenhuma manifestação atribuível a este diretor na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:23:37",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Informe: publicação anual do Painel de Precificação de planos de saúde, com base nas notas técnicas de registro de produtos",
+   "tema": [
+    "planos de saúde",
+    "preços",
+    "transparência de dados"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Karla Coelho informa a sexta publicação do painel, disponível no site da ANS desde 2012, com valor comercial médio por unidade da federação, faixa etária, segmentação e fator moderador, para planos individuais e coletivos. Material em diagramação.",
+   "votos": []
+  },
+  {
+   "id": "5",
+   "ts": "1:25:58",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Minuta de resolução regimental que altera o quadro de cargos no âmbito da DIPRO",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "quadro de cargos"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "aprovado",
+   "resumo_voto": "Remanejamento interno de cargos, sem aumento de valores; processo já examinado pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, submete à aprovação",
+     "ts": "1:26:10",
+     "justificativa": "alteração interna, sem aumento de valores, com passagem pela Procuradoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:26:19",
+     "justificativa": "uma aprovação audível, voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:26:19",
+     "justificativa": "uma aprovação audível, voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:26:25",
+     "justificativa": "sem fundamentação oral («de minha parte também aprovado»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:26:32",
+   "processo": "",
+   "interessado": "Servix Administradora de Benefícios (grafia conforme a legenda)",
+   "assunto": "Termo de compromisso entre a ANS e a administradora de benefícios, para que passe a informar o número de vidas administradas",
+   "tema": [
+    "fiscalização",
+    "termo de compromisso",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado",
+   "resumo_voto": "Resumo feito por integrante da área de fiscalização (chamado Marco ou Marcos na legenda). Tema tratado em termos semelhantes desde 2017, com mais de 27 já celebrados segundo a legenda; analisado pela Procuradoria e encaminhado pela aprovação.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:27:28",
+     "justificativa": "matéria da sua diretoria, apresentada pela área técnica com encaminhamento pela aprovação; voto oral não captado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:27:31",
+     "justificativa": "aprovação audível, voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:27:31",
+     "justificativa": "aprovação audível, voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:27:36",
+     "justificativa": "sem fundamentação oral («de minha parte também aprovado»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:27:42",
+   "processo": "",
+   "interessado": "Diretoria de Desenvolvimento Setorial (DIDES)",
+   "assunto": "Informe: prorrogação do prazo de impugnação no processo de ressarcimento ao SUS (ABI, sigla inferida de «dab el») por problemas tecnológicos",
+   "tema": [
+    "ressarcimento ao SUS",
+    "prazos",
+    "tecnologia da informação"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "informe para ciência, sem deliberação",
+   "resumo_voto": "A norma permite ao diretor prorrogar sozinho o prazo quando há problema tecnológico no envio das impugnações, com ciência ao colegiado. Rodrigo Aguiar informa providências com a área de tecnologia e o lançamento próximo da versão 2.0 do sistema, que deve encerrar as prorrogações sucessivas.",
+   "votos": []
+  },
+  {
+   "id": "8",
+   "ts": "1:29:14",
+   "processo": "",
+   "interessado": "Núcleo da ANS em Minas Gerais; DIFIS, DIDES e DIOPE",
+   "assunto": "Projeto-piloto de descentralização de atividades da sede para os núcleos da ANS: escolha do núcleo de Minas Gerais, planos de trabalho da DIDES e da DIOPE e divisão de servidores",
+   "tema": [
+    "institucional",
+    "descentralização",
+    "núcleos regionais",
+    "gestão de pessoas",
+    "ressarcimento ao SUS"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, com vigência a partir de maio de 2018",
+   "resumo_voto": "Simone Freire indica Minas Gerais por critérios objetivos: Sudeste com quatro núcleos, número elevado de servidores e proximidade da sede e da Bahia. Divisão confirmada ao final: 17 servidores para a DIDES, 3 para a DIOPE e 3 para a Diretoria de Gestão. Os servidores passam a responder tecnicamente às áreas da sede e a chefia do núcleo fica com função administrativa. Registra-se que a fiscalização encerrou o passivo em março.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova os planos de trabalho",
+     "ts": "1:33:24",
+     "justificativa": "os dois planos atendem às condições que fixou: manter fiscais na unidade e retorno de todos em situação excepcional na região",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "favorável; apresenta o plano da DIDES e pede o maior número possível de servidores",
+     "ts": "1:34:20",
+     "justificativa": "o ressarcimento ao SUS precisa de cerca de 85 servidores e os temporários sairão em breve",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:39:30",
+     "justificativa": "o presidente registra que ela não pediu servidores para a DIPRO; voto oral não captado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova; apresenta o plano da DIOPE",
+     "ts": "1:39:43",
+     "justificativa": "carência de pessoal na DIOPE, já apontada em manifestações do TCU; a divisão não atende a todas as necessidades, mas melhora a situação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:41:15",
+   "processo": "",
+   "interessado": "DIDES",
+   "assunto": "Extrapauta: minuta de resolução regimental que altera o quadro de cargos no âmbito da DIDES",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "quadro de cargos"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado",
+   "resumo_voto": "Transformação de cargo de livre nomeação em cargo de ocupação exclusiva de servidor, sem aumento de despesa, com aprovação da Procuradoria e da gerência de recursos humanos. Será publicada numa única resolução regimental com a alteração da DIPRO (item 5).",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, submete à aprovação",
+     "ts": "1:41:35",
+     "justificativa": "reorganização da força de trabalho, sem aumento de despesa e sem efeito em outras diretorias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:42:00",
+     "justificativa": "nenhuma manifestação atribuível a este diretor na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:42:00",
+     "justificativa": "nenhuma manifestação atribuível a este diretor na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:42:02",
+     "justificativa": "sem fundamentação oral («minha parte também aprovada»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:42:28",
+   "processo": "",
+   "interessado": "Operadoras diversas (não nomeadas)",
+   "assunto": "Bloco de 627 processos: 390 sancionadores, 229 de ressarcimento ao SUS, 2 de taxa de saúde suplementar e 6 de outra classe (a legenda repete «ressarcimento ao SUS»)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "recursos administrativos"
+   ],
+   "relator": "",
+   "resultado": "aprovado em bloco",
+   "resumo_voto": "Processos votados em bloco, sem leitura individual. Um diretor não identificado aprova apenas aqueles em que não foi o decisor em primeira instância.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:42:54",
+     "justificativa": "duas manifestações de aprovação audíveis, uma delas ressalvando os processos em que o diretor decidiu em primeira instância; vozes não identificadas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:42:54",
+     "justificativa": "duas manifestações de aprovação audíveis, uma delas ressalvando os processos em que o diretor decidiu em primeira instância; vozes não identificadas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:42:54",
+     "justificativa": "duas manifestações de aprovação audíveis, uma delas ressalvando os processos em que o diretor decidiu em primeira instância; vozes não identificadas",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:43:02",
+     "justificativa": "sem fundamentação oral («de minha parte também aprovado»)",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "3: audiência pública sobre a revisão da Instrução Normativa Conjunta DIOPE/DIPRO nº 7/2012",
+   "relator": "Leandro Fonseca",
+   "motivo": "adiada para a reunião seguinte, com a nota e a manifestação formal da DIPRO",
+   "ts": "1:22:07"
+  }
+ ],
+ "limites_da_analise": [
+  "A legenda é um bloco contínuo, sem separação de vozes: as falas foram atribuídas pelo conteúdo, pela diretoria citada e pelos vocativos.",
+  "A condução da sessão foi atribuída a Leandro Fonseca por inferência: mandatos.json o indica como presidente interino na data, ele expõe os itens da DIOPE e é chamado pelo nome no debate do item 2.",
+  "Nos itens 2, 5, 6, 8, 9 e 10 há votos «não captado»: aprovações curtas sem voz identificável não foram atribuídas. Nenhuma divergência é audível no fecho, mas a unanimidade não é declarada.",
+  "No item 1 os três votos dos demais diretores têm confiança baixa: ouvem-se três aprovações, sem identificar cada voz.",
+  "No item 3, a fala que propõe suspender foi atribuída a Simone Freire por exclusão (cita Karla Coelho em terceira pessoa e contrapõe-se à DIOPE); não há vocativo que confirme.",
+  "No item 6, a norma citada («en13 de 2016») não foi confirmada; o nome Servix segue a legenda.",
+  "No item 8, a legenda é confusa quanto ao número de especialistas que ficam na fiscalização (fala em 3 e depois em 14); só a divisão final 17/3/3 foi registrada, e o destino dos 17 para a DIDES vem do contexto.",
+  "No item 10, a classe dos 6 processos finais é incerta. Números de processo não são lidos na sessão; o campo processo ficou vazio."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "video_id": "vi-WW8-9sYg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "14ª Extraordinária",
+  "data": "2020-06-15",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Maurício Nunes",
+   "Bruno Rodrigues"
+  ],
+  "ausentes": [
+   "Rodrigo Aguiar (férias)"
+  ],
+  "observacoes": [
+   "Pauta com dois itens, ambos da DIFIS, relatados por Maurício Nunes e aprovados sem divergência captada.",
+   "A área técnica da DIFIS apresentou a Nota Técnica 19/2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:47",
+   "processo": "não citado",
+   "interessado": "DIFIS (Diretoria de Fiscalização)",
+   "assunto": "Aprovação da Nota Técnica 19/2020 da DIFIS, que reavalia as Notas Técnicas 10 e 8 e ajusta a fiscalização ao retorno dos prazos originais da RN 259 (atendimento ao beneficiário), antes flexibilizados pela pandemia de covid-19",
+   "tema": [
+    "fiscalização e sanções",
+    "prazos de atendimento (RN 259)",
+    "normas",
+    "covid-19",
+    "junta médica",
+    "processo sancionador (RN 395 e RN 412)"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Como a diretoria restabeleceu, em 09/06/2020, os prazos originais da RN 259, a nota devolve à fiscalização os prazos ordinários, inclusive os da junta médica e os da RN 395 e RN 412 que guardavam simetria. Procedimentos solicitados até 09/06 seguem a medida excepcional; os posteriores, a regra normal; nos processos sancionadores vale a data do fato. Continua suspensa a obrigatoriedade de atendimento presencial das operadoras, tratada em outra nota (NT 12), até nova deliberação.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:10:58",
+     "justificativa": "as notas anteriores guardavam relação direta com a flexibilização da RN 259; com o retorno dos prazos originais, é preciso modular as orientações de fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "pela aprovação",
+     "ts": "0:18:12",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:18:18",
+     "justificativa": "antes do voto, levantou dúvida sobre o efeito, na fiscalização, de atos de 1º de junho, pois o prazo excepcional vencia em 31/05 (domingo) e a prorrogação só foi decidida no dia seguinte",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "0:18:21",
+     "justificativa": "antes do voto, perguntou se a suspensão do atendimento presencial tinha prazo; a área respondeu que será deliberado em momento oportuno",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:18:23",
+   "processo": "não citado",
+   "interessado": "Ministério Público da Bahia (parceiro) e DIFIS",
+   "assunto": "Primeiro termo aditivo ao acordo de cooperação técnica com o Ministério Público da Bahia, prorrogando-o por mais 36 meses",
+   "tema": [
+    "institucional",
+    "acordo de cooperação técnica",
+    "fiscalização"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Acordo firmado em 2018 por 24 meses; prorrogação por mais 36 meses, já analisada pela Procuradoria e sem transferência de recursos.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:19:22",
+     "justificativa": "análise da Procuradoria já feita; acordo sem transferência de recursos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:19:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:19:17",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:19:24",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros («difícil» = DIFIS, «the call» = DICOL, «renner 259» = RN 259); números de notas e normas conforme a legenda.",
+  "O presidente da sessão não se nomeia; é chamado de «doutor Rogério» e foi identificado como Rogério Scarabel (Diretor-Presidente Substituto na data, conforme mandatos.json); votos com confiança media.",
+  "Item 1: o «pela aprovação» em 0:18:12 vem sem nome de quem vota; atribuído a Bruno Rodrigues por exclusão (os outros três votos têm autor), com confiança baixa.",
+  "Item 2: votos de Bruno («bruna ... 100 olhos», provável «sem óbice») e de Paulo («eletropaulo ... conduz pela formação», provável «doutor Paulo ... pela aprovação») estão distorcidos na legenda.",
+  "Item 2: a legenda fala em «dois parceiros» mas só o Ministério Público da Bahia é compreensível; pode haver outro parceiro não captado.",
+  "A resposta à dúvida de Paulo Rebello (0:15 a 0:18), de que o vencimento do prazo não retira da ANS a prerrogativa de revisar a medida, é provavelmente de Bruno Rodrigues, sem confirmação de voz; por isso não foi lançada como justificativa dele.",
+  "A data 2020-06-15 vem do cabeçalho (data de publicação do vídeo) e não é dita na sessão; a fala cita a reunião de 09/06/2020 como a última.",
+  "Nenhum número de processo foi lido."
+ ]
+}

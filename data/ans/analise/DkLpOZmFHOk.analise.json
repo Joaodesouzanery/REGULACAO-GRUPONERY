@@ -1,0 +1,422 @@
+{
+ "meta": {
+  "video_id": "DkLpOZmFHOk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos sem chamada nominal aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "481",
+  "data": "2018-02-27",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Karla Coelho",
+   "Simone Freire",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Diretores em exercício na data conforme data/ans/mandatos.json; os quatro são citados pelo nome na sessão.",
+   "Itens 3 e 8 tratados em conjunto, com o item 3 depois do 8; itens 6 e 7 apresentados em ordem inversa."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:08",
+   "processo": "",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Aprovação da minuta de ata da 480ª Reunião de Diretoria Colegiada (2/2/2018)",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "sem relator nomeado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Minuta aprovada sem observações.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:55",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova, de acordo",
+     "ts": "0:01:00",
+     "justificativa": "sem observações à minuta",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:00:55",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:55",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:12",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Autorização para consulta pública de resolução normativa (tema da norma não dito na sessão)",
+   "tema": [
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "sem relator nomeado",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "Em conversa preliminar, a diretoria identificou a necessidade de complementar o item com novos documentos e estudos.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:02:24",
+   "processo": "",
+   "interessado": "ANS (Geplan, gerência de planejamento)",
+   "assunto": "Proposta de resolução normativa sobre o processo decisório para solução de problema regulatório (agenda regulatória, análise de impacto regulatório, participação social e avaliação de resultado) e autorização para consulta interna",
+   "tema": [
+    "regulação normativa",
+    "análise de impacto regulatório",
+    "agenda regulatória",
+    "participação social",
+    "consulta interna"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado: consulta interna autorizada por unanimidade; prazo de 30 dias definido por voto de desempate do presidente da sessão (posição vencida: 15 dias)",
+   "resumo_voto": "A proposta reúne em uma só norma a análise de impacto regulatório, a participação social e o processo decisório, com agenda regulatória trienal, devolutiva obrigatória das contribuições e avaliação de resultado em até dois anos para normas dispensadas de AIR. Rodrigo Aguiar assumiu a relatoria porque o regimento exige que a matéria seja proposta por um diretor. Houve acordo quanto à consulta interna e divergência só quanto ao prazo (15 ou 30 dias). A matéria volta à pauta sob a mesma relatoria antes de seguir à Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova a consulta interna; vencido quanto ao prazo (defendeu 15 dias)",
+     "ts": "0:31:34",
+     "justificativa": "a norma torna as ações da agência mais previsíveis e fundamentadas, mas etapas podem ser aglutinadas para dar fluidez; 15 dias é a regra das consultas internas e evita demora no retorno ao colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator, com prazo de 15 dias; vencida quanto ao prazo",
+     "ts": "0:31:50",
+     "justificativa": "as consultas internas via de regra seguem 15 dias e nada excepcional justifica dobrar o prazo",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova a consulta interna; diverge do relator quanto ao prazo (30 dias)",
+     "ts": "0:33:12",
+     "justificativa": "a norma é extensa, com cerca de 40 artigos, e sua assessoria tem diversas considerações; 30 dias permitem debate mais detalhado e maior participação dos técnicos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova a consulta interna; diverge do relator quanto ao prazo (30 dias) e desempata",
+     "ts": "0:34:12",
+     "justificativa": "apoia ouvir o corpo de servidores, mas registra preocupação com morosidade, exposição ao publicar problema sem solução apontada, viés na análise e estrutura das diretorias; a norma é longa e traz mudança cultural",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:34:45",
+   "processo": "",
+   "interessado": "Auditoria Interna da ANS",
+   "assunto": "Apreciação do relatório da Auditoria Interna, exercício 2017",
+   "tema": [
+    "institucional",
+    "auditoria interna",
+    "governança"
+   ],
+   "relator": "sem relator nomeado",
+   "resultado": "apreciado, sem divergência",
+   "resumo_voto": "O auditor interno Marcos relatou nove auditorias em 2017, duas delas extraordinárias, com o plano anual cumprido e superado. Os diretores elogiaram o trabalho e parte deles defendeu reforçar a equipe.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia o relatório",
+     "ts": "0:37:57",
+     "justificativa": "agradece as auditorias feitas quando esteve na gestão, que motivaram mudanças valiosas, e defende mais pessoal para a auditoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprecia o relatório",
+     "ts": "0:38:50",
+     "justificativa": "a auditoria extra pedida pela diretoria de produtos ajudou na revisão do processo do rol de procedimentos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia o relatório",
+     "ts": "0:39:40",
+     "justificativa": "o relatório mapeou riscos na gestão e as recomendações serão adotadas; apoia reforçar a equipe",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia o relatório",
+     "ts": "0:41:01",
+     "justificativa": "a equipe foi além do planejado sem comprometer prazo nem qualidade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:41:55",
+   "processo": "",
+   "interessado": "Ouvidoria da ANS",
+   "assunto": "Apreciação do relatório anual de atividades da Ouvidoria (2017)",
+   "tema": [
+    "institucional",
+    "ouvidoria",
+    "prestação de contas"
+   ],
+   "relator": "sem relator nomeado",
+   "resultado": "apreciado, sem divergência",
+   "resumo_voto": "O ouvidor Gustavo relatou queda das manifestações de 8.338 (2016) para 4.200 (2017) após filtro de entrada, prazo médio máximo de sete dias e 80% de manifestantes consumidores. Item apresentado antes do plano de trabalho, por inversão.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia o relatório",
+     "ts": "0:52:50",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprecia o relatório",
+     "ts": "0:52:50",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia o relatório, com pedido de ajuste de redação",
+     "ts": "0:50:15",
+     "justificativa": "elogia os resultados; pede retificar a página 9, para dizer que o índice deve compor, e não que vai compor, o índice de fiscalização, pois a norma ainda não foi aprovada; pergunta sobre a categoria outros",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia o relatório",
+     "ts": "0:52:50",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:53:20",
+   "processo": "",
+   "interessado": "Ouvidoria da ANS",
+   "assunto": "Apreciação do plano de trabalho da Ouvidoria",
+   "tema": [
+    "institucional",
+    "ouvidoria"
+   ],
+   "relator": "sem relator nomeado",
+   "resultado": "apreciado, sem divergência",
+   "resumo_voto": "O plano prevê maior interlocução com ouvidores, seminário de boas práticas em ouvidoria na saúde suplementar, revisão de normativos e planejamento 2018-2020. Ao fim, foi sugerido e aceito que os demais órgãos vinculados também apresentem relatório de atividades.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia o plano",
+     "ts": "0:57:50",
+     "justificativa": "não vê óbice a que os demais órgãos vinculados também apresentem relatório de atividades",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprecia o plano",
+     "ts": "0:56:22",
+     "justificativa": "elogia a proposta de seminário e o papel da ouvidoria como canal de escuta da sociedade",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia o plano, com reserva",
+     "ts": "0:55:02",
+     "justificativa": "tem reserva quanto ao relacionamento do ouvidor da ANS com o ouvidor do ente regulado, pois a ouvidoria pública trabalha para o público; pede participar da discussão da norma e do seminário",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia o plano",
+     "ts": "0:57:58",
+     "justificativa": "sugere que os demais órgãos vinculados também apresentem relatório anual de resultados",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:00:02",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Extrapauta: alteração de anexos da resolução regimental (RR) nº 11/2017 (Regimento Interno da ANS): cargos, nomenclatura de gerência da diretoria de desenvolvimento setorial e nova redação do art. 7º sobre as competências dos núcleos",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "núcleos da ANS"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Alteração de cargos apresentada como sem aumento de despesa. O art. 7º passa a permitir que os núcleos exerçam atividades administrativas e finalísticas, com plano de trabalho previamente aprovado pela Diretoria Colegiada. Matéria já apreciada na reunião anterior.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:02:28",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova",
+     "ts": "1:02:28",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "1:02:28",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "1:02:28",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:03:34",
+   "processo": "",
+   "interessado": "Diretoria de Fiscalização (DIFIS)",
+   "assunto": "Apreciação de nota técnica sobre a competência dos núcleos da ANS e a lotação de servidores na fiscalização",
+   "tema": [
+    "institucional",
+    "núcleos da ANS",
+    "fiscalização"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "apreciado, sem divergência",
+   "resumo_voto": "Item tratado depois do item 8, a pedido de Simone Freire. A DIFIS não se opõe a que servidores dos núcleos exerçam outras atividades, com condições, e pediu mais prazo para corrigir o quadro de servidores.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, apresenta a nota técnica e não se opõe à alteração, com condições",
+     "ts": "1:03:52",
+     "justificativa": "pede projeto piloto em uma só unidade, plano de trabalho aprovado pela diretoria, preservação de fiscais e retorno de todos à fiscalização em caso de crise; aponta erro nos números da tabela de servidores",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia",
+     "ts": "1:06:45",
+     "justificativa": "sem considerações",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprecia",
+     "ts": "1:06:47",
+     "justificativa": "sem considerações; manifestação não individualizada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia",
+     "ts": "1:06:47",
+     "justificativa": "sem considerações; manifestação não individualizada",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:06:52",
+   "processo": "",
+   "interessado": "Diversas operadoras (não nominadas na sessão)",
+   "assunto": "Bloco de 836 processos: 176 sancionadores, 575 de ressarcimento ao SUS, 1 de parcelamento de multa, 32 de parcelamento de ressarcimento ao SUS e 52 de taxa de saúde suplementar",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "taxa de saúde suplementar",
+    "recursos administrativos"
+   ],
+   "relator": "não identificado (bloco com vários relatores)",
+   "resultado": "aprovado em bloco por unanimidade",
+   "resumo_voto": "Aprovação em bloco, sem leitura individual. Um diretor, não identificado com segurança, cobrou o levantamento dos temas com divergência recorrente, já pedido na reunião anterior, para que as decisões sejam uniformes. Também foi pedido o estoque de processos em segunda instância por assessoria.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova o bloco",
+     "ts": "1:07:26",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova o bloco",
+     "ts": "1:07:26",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova o bloco",
+     "ts": "1:07:26",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova o bloco",
+     "ts": "1:07:26",
+     "justificativa": "sem fundamentação oral identificada; manifestação colhida em bloco, sem chamada nominal",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "2",
+   "assunto": "Autorização para consulta pública de resolução normativa (tema da norma não dito na sessão)",
+   "motivo": "necessidade de complementação com novos documentos e estudos",
+   "ts": "0:01:12"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem separação de falantes: a atribuição das falas foi inferida por conteúdo, ordem e tratamento entre os diretores.",
+  "O presidente da sessão é tratado por Leandro (0:03:33); o cargo de presidente interino vem de data/ans/mandatos.json.",
+  "Os rótulos de falante do texto preparado (Rodrigo Aguiar, Jorge Aquino) estão errados quanto a Jorge Aquino, que só tomou posse em 2022.",
+  "Item 4: o desempate de 2 a 2 é dito no áudio, mas a autoria dos votos de 15 dias (Simone Freire) e 30 dias (Karla Coelho) foi inferida; conferir na ata.",
+  "Itens apreciados (3, 5, 6 e 7) não tiveram votação formal; o registro por diretor é manifestação de apreciação.",
+  "Itens 1, 7, 8 e 9: manifestações colhidas em bloco, sem chamada nominal; os votos supõem os quatro diretores presentes.",
+  "Item 8: quem assumiu a relatoria não é nomeado na legenda; provável Rodrigo Aguiar, não confirmado. Os números dos anexos alterados estão incertos.",
+  "O número 9 do bloco de processos foi atribuído nesta análise; a sessão não o numera. A extrapauta do regimento é chamada de item 8 no áudio.",
+  "Bloco de 836 processos sem números, interessados, relatores ou resultados individuais."
+ ]
+}

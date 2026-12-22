@@ -1,0 +1,70 @@
+{
+  "meta": {"video_id": "MjmfggVhhA8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (fala legendada começa em 0:11:55); ts de votos de seguidores aproximados", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "21ª Extraordinária",
+    "data": "2022-11-04",
+    "formato": "não informado na sessão",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Eliane Medeiros"],
+    "ausentes": [],
+    "observacoes": [
+      "Três itens de pauta, todos da DIPRO, relator Alexandre Fioranelli; nenhuma divergência audível.",
+      "Ao menos mais um diretor vota acompanhando o relator, mas a legenda não o nomeia; Maurício Nunes e Jorge Aquino também eram diretores na data (mandatos.json), sem presença confirmada pela legenda."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:12:08",
+      "processo": "não informado", "interessado": "Eli Lilly do Brasil Ltda.",
+      "assunto": "Recurso administrativo contra a decisão da Diretoria Colegiada (17ª reunião extraordinária, 01/08/2022) que acolheu a recomendação final desfavorável à incorporação, ao rol, de medicamento antineoplásico para pacientes com câncer de mama precoce",
+      "tema": ["rol de procedimentos", "recursos administrativos", "incorporação de tecnologias em saúde", "oncologia"],
+      "relator": "Alexandre Fioranelli",
+      "resultado": "recurso conhecido e não provido, por unanimidade dos votos audíveis",
+      "resumo_voto": "O relator acolhe integralmente o Despacho 35/2022 da área técnica e vota pelo conhecimento e não provimento do recurso, mantendo o entendimento fixado na 17ª reunião extraordinária, de 01/08/2022, com comunicação da decisão à recorrente.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, conhece e nega provimento ao recurso", "ts": "0:13:01", "justificativa": "acolhe integralmente a avaliação da área técnica (Despacho 35/2022) e mantém o entendimento da 17ª reunião extraordinária", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:13:47", "justificativa": "acompanha, sem fundamentação adicional", "confianca": "media"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:14:02", "justificativa": "acompanha, sem fundamentação adicional", "confianca": "media"}
+      ]
+    },
+    {
+      "id": "2", "ts": "0:14:20",
+      "processo": "não informado", "interessado": "DIPRO/ANS",
+      "assunto": "Realização de consulta pública sobre a atualização extraordinária do rol que incorporou teste para detecção do vírus monkeypox (MPXV) por biologia molecular, com diretriz de utilização",
+      "tema": ["rol de procedimentos", "consulta pública", "regulação normativa", "emergência em saúde pública"],
+      "relator": "Alexandre Fioranelli",
+      "resultado": "aprovado, sem divergência audível",
+      "resumo_voto": "O relator acolhe integralmente a Nota Técnica 28/2022 e vota por autorizar consulta pública de 20 dias, de 10 a 29/11/2022, com base no art. 10, § 11, inciso III, da Lei 9.656/1998; cita também o prazo de sete dias do art. 22, § 2º, da RN 548/2022, em trecho pouco claro na legenda.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova a consulta pública", "ts": "0:15:08", "justificativa": "procedimentos incorporados em situação de emergência em saúde pública, em alinhamento com as políticas nacionais de saúde e para garantir o melhor cuidado aos beneficiários", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:16:02", "justificativa": "só um fragmento da fala aparece na legenda", "confianca": "baixa"}
+      ]
+    },
+    {
+      "id": "3", "ts": "0:16:11",
+      "processo": "não informado", "interessado": "DIPRO/ANS",
+      "assunto": "Nota técnica de recomendação final e proposta de resolução normativa para atualizar o rol, com quatro tecnologias: dupilumabe (asma alérgica grave), niraparibe (carcinoma de ovário avançado), axitinibe com pembrolizumabe e cabozantinibe com nivolumabe (carcinoma de células renais avançado)",
+      "tema": ["rol de procedimentos", "regulação normativa", "incorporação de tecnologias em saúde", "oncologia", "participação social"],
+      "relator": "Alexandre Fioranelli",
+      "resultado": "aprovado por unanimidade dos votos audíveis",
+      "resumo_voto": "O relator acolhe integralmente a Nota Técnica 30/2022: aprecia a consolidação da Consulta Pública 101/2022, os relatórios finais da Cosaúde e a nota de recomendação final, e aprova a resolução normativa que atualiza o rol. A área técnica recomendou incorporar as quatro tecnologias; as duas combinações para câncer renal tinham parecer preliminar desfavorável, revertido após consulta e audiência públicas e discussão na Cosaúde. Impacto orçamentário incremental médio anual estimado, com as duas combinações, entre R$ 30 milhões e R$ 87 milhões.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova a atualização do rol", "ts": "0:30:02", "justificativa": "acolhe integralmente a Nota Técnica 30/2022 e destaca a importância da participação da sociedade na Cosaúde", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha integralmente o relator", "ts": "0:31:19", "justificativa": "parabeniza o relator e a DIPRO pela incorporação dos medicamentos e diz que o rol é dinâmico e está sempre em atualização", "confianca": "alta"},
+        {"diretor": "não identificado", "voto": "acompanha o relator", "ts": "0:31:41", "justificativa": "cumprimenta a equipe da DIPRO por trabalho robusto, que fortalece o arsenal terapêutico", "confianca": "media"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha a integralidade do voto do relator", "ts": "0:31:55", "justificativa": "acompanha e, em seguida, encerra a reunião", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda começa em 0:11:55, já na passagem da palavra ao relator; a abertura e a verificação de presença não foram captadas.",
+    "O presidente não é nomeado como tal: atribuído a Paulo Rebello, Diretor-Presidente na data segundo mandatos.json; o relator agradece a «Paulo» pela palavra.",
+    "O voto de Paulo Rebello no item 3 é inferido por ser a última fala antes do encerramento; pode ser de outro diretor. Nos itens 1 e 2 não há voto dele audível e nada foi registrado.",
+    "Eliane Medeiros no item 3 é confirmada pela fala seguinte («da mesma forma que a diretora Eliane»); no item 1 é inferida pela ordem de votação e pelo estilo da fala.",
+    "Votos «não identificado»: candidatos por mandatos.json são Maurício Nunes e Jorge Aquino, sem confirmação na legenda. No item 2 a legenda traz só «o voto do doutor Neves», e o voto de Eliane Medeiros não é audível.",
+    "Nomes corrigidos por contexto: «Lili do Brasil» = Eli Lilly do Brasil; «duplomado» = dupilumabe; «miraparibe» = niraparibe; «acne/AXL com premores humab» = axitinibe com pembrolizumabe; «levou uma lata de cabos» com «acabou no Mar» = levomalato de cabozantinibe com nivolumabe (a leitura menos segura).",
+    "O nome do medicamento do item 1 não é dito de forma legível; números das notas técnicas, do despacho e das unidades de análise (25, 50, 54 e 56) vêm da legenda e podem conter erro.",
+    "Nenhum número de processo é citado na fala."
+  ]
+}

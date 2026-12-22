@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "video_id": "SViXtDECNHc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo, aproximado para quem só acompanha",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "511",
+  "data": "2019-07-16",
+  "formato": "ordinária; formato (presencial ou remoto) não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 2 da pauta foi informe, sem voto (0:00:51): reunião de 04/07/2019 no Ministério da Economia sobre decreto de análise de impacto regulatório e estudos de unificação de carreiras.",
+   "Transmissão interrompida por queda de energia durante o item 5 e retomada em 0:20:58.",
+   "Paulo Rebello registrou agradecimento à servidora Tatiana Lima, da DIOPE, que deixava a agência (0:37:10).",
+   "A numeração dos itens após o 5 é sequencial da análise, não a da pauta oficial."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:16",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 510ª Reunião Ordinária de Diretoria Colegiada (28/06/2019)",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "aprovada",
+   "resumo_voto": "Minuta de ata submetida pelo presidente e aprovada sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:46",
+     "justificativa": "«minha parte também aprovada»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "ouve-se «aprovada» repetidas vezes, sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "ouve-se «aprovada» repetidas vezes, sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "ouve-se «aprovada» repetidas vezes, sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:00:33",
+     "justificativa": "ouve-se «aprovada» repetidas vezes, sem identificação de quem fala",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:02:32",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde (envio do DIOPS)",
+   "assunto": "Referendo da decisão ad referendum do Diretor-Presidente que prorrogou por cinco dias o envio do DIOPS do 1º trimestre de 2019, excepcionalmente para 20/05/2019 (devolução de vista de Rodrigo Aguiar)",
+   "tema": [
+    "regulação normativa",
+    "informações periódicas (DIOPS)",
+    "institucional / procedimento decisório"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "empate de 2 a 2; resultado não proclamado, com consulta formal à Procuradoria sobre o desempate",
+   "resumo_voto": "Rodrigo Aguiar devolveu a vista com voto pelo não referendo. A contagem anunciada foi de dois votos contrários e dois favoráveis. Levantou-se que o presidente estaria impedido de desempatar, por ser autor do ato submetido ao controle do colegiado, e a mesa acolheu a sugestão de consultar formalmente a Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "voto-vista: diverge, pelo não referendo",
+     "ts": "0:02:57",
+     "justificativa": "fundamentação do voto não lida na sessão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "diverge, acompanha integralmente o voto-vista de Rodrigo Aguiar",
+     "ts": "0:03:12",
+     "justificativa": "acompanha integralmente o voto dele; a mesa anuncia duas divergências, do doutor Rodrigo e de outro nome deformado na legenda, lido como doutora Simone",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "pela aprovação do referendo",
+     "ts": "0:03:09",
+     "justificativa": "sem fundamentação; atribuído por exclusão a partir do placar de 2 a 2",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "pela aprovação do referendo",
+     "ts": "0:03:09",
+     "justificativa": "sem fundamentação; atribuído por exclusão a partir do placar de 2 a 2",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não vota (autor do ato ad referendum)",
+     "ts": "0:03:53",
+     "justificativa": "apontado que o presidente não participa da votação por já ter proferido o ato inicial; concorda com a consulta à Procuradoria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:04:44",
+   "processo": "",
+   "interessado": "DIDES / operadoras de planos de saúde",
+   "assunto": "Proposta de resolução normativa e instrução normativa que altera a RN 295/2012 e a IN 50/2012 (regra geral e estrutura de campos do SIB) para adequação à IN RFB 1.828/2018, sobre o cadastro da atividade econômica da pessoa física em substituição ao cadastro específico do INSS (devolução de vista de Leandro Fonseca)",
+   "tema": [
+    "normas",
+    "cadastro de beneficiários (SIB)"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado",
+   "resumo_voto": "O presidente devolveu a vista concordando com o diretor relator e colocou a área de TI à disposição para aperfeiçoar o SIB. Os demais votos ouvidos foram pela aprovação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:04:54",
+     "justificativa": "proposta originária da Diretoria de Desenvolvimento Setorial; relator inferido pela área",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "voto-vista: acompanha o relator",
+     "ts": "0:05:43",
+     "justificativa": "concorda com o relator e oferece a área de TI para os trabalhos de aperfeiçoamento do SIB",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:06:05",
+     "justificativa": "ouvem-se votos pela aprovação, e a mesa conta quatro, sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:06:05",
+     "justificativa": "ouvem-se votos pela aprovação, e a mesa conta quatro, sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:06:05",
+     "justificativa": "ouvem-se votos pela aprovação, e a mesa conta quatro, sem identificação de quem fala",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:06:21",
+   "processo": "",
+   "interessado": "DIOPE / operadoras de planos de saúde",
+   "assunto": "Proposta de resolução normativa sobre os critérios de definição do capital regulatório das operadoras, com alteração da instrução normativa de 2007 sobre modelo próprio de capital baseado em riscos",
+   "tema": [
+    "normas",
+    "capital regulatório / solvência",
+    "regime especial"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "pedido de vista de Rodrigo Aguiar",
+   "resumo_voto": "Paulo Rebello apresentou a proposta após consulta pública (contribuições até 5 de abril, quase dois terços acatadas) e parecer da Procuradoria. O técnico da DIOPE expôs os ajustes: dispensa só para autogestões integralmente garantidas pelo mantenedor, regra para registro provisório, margem de solvência com corresponsabilidade, critério transitório para alteração de modelo próprio e relatório de asseguração limitada no lugar de razoável. Rodrigo Aguiar pediu vista.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:06:29",
+     "justificativa": "aperfeiçoamento das regras de solvência, coerente com a experiência internacional e com os setores segurador e bancário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pede vista",
+     "ts": "0:36:05",
+     "justificativa": "considerações apresentadas em oportunidades anteriores não foram contempladas; fará manifestação por escrito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "0:36:22",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:36:22",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:36:22",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:36:29",
+   "processo": "",
+   "interessado": "Presidência da ANS (PRESI)",
+   "assunto": "Alteração do Anexo I da resolução regimental (quadro demonstrativo de cargos) quanto aos cargos da Presidência",
+   "tema": [
+    "institucional",
+    "estrutura de cargos"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Proposta de transformação de cargos da Presidência, com saldo remanescente, encaminhada pela aprovação e acolhida.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, aprova",
+     "ts": "0:38:05",
+     "justificativa": "a alteração gera saldo de recursos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:15",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:15",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:15",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:15",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:38:28",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Alteração de cargos na estrutura da Diretoria de Normas e Habilitação dos Produtos (retorno após vista)",
+   "tema": [
+    "institucional",
+    "estrutura de cargos"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Processo já apreciado e com vista anterior, devolvido com relatório. Houve esclarecimento sobre o saldo de cargos e a alteração foi aprovada.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova",
+     "ts": "0:38:28",
+     "justificativa": "relator inferido pela área proponente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha, aprova",
+     "ts": "0:39:26",
+     "justificativa": "«de minha parte também aprovado»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:55",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:55",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha, aprova",
+     "ts": "0:38:55",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:39:28",
+   "processo": "",
+   "interessado": "DIDES",
+   "assunto": "Extrapauta: alteração de cargos da Diretoria de Desenvolvimento Setorial e deslocamento de uma unidade, que volta a se vincular à diretoria adjunta",
+   "tema": [
+    "institucional",
+    "estrutura de cargos",
+    "ressarcimento ao SUS"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade, com ressalva de Paulo Rebello",
+   "resumo_voto": "Rodrigo Aguiar defendeu que a DIDES tem menos recursos que as demais diretorias, apesar de demandas volumosas como ressarcimento ao SUS e contratualização, e que o dimensionamento da força de trabalho não ficou pronto. Um diretor, identificado como Paulo Rebello pelo contexto da DIOPE, questionou a dinâmica de cessão de servidores e pediu que o dimensionamento abranja todas as áreas, mas votou pela aprovação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:39:52",
+     "justificativa": "minimiza a diferença de recursos frente às demais diretorias e permite criar um posto para a demanda crescente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha, com ressalva",
+     "ts": "0:44:58",
+     "justificativa": "concorda com a aprovação, mas quer o dimensionamento da força de trabalho com todas as áreas para que nenhuma saia perdendo; relata a perda de servidor",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha, aprova",
+     "ts": "0:45:44",
+     "justificativa": "diz que estará atento ao dimensionamento e que o trabalho será finalizado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha, aprova",
+     "ts": "0:45:35",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha, aprova",
+     "ts": "0:45:35",
+     "justificativa": "voto sem fundamentação; diretor atribuído por exclusão (todas as vozes aprovam)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:45:50",
+   "processo": "",
+   "interessado": "DIPRO / Hospital Sírio-Libanês (PROADI-SUS)",
+   "assunto": "Extrapauta: proposta de projeto de apoio via PROADI-SUS, em parceria com o Hospital Sírio-Libanês, para avaliação de tecnologias em saúde na atualização do rol",
+   "tema": [
+    "rol de procedimentos",
+    "avaliação de tecnologias em saúde",
+    "institucional / cooperação"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "pedido de vista de Simone Freire",
+   "resumo_voto": "A área técnica da DIPRO expôs o projeto: estudos de revisão crítica das propostas enviadas em 2019, apoio metodológico aos técnicos, apoio às diretrizes de utilização e capacitação. A recomendação técnica continuaria a cargo da ANS. A diretora de Fiscalização pediu vista.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:46:01",
+     "justificativa": "apoio à ANS na avaliação de tecnologias em saúde; exposição feita pela área técnica",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "pede vista",
+     "ts": "0:54:19",
+     "justificativa": "matéria relevante; preocupação adicional com recursos do PROADI; sem tempo hábil para a análise por ser extrapauta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "0:54:35",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:54:35",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:54:35",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:54:43",
+   "processo": "33902.08047/2010-31 (número como lido na legenda; incerto)",
+   "interessado": "Odontoprev (sucessora da Bradesco Dental)",
+   "assunto": "Declaração de descumprimento do TAC 1/2017, celebrado entre a ANS e a Odontoprev, sobre irregularidades em contratos e informação aos beneficiários (retorno após parecer da Procuradoria)",
+   "tema": [
+    "sanções",
+    "TAC",
+    "informação ao beneficiário"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "pedido de vista de Rodrigo Aguiar",
+   "resumo_voto": "O voto da relatora declara descumpridas as cláusulas 4ª, 5ª e 6ª, com retomada do processo sancionador e multa de 500 mil reais prevista no termo. Paulo Rebello (atribuição provável) divergiu: as cláusulas são lacunosas, a compromissária demonstrou boa-fé e a Procuradoria indicou não estar esgotada a composição; propôs aditar o TAC com participação da DIPRO. Rodrigo Aguiar retirou o voto antes dado com a relatora e pediu vista.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, declara o descumprimento do TAC",
+     "ts": "0:55:18",
+     "justificativa": "descumprimento das cláusulas 4ª, 5ª e 6ª, com prosseguimento do processo sancionador e multa; voto de sessão anterior, resumido na mesa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "diverge, pela celebração de aditivo ao TAC",
+     "ts": "1:11:43",
+     "justificativa": "cláusulas 4ª, 5ª e 6ª lacunosas; boa-fé da compromissária; segurança jurídica e eficiência; solução consensual atende melhor os beneficiários do que a multa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pede vista e retira o voto anterior, que seguia a relatora",
+     "ts": "1:12:28",
+     "justificativa": "o novo voto não estava disponível antes, traz considerações novas e uma proposta sem previsão normativa expressa; vai se manifestar por escrito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:12:52",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:12:52",
+     "justificativa": "deliberação suspensa pelo pedido de vista; não chegou a votar",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:13:06",
+   "processo": "",
+   "interessado": "Diversas operadoras",
+   "assunto": "Julgamento em bloco de 246 processos: 87 administrativos sancionadores, 145 de ressarcimento ao SUS, 10 de taxa de saúde suplementar e 4 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "recursos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos",
+   "resumo_voto": "Os diretores aprovaram o bloco, cada um com ressalva dos processos em que está impedido ou em que proferiu decisão de primeira instância. Os processos não foram individualizados na sessão.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova o bloco, ressalvados os impedimentos",
+     "ts": "1:13:55",
+     "justificativa": "exclui os processos em que proferiu decisão anterior ou está impedido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova o bloco, ressalvados os impedimentos",
+     "ts": "1:13:35",
+     "justificativa": "exclui processos com impedimento ou decisão própria de primeira instância; ordem de fala não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova o bloco, ressalvados os impedimentos",
+     "ts": "1:13:35",
+     "justificativa": "exclui processos com impedimento ou decisão própria de primeira instância; ordem de fala não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova o bloco, ressalvados os impedimentos",
+     "ts": "1:13:35",
+     "justificativa": "exclui processos com impedimento ou decisão própria de primeira instância; ordem de fala não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova o bloco, ressalvados os impedimentos",
+     "ts": "1:13:35",
+     "justificativa": "exclui processos com impedimento ou decisão própria de primeira instância; ordem de fala não identificada",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente não é nomeado na legenda: Leandro Fonseca foi atribuído por data/ans/mandatos.json (Diretor-Presidente em 16/07/2019), com confiança média.",
+  "Presença dos cinco diretores inferida de menções nominais ou por cargo e do quadro de mandatos; a sessão não faz chamada.",
+  "Nos itens 1 e 4, os votos que a legenda não permite atribuir constam como «não captado».",
+  "Nos itens 6, 7, 8 e 11 todas as vozes aprovam; a atribuição nominal dos seguidores é por exclusão, com confiança baixa.",
+  "Item 3: favoráveis e segunda divergência atribuídos por exclusão e por nome deformado na legenda; o resultado final dependia de consulta à Procuradoria.",
+  "Item 10: o autor do voto pelo aditivo não é anunciado; Paulo Rebello foi inferido pela menção a «paulo» logo após o voto (1:12:04) e pela referência à DIPRO como outra diretoria. Conferir no áudio ou na ata.",
+  "Item 8: a ressalva foi atribuída a Paulo Rebello pela referência à servidora da DIOPE como «nossa».",
+  "O cabeçalho automático cita Cesar Serra: na data ele não era diretor; quem expõe o item 5 é técnico da DIOPE chamado de César na legenda.",
+  "A legenda diz 2009 onde o contexto indica 2019. Números de processo, normas e valores podem conter erro."
+ ]
+}

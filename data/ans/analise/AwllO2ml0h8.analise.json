@@ -1,0 +1,406 @@
+{
+ "meta": {
+  "video_id": "AwllO2ml0h8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts dos votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "514",
+  "data": "2019-08-27",
+  "formato": "não informado na legenda",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Informe da Auditoria Interna (0:01:20), sem deliberação: três trabalhos concluídos, dois em revisão de relatório e outros em andamento ou planejamento.",
+   "No item 2, representante do gabinete da presidência explicou a orientação de submeter previamente o pré-projeto ao colegiado."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:30",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das atas da 513ª Reunião Ordinária (14/08/2019) e da 4ª Reunião Extraordinária de 2019",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "",
+   "resultado": "aprovado",
+   "resumo_voto": "O condutor da sessão declarou as duas atas aprovadas.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:55",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:55",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:00:55",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:00:55",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:01:05",
+     "justificativa": "«de minha parte também, as duas atas aprovadas» (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:26",
+   "processo": "",
+   "interessado": "ANS / Hospital Sírio-Libanês (PROADI-SUS)",
+   "assunto": "Autorização para submeter ao comitê gestor do PROADI-SUS pré-projeto, em parceria com o Hospital Sírio-Libanês, de suporte técnico à análise das avaliações de tecnologias submetidas ao rol",
+   "tema": [
+    "rol de procedimentos",
+    "avaliação de tecnologias em saúde",
+    "PROADI-SUS",
+    "institucional"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por maioria, vencida Simone Freire; ressalva de Rodrigo Aguiar quanto à estimativa orçamentária",
+   "resumo_voto": "Item que retornou após retirada/vista. O relator sustenta que se trata só de pré-projeto, que os requisitos da portaria do Ministério da Saúde foram preenchidos (com estimativa de orçamento) e que o projeto detalhado voltará à diretoria colegiada após o aceite do comitê gestor. O debate concentrou-se na falta de orçamento detalhado.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova a submissão do pré-projeto",
+     "ts": "0:17:35",
+     "justificativa": "é um projeto da agência, ainda em fase de pré-projeto; segue a orientação da presidência e a portaria, e o projeto completo voltará ao colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "diverge, vota contra (vencida)",
+     "ts": "0:06:45",
+     "justificativa": "mantém o voto escrito: faltam nos autos as informações mínimas para decidir, sobretudo por envolver verba do PROADI e haver apontamentos do TCU; não questiona o mérito do projeto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator, com ressalva",
+     "ts": "0:18:00",
+     "justificativa": "aprova a apresentação ao comitê porque a matéria voltará ao colegiado, mas ressalva a estimativa de orçamento, sem base ou estudo que confirme ser factível e aderente às melhores práticas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:19:05",
+     "justificativa": "pela aprovação, considerando que o projeto retornará à mesa; fronteira com a fala seguinte incerta na legenda",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:19:18",
+     "justificativa": "pela aprovação e pela autorização de apresentar a proposta, corroborando os apontamentos de Rodrigo Aguiar (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:19:30",
+   "processo": "",
+   "interessado": "Institute for Healthcare Improvement (IHI), Hospital Alemão Oswaldo Cruz e Sociedade Brasileira de Medicina de Família e Comunidade",
+   "assunto": "Acordo de cooperação para projeto-piloto de capacitação de operadoras em atenção primária à saúde, no programa de certificação de boas práticas (RN 440/2018)",
+   "tema": [
+    "atenção primária à saúde",
+    "certificação de operadoras",
+    "acordo de cooperação",
+    "qualidade setorial"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "O piloto está previsto no manual aprovado pela RN 440/2018 e na agenda regulatória 2019-2020, com início previsto até dezembro de 2019. Segue os moldes do Parto Adequado, sem verba do PROADI nem transferência de recursos da ANS; as operadoras e seus prestadores financiam o projeto. Outros parceiros podem aderir, com submissão à diretoria colegiada.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:19:35",
+     "justificativa": "desdobramento do programa de certificação em atenção primária, para capacitar as operadoras a cumprir os requisitos do manual",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:25:15",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:25:15",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, com observação",
+     "ts": "0:25:21",
+     "justificativa": "não havia conseguido ver no processo se seus apontamentos foram cumpridos; a diretoria adjunta verificou, e vota pela aprovação (autoria inferida pela chamada «Paulo»)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:25:55",
+     "justificativa": "«pela aprovação também» (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:26:04",
+   "processo": "",
+   "interessado": "ANS / operadoras de planos de saúde",
+   "assunto": "Aprovação dos indicadores e fichas técnicas do IDSS 2020 (ano-base 2019)",
+   "tema": [
+    "IDSS",
+    "qualidade setorial",
+    "indicadores",
+    "regulação normativa"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "Ajustes sem mudança substancial: inclusão de planos hospitalares com obstetrícia no indicador de pré-natal; bônus para participação em projetos de modelos de remuneração baseados em valor; no Parto Adequado, bônus condicionado a melhora mínima de 5% ou ao atingimento da meta; redução das metas de primeira consulta ao dentista e de glosas; atualização de ano-base e fontes.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:26:10",
+     "justificativa": "rito anual previsto em norma; apenas ajustes para dar mais precisão aos resultados, e aceita levar as sugestões à ficha técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator, com sugestões",
+     "ts": "0:33:10",
+     "justificativa": "sugere que orientações e códigos (parto múltiplo, procedimento citopatológico) constem da ficha técnica, para maior clareza; autoria inferida pela menção à DIPRO",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:35:10",
+     "justificativa": "a legenda não permite atribuir voto a este diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:35:12",
+     "justificativa": "a legenda traz «ou paulo provável», lido como «doutor Paulo, pela aprovação»",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:35:28",
+     "justificativa": "«pela aprovação também» (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:35:35",
+   "processo": "",
+   "interessado": "administradora de benefícios (nome ilegível na legenda)",
+   "assunto": "Termo de compromisso entre a ANS e administradora de benefícios para informar o número de vidas administradas, com base na Instrução Normativa nº 13",
+   "tema": [
+    "administradora de benefícios",
+    "termo de compromisso",
+    "fiscalização"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "Processo instruído; o termo faz a administradora fornecer à Diretoria de Fiscalização o número de vidas que administra.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:35:55",
+     "justificativa": "processo já todo instruído, condução pela aprovação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:36:08",
+     "justificativa": "três manifestações «pela aprovação» sem nome, em número igual ao dos diretores restantes; atribuição por contagem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora",
+     "ts": "0:36:08",
+     "justificativa": "três manifestações «pela aprovação» sem nome, em número igual ao dos diretores restantes; atribuição por contagem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora",
+     "ts": "0:36:08",
+     "justificativa": "três manifestações «pela aprovação» sem nome, em número igual ao dos diretores restantes; atribuição por contagem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:36:15",
+     "justificativa": "«de minha parte também pela aprovação» (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:36:22",
+   "processo": "",
+   "interessado": "administradora de benefícios (nome incerto; a legenda traz «ageac» e «giatti»)",
+   "assunto": "Declaração de cumprimento de termo de ajustamento de conduta (TAC) relativo à autorização de funcionamento (art. 18 da RN 124/2006)",
+   "tema": [
+    "TAC",
+    "administradora de benefícios",
+    "autorização de funcionamento",
+    "fiscalização e sanções"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência captada",
+   "resumo_voto": "A área técnica informa que a empresa alcançou as metas: situação contábil e patrimonial regular, envio tempestivo das demonstrações, registro na ANS, termo para informar vidas administradas e comunicação a contratantes e beneficiários.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:36:28",
+     "justificativa": "proposta da Diretoria de Fiscalização: metas do TAC alcançadas; o voto falado não é captado em separado",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:37:58",
+     "justificativa": "três manifestações «pela aprovação» sem nome, em número igual ao dos diretores restantes; atribuição por contagem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora",
+     "ts": "0:37:58",
+     "justificativa": "três manifestações «pela aprovação» sem nome, em número igual ao dos diretores restantes; atribuição por contagem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora",
+     "ts": "0:37:58",
+     "justificativa": "três manifestações «pela aprovação» sem nome, em número igual ao dos diretores restantes; atribuição por contagem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:38:03",
+     "justificativa": "«de minha parte também pela aprovação» (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:38:10",
+   "processo": "",
+   "interessado": "diversos (bloco de 996 processos)",
+   "assunto": "Julgamento em bloco de 996 processos: 146 sancionadores, 824 de ressarcimento ao SUS, 1 de DLP (sigla como na legenda), 13 de taxa de saúde suplementar e 12 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado, sem divergência captada; ressalvados os impedimentos",
+   "resumo_voto": "Votação em bloco. Os diretores aprovam, exceto nos processos em que atuaram em primeira instância ou têm impedimento.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:38:40",
+     "justificativa": "há votos sem nome «pela aprovação», ressalvados os processos decididos em primeira instância ou com impedimento, mas não em número claro para atribuir a cada diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:38:40",
+     "justificativa": "há votos sem nome «pela aprovação», ressalvados os processos decididos em primeira instância ou com impedimento, mas não em número claro para atribuir a cada diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:38:40",
+     "justificativa": "há votos sem nome «pela aprovação», ressalvados os processos decididos em primeira instância ou com impedimento, mas não em número claro para atribuir a cada diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:38:40",
+     "justificativa": "há votos sem nome «pela aprovação», ressalvados os processos decididos em primeira instância ou com impedimento, mas não em número claro para atribuir a cada diretor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova, exceto nos processos em que está impedido",
+     "ts": "0:38:55",
+     "justificativa": "última manifestação antes do encerramento (condutor da sessão; inferido por mandatos.json)",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem identificação de falantes; o ano da reunião aparece como 2009, mas o título e o número confirmam 27/08/2019.",
+  "Leandro Fonseca não é nomeado: a presidência foi inferida por mandatos.json. Sua presença e a do quadro completo são inferidas; Simone, Rodrigo, Rogério e Paulo são citados na sessão.",
+  "Itens 5 e 6: os votos de Rodrigo Aguiar, Rogério Scarabel e Paulo Rebello foram atribuídos por contagem de manifestações sem nome (confiança baixa).",
+  "Itens 1, 3, 4 e 7: votos sem atribuição segura ficaram como «não captado»; não significam ausência nem divergência.",
+  "Item 6: número e ano do TAC (a legenda traz «007 2007») e nome da empresa são incertos. Item 5: nome da administradora ilegível (a legenda traz «barulho»).",
+  "Item 1: a data da 4ª Reunião Extraordinária está ilegível na legenda; pode haver ressalva de um diretor quanto a essa ata, não compreensível.",
+  "Números de processo não são ditos. Os 996 processos do bloco não são identificados individualmente."
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "meta": {
+  "video_id": "CPGFpEazT3s",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts dos votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "504",
+  "data": "2019-03-28",
+  "formato": "não informado na legenda",
+  "presidente_da_sessao": "Simone Freire (conduz por força do Regimento Interno, na ausência do Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Paulo Rebello"
+  ],
+  "ausentes": [
+   "Leandro Fonseca (férias)"
+  ],
+  "observacoes": [
+   "Na abertura, quem conduz informa que o Diretor-Presidente substituto está em férias; o nome vem de mandatos.json e da menção a «Dr Leandro» e à sua ausência no item 3.",
+   "Itens 4, 5 e 6 (Diretoria de Normas e Habilitação dos Produtos) retirados de pauta a pedido de Rogério Scarabel.",
+   "Ao fim do bloco, Simone Freire sugere criar redação padrão para os impedimentos de quem julgou em primeira instância (0:49:00)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:22",
+   "processo": "não informado",
+   "interessado": "ANS",
+   "assunto": "Aprovação da ata da 503ª Reunião de Diretoria Colegiada (11/03/2019)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "não se aplica",
+   "resultado": "aprovado por unanimidade dos presentes",
+   "resumo_voto": "Ata aprovada sem observações.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:35",
+     "justificativa": "manifestação sem nome na legenda; atribuída por contagem das falas dos presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:00:38",
+     "justificativa": "manifestação sem nome na legenda; atribuída por contagem das falas dos presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:00:38",
+     "justificativa": "manifestação sem nome na legenda; atribuída por contagem das falas dos presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:00:38",
+     "justificativa": "aprova como condutora da sessão, sem observações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:42",
+   "processo": "não informado",
+   "interessado": "ANS (DIPRO)",
+   "assunto": "Apreciação de proposta de alteração do anexo I do Regimento Interno: adequação de cargos comissionados da DIPRO",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "estrutura de cargos"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "apreciado, sem objeção captada; segue o rito e volta para aprovação",
+   "resumo_voto": "Substituição de cargos comissionados por outros, sem alteração econômico-financeira nem impacto regulatório, segundo o relator. Item apenas de apreciação; a aprovação fica para reunião futura.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, apresenta a proposta para apreciação",
+     "ts": "0:00:51",
+     "justificativa": "mera adequação de cargos, sem impacto econômico-financeiro ou regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:01:25",
+     "justificativa": "há respostas sem objeção, mas a legenda não permite dizer de quem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:01:25",
+     "justificativa": "há respostas sem objeção, mas a legenda não permite dizer de quem",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "dá o item por apreciado, sem objeção",
+     "ts": "0:01:30",
+     "justificativa": "segue o rito até voltar para aprovação",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:01:35",
+   "processo": "não informado",
+   "interessado": "ANS (DIFIS)",
+   "assunto": "Alteração da RN 388 (processo de fiscalização e NIP), da IN 1 (intervenção fiscalizatória), do art. 32-A da RN 124 (multa na intervenção fiscalizatória) e de instrução de serviço da fiscalização",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "intervenção fiscalizatória",
+    "NIP",
+    "multa"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade dos presentes, com ajustes de redação (prazo de 30 dias para pagamento com desconto no art. 33)",
+   "resumo_voto": "Texto refeito após a deliberação de 17/01/2019, a reunião administrativa de 31/01/2019 e as reuniões com as assessorias. Principais pontos: penalidade da intervenção volta para resolução normativa; fim da distinção entre infração grave e não grave e do cumprimento substancial; prazo único de 90 dias para cumprir recomendações; exclusão de dois critérios de seleção de operadoras não utilizados; multa por fórmula objetiva (valor máximo de R$ 1 milhão vezes recomendações descumpridas sobre o total), com mínimo de R$ 200 mil; três dias úteis para o fiscal rechecar a NIP antes de lavrar o auto. Mantida a suspensão do exercício de cargo de 30 a 180 dias, única sugestão (da DIPRO) não acatada. Vigência em 06/05/2019, só para demandas abertas a partir dessa data.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:30:02",
+     "justificativa": "medida interna que melhora qualidade e eficiência, reduz autos anulados após a defesa e adota critério objetivo de multa; mantém margem de discricionariedade na suspensão de cargo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:31:16",
+     "justificativa": "confirmada a inclusão da sugestão da DIDES sobre o representante indicado, não tem objeção; diz que a proposta original já era boa e os ajustes a deixaram mais adequada e integrada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora",
+     "ts": "0:32:02",
+     "justificativa": "a reunião administrativa esclareceu dúvidas sobre a intervenção fiscalizatória; elogia o acatamento das sugestões da Diretoria de Gestão. Antes, pediu fixar em 30 dias o prazo de pagamento no art. 33",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora",
+     "ts": "0:32:38",
+     "justificativa": "elogia a construção conjunta e as melhorias; pergunta se a suspensão de cargo deveria constar também do anexo e se dá por esclarecido",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:35:47",
+   "processo": "não informado",
+   "interessado": "Federação Brasileira de Hospitais (FBH)",
+   "assunto": "Apoio institucional da ANS à convenção da FBH, prevista para agosto, por termo unilateral de autorização de uso da marca",
+   "tema": [
+    "institucional",
+    "apoio institucional a evento",
+    "uso da marca da ANS",
+    "hospitais"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade dos presentes, com inclusão de ressalva sobre o conteúdo das publicações",
+   "resumo_voto": "Em vez de acordo de cooperação, termo unilateral de autorização de uso da marca, sem contrapartida da ANS, conforme sugestão da Procuradoria. A mesa incluiu ressalva de que o apoio não significa que a ANS referenda o conteúdo de periódicos e publicações do evento; a redação final será circulada aos diretores.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:37:59",
+     "justificativa": "temas do evento são de interesse da ANS e da saúde suplementar; aproxima a agência de entidade relevante, sem assumir obrigações; acolhe a ressalva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "0:47:27",
+     "justificativa": "sem óbice; perguntou se o termo deveria ser assinado só pela presidência, por questão regimental",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:47:30",
+     "justificativa": "perguntou se a autorização se restringe ao uso da marca",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator, com ressalva incorporada",
+     "ts": "0:47:30",
+     "justificativa": "a ANS não controla o conteúdo derivado do evento; pede registro de que o apoio não corrobora esse conteúdo, ainda mais pelo ineditismo do termo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "0:48:13",
+   "processo": "não informado (bloco)",
+   "interessado": "diversos",
+   "assunto": "Julgamento em bloco de 273 processos (total como na legenda): 156 sancionadores, 4 de ressarcimento ao SUS, 4 de taxa de saúde suplementar e 9 pedidos de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "não informado",
+   "resultado": "aprovado, ressalvados os impedimentos de cada diretor",
+   "resumo_voto": "Bloco aprovado sem debate individual; cada diretor exclui os processos em que está impedido, como os que decidiu em primeira instância.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, exceto nos processos em que está impedido",
+     "ts": "0:48:43",
+     "justificativa": "manifestação sem nome na legenda; atribuída por contagem das falas dos presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, exceto nos processos em que está impedido",
+     "ts": "0:48:38",
+     "justificativa": "manifestação sem nome na legenda; atribuída por contagem das falas dos presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto nos processos em que está impedido",
+     "ts": "0:48:50",
+     "justificativa": "manifestação sem nome na legenda; atribuída por contagem das falas dos presentes",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, exceto nos processos em que está impedida",
+     "ts": "0:48:51",
+     "justificativa": "aprova aqueles em que pode legalmente se manifestar",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4",
+   "ts": "0:35:31",
+   "relator": "Rogério Scarabel",
+   "assunto": "Item da DIPRO sobre aprovação para realização de audiência pública (objeto não detalhado na legenda)",
+   "motivo": "retirado de pauta a pedido de Rogério Scarabel"
+  },
+  {
+   "id": "5",
+   "ts": "0:35:31",
+   "relator": "Rogério Scarabel",
+   "assunto": "Item da DIPRO sobre aprovação para realização de audiência pública (objeto não detalhado na legenda)",
+   "motivo": "retirado de pauta a pedido de Rogério Scarabel"
+  },
+  {
+   "id": "6",
+   "ts": "0:35:31",
+   "relator": "Rogério Scarabel",
+   "assunto": "Item da DIPRO sobre aprovação para realização de audiência pública (objeto não detalhado na legenda)",
+   "motivo": "retirado de pauta a pedido de Rogério Scarabel"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem identificação de falantes. Simone Freire foi identificada como condutora por falar em nome da fiscalização e ser chamada pelo nome; Rodrigo, Rogério e Paulo são citados na sessão.",
+  "Leandro Fonseca: ausência inferida da abertura (Diretor-Presidente substituto em férias) e de mandatos.json.",
+  "Itens 1 e bloco: há três manifestações favoráveis sem nome, além da de Simone Freire; os votos foram atribuídos por contagem e a ordem entre os três diretores é incerta (confiança baixa).",
+  "Item 2: as respostas à apreciação não têm autor identificável; Rodrigo Aguiar e Paulo Rebello ficaram como «não captado». As siglas dos cargos trocados (CA3, CC3, C4 na legenda) são incertas.",
+  "Item 3: votos de Rodrigo, Paulo e Rogério atribuídos pelo conteúdo das falas (menções à DIDES, à Diretoria de Gestão e ao «Dr Rodrigo»).",
+  "Item 3: o número da instrução de serviço aparece como «16» e como «166»; os números de artigos são os da legenda.",
+  "Item 7: as perguntas de Rogério e de Paulo e a ordem dos dois votos finais foram inferidas pelo contexto.",
+  "Bloco: as parcelas ditas somam 173, e não 273; o total ou alguma parcela pode ter sido mal transcrito. Os processos não são identificados individualmente.",
+  "Números de processo não são ditos. Itens 4, 5 e 6 foram retirados sem detalhamento do objeto."
+ ]
+}

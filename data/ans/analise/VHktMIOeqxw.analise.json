@@ -1,0 +1,62 @@
+{
+ "meta": {"video_id": "VHktMIOeqxw", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:12:38); ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "12ª Extraordinária",
+  "data": "2022-05-30",
+  "formato": "reunião transmitida por videoconferência",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido por mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Eliane Medeiros", "Maurício Nunes", "Jorge Aquino"],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão às 14h com dois itens de pauta, ambos relatados por Alexandre Fioranelli e ambos sobre atualização do rol de procedimentos e eventos em saúde.",
+   "As duas notas técnicas foram apresentadas por servidora da área técnica (Ana Cristina, conforme a legenda)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:13:11",
+   "processo": "",
+   "interessado": "ANS (área técnica da relatoria)",
+   "assunto": "Recomendação final e proposta de resolução normativa que atualiza o rol de procedimentos e eventos em saúde, com seis indicações de antineoplásicos orais: acalabrutinibe (leucemia linfocítica crônica em primeira linha; leucemia linfocítica crônica recidivada ou refratária; linfoma de células do manto), lorlatinibe (câncer de pulmão não pequenas células ALK positivo, primeira linha), apalutamida e enzalutamida (câncer de próstata metastático sensível à castração)",
+   "tema": ["rol de procedimentos", "regulação normativa", "incorporação de tecnologias", "medicamentos oncológicos orais", "consulta pública"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe integralmente a nota técnica; vota pela apreciação do relatório de consolidação da Consulta Pública 95/2022 e da audiência pública, pela apreciação da recomendação final das unidades de análise técnica 11, 16, 17, 18, 19 e 20 e pela aprovação da resolução normativa que atualiza o rol. A recomendação final é favorável à incorporação das seis indicações; em três delas (apalutamida, enzalutamida e acalabrutinibe para linfoma de células do manto) a recomendação preliminar era desfavorável e mudou após a participação social e a discussão na Cosaúde.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:28:24", "confianca": "alta", "justificativa": "Acolhe integralmente a nota técnica de recomendação final, após consulta pública, audiência pública e discussão na Cosaúde."},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:29:30", "confianca": "alta", "justificativa": "Vota com o relator, sem fundamentação adicional."},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:29:41", "confianca": "media", "justificativa": "Vota com o relator, sem fundamentação adicional captada; legenda truncada."},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:30:07", "confianca": "alta", "justificativa": "Elogia o estudo da equipe; considera a incorporação especialmente relevante para a qualidade de vida e a sobrevida dos pacientes e acompanha integralmente."},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:30:15", "confianca": "media", "justificativa": "Agradece a apresentação técnica e acompanha o relator na integralidade."}
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:30:22",
+   "processo": "",
+   "interessado": "ANS (área técnica da relatoria)",
+   "assunto": "Recomendação preliminar e abertura de consulta pública (20 dias, de 1º a 20/06/2022) e de audiência pública (10/06/2022) sobre três propostas de atualização do rol: ofatumumabe (esclerose múltipla recorrente, primeira linha), lorlatinibe (câncer de pulmão não pequenas células ALK positivo, segunda linha e posteriores) e abemaciclibe (câncer de mama precoce, adjuvante, com terapia endócrina)",
+   "tema": ["rol de procedimentos", "regulação normativa", "incorporação de tecnologias", "consulta pública", "audiência pública", "dispensa de AIR"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe integralmente a nota técnica; vota pela dispensa da análise de impacto regulatório (Decreto 10.411/2020 e Lei 13.848/2019), pela exclusão do prazo de 7 dias, pela aprovação das recomendações preliminares das unidades de análise técnica 6, 27 e 28 (não incorporação das três tecnologias), pela apreciação da proposta que altera a RN 465/2021 e pela autorização de consulta pública por 20 dias e de audiência pública em 10/06/2022.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:35:05", "confianca": "alta", "justificativa": "Acolhe integralmente a nota técnica; a audiência pública decorre da recomendação preliminar de não incorporação das três tecnologias (art. 10 da Lei 9.656/1998)."},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:37:42", "confianca": "alta", "justificativa": "Agradece a apresentação técnica e vota com o relator."},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:37:49", "confianca": "media", "justificativa": "Vota com o relator, sem fundamentação adicional captada; legenda truncada."},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:38:17", "confianca": "alta", "justificativa": "Ressalta a robustez e a qualidade do trabalho e a seriedade na avaliação de tecnologias; acompanha integralmente."},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:38:31", "confianca": "media", "justificativa": "Agradece à equipe técnica e à coordenação do relator e o acompanha na integralidade."}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda; atribuído a Paulo Rebello por mandatos.json (Diretor-Presidente de 12/07/2021 a 21/12/2024), com confiança média.",
+  "Votos de Maurício Nunes: a legenda está truncada («que eu lote que tem um relator», «e tem o relator»), lida como «voto com o relator» logo após ele ser chamado; confiança média.",
+  "Unanimidade inferida dos cinco votos captados; o presidente não a proclama expressamente.",
+  "Números dos processos ilegíveis ou incompletos na legenda («33 900 e 1000 8345 2211»; «33 910 016 644 2022 2030»), por isso omitidos; números dos votos, das notas técnicas e da audiência pública também são incertos.",
+  "Nomes dos medicamentos corrigidos a partir de grafias fonéticas da legenda (ex.: «a luta amido» = enzalutamida; «lorra tinib» = lorlatinibe; «fofa Tom Mabe» = ofatumumabe); «ALK» deduzido de «algo positivo».",
+  "No item 1, a legenda da apresentação registra recomendação preliminar favorável para três indicações e desfavorável para outras três; contagens de contribuições não foram transcritas por serem incertas."
+ ]
+}

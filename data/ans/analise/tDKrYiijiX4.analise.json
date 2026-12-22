@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "tDKrYiijiX4", "fonte": "legenda automática do YouTube; falantes inferidos pelo chamamento nominal; ts = tempo do vídeo (sessão começa em 0:28:31)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "11ª Extraordinária", "data": "2022-05-26", "formato": "extraordinária, transmitida pelo YouTube",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Maurício Nunes", "Jorge Aquino", "Eliane Medeiros"],
+    "ausentes": [],
+    "observacoes": ["Pauta de item único: índice máximo de reajuste dos planos individuais e familiares (maio/2022 a abril/2023).", "Apresentação técnica de Danielle Rodrigues, da equipe da DIPRO (0:30:08 a 0:44:29).", "Presente também o procurador-geral, chamado de Dr. Daniel nas falas dos diretores.", "Segundo a apresentação, foi a primeira vez que o índice foi submetido à aprovação ainda no mês de maio, início do período de aplicação."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:28:45",
+      "processo": "", "interessado": "DIPRO/ANS; operadoras e beneficiários de planos individuais e familiares (cerca de 8 milhões)",
+      "assunto": "Índice máximo de reajuste anual dos planos privados de assistência médico-hospitalar de contratação individual ou familiar, contratados na vigência da Lei 9.656/1998 ou a ela adaptados, para 1º de maio de 2022 a 30 de abril de 2023: 15,50%",
+      "tema": ["reajuste", "planos individuais e familiares", "regulação normativa"],
+      "relator": "Alexandre Fioranelli", "resultado": "aprovado por maioria (4 a 1), vencida Eliane Medeiros",
+      "unanime": false,
+      "resumo_voto": "Relator acolhe integralmente a nota técnica da DIPRO e propõe índice de 15,50%. Metodologia (RN 441): 80% da variação das despesas assistenciais (VDA de 20,35% em 2021 sobre 2020), descontados o fator de ganho de eficiência (1,81%) e a variação de receita por faixa etária (1,51%), e 20% do IPCA expurgado do subitem plano de saúde (10,36%). A Diretoria aprovou os cálculos em 9 de maio de 2022 e os enviou ao Ministério da Economia, que concordou com a metodologia e com o índice. A alta reflete a retomada da utilização em 2021 depois de um 2020 deprimido pela pandemia; o reajuste anterior havia sido de -8,19%.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova o índice de 15,50%", "ts": "0:47:15", "justificativa": "compete à ANS autorizar reajustes, ouvido o Ministério da Economia, que não levantou pontos e concordou com a manifestação técnica; tema de extrema relevância para a transparência da regulação setorial", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:49:45", "justificativa": "metodologia transparente, clara e previsível, que reflete a variação da despesa assistencial; assim como se aprovou o índice de -8,19% no ano anterior, cabe respeitar a própria norma aprovada pela Diretoria", "confianca": "alta"},
+        {"diretor": "Jorge Aquino", "voto": "vota pela aprovação, acompanha o relator", "ts": "0:50:20", "justificativa": "cálculo bastante complexo, porém transparente e previsível; cumprimenta a equipe pelo cumprimento do prazo", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "diverge do relator, vota contra (vencida)", "ts": "0:53:28", "justificativa": "como diretora de fiscalização recém-chegada, diz buscar equilíbrio nas suas ações; declara-se ciente do reajuste negativo do ano anterior, da metodologia da RN 441, da inflação e da análise dos técnicos da ANS e do Ministério da Economia, e ainda assim vota contra, sem detalhar razão técnica nem propor outro índice", "tom": "respeitoso, com elogios à equipe (inferência)", "confianca": "alta"},
+        {"diretor": "Paulo Rebello", "voto": "vota pela aprovação, acompanha o relator", "ts": "0:55:36", "justificativa": "nenhuma metodologia poderia prever os efeitos da pandemia; a metodologia da agência cumpre sua missão, dá previsibilidade, credibilidade e segurança jurídica e mantém o equilíbrio econômico-financeiro dos planos individuais; foco na sustentabilidade do setor", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente não nomeado por inteiro na legenda: Paulo Rebello inferido por mandatos.json (Diretor-Presidente de 12/07/2021 a 21/12/2024) e pela menção de Eliane Medeiros a «Caro Dr Paulo», ao falar do diretor-presidente.",
+    "Falantes identificados pelo chamamento nominal do presidente. O rótulo automático do .md lista Bruno Rodrigues, que não era mais diretor na data; o sobrenome vem da servidora Danielle Rodrigues.",
+    "Legenda automática: a frase do voto de Eliane Medeiros aparece como «Eu voto contra o presente é»; o sentido contrário é claro, mas a palavra final pode estar truncada (talvez «presidente»).",
+    "Número do processo não citado. Número da nota técnica (transcrito como «52») e do documento SEI estão corrompidos na legenda e foram omitidos do resumo.",
+    "O índice de 15,50% foi lido na legenda como «15 inteiros e 50 centésimos por cento».",
+    "O placar de 4 a 1 resulta da contagem dos votos; o presidente não proclamou o resultado de forma expressa na legenda."
+  ]
+}

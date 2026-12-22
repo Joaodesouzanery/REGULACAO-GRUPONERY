@@ -1,0 +1,307 @@
+{
+ "meta": {
+  "video_id": "7_NDy4PNVs4",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos curtos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "490",
+  "data": "2018-07-30",
+  "formato": "reunião ordinária",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Só três diretores em exercício na data, conforme mandatos.json: o mandato de Karla Coelho terminou em 15/07/2018 e Rogério Scarabel só foi nomeado em 27/08/2018.",
+   "Dois itens extrapauta da Diretoria de Desenvolvimento Setorial (6 e 7).",
+   "A transmissão termina com o encerramento da parte aberta da reunião."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:03",
+   "processo": "",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Aprovação das atas: 489ª reunião ordinária (09/07/2018) e 4ª reunião extraordinária por manifestação eletrônica (06/07/2018)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "",
+   "resultado": "aprovado",
+   "resumo_voto": "Atas submetidas em bloco e aprovadas sem debate.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:00:33",
+     "justificativa": "sem fundamentação oral; voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:33",
+     "justificativa": "sem fundamentação oral; voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:35",
+     "justificativa": "sem fundamentação oral",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:51",
+   "processo": "",
+   "interessado": "Ministério Público do Paraná",
+   "assunto": "Acordo de cooperação técnica entre a ANS e o Ministério Público do Paraná (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação",
+    "fiscalização",
+    "proteção do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado",
+   "resumo_voto": "Mais um parceiro no programa Parceiros da Cidadania; o processo passou pela Procuradoria, sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:01:13",
+     "justificativa": "mais um parceiro do programa; Procuradoria sem ressalvas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:01:18",
+     "justificativa": "sem fundamentação oral; legenda truncada neste ponto",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:01:20",
+     "justificativa": "sem fundamentação oral («minha parte também está aprovado»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:01:21",
+   "processo": "",
+   "interessado": "Operadora com nome incerto na legenda («minha vida à saúde» / «ouvir da saúde»)",
+   "assunto": "Termo de compromisso de ajuste de conduta (TCAC) com operadora autuada por redução da rede de prestadores (art. 88)",
+   "tema": [
+    "fiscalização e sanções",
+    "TCAC",
+    "rede de prestadores",
+    "operadoras"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado",
+   "resumo_voto": "Exposto por Marcos Braz (nome conforme a legenda), da área de fiscalização. Obrigações: cursos sobre redução de rede, regularização da rede junto à ANS, informação a beneficiários e contratantes, metas de faixa de atendimento, envio periódico de informações e pagamento equivalente a 10% da multa (48 mil e poucos reais, segundo a legenda); vigência de 15 meses. Houve perguntas de diretor não identificado sobre a cláusula de fato alheio à compromissária e sobre o aviso em boleto por administradora de benefícios; esclarecidas, o termo foi aprovado.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:08:32",
+     "justificativa": "matéria da sua diretoria (Fiscalização), apresentada pela área técnica com pedido de aprovação; voto oral não captado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:08:34",
+     "justificativa": "sem fundamentação oral; voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:08:35",
+     "justificativa": "sem fundamentação oral («minha parte também»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:08:40",
+   "processo": "",
+   "interessado": "Administradora de benefícios com nome incerto na legenda («qual de saúde»)",
+   "assunto": "Termo de compromisso de ajuste de conduta (TCAC) com administradora de benefícios, no modelo padrão sobre normativo de 2016 (envio de informações de vidas administradas)",
+   "tema": [
+    "fiscalização e sanções",
+    "TCAC",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado",
+   "resumo_voto": "Termo padrão; segundo a exposição, o 35º TCAC sobre o assunto. Proposta pela aprovação.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:09:10",
+     "justificativa": "matéria da sua diretoria (Fiscalização); ouve-se «pela aprovação», sem distinguir se é a diretora ou o expositor",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:09:12",
+     "justificativa": "sem fundamentação oral; voz não identificada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:09:13",
+     "justificativa": "sem fundamentação oral",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:09:23",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Atualização das fichas técnicas dos indicadores do Programa de Qualificação de Operadoras (IDSS), ano-base 2017",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "padrão TISS",
+    "regulação normativa"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado",
+   "resumo_voto": "Pequenos ajustes para esclarecer a captação dos dados no padrão TISS, usado pela primeira vez; sem alteração do escopo dos indicadores, segundo a área técnica (Ana Paula). O resultado preliminar será disponibilizado às operadoras, que podem impugnar antes da publicação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:11:55",
+     "justificativa": "necessidade surgida no primeiro ano de uso do TISS; dá clareza e previsibilidade ao mercado regulado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:12:05",
+     "justificativa": "voto oral não captado na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:12:46",
+     "justificativa": "sem fundamentação oral («de minha parte também aprovada»)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:13:01",
+   "processo": "",
+   "interessado": "ANS / beneficiários e operadoras",
+   "assunto": "Extrapauta: revogação da decisão da 488ª reunião que aprovou a RN 433/2018 (coparticipação e franquia) e autorização de nova audiência pública sobre mecanismos financeiros de regulação",
+   "tema": [
+    "coparticipação e franquia",
+    "regulação normativa",
+    "participação social / audiência pública",
+    "proteção do consumidor"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "O relator defende o mérito da RN 433 (isenções, limites de exposição financeira, valor fixo em pronto-socorro e internação, inexistentes na Consu 8/1998), mas reconhece a apreensão da sociedade. Com base na autotutela, conveniência e oportunidade, e por a norma estar em vacatio legis, propõe revogar a aprovação, tornar sem efeito a publicação e realizar nova audiência pública. A formalização do ato segue para a Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe revogar a aprovação da RN 433 e abrir nova audiência pública",
+     "ts": "0:20:50",
+     "justificativa": "a norma causou grande apreensão e não foi recebida como esperado; a ANS deve ser sensível à sociedade e reabrir o debate; norma ainda sem efeitos jurídicos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:23:28",
+     "justificativa": "medida salutar: um passo atrás para dar passos à frente, com participação mais ampla da sociedade e sem perder a instrução e os estudos; sugere audiências em lugares diferentes",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:25:01",
+     "justificativa": "de acordo, com posterior encaminhamento do processo à Procuradoria para formalizar o ato",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:25:16",
+   "processo": "",
+   "interessado": "Hospital Moinhos de Vento",
+   "assunto": "Extrapauta: parecer favorável da ANS (técnico e financeiro) ao projeto de indicadores de qualidade hospitalar do Hospital Moinhos de Vento, no âmbito do PROADI-SUS",
+   "tema": [
+    "qualidade hospitalar / QUALISS",
+    "PROADI-SUS",
+    "prestadores de serviços",
+    "institucional/TCU"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado, com regularização de dois pontos formais e acompanhamento trimestral",
+   "resumo_voto": "Projeto trienal com cesta de indicadores, plataforma de coleta a ser incorporada pela ANS, classificação dos hospitais e piloto em dez hospitais; orçamento de cerca de R$ 7,07 milhões, segundo a legenda. Pendências formais: análise do plano de gestão de riscos e análise da solução de TI pelo Datasus. Segue ao comitê gestor do programa.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:32:26",
+     "justificativa": "potencial de agregar informações úteis e precisas à regulação e permitir comparar hospitais; pede apoio das áreas de TI e de gestão de riscos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, com acompanhamento institucional periódico",
+     "ts": "0:40:05",
+     "justificativa": "tem receio desse tipo de projeto, já auditado pelo TCU; quer relato das fases à colegiada, de forma trimestral",
+     "tom": "cauteloso",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova, condicionado à regularização de dois pontos",
+     "ts": "0:41:12",
+     "justificativa": "tema de interesse institucional da ANS; faltam a análise do plano de gestão de riscos e a do Datasus, exigidas pela portaria do programa",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Leandro Fonseca (interino desde mai/2017, mandatos.json), com confiança média.",
+  "Presença inferida: Simone Freire e Rodrigo Aguiar são citados pelo primeiro nome; Leandro Fonseca, por mandatos.json.",
+  "Nos itens 1 a 4 os votos são palavras soltas («aprovado») sem identificação de voz; a atribuição individual é por exclusão (confiança baixa). Onde não há fala atribuível, o voto fica «não captado» (Simone Freire nos itens 3, 4 e 5).",
+  "Relatoria dos itens 3 e 4 inferida pela diretoria de origem (Fiscalização); a exposição foi da área técnica.",
+  "Item 6: a separação das falas de Simone Freire e Leandro Fonseca entre 0:23:28 e 0:25:01 é inferida pelo contexto.",
+  "Item 7: falas de Simone Freire e Leandro Fonseca separadas pelo contexto; a ressalva sobre a portaria do programa (0:32:56) é atribuída ao presidente por inferência.",
+  "Nomes das compromissárias dos itens 3 e 4 ilegíveis na legenda; valores e números (48 mil, 35º TCAC, orçamento do projeto) não conferidos.",
+  "A legenda cita datas divergentes para a 488ª reunião («25 de junho» e «5 de junho»); números de processo não foram lidos.",
+  "Deliberações da parte não transmitida, se houve, não estão cobertas."
+ ]
+}

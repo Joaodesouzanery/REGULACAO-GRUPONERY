@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "video_id": "V_3LcFJ7tkA",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:07:38); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "10ª Extraordinária",
+  "data": "2021-12-27",
+  "formato": "reunião transmitida (apresentações com compartilhamento de tela)",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Maurício Nunes",
+   "Cesar Serra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião convocada às 15h de 27/12/2021 por causa do fechamento do exercício de 2021, para que as operadoras não constituíssem provisões de forma inadequada.",
+   "Três itens deliberados, todos relatados por Paulo Rebello; nenhuma divergência captada.",
+   "Apresentações técnicas de Washington (item 2) e Alexandre Fiori (item 3), nomes conforme a legenda. O representante que fala no fim, aparentemente da Procuradoria, disse não ver objeção do ponto de vista formal (0:33:12).",
+   "Bruno Rodrigues, diretor substituto (DIGES) na data segundo mandatos.json, não é chamado a votar nem citado na legenda; presença não confirmada."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:37",
+   "processo": "não informado",
+   "interessado": "Fundação Assistencial dos Servidores do Ministério da Fazenda (Assefaz)",
+   "assunto": "Pedido da Assefaz para nova prorrogação, por mais 12 meses, do convênio com a Terracap (Companhia Imobiliária de Brasília), patrocinadora em desacordo com o art. 12, § 2º, da RN 137",
+   "tema": [
+    "autogestão",
+    "convênio de adesão / patrocinadores",
+    "autorização de operadora",
+    "continuidade da assistência aos beneficiários"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado o voto do relator: prorrogação limitada a até seis meses após a deliberação, em vez dos 12 meses pedidos (sem divergência captada)",
+   "unanime": null,
+   "resumo_voto": "A diretoria já havia prorrogado o prazo por 12 meses na reunião 538, no contexto da pandemia; a licitação para nova operadora não foi concluída. O relator propõe seis meses, como no caso da Empresa Brasil de Comunicação (EBC), na reunião 562, para evitar ruptura aos beneficiários. Registra que uma decisão judicial recente concedeu até 12 meses ou até o fim da licitação; ela será cumprida, mas há recurso, e por isso mantém o voto em seis meses.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova prorrogação de até seis meses (não os 12 pedidos)",
+     "ts": "0:10:43",
+     "justificativa": "Mesmo tratamento dado ao caso da EBC; evita ruptura drástica aos beneficiários; mantém seis meses apesar da decisão judicial de 12 meses, que será cumprida e da qual se recorre.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:12:10",
+     "justificativa": "Acompanha o voto do relator pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "não captado",
+     "ts": "0:12:14",
+     "justificativa": "Trecho ininteligível após o voto de Maurício Nunes; não há declaração de voto reconhecível.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:12:19",
+   "processo": "não informado",
+   "interessado": "ANS / DIOPE (operadoras de planos de saúde)",
+   "assunto": "Aprovação da minuta de resolução normativa que altera a RN 393, sobre critérios de constituição de provisões técnicas pelas operadoras (retorno da Procuradoria)",
+   "tema": [
+    "normas",
+    "regulação normativa",
+    "provisões técnicas",
+    "ativos garantidores",
+    "ressarcimento ao SUS",
+    "participação social"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovada a resolução normativa (sem divergência captada)",
+   "unanime": null,
+   "resumo_voto": "Proposta já apreciada na reunião 563, após audiência pública, e devolvida pela Procuradoria Federal com ajustes jurídico-formais acatados pela DIOPE. Segundo a área técnica, os itens tornam a norma mais clara, atualizam parâmetros da PEONA ligada ao SUS, ajustam a norma ao plano de contas de 2022 e reforçam o cálculo para odontológicas; haverá consulta pública posterior. A urgência é produzir efeitos no fechamento de 2021, evitando provisão superavaliada e exigência indevida de ativos garantidores.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:18:45",
+     "justificativa": "Segurança jurídica e previsibilidade nas demonstrações contábeis de 2021; deixar para a reunião de janeiro poderia gerar efeito retroativo e confusão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:19:00",
+     "justificativa": "Agradece os esclarecimentos e acompanha o voto do relator pela aprovação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "não captado",
+     "ts": "0:19:07",
+     "justificativa": "A palavra é passada ao diretor, mas a legenda não registra declaração de voto inteligível. Só se percebe o agradecimento pelos esclarecimentos.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:19:15",
+   "processo": "não informado (nota técnica citada como 556, de 2021)",
+   "interessado": "ANS / DIOPE; pleito de entidades representativas das operadoras",
+   "assunto": "Cálculo do fator de insuficiência de contraprestações/prêmios (FIC), do anexo VII da RN 393, pelo menor valor entre as janelas de 12 e de 24 meses, em razão dos efeitos da pandemia",
+   "tema": [
+    "normas",
+    "regulação normativa",
+    "provisões técnicas",
+    "provisão para insuficiência de contraprestações (PIC)",
+    "pandemia de covid-19",
+    "análise de impacto regulatório"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado (sem divergência captada)",
+   "unanime": null,
+   "resumo_voto": "As entidades do setor pediram trocar a janela de apuração de 12 para 24 meses, por causa da oscilação de utilização entre 2020 e 2021. A área técnica verificou que só a troca elevaria a provisão de parte das operadoras e propôs o menor valor entre as duas janelas, para quem não tem metodologia própria, sem mudar o mérito da provisão, que segue cobrindo os próximos 12 meses. O relator aprova, com dispensa de etapa prévia por baixo impacto (aparentemente a AIR) e sem prejuízo da participação social posterior.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:32:05",
+     "justificativa": "Alteração de baixo impacto que suaviza valores extremos causados pela pandemia; nota técnica suficiente; o processo seguirá com participação social.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:32:23",
+     "justificativa": "Agradece a apresentação e acompanha o voto do relator pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "acompanha o relator",
+     "ts": "0:32:42",
+     "justificativa": "Agradece a apresentação e acompanha pela aprovação (legenda truncada: «comprar uma volta pela pela plantação»).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros; siglas reconstituídas pelo contexto: Assefaz («Sefaz»), EBC («BBC»), PEONA («piona», «peônia»), PIC («pique») e FIC («fique»).",
+  "Paulo Rebello é tratado como «Doutor Paulo»; o papel de presidente e relator foi confirmado por mandatos.json (Diretor-Presidente desde 12/07/2021).",
+  "Voto de Cesar Serra não captado nos itens 1 e 2; por isso não se afirma unanimidade. No item 3 o voto foi lido de trecho truncado.",
+  "No item 2 o voto de Maurício Nunes foi atribuído pela ordem de votação: o nome dele não aparece na legenda antes da fala.",
+  "Bruno Rodrigues era diretor substituto na data, mas não aparece na legenda; presença ou ausência não confirmada e nenhum voto lançado.",
+  "A data final pedida pela Assefaz sai como «30 do 11/2001», provavelmente 30/11/2022; o pedido foi descrito como de mais 12 meses.",
+  "No anúncio do item 2 a norma sai como «n343»; em seguida é dita RN 393, adotada aqui. Números de processo não foram lidos.",
+  "No item 3 o nome da etapa dispensada está ilegível (0:31:52); a leitura como AIR é inferência."
+ ]
+}

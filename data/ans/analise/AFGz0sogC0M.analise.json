@@ -1,0 +1,536 @@
+{
+ "meta": {
+  "video_id": "AFGz0sogC0M",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "483",
+  "data": "2018-03-28",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Karla Coelho",
+   "Simone Freire",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária curta (cerca de 11 minutos).",
+   "Karla, Rodrigo e Simone são citados pelo primeiro nome; sobrenomes conferidos em data/ans/mandatos.json.",
+   "11 itens registrados, sem divergência nem pedido de vista identificados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:13",
+   "processo": "não informado na legenda",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 482ª Reunião Ordinária de Diretoria Colegiada, de 16/03/2018",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ata aprovada sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:38",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:41",
+   "processo": "não informado na legenda",
+   "interessado": "ANS",
+   "assunto": "Minuta de resolução regimental que altera o quadro de cargos da DIPRO (extrapauta na fala do presidente, sem ficar claro se vale para os dois itens regimentais)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "quadro de cargos"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "apreciado, sem objeção",
+   "resumo_voto": "Alteração do quadro de cargos da Diretoria de Normas e Habilitação dos Produtos, sem aumento de valor, dentro de ação estratégica da assessoria.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relator, apresenta e propõe a alteração",
+     "ts": "0:01:06",
+     "justificativa": "sem aumento de valor; ação estratégica dentro da assessoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:01:32",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:01:32",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:01:34",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:01:37",
+   "processo": "não informado na legenda",
+   "interessado": "ANS",
+   "assunto": "Alteração regimental no quadro de cargos da DIDES (extrapauta)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "quadro de cargos"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "apreciado, sem objeção",
+   "resumo_voto": "Transformação de um cargo de livre nomeação em cargo exclusivo de servidor, com valor equivalente, para melhor aproveitamento da assessoria normativa.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, apresenta e propõe a alteração",
+     "ts": "0:01:37",
+     "justificativa": "questão estratégica: melhor aproveitamento da assessoria normativa; cargo passa a ser exclusivo de servidor, sem alteração de valor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "0:02:16",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:02:16",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:02:20",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:02:58",
+   "processo": "não informado na legenda",
+   "interessado": "Casal Administradora",
+   "assunto": "Termo de compromisso com administradora de benefícios (Casal Administradora, nome conforme a legenda) para prestação de informações sobre vidas administradas",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso",
+    "administradoras de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Termo padrão, decorrente de resolução normativa de 2016 (número ilegível na legenda), para que administradoras de benefícios prestem informação sobre o número de vidas administradas. Apresentado por Marcos Braz (nome conforme a legenda), coordenador da área de ajuste da fiscalização; previamente aprovado pela procuradoria. Os três termos foram votados em conjunto.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relator, aprova",
+     "ts": "0:03:33",
+     "justificativa": "termo padrão, previamente aprovado na procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:03:50",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:02:58",
+   "processo": "não informado na legenda",
+   "interessado": "ADM Administradora Bem Estar",
+   "assunto": "Termo de compromisso com administradora de benefícios (ADM Administradora Bem Estar, nome conforme a legenda) para prestação de informações sobre vidas administradas",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso",
+    "administradoras de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Termo padrão, decorrente de resolução normativa de 2016 (número ilegível na legenda), para que administradoras de benefícios prestem informação sobre o número de vidas administradas. Apresentado por Marcos Braz (nome conforme a legenda), coordenador da área de ajuste da fiscalização; previamente aprovado pela procuradoria. Os três termos foram votados em conjunto.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relator, aprova",
+     "ts": "0:03:33",
+     "justificativa": "termo padrão, previamente aprovado na procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:03:50",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:02:58",
+   "processo": "não informado na legenda",
+   "interessado": "Corpore",
+   "assunto": "Termo de compromisso com administradora de benefícios (Corpore, nome conforme a legenda) para prestação de informações sobre vidas administradas",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de compromisso",
+    "administradoras de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Termo padrão, decorrente de resolução normativa de 2016 (número ilegível na legenda), para que administradoras de benefícios prestem informação sobre o número de vidas administradas. Apresentado por Marcos Braz (nome conforme a legenda), coordenador da área de ajuste da fiscalização; previamente aprovado pela procuradoria. Os três termos foram votados em conjunto.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relator, aprova",
+     "ts": "0:03:33",
+     "justificativa": "termo padrão, previamente aprovado na procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:03:40",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:03:50",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:03:56",
+   "processo": "não informado na legenda",
+   "interessado": "Unimed (singular não identificada na legenda)",
+   "assunto": "Termo de ajustamento de conduta (TCAC) com operadora Unimed (nome incompleto na legenda) por falhas em cláusulas contratuais: art. 66 da RN 124",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de ajustamento de conduta (TAC)",
+    "cláusulas contratuais",
+    "operadoras"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A operadora deixa de usar os instrumentos contratuais irregulares, corrige os novos e informa os beneficiários; recolhe quantia ouvida na legenda como 145 mil reais. Apresentado pelo coordenador Marcos Braz; minuta já examinada antes pela diretoria, com correção de erro ortográfico.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relator, aprova",
+     "ts": "0:06:41",
+     "justificativa": "ganho regulatório: a operadora não só deixa de infringir como corrige os contratos e avisa os beneficiários; análise prévia da procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "0:06:47",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:06:47",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:06:52",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:04:59",
+   "processo": "não informado na legenda",
+   "interessado": "Unimed Ponta Grossa",
+   "assunto": "Termo de ajustamento de conduta (TCAC) com a Unimed Ponta Grossa por falhas em cláusulas contratuais: art. 66 da RN 124",
+   "tema": [
+    "fiscalização e sanções",
+    "termo de ajustamento de conduta (TAC)",
+    "cláusulas contratuais",
+    "operadoras"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mesmas obrigações do termo anterior, sem recolhimento de valor, porque a sanção aplicada havia sido advertência. Votado em conjunto com o item anterior.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relator, aprova",
+     "ts": "0:06:41",
+     "justificativa": "ganho regulatório: a operadora não só deixa de infringir como corrige os contratos e avisa os beneficiários; análise prévia da procuradoria; elogia a empresa, que firmou o termo mesmo tendo recebido apenas advertência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "0:06:47",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:06:47",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:06:52",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:07:04",
+   "processo": "não informado na legenda",
+   "interessado": "operadoras de planos de saúde",
+   "assunto": "Referendo da decisão do diretor-presidente substituto que prorrogou até 16/03/2018 o prazo de envio do SIP (Sistema de Informações de Produtos) relativo ao 4º trimestre de 2017 (extrapauta)",
+   "tema": [
+    "informações assistenciais",
+    "SIP",
+    "obrigações das operadoras",
+    "referendo"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Prazo prorrogado por problema técnico de tecnologia da informação, com dificuldade das operadoras no envio do último trimestre; dados alimentam o mapa assistencial.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relator, referenda a prorrogação",
+     "ts": "0:08:55",
+     "justificativa": "problema técnico de TI dificultou o envio; as informações são obrigatórias e usadas no mapa assistencial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:08:36",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:08:36",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:09:13",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:09:16",
+   "processo": "não informado na legenda",
+   "interessado": "operadora ouvida como «Com Média de Assistência Integrada de Saúde Limitada»",
+   "assunto": "Relatório de conclusão de inquérito de operadora (nome ouvido como «Com Média de Assistência Integrada de Saúde Limitada») e envio dos autos ao Ministério Público",
+   "tema": [
+    "regime especial",
+    "inquérito",
+    "operadoras"
+   ],
+   "relator": "não identificado",
+   "resultado": "apreciado (conhecimento da diretoria colegiada)",
+   "resumo_voto": "Item apresentado só para conhecimento: conclusão do relatório de inquérito e envio dos autos ao Ministério Público.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprecia, sem objeção",
+     "ts": "0:09:46",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia, sem objeção",
+     "ts": "0:09:46",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia, sem objeção",
+     "ts": "0:09:46",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia, sem objeção",
+     "ts": "0:09:54",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:09:56",
+   "processo": "não informado na legenda",
+   "interessado": "diversos",
+   "assunto": "Blocão: 868 processos (557 sancionadores, 302 de ressarcimento ao SUS, 7 de taxa de saúde suplementar e 2 de parcelamento de ressarcimento ao SUS)",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco",
+   "resumo_voto": "Julgamento em bloco, sem leitura individual. Uma diretora faz observação sobre relatoria, impedimento e primeira instância, em trecho pouco legível, e em seguida aprova os 868 processos.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova",
+     "ts": "0:10:24",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, com observação sobre impedimento (trecho pouco legível)",
+     "ts": "0:10:29",
+     "justificativa": "fala atribuída por inferência: menciona não ser relatora, impedimento e primeira instância, e diz aprovar todos os 868 processos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:10:24",
+     "justificativa": "sem justificativa própria; manifestação oral breve",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:10:40",
+     "justificativa": "voto de quem preside («de minha parte também»); sem justificativa própria; manifestação oral breve",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na legenda; atribuído a Leandro Fonseca, presidente interino na data segundo data/ans/mandatos.json (confiança média).",
+  "Quem só acompanha responde em coro, sem ser nomeado: votos individuais inferidos da presença, com confiança baixa e minuto aproximado.",
+  "No blocão, a fala sobre impedimento (0:10:29) está truncada e a autora não é nomeada: atribuída a Simone Freire por inferência (diretora de fiscalização, primeira instância dos sancionadores); poderia ser Karla Coelho. Não é possível saber se houve impedimento em parte dos processos.",
+  "Itens 4 a 6: nomes das administradoras e número da resolução normativa de 2016 são incertos na legenda; a pauta os numera como 3, 4 e 5. A quantidade de termos já firmados também está ilegível e foi omitida.",
+  "Item 7: a legenda não permite identificar a operadora Unimed; o valor de 145 mil reais vem da legenda automática e precisa ser conferido na ata.",
+  "Item 9: a legenda diz «quarto trimestre de 2007»; lido como 2017 pelo contexto. O sistema aparece como «cip» e «sirp»; lido como SIP.",
+  "Item 10: nome da operadora incerto; quem apresentou não é identificado.",
+  "Números de processo não são lidos na sessão; a numeração dos itens é sequencial desta análise, não a da pauta."
+ ]
+}

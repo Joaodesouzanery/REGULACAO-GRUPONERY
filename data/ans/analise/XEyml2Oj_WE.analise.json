@@ -1,0 +1,64 @@
+{
+ "meta": {"video_id": "XEyml2Oj_WE", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "486ª Reunião Ordinária",
+  "data": "2018-05-25",
+  "formato": "reunião transmitida; vídeo parcial, retomada após suspensão por problema técnico",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido por mandatos.json, não nomeado na legenda)",
+  "diretores_presentes": ["Leandro Fonseca", "Karla Coelho", "Simone Freire", "Rodrigo Aguiar"],
+  "ausentes": [],
+  "observacoes": [
+   "O vídeo começa com a retomada da reunião no meio do item 9 da pauta; os itens anteriores não estão nesta gravação.",
+   "Simone Freire lembra, em 0:03:03, que aprovou o «item número dois», proposta conjunta de duas diretorias (provavelmente DIPRO e DIOPE; siglas ininteligíveis), deliberado antes desta gravação; por isso não foi registrado como item.",
+   "O presidente informa que o Encontro ANS de Florianópolis, em 28 e 29 de maio, está mantido apesar das manifestações dos caminhoneiros (0:08:00)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "9",
+   "ts": "0:00:19",
+   "processo": "",
+   "interessado": "ANS / Diretoria de Desenvolvimento Setorial (DIDES)",
+   "assunto": "Autorização de consulta pública para a proposta normativa do Programa de Certificação de Boas Práticas em Atenção à Saúde (projeto APS, atenção primária à saúde)",
+   "tema": ["normas", "consulta pública", "atenção primária à saúde", "certificação de boas práticas", "regulação normativa"],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado; autorizada a realização da consulta pública",
+   "resumo_voto": "A apresentação da proposta não está nesta gravação. No debate, Karla Coelho pergunta se a linha de financiamento atenderia só operadoras; a resposta é que poderia alcançar toda a cadeia, inclusive prestadores e entidades não reguladas, desde que comprovadamente voltada à implementação do modelo de atenção primária. O presidente proclama autorizada a consulta pública.",
+   "votos": [
+    {"diretor": "Rodrigo Aguiar", "voto": "não captado", "ts": "0:01:01", "confianca": "baixa", "justificativa": "Responde sobre a linha de financiamento da proposta de sua diretoria; o voto expresso não está na gravação. O presidente diz que todos os diretores se manifestaram."},
+    {"diretor": "Simone Freire", "voto": "acompanha o relator, com ressalvas", "ts": "0:05:16", "confianca": "media", "justificativa": "Aprova a consulta pública, mas reserva análise mais criteriosa para o retorno da matéria: vê semelhança com o outro programa da pauta e competências concorrentes entre diretorias, sugere um programa da agência toda e pede incentivo regulatório, talvez com redutor na aplicação de multas.", "tom": "crítico quanto à sobreposição de competências, com elogio aos programas (inferência)"},
+    {"diretor": "Karla Coelho", "voto": "acompanha o relator", "ts": "0:06:27", "confianca": "baixa", "justificativa": "Voto não audível diretamente; o presidente parece confirmar que ela votou «sim» antes de proclamar o resultado. Antes, perguntou a quem se destinaria o financiamento."},
+    {"diretor": "Leandro Fonseca", "voto": "acompanha o relator", "ts": "0:05:26", "confianca": "media", "justificativa": "Aprova a consulta pública, parabeniza o diretor de desenvolvimento setorial e defende diálogo e cooperação mútua entre as diretorias, com iniciativas que sinalizem ao mercado de forma coerente."}
+   ]
+  },
+  {
+   "id": "Blocão",
+   "ts": "0:06:39",
+   "processo": "",
+   "interessado": "Diversos (não nomeados na sessão)",
+   "assunto": "Julgamento em bloco de 1.178 processos: 825 sancionadores, 331 de ressarcimento ao SUS, 16 de taxa de saúde suplementar e 6 de parcelamento de ressarcimento ao SUS",
+   "tema": ["sanções", "ressarcimento ao SUS", "taxa de saúde suplementar", "parcelamento", "julgamento em bloco"],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos",
+   "resumo_voto": "O presidente anuncia os números e consulta os diretores. Um participante não identificado aprova todos os itens, aparentemente ressalvando impedimentos, e elogia o aumento do número de processos e o trabalho das assessorias e da secretaria-geral. O presidente também aprova.",
+   "votos": [
+    {"diretor": "Karla Coelho", "voto": "não captado", "ts": "0:07:11", "confianca": "baixa", "justificativa": "Uma voz não identificada aprova todos os itens; a legenda não permite atribuí-la."},
+    {"diretor": "Simone Freire", "voto": "não captado", "ts": "0:07:11", "confianca": "baixa", "justificativa": "Uma voz não identificada aprova todos os itens; a legenda não permite atribuí-la."},
+    {"diretor": "Rodrigo Aguiar", "voto": "não captado", "ts": "0:07:11", "confianca": "baixa", "justificativa": "Uma voz não identificada aprova todos os itens; a legenda não permite atribuí-la."},
+    {"diretor": "Leandro Fonseca", "voto": "aprova", "ts": "0:07:57", "confianca": "media", "justificativa": "Declara que, de sua parte, os processos também estão aprovados."}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Gravação parcial: começa na retomada, durante o item 9. Os itens anteriores e a apresentação do item 9 não estão neste vídeo.",
+  "Presidente não nomeado na legenda; atribuído a Leandro Fonseca por mandatos.json (interino desde maio de 2017).",
+  "Relatoria do item 9 inferida: a proposta é da diretoria de desenvolvimento setorial, de Rodrigo Aguiar, a quem as perguntas são dirigidas. A resposta em 0:01:01 é atribuída a ele pelo contexto.",
+  "A fala de 0:01:44 a 0:05:26 é atribuída a Simone Freire porque o presidente, logo depois, cita o que «a doutora simone acabou de falar» e o conteúdo trata da área que fiscaliza.",
+  "Voto de Karla Coelho no item 9 apoiado só no trecho truncado «a autora alcalá ela sim né» (0:06:24); confiança baixa.",
+  "No blocão, a fala de aprovação entre 0:07:11 e 0:07:55 não tem autor identificável; os votos de três diretores ficaram como não captados. Os impedimentos mencionados não foram detalhados.",
+  "Unanimidade não afirmada: há votos não captados nos dois itens; nenhuma divergência é audível.",
+  "A legenda diz «148 e meia» na abertura; o número 486 foi confirmado no título e na fala de encerramento.",
+  "O nome da instituição financiadora citada por Karla Coelho está ininteligível (0:00:51) e foi omitido."
+ ]
+}

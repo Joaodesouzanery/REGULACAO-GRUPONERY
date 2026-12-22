@@ -1,0 +1,1112 @@
+{
+ "meta": {
+  "video_id": "fYHlsE3Vx7c",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos sem chamada nominal aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "482",
+  "data": "2018-03-16",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Karla Coelho",
+   "Simone Freire",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Quatro diretores em exercício na data, conforme data/ans/mandatos.json.",
+   "Rafael (gerente-geral na DIPRO) apresentou as propostas dos itens 2 e 3.",
+   "Após o item 3 (a partir de 1:31:12), um diretor não identificado pediu a publicação dos votos escritos junto à gravação; foi dito que eles entram no sistema da Diretoria Colegiada e depois no site."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:20",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 481ª Reunião de Diretoria Colegiada (27/02/2018)",
+   "tema": [
+    "ata",
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovada, sem divergência registrada",
+   "resumo_voto": "Ata submetida pelo presidente e aprovada sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "0:00:45",
+     "justificativa": "ouve-se «aprovado» e «também aprovada», sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:45",
+     "justificativa": "ouve-se «aprovado» e «também aprovada», sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:45",
+     "justificativa": "ouve-se «aprovado» e «também aprovada», sem identificação de quem fala",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:49",
+     "justificativa": "voto de quem preside («a minha parte também aprovado»); sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:52",
+   "processo": "",
+   "interessado": "ANS / beneficiários de planos de saúde",
+   "assunto": "Proposta de resolução normativa sobre a portabilidade de carências (revisão da RN 186/2009, com ajustes na IN 19 da DIPRO, na RN 254/2011 e na RN 85/2004)",
+   "tema": [
+    "portabilidade de carências",
+    "regulação normativa",
+    "análise de impacto regulatório",
+    "planos coletivos empresariais"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "não aprovada: item dado como não apreciado e devolvido à DIPRO para revisão",
+   "resumo_voto": "A relatora propõe estender a portabilidade aos planos coletivos empresariais e a beneficiários com contrato rescindido, acabar com a janela, dispensar a compatibilidade de preço na portabilidade especial por liquidação e nos planos em pós-pagamento e ampliar as faixas de preço de cinco para seis. Simone Freire e Rodrigo Aguiar leem votos contrários, por falhas na análise de impacto regulatório. O presidente determina o retorno do tema à diretoria de produtos.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, propõe a norma e aceita rever a proposta",
+     "ts": "0:01:06",
+     "justificativa": "tema na agenda regulatória desde 2013/2014, com grupos técnicos, comitê e consulta pública de 2017 (417 contribuições); no fim, diz que a DIPRO responderá por escrito a cada ponto e trará o tema de volta com a maior celeridade possível",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "diverge: vota pela não aprovação integral do item",
+     "ts": "0:12:02",
+     "justificativa": "voto 222/2018 da DIFIS: a análise de impacto não demonstra o problema regulatório, sobretudo quanto aos planos empresariais; faltam dados, alternativas ao critério de faixa de preço e exame dos riscos de a solicitação passar pelo site da ANS. Apoia o fim da janela, a dispensa de compatibilidade de preço na liquidação e no pós-pagamento e a extensão a contratos rescindidos; quer a revisão publicada ainda no primeiro semestre",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "diverge: vota contra a proposta, com aprofundamento dos estudos",
+     "ts": "0:26:35",
+     "justificativa": "processo estava reservado e não foi integralmente disponibilizado aos diretores; a nota técnica traz afirmações sem base em dados, define mal o problema regulatório e não demonstra o risco moral que justificaria a faixa de preço; pede refazer as etapas prévias, de preferência ainda no primeiro semestre",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha os votos divergentes quanto ao retorno do tema à DIPRO",
+     "ts": "0:45:50",
+     "justificativa": "reconhece o esforço da DIPRO, mas vê lacunas, especialmente na faixa de preço e na utilização do guia de planos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:47:52",
+   "processo": "",
+   "interessado": "ANS / operadoras e beneficiários de planos individuais",
+   "assunto": "Autorização de consulta pública da proposta de resolução normativa com critérios de reajuste das contraprestações dos planos individuais ou familiares",
+   "tema": [
+    "reajuste",
+    "planos individuais",
+    "regulação normativa",
+    "consulta pública",
+    "análise de impacto regulatório"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "consulta pública não autorizada; matéria devolvida para voltar à pauta com novos subsídios",
+   "resumo_voto": "A proposta troca a metodologia vigente, baseada na média dos reajustes dos planos coletivos com mais de 30 vidas, por fórmula com a variação dos custos médico-hospitalares (VCMH) dos planos individuais, expurgo da faixa etária e fator de produtividade. Rodrigo Aguiar e Simone Freire votam contra a abertura da consulta. O presidente devolve a matéria e pede também tratamento diferenciado entre quem vende e quem não vende planos individuais.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, propõe abrir a consulta pública",
+     "ts": "0:48:05",
+     "justificativa": "tema de bastante relevância para a sociedade, já discutido em grupo técnico; a área técnica aponta ganho de transparência e previsibilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "diverge: vota pela não autorização da consulta pública",
+     "ts": "0:55:52",
+     "justificativa": "processo em sigilo, sem acesso integral; a análise de impacto não define o problema nem compara e simula alternativas; a própria nota técnica não aponta desequilíbrio estrutural na política atual; risco de efeitos adversos, como menor oferta de planos individuais, e de criar expectativas que podem não se confirmar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "diverge: vota pela não autorização da consulta pública",
+     "ts": "1:12:56",
+     "justificativa": "voto 221/2018 da DIFIS: concorda com a necessidade de mudar as regras, mas critica o sigilo do processo, liberado fora do prazo, a omissão do grupo de trabalho de 2017 e a falta de teste de impacto das alternativas; questiona fundamento legal do índice máximo, uso da VCMH, expurgo de faixa etária e fator de produtividade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "devolve a matéria à área técnica, com base nos apontamentos dos dois diretores",
+     "ts": "1:27:38",
+     "justificativa": "vê mérito em pôr a variação de custos no centro da discussão, mas faltam subsídios e a validação externa da metodologia (tratativas com o IBGE não concluídas); sugere tratar de forma diferenciada quem vende e quem não vende planos individuais",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:32:40",
+   "processo": "",
+   "interessado": "Procon do Estado de Roraima",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Procon do Estado de Roraima (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:32:42",
+   "processo": "",
+   "interessado": "Procon municipal (nome ilegível na legenda: «diz o caba»)",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Procon municipal (nome ilegível na legenda: «diz o caba») (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:32:42",
+   "processo": "",
+   "interessado": "Defensoria Pública do Estado da Bahia",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Defensoria Pública do Estado da Bahia (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:32:45",
+   "processo": "",
+   "interessado": "Ministério Público do Estado do Pará",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Ministério Público do Estado do Pará (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:32:48",
+   "processo": "",
+   "interessado": "Procon do Estado de Goiás",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Procon do Estado de Goiás (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:32:48",
+   "processo": "",
+   "interessado": "Ministério Público do Estado de Alagoas",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Ministério Público do Estado de Alagoas (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:32:52",
+   "processo": "",
+   "interessado": "Ministério Público do Estado do Mato Grosso",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Ministério Público do Estado do Mato Grosso (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:32:56",
+   "processo": "",
+   "interessado": "Ministério Público de Santa Catarina",
+   "assunto": "Acordo de cooperação técnica entre a ANS e Ministério Público de Santa Catarina (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional / cooperação técnica",
+    "fiscalização",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Votado em conjunto com os demais acordos dos itens 4 a 11. A relatora informa que todos passaram pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:33:14",
+     "justificativa": "soma novos parceiros ao programa; acordos analisados pela Procuradoria e aptos para votação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:33:24",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:33:31",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:33:43",
+   "processo": "",
+   "interessado": "Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein e instituto parceiro (nome truncado na legenda)",
+   "assunto": "Acordo de cooperação técnica para ações de melhoria da qualidade na saúde suplementar, com a fase 2 do projeto Parto Adequado no plano de trabalho",
+   "tema": [
+    "institucional / cooperação técnica",
+    "qualidade assistencial",
+    "parto adequado"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado, sem divergência registrada",
+   "resumo_voto": "Funciona como renovação de acordo anterior que expirou, com as mesmas previsões e sem repasse de recursos. Houve perguntas sobre objeto, plano de trabalho, exclusividade do hospital e prazo, informado como 36 meses. Segundo a resposta, novas ações dependem da aprovação dos participantes. Citados 136 participantes na segunda fase.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "1:33:50",
+     "justificativa": "renova parceria anterior, sem previsão de recursos e já analisada pela Procuradoria; não há exclusividade para o hospital",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:39:54",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:39:54",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:39:58",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "recurso-1",
+   "ts": "1:40:51",
+   "processo": "",
+   "interessado": "Associação dos Auditores Fiscais do Estado da Paraíba",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Associação dos Auditores Fiscais do Estado da Paraíba",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "recurso não conhecido por intempestividade",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIOPE.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, não conhece do recurso",
+     "ts": "1:40:51",
+     "justificativa": "voto condutor da DIOPE, só resumido pelo secretário-geral; atribuição ao diretor inferida",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-2",
+   "ts": "1:41:01",
+   "processo": "",
+   "interessado": "Oeste Saúde Assistência à Saúde Suplementar",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Oeste Saúde Assistência à Saúde Suplementar",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "recurso não conhecido por intempestividade",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIFIS.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, não conhece do recurso",
+     "ts": "1:41:01",
+     "justificativa": "voto condutor da DIFIS, só resumido pelo secretário-geral: recurso intempestivo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-3",
+   "ts": "1:41:11",
+   "processo": "",
+   "interessado": "Instituto de Previdência e Assistência Odontológica",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Instituto de Previdência e Assistência Odontológica",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIPRO.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:11",
+     "justificativa": "voto condutor da DIPRO, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-4",
+   "ts": "1:41:16",
+   "processo": "",
+   "interessado": "Mede Service Operadora de Planos de Saúde (grafia da legenda)",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Mede Service Operadora de Planos de Saúde (grafia da legenda)",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIOPE.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, voto condutor de mérito",
+     "ts": "1:41:16",
+     "justificativa": "voto condutor da DIOPE, só resumido pelo secretário-geral; atribuição ao diretor inferida",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-5",
+   "ts": "1:41:21",
+   "processo": "",
+   "interessado": "Unimed Ji-Paraná Cooperativa de Trabalho Médico",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Unimed Ji-Paraná Cooperativa de Trabalho Médico",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIOPE.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, voto condutor de mérito",
+     "ts": "1:41:21",
+     "justificativa": "voto condutor da DIOPE, só resumido pelo secretário-geral; atribuição ao diretor inferida",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-6",
+   "ts": "1:41:24",
+   "processo": "",
+   "interessado": "Unix Saúde (grafia da legenda)",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Unix Saúde (grafia da legenda)",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIPRO.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:24",
+     "justificativa": "voto condutor da DIPRO, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-7",
+   "ts": "1:41:29",
+   "processo": "",
+   "interessado": "Fundação Fia de Saúde e Bem-Estar (grafia incerta)",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Fundação Fia de Saúde e Bem-Estar (grafia incerta)",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIPRO.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:29",
+     "justificativa": "voto condutor da DIPRO, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-8",
+   "ts": "1:41:37",
+   "processo": "",
+   "interessado": "Uniodonto Goiânia Cooperativa de Trabalho dos Cirurgiões-Dentistas",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Uniodonto Goiânia Cooperativa de Trabalho dos Cirurgiões-Dentistas",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIPRO.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:41:59",
+     "justificativa": "sem fundamentação própria; manifestação em bloco; autoria inferida",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:37",
+     "justificativa": "voto condutor da DIPRO, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-9",
+   "ts": "1:41:41",
+   "processo": "",
+   "interessado": "Hospital Regional de Franca",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Hospital Regional de Franca",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIFIS.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:41",
+     "justificativa": "voto condutor da DIFIS, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-10",
+   "ts": "1:41:46",
+   "processo": "",
+   "interessado": "Unimed Guaxupé Cooperativa de Trabalho Médico",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Unimed Guaxupé Cooperativa de Trabalho Médico",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIFIS.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:46",
+     "justificativa": "voto condutor da DIFIS, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "recurso-11",
+   "ts": "1:41:51",
+   "processo": "",
+   "interessado": "Unimed Encosta da Serra Sociedade Cooperativa de Serviços de Saúde",
+   "assunto": "Recurso em última instância administrativa no Programa de Qualificação de Operadoras: Unimed Encosta da Serra Sociedade Cooperativa de Serviços de Saúde",
+   "tema": [
+    "IDSS / qualificação de operadoras",
+    "recursos administrativos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "julgado no mérito; o sentido (provido ou não) é incerto na legenda",
+   "resumo_voto": "Um dos 11 recursos votados em conjunto contra decisão da diretoria de desenvolvimento setorial. Voto condutor da DIFIS.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, voto condutor de mérito",
+     "ts": "1:41:51",
+     "justificativa": "voto condutor da DIFIS, só resumido pelo secretário-geral",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator",
+     "ts": "1:42:13",
+     "justificativa": "sem fundamentação própria; manifestação em bloco",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "impedido, não vota",
+     "ts": "1:42:04",
+     "justificativa": "a decisão recorrida é da diretoria de desenvolvimento setorial, que ele dirige; o presidente comenta que ele não vota (inferência)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:42:13",
+     "justificativa": "conduziu a votação e seguiu a pauta sem declarar voto próprio na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "1:42:22",
+   "processo": "",
+   "interessado": "Diversas operadoras (não nomeadas na sessão)",
+   "assunto": "Bloco de 305 processos: 192 sancionadores, 96 de ressarcimento ao SUS, 15 de taxa de saúde suplementar e 2 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "votação em bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos",
+   "resumo_voto": "Aprovação em bloco, sem leitura individual dos processos, interessados ou relatores.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha os relatores, ressalvados os processos em que está impedida",
+     "ts": "1:42:40",
+     "justificativa": "sem fundamentação própria; autoria inferida, a fala não é nomeada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha os relatores, exceto nos processos em que não pode votar",
+     "ts": "1:42:47",
+     "justificativa": "ressalva processos em que não pode votar; autoria inferida, a fala não é nomeada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "não captado",
+     "ts": "1:42:56",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:43:00",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, com nomes, siglas e números sujeitos a erro; os números dos processos não foram captados de forma confiável.",
+  "O presidente não é nomeado: Leandro Fonseca foi atribuído por mandatos.json, com confiança média.",
+  "Voto que a legenda não permite atribuir ficou «não captado»; ausência de divergência registrada não prova o voto individual.",
+  "Item 2: embora pautado como apreciação, Simone Freire e Rodrigo Aguiar votaram contra; o presidente proclamou o item «não apreciado».",
+  "Item 5: o nome do segundo Procon está ilegível («diz o caba»). A numeração 4 a 11 segue a ordem de leitura dos acordos.",
+  "Item 12: o nome do instituto parceiro está truncado; «parque adequado» foi lido como Parto Adequado. O prazo de 36 meses foi dito após hesitação.",
+  "Recursos do programa de qualificação: ids criados nesta análise, na ordem de leitura. Em nove deles a legenda diz «tiveram um provimento do mérito», que pode ser «improvimento»; confirmar na ata.",
+  "Relatores dos recursos deduzidos da diretoria citada (DIPRO = Karla Coelho, DIFIS = Simone Freire). DIOPE atribuída a Leandro Fonseca por inferência, porque só havia quatro diretores para cinco diretorias.",
+  "Bloco: 305 processos sem identificação individual; as ressalvas de impedimento foram atribuídas por contexto."
+ ]
+}

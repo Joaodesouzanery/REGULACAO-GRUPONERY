@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "video_id": "nl68OT7gbXg",
+  "fonte": "legenda automática do YouTube; falantes inferidos pelo contexto; ts = tempo do vídeo (sessão começa em 0:02:56)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4ª Extraordinária",
+  "data": "2021-07-14",
+  "formato": "virtual",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Rogério Scarabel",
+   "Bruno Rodrigues",
+   "Maurício Nunes",
+   "Cesar Serra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião conduzida por Paulo Rebello como Diretor-Presidente; ele diz ter tomado posse «na data de ontem» (13/07/2021).",
+   "Pauta única: definição dos responsáveis por cada diretoria.",
+   "Bruno Rodrigues, Maurício Nunes e Cesar Serra atuavam como diretores substitutos; Rogério Scarabel estava no último mês de mandato.",
+   "O procurador, chamado apenas de Daniel na legenda, manifestou-se oralmente: não viu óbice jurídico à proposta (0:18:38) e considerou recomendável formalizar a suspensão por resolução (0:21:07)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:07:53",
+   "processo": "",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Definição dos responsáveis por cada diretoria da ANS: manutenção dos diretores nas respectivas diretorias, com suspensão temporária da regra regimental, até a definição da composição do colegiado",
+   "tema": [
+    "institucional",
+    "composição da diretoria colegiada",
+    "regimento interno",
+    "regulação normativa"
+   ],
+   "relator": "Bruno Rodrigues",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Bruno Rodrigues propôs manter cada diretor na sua diretoria durante a transição, por estabilidade e continuidade dos projetos, diante do fim próximo do mandato de Rogério Scarabel e da expectativa de indicação de novos titulares. A procuradoria não viu óbice jurídico: citou o art. 42 do regimento interno (dúvidas na aplicação decididas pela Diretoria Colegiada) e o art. 20 da LINDB (consequências práticas da decisão). Bruno levou a sugestão de sua assessoria de editar resolução regimental registrando a suspensão temporária; o presidente encaminhou nesse sentido ao final.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "autor da proposta, a favor da manutenção dos diretores nas respectivas diretorias",
+     "ts": "0:11:10",
+     "justificativa": "a manutenção permitiu continuidade, estabilidade e tranquilidade na condução dos projetos; mesma lógica adotada na nomeação dos diretores substitutos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha Bruno Rodrigues, condicionado à viabilidade jurídica",
+     "ts": "0:16:00",
+     "justificativa": "a curva de aprendizagem é grande e a adaptação intensa; ele está de saída e há outras vagas com indicações próximas; manter preserva a estabilidade e o andamento dos projetos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha Bruno Rodrigues",
+     "ts": "0:23:13",
+     "justificativa": "não há, a princípio, óbice jurídico",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "acompanha Bruno Rodrigues",
+     "ts": "0:23:35",
+     "justificativa": "busca de estabilidade e segurança, com respaldo da procuradoria; aguarda a solução formal da manifestação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha Bruno Rodrigues",
+     "ts": "0:26:25",
+     "justificativa": "quadro de curto prazo, com a saída de Rogério Scarabel e a possível indicação de quatro novos diretores; a suspensão é a medida que se impõe",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O arquivo de leitura atribui toda a fala a Rogério Scarabel por erro de inferência; os falantes foram separados pelo conteúdo (chamadas nominais, agradecimentos e menção à posse).",
+  "A condução foi atribuída a Paulo Rebello porque Bruno Rodrigues o chama de «presidente Paulo» e o próprio condutor fala da sua posse; mandatos.json confirma a nomeação em 12/07/2021.",
+  "Não há relator formal nem número de processo na legenda: Bruno Rodrigues consta como relator por ser o autor da proposta acompanhada pelos demais.",
+  "O artigo do regimento suspenso está truncado na legenda (parece ser o art. 26); a base legal citada na abertura (art. 6º, inciso V, do regimento e art. 9º, VI, do Decreto 3.327) também vem da legenda automática. Conferir na ata.",
+  "A formalização por resolução regimental é inferida do encaminhamento final, cuja legenda é ruim («opção regimental»); número e texto do ato não são citados.",
+  "A legenda não lista quais diretorias cada diretor ocupava. Minutos de voto extraídos da legenda, aproximados em alguns segundos."
+ ]
+}

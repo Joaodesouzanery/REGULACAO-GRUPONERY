@@ -1,0 +1,306 @@
+{
+ "meta": {
+  "video_id": "3u_ixPIe9do",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "499",
+  "data": "2019-01-17",
+  "formato": "presencial (inferido pelas falas «aqui na mesa»)",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Pauta aberta com 5 pontos: ata da 498ª reunião, RN de governança corporativa, alteração da RN 388, IN do programa de intervenção fiscalizatória e bloco de 172 processos.",
+   "A IN da intervenção fiscalizatória não foi votada: ficou como apreciação e volta à próxima reunião da Diretoria Colegiada.",
+   "Bloco de 172 processos aprovado sem leitura individual, com ressalva de impedimentos não especificados.",
+   "Houve reunião prévia dos diretores na manhã do mesmo dia, citada pela relatora e por outros participantes."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:02",
+   "processo": "não informado na leitura",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 498ª reunião ordinária da Diretoria Colegiada, de 18/12/2018",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não se aplica (submetida pela presidência)",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Ata submetida sem comentários; os diretores dizem «aprovada» em sequência.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:36",
+     "justificativa": "submete a ata e a declara aprovada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:00:30",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:40",
+   "processo": "não informado na leitura",
+   "interessado": "ANS / DIOPE; operadoras de planos de saúde e administradoras de benefícios",
+   "assunto": "Aprovação de resolução normativa sobre práticas mínimas de governança corporativa, com ênfase em controles internos e gestão de riscos, para fins de solvência das operadoras",
+   "tema": [
+    "regulação normativa",
+    "governança corporativa",
+    "solvência das operadoras",
+    "capital regulatório",
+    "consulta pública"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "aprovado com ajustes de redação; sem divergência captada (voto de Rodrigo Aguiar não captado)",
+   "resumo_voto": "Norma já apreciada na 496ª reunião e submetida à Audiência Pública 8 e à Consulta Pública 67. A área informa ter acatado todas as recomendações da procuradoria. O obrigatório é a verificação e o envio do relatório (médio e grande porte e administradoras de benefícios), não o cumprimento de todos os requisitos; «fraude» foi trocado por «desconformidades»; operadoras com modelo próprio de capital devem se adequar até 2023. Ajustes na mesa: termo «certificação» e «asseguração» no art. 14 (pontos levantados por Rodrigo Aguiar em reunião preliminar) e «administração da operadora» no art. 11.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, aprova com ajustes de redação",
+     "ts": "0:06:32",
+     "justificativa": "propõe a aprovação já com os ajustes de redação dos parágrafos 2º e 4º do art. 14 feitos na mesa; confirma ao final «minha parte também aprovado com essas correções de redação»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:11:12",
+     "justificativa": "voto dito por quem fez as perguntas sobre cooperados como proprietários (art. 2º), «administração da operadora» (art. 11) e consequências para o auditor independente; atribuição a Simone Freire é inferida",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:11:12",
+     "justificativa": "a legenda não traz manifestação de voto atribuível a ele; o relator registra que ele levantou os pontos de redação do art. 14 em reunião preliminar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:11:20",
+     "justificativa": "sem questões; responde ao ser chamado pelo relator",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:11:22",
+     "justificativa": "sem questões; responde ao ser chamado pelo relator",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:11:43",
+   "processo": "não informado na leitura",
+   "interessado": "ANS / DIFIS",
+   "assunto": "Aprovação de resolução normativa que altera a RN 388 (rito do processo de fiscalização, NIP, processo sancionador e base da intervenção fiscalizatória)",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "processo sancionador",
+    "NIP",
+    "revisão administrativa",
+    "intervenção fiscalizatória"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade, com alterações de redação feitas na mesa; vigência prevista para maio de 2019",
+   "resumo_voto": "A relatora descreve mudanças pontuais de fluxo, sem alteração profunda. Decidido na mesa: art. 6º volta à forma anterior, para que relato de urgência ou emergência não impeça o protocolo; art. 16, parágrafo 2º (prazo de três dias úteis na classificação residual) suprimido, para constar de instrumento interno; art. 33 (pagamento com desconto) com a redação de Paulo Rebello; no art. 43, novo parágrafo sobre distribuição do recurso a um diretor relator; art. 44 (revisão administrativa) mantido como na norma vigente, com disciplina futura em outro instrumento; dispositivos sobre auto de infração e penalidades da intervenção trazidos da IN para a RN (53-A, 53-B e 54-A) por indicação da procuradoria. Também foi suprimida a previsão do art. 29 sobre posse dos advogados (trecho confuso na legenda).",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova com as alterações da mesa",
+     "ts": "2:03:06",
+     "justificativa": "aperfeiçoamento do fluxo interno da fiscalização, sem impacto para entes externos; nos pontos de divergência preferiu voltar à redação original da RN 388 para não atrasar a norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, com ajustes de redação acolhidos",
+     "ts": "2:07:00",
+     "justificativa": "propôs dividir o parágrafo 5º do art. 33 em dois (intimação da homologação e envio à gerência de finanças para a guia), por transparência, e retirar da norma o prazo de três dias úteis, para evitar questionamento futuro de contraditório e ampla defesa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:26",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:26",
+     "justificativa": "voto sem fundamentação própria; no debate questionou se as penalidades da intervenção poderiam constar da IN",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "2:08:30",
+     "justificativa": "de acordo com a aprovação da RN com as alterações apresentadas na mesa e com a apreciação da IN",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:16:23",
+   "processo": "não informado na leitura",
+   "interessado": "ANS / DIFIS",
+   "assunto": "Instrução normativa que regulamenta o programa de intervenção fiscalizatória",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "intervenção fiscalizatória",
+    "indicador de fiscalização"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "não votado: convertido em apreciação; retorna à próxima reunião da Diretoria Colegiada",
+   "resumo_voto": "Proposta da área: fim da distinção entre irregularidade grave e não grave; cumprimento substancial medido pelo percentual de recomendações cumpridas (80% citado, no lugar de 75% mais todas as graves); prazo único de 90 dias; indicação, pela operadora, do representante responsável; retirada dos pedidos de informação do indicador. Houve dúvida na mesa sobre dar cumprimento substancial sem considerar a relevância das recomendações descumpridas, sobre a repetição de dispositivos entre RN e IN e sobre a relação com direção técnica e direção fiscal. Como o texto veio direto à aprovação, sem rodada de apreciação, foi separado da RN 388 para discussão técnica.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, concorda em manter como apreciação",
+     "ts": "2:01:34",
+     "justificativa": "defendeu a proposta da área técnica (critério grave ou não grave é subjetivo), mas não se opôs ao adiamento para rever o critério de penalidade e receber sugestões das áreas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "de acordo com a apreciação",
+     "ts": "2:08:30",
+     "justificativa": "acompanha o encaminhamento de aprovar a RN e deixar a IN em apreciação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "de acordo com a apreciação",
+     "ts": "2:08:26",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "de acordo com a apreciação",
+     "ts": "2:08:26",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "de acordo com a apreciação",
+     "ts": "2:08:26",
+     "justificativa": "manifestação oral curta, sem fundamentação; voz não nomeada na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "2:08:45",
+   "processo": "não informado na leitura",
+   "interessado": "diversos (não nomeados)",
+   "assunto": "Bloco de 172 processos: 141 sancionadores, 22 de ressarcimento ao SUS e 9 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "não informado na leitura",
+   "resultado": "aprovado em bloco por unanimidade, ressalvados os impedimentos de cada diretor",
+   "resumo_voto": "Aprovação em bloco, sem leitura de processos, operadoras ou valores. Cada diretor aprova apenas os processos em que não está impedido; um deles exclui aqueles em que proferiu decisão em primeira instância.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova, ressalvados os impedimentos",
+     "ts": "2:09:28",
+     "justificativa": "«de minha parte também aprovados aqueles que não têm impedimento»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, ressalvados os impedimentos",
+     "ts": "2:09:10",
+     "justificativa": "aprova os processos em que não há impedimento; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, ressalvados os impedimentos",
+     "ts": "2:09:10",
+     "justificativa": "aprova os processos em que não há impedimento; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, ressalvados os impedimentos",
+     "ts": "2:09:10",
+     "justificativa": "aprova os processos em que não há impedimento; voz não nomeada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, ressalvados os impedimentos",
+     "ts": "2:09:10",
+     "justificativa": "aprova os processos em que não há impedimento; voz não nomeada na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não nomeado na legenda: atribuído a Leandro Fonseca (Diretor-Presidente interino na data, por mandatos.json), confiança média. Ele também apresenta o item 2 em nome da DIOPE.",
+  "Os marcadores {Cesar Serra, Jorge Aquino} do texto preparado foram desconsiderados: nenhum dos dois era diretor em 17/01/2019 segundo mandatos.json.",
+  "Composição de cinco diretores conferida em mandatos.json; Simone, Rodrigo, Rogério, Paulo e Leandro são citados pelo nome na sessão.",
+  "Nos itens 1, 3, 4 e 5 a legenda traz manifestações de concordância em número compatível com os cinco diretores, mas sem nomear quem fala: a atribuição individual decorre da composição e tem confiança baixa.",
+  "Item 2: voto de Rodrigo Aguiar não captado; o voto de Simone Freire é inferido (o relator chama Paulo e Rogério em seguida).",
+  "Item 4: quem pediu o adiamento da IN não é nomeado na legenda; não houve atribuição individual dessa iniciativa.",
+  "Item 5: não há número de processo, operadora, valor nem relator dos 172 processos; os impedimentos não foram especificados.",
+  "Legenda automática com trechos truncados: números de artigos e parágrafos, percentuais e nomes da equipe técnica podem estar errados."
+ ]
+}

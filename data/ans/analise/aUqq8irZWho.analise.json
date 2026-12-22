@@ -1,0 +1,799 @@
+{
+ "meta": {
+  "video_id": "aUqq8irZWho",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo, aproximado nos votos curtos",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "524",
+  "data": "2020-03-20",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Rodrigo Aguiar",
+   "Simone Freire",
+   "Bruno Rodrigues (diretor substituto)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião ordinária de Bruno Rodrigues como diretor substituto de Gestão.",
+   "0:04:07: registro de documento da DIDES em que Rodrigo Aguiar discorda do conteúdo da Portaria 105, que designou Bruno Rodrigues; ele esclarece que nada há de pessoal. O presidente encaminhou à Procuradoria e deu vista aos diretores.",
+   "1:57:44: o presidente relata reunião do Conselho Nacional de Saúde Suplementar (CONSU) na véspera, com pedido de análise técnica para simplificar o uso de ativos garantidores na ampliação de leitos (RN 392, art. 31).",
+   "2:02:39: Simone Freire informa forte aumento das reclamações sobre o teste do coronavírus e pede orientação mais assertiva aos beneficiários.",
+   "As medidas da Covid-19 (itens 11 a 14) foram votadas por diretoria e ficaram de ser reunidas num único processo novo da Presidência."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:01",
+   "processo": "não captado",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Aprovação das atas da 523ª Reunião Ordinária (de 4 de março de 2020; a legenda traz «quatro demais») e da 3ª Reunião Extraordinária por manifestação eletrônica, de 12/03/2020",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não se aplica",
+   "resultado": "aprovado (Bruno Rodrigues não votou)",
+   "resumo_voto": "Atas aprovadas sem ressalvas captadas. O presidente lembra que Bruno Rodrigues não vota porque não participou das reuniões.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:06:28",
+     "justificativa": "resposta curta («a parte aprovada»); atribuída pela ordem habitual de votação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:06:32",
+     "justificativa": "a legenda traz só a chamada do nome",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:06:36",
+     "justificativa": "chamada seguida de «para mim também aprovado», frase que costuma ser do presidente",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:06:36",
+     "justificativa": "«para mim também aprovado»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "não votou",
+     "ts": "0:06:20",
+     "justificativa": "não participou das reuniões cujas atas foram votadas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:06:43",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Divulgação dos resultados finais do Índice de Desempenho da Saúde Suplementar (IDSS) 2019, ano-base 2018, a partir de 23/03/2020",
+   "tema": [
+    "IDSS",
+    "qualidade das operadoras",
+    "padrão TISS",
+    "pesquisa de satisfação"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado",
+   "resumo_voto": "Pautado como informe e submetido a aprovação, porque a divulgação é matéria da Diretoria Colegiada. A gerente Ana Paula apresentou discreta melhora do índice geral e do segmento médico-hospitalar, dois indicadores novos (comercialização de planos individuais e reajuste médio ponderado de coletivos) e aumento das operadoras que fizeram a pesquisa de satisfação (de 101 para 190). O prazo ordinário de recurso é de 15 dias, com prorrogação tratada no bloco da Covid-19.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a divulgação a partir de 23/03/2020",
+     "ts": "0:18:50",
+     "justificativa": "cumpre a norma do IDSS, que exige dar ciência à Diretoria Colegiada antes da divulgação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "não captado",
+     "ts": "0:20:10",
+     "justificativa": "chamado a votar; a resposta está truncada na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:20:14",
+     "justificativa": "resposta curta; troca de falantes truncada na legenda",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, com sugestão",
+     "ts": "0:20:18",
+     "justificativa": "sugere estudar aumento do bônus para incentivar as operadoras a fazer a pesquisa de satisfação, que considera muito valiosa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:20:49",
+     "justificativa": "«para mim também aprovado»",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:20:54",
+   "processo": "não captado",
+   "interessado": "Operadoras e prestadores de serviços de saúde",
+   "assunto": "Apreciação da proposta de resolução normativa sobre contratos entre operadoras e prestadores (contratualização) e de instrução normativa que digitaliza o canal de reclamações, após consulta pública, para envio à Procuradoria",
+   "tema": [
+    "regulação normativa",
+    "contratualização",
+    "relação operadora-prestador",
+    "consulta pública",
+    "reajuste de prestadores"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "apreciado; segue para a Procuradoria Federal",
+   "resumo_voto": "Ainda não é aprovação da norma. A proposta consolida as regras num único instrumento, com intervenção mínima, contratos eletrônicos e aplicação só a contratos celebrados após a vigência. Houve câmara técnica com cinco reuniões, audiência pública e quase quatro mil contribuições na consulta encerrada em 25/01/2020. A instrução normativa digitaliza o canal da IN 62. O relator acolheu contribuições de Paulo Rebello: qualificação das partes, moeda corrente nacional, ajustes de redação e esclarecimento do art. 27 sobre o índice aplicável quando não há acordo na livre negociação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a apreciação e o envio à Procuradoria",
+     "ts": "0:20:58",
+     "justificativa": "busca previsibilidade, segurança jurídica e estabilidade: lacunas contratuais geram conflitos e podem até suspender atendimento; contratos vigentes não devem ser alterados por determinação regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "apreciado",
+     "ts": "0:38:21",
+     "justificativa": "não fez comentários na discussão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "apreciado, com contribuições",
+     "ts": "0:38:23",
+     "justificativa": "enviou apontamentos já respondidos pelo relator e prefere aguardar a manifestação da Procuradoria para voltar à conversa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "apreciado, com apontamentos a enviar",
+     "ts": "0:37:15",
+     "justificativa": "ainda tem dúvidas e detalhamentos, mais sobre a instrução normativa do que sobre a resolução; nada que impeça a apreciação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "apreciado, com apontamentos a enviar",
+     "ts": "0:37:46",
+     "justificativa": "tem questões conceituais, nada no mérito; confirma «para mim também apreciado» em 0:38:29",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:38:34",
+   "processo": "não captado",
+   "interessado": "ANS",
+   "assunto": "Apreciação da alteração do Anexo I da Resolução Normativa nº 1, de 17/05/2017 (quadro de cargos comissionados e cargos comissionados técnicos da ANS)",
+   "tema": [
+    "institucional",
+    "cargos comissionados",
+    "gestão de pessoas"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "apreciado",
+   "resumo_voto": "Transformação de dois CCT de nível 5 em três CCT de nível 4 (leitura da legenda «ct cinco para três cct4»), com correção de erro material no valor. O relator confirma que se usa saldo residual.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, apreciado",
+     "ts": "0:38:58",
+     "justificativa": "corrigiu a informação de valor que estava equivocada no processo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "apreciado",
+     "ts": "0:40:39",
+     "justificativa": "perguntou sobre a compatibilização com o saldo residual do orçamento; a confirmação do voto está truncada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "de acordo, com observação",
+     "ts": "0:39:44",
+     "justificativa": "lembra que tentou redimensionar a força de trabalho na DIGES, pois todas as diretorias precisam de servidores e cargos, mas o trabalho não foi concluído",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "apreciado, sem ressalvas",
+     "ts": "0:40:22",
+     "justificativa": "não tem ressalvas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:40:29",
+     "justificativa": "chamada a se manifestar; só se ouve «ok»",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:40:50",
+   "processo": "não captado",
+   "interessado": "ANS (Presidência e DIGES)",
+   "assunto": "Referendo da decisão do Diretor-Presidente Substituto de assumir interinamente, a partir de 17/01/2020, as funções da Diretoria de Gestão, com convalidação dos atos",
+   "tema": [
+    "institucional",
+    "governança",
+    "interinidade",
+    "referendo"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "referendado por maioria (3 a 2)",
+   "resumo_voto": "A votação estava suspensa por falta de três votos idênticos: Rogério Scarabel e Paulo Rebello a favor, Rodrigo Aguiar e Simone Freire contra. Seguindo nota jurídica da Procuradoria, aguardou-se a nomeação do novo diretor. Com a manifestação de Bruno Rodrigues, o presidente proclamou três votos pela convalidação e dois contrários.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, favorável ao referendo",
+     "ts": "0:41:14",
+     "justificativa": "voto anterior à sessão, relatado por ele próprio",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "favorável ao referendo",
+     "ts": "0:41:14",
+     "justificativa": "voto anterior à sessão, relatado pelo presidente",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "contrário ao referendo (vencido)",
+     "ts": "0:41:14",
+     "justificativa": "voto anterior à sessão, relatado pelo presidente; fundamentos não foram lidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "contrária ao referendo (vencida)",
+     "ts": "0:41:14",
+     "justificativa": "voto anterior à sessão, relatado pelo presidente; fundamentos não foram lidos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "favorável à convalidação (voto de desempate)",
+     "ts": "0:42:30",
+     "justificativa": "fala ininteligível na legenda; o sentido vem da proclamação de três votos favoráveis em 0:42:35",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:42:46",
+   "processo": "33902.000759/2014 (dígito verificador ilegível na legenda)",
+   "interessado": "SESI (Serviço Social da Indústria)",
+   "assunto": "Novo acordo de cooperação técnica entre ANS e SESI sobre saúde do trabalhador e promoção da saúde",
+   "tema": [
+    "acordo de cooperação",
+    "promoção da saúde",
+    "planos coletivos empresariais"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado",
+   "resumo_voto": "Apresentado pelo diretor-adjunto da DIPRO, Maurício Nunes. Vigência de 36 meses, prorrogável por mais dois períodos de 12 meses, com planos de trabalho anuais. Prevê diálogos com a indústria, integração de dados, boas práticas e material educativo. A Procuradoria não viu óbice e suas três recomendações formais foram acatadas.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova",
+     "ts": "0:49:29",
+     "justificativa": "matéria da DIPRO, apresentada pelo diretor-adjunto",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:49:18",
+     "justificativa": "antes confirmou que o acordo não envolve repasse financeiro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:49:23",
+     "justificativa": "resposta curta, truncada na legenda («na minha pasta pronta»)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:49:23",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:49:25",
+     "justificativa": "chamada a votar; resposta truncada na legenda («cidade»)",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:49:33",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Consulta pública sobre a proposta de norma com os critérios para definição do capital de risco de crédito das operadoras",
+   "tema": [
+    "regulação normativa",
+    "consulta pública",
+    "capital baseado em risco",
+    "solvência"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade (consulta de 60 dias)",
+   "resumo_voto": "Etapa do cronograma do capital baseado em risco, na sequência da RN 451. O mínimo legal citado é de 45 dias (Lei 13.848, art. 9º, § 2º); o relator propôs 60 em razão da pandemia.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:49:40",
+     "justificativa": "dá continuidade ao cronograma aprovado; amplia o prazo para 60 dias por causa da pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:51:41",
+     "justificativa": "tirou dúvida sobre o início e a duração da consulta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:51:45",
+     "justificativa": "observa que o início depende da publicação e que o prazo maior dá conforto para contribuir na crise",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:52:18",
+     "justificativa": "considera boa a medida de esticar o prazo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:52:25",
+     "justificativa": "«para mim também é aprovado»",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:52:30",
+   "processo": "não captado",
+   "interessado": "Servidores da ANS",
+   "assunto": "Edital interno de habilitação de servidores para processo seletivo conduzido por entidade dos Estados Unidos (legenda «nick», provável NAIC)",
+   "tema": [
+    "institucional",
+    "capacitação",
+    "cooperação internacional"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado",
+   "resumo_voto": "A habilitação interna não garante participação no programa. Contribuições anteriores de Rodrigo Aguiar e Simone Freire ao edital foram acatadas. Simone Freire sugeriu nova cláusula sobre a Covid-19; a aceitação formal não ficou clara na legenda.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, encaminha pela aprovação",
+     "ts": "0:53:30",
+     "justificativa": "é só habilitação interna; prevê que o evento provavelmente não ocorra no primeiro semestre, e sim no segundo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:53:39",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:53:45",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, com sugestão de cláusula",
+     "ts": "0:53:48",
+     "justificativa": "propõe que o afastamento do país fique condicionado às normas de prevenção ao contágio vigentes na época, para não gerar expectativa de direito",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:55:03",
+     "justificativa": "«também para mim tá aprovada»",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:58:38",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Deliberação complementar sobre resolução normativa aprovada na reunião anterior: publicar os anexos só no site da ANS, sem publicação no Diário Oficial da União",
+   "tema": [
+    "regulação normativa",
+    "publicidade dos atos",
+    "acreditação de operadoras"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui artigo prevendo que os anexos estarão disponíveis no sítio institucional da ANS. O motivo é o custo da publicação. A Procuradoria (Daniel) apontou risco jurídico, sem objetar, e deixou a ponderação à Diretoria. O presidente citou certificação para garantir a integridade dos anexos.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a inclusão do dispositivo",
+     "ts": "0:58:42",
+     "justificativa": "publicar anexos extensos teria custo muito alto; a prática já foi adotada em outras normas da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, após levantar dúvida",
+     "ts": "1:03:29",
+     "justificativa": "relatou que, em outro órgão, consulta semelhante teve resposta negativa e pediu a posição da Procuradoria por causa do princípio da publicidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "1:05:34",
+     "justificativa": "fala atribuída a ela: a publicação custaria algo próximo de um milhão de reais e a remissão ao site é feita há anos, inclusive no rol",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "1:05:43",
+     "justificativa": "havendo referência no Diário Oficial de que os anexos estão na página, com direcionamento correto, não há prejuízo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "1:06:06",
+     "justificativa": "«para mim também aprovado»",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11-14 (DIFIS)",
+   "ts": "1:09:48",
+   "processo": "não captado",
+   "interessado": "Operadoras e beneficiários",
+   "assunto": "Covid-19: prazos da fiscalização (NIP e processo sancionador) e suspensão da obrigação de atendimento presencial da RN 395",
+   "tema": [
+    "Covid-19",
+    "fiscalização e sanções",
+    "NIP",
+    "suspensão de prazos",
+    "atendimento ao beneficiário"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dobra o prazo de resposta da NIP assistencial, de 5 para 10 dias úteis. Interrompe por 30 dias, a princípio, a partir de segunda-feira (23/03/2020), os prazos da NIP não assistencial e do processo sancionador em todas as fases. Suspende, sem prazo definido, a obrigação de atendimento presencial da RN 395. As medidas podem ser revistas a qualquer momento.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, propõe as medidas",
+     "ts": "1:09:48",
+     "justificativa": "posição conservadora que já ajuda o setor; a agência não pode parar de receber reclamações; o momento é de incentivar telefone, internet e aplicativo, não a ida às unidades",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "de acordo",
+     "ts": "1:12:12",
+     "justificativa": "as medidas seguem o cenário atual e podem ser ajustadas se ele se agravar; nada a opor",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "de acordo",
+     "ts": "1:16:22",
+     "justificativa": "defende reuniões semanais e olhar para toda a cadeia do setor, não só para uma parte; resposta de voto truncada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "1:16:25",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "1:16:31",
+     "justificativa": "«para mim também aprovado»",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11-14 (DIDES)",
+   "ts": "1:16:31",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Covid-19: prorrogação de prazos do ressarcimento ao SUS, do TISS e do IDSS e ajuste do calendário de representações",
+   "tema": [
+    "Covid-19",
+    "ressarcimento ao SUS",
+    "TISS",
+    "IDSS",
+    "suspensão de prazos"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado",
+   "resumo_voto": "Ressarcimento ao SUS: mais 30 dias para impugnações (até 13/05) e recursos (até 30/04); lançamentos de ABI de 27/04 para 25/05 e de 29/06 para 31/08. TISS: competências de janeiro a março até 25/05. SIB: prazo mantido. IDSS: corte de dados e pesquisa até 31/05, recurso com mais 30 dias (45 no total) e mais 30 dias para as operadoras divulgarem o resultado. Representações por falha no TISS e por falta de comunicação de troca de prestador só a partir de maio, com 45 dias para resposta.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe as prorrogações",
+     "ts": "1:16:43",
+     "justificativa": "tirar obrigações do período mais crítico; o SIB não é prorrogado por ser estruturante e de menor complexidade; o prazo de 30 dias de aviso de troca de prestador é legal e a agência não pode ampliá-lo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "1:27:47",
+     "justificativa": "prorrogações são imprescindíveis; o foco deve ser o coronavírus",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "1:27:49",
+     "justificativa": "acompanha «da mesma forma»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "1:27:54",
+     "justificativa": "observa que a interrupção dos prazos sancionadores alcança também as representações em curso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "de acordo",
+     "ts": "1:28:17",
+     "justificativa": "fala truncada; o «de acordo» pode se referir só à observação de Simone Freire",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11-14 (DIOPE)",
+   "ts": "1:28:28",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Covid-19: prorrogação do envio do DIOPS e das demonstrações financeiras, com anúncio de medidas de flexibilização de capital e ativos garantidores",
+   "tema": [
+    "Covid-19",
+    "DIOPS",
+    "solvência",
+    "ativos garantidores",
+    "PEONA",
+    "capital baseado em risco"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovada a prorrogação de prazos; demais medidas adiadas para a próxima reunião",
+   "resumo_voto": "Aprovado: DIOPS do 4º trimestre de 2019 até 30/04/2020 e do 1º trimestre de 2020 até 30/05/2020, com o mesmo prazo para as demonstrações financeiras. Só sinalizado, para nota técnica e deliberação posterior: exigência reduzida de capital para quem aderir ao modelo padrão da RN 451 (cerca de R$ 3,7 bilhões), adiamento de provisões para janeiro de 2021, dispensa de lastro da provisão do ressarcimento ao SUS (cerca de R$ 1,4 bilhão) e livre movimentação dos ativos da PEONA (cerca de R$ 13 bilhões).",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, propõe a prorrogação e anuncia as demais medidas",
+     "ts": "1:28:28",
+     "justificativa": "aliviar o setor diante do aumento de custos esperado; avisa que adiar o DIOPS afeta o cálculo do reajuste; medidas proporcionais, revistas toda semana",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "não captado (fez perguntas técnicas sobre o alcance das medidas)",
+     "ts": "1:34:04",
+     "justificativa": "distinguiu a liberação de lastro, no ressarcimento ao SUS, da simples desvinculação, na PEONA",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova a prorrogação",
+     "ts": "1:39:24",
+     "justificativa": "confirmou que só os prazos estavam em votação; pede que se considere a demanda da Procuradoria-Geral da República",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova a prorrogação; demais medidas ficam para a semana seguinte",
+     "ts": "1:42:17",
+     "justificativa": "defende contrapartida das operadoras: não é hora de deixar pessoas saírem do sistema por inadimplência; sugere termo nos moldes do TCAC",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova a prorrogação",
+     "ts": "1:44:16",
+     "justificativa": "«para mim também tá aprovado»",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11-14 (DIPRO)",
+   "ts": "1:45:08",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Covid-19: prazos do Promoprev, do mapeamento de risco assistencial e da comunicação de reajuste de planos coletivos (RPC)",
+   "tema": [
+    "Covid-19",
+    "reajuste",
+    "planos coletivos",
+    "Promoprev",
+    "SIP",
+    "suspensão de prazos"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovadas as prorrogações de prazo; demais temas adiados para reunião extraordinária",
+   "resumo_voto": "SIP: mantido o prazo de 29/05, com reavaliação. Monitoramento do Promoprev: de 01/04 para 01/05. Mapeamento do risco assistencial: de 25/03 para 09/04. RPC: 30/04; reajustes de março a maio até 30/09; os do período seguinte até 31/12. Ficaram para nova reunião, prevista para segunda-feira: prazos de atendimento da RN 259, diretriz de utilização (DUT) do teste e manejo clínico do coronavírus.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, propõe as prorrogações",
+     "ts": "1:45:51",
+     "justificativa": "os demais temas dependem de nota técnica e das diretrizes do Ministério da Saúde, do CFM e da Anvisa",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "de acordo",
+     "ts": "1:52:56",
+     "justificativa": "resposta curta («por mim ok»)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "de acordo",
+     "ts": "1:52:56",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "de acordo",
+     "ts": "1:53:04",
+     "justificativa": "resposta curta; a legenda traz «acordo ressalvas», provavelmente «sem ressalvas»",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova só as prorrogações de prazo",
+     "ts": "1:53:09",
+     "justificativa": "o restante deve ser rediscutido",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "bloco de processos",
+   "ts": "2:07:09",
+   "processo": "190 processos (números não lidos)",
+   "interessado": "Diversas operadoras (não nomeadas)",
+   "assunto": "Julgamento em bloco de 190 processos administrativos: 86 sancionadores, 98 de ressarcimento ao SUS e 6 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "recursos administrativos"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado, com impedimentos ressalvados",
+   "resumo_voto": "Votação única, sem leitura de números, operadoras, valores ou relatores.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova todos",
+     "ts": "2:07:28",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto os processos em que está impedido",
+     "ts": "2:07:34",
+     "justificativa": "impedimento; processos não indicados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, exceto os que decidiu em primeira instância ou relatou em segunda",
+     "ts": "2:07:42",
+     "justificativa": "impedimento; processos não indicados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "2:07:51",
+     "justificativa": "resposta curta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, exceto os processos em que tem impedimento",
+     "ts": "2:07:54",
+     "justificativa": "impedimento; processos não indicados",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "9",
+   "ts": "0:55:07",
+   "assunto": "Nota técnica da DIDES sobre a implementação da Lei Geral de Proteção de Dados (LGPD) na saúde suplementar",
+   "relator": "Rodrigo Aguiar",
+   "motivo": "retirado de pauta em 0:58:05 para aguardar manifestação da Presidência"
+  },
+  {
+   "id": "11-14 (lista, nº 15)",
+   "ts": "1:09:05",
+   "assunto": "Suspensão de prazos (objeto não especificado na legenda)",
+   "relator": "Rogério Scarabel",
+   "motivo": "o presidente disse que retiraria o ponto e falaria dele depois"
+  }
+ ],
+ "limites_da_analise": [
+  "O presidente não se apresenta; atribuído a Rogério Scarabel por mandatos.json (substituto na data) e porque os demais o chamam de Rogério. O marcador {Maurício Nunes} no texto preparado não indica diretor: ele participou como diretor-adjunto da DIPRO.",
+  "Votos «não captado»: item 1 (Rodrigo e Simone), item 2 (Bruno), item 4 (Simone), item 6 (Simone) e DIOPE (Bruno). O resultado desses itens vem da condução do presidente, sem proclamação formal de unanimidade.",
+  "Item 5: a fala de Bruno Rodrigues é ininteligível; o voto foi deduzido do placar de 3 a 2 proclamado em seguida. Conferir na ata.",
+  "Itens 9 e 10: houve confusão de numeração na sessão entre LGPD e acreditação. A norma do item 10 não é nomeada; a ligação com a acreditação de operadoras vem da fala de 0:57:56.",
+  "Itens 11 a 14: a correspondência entre cada número de pauta e cada medida não foi dita; por isso foram registrados por diretoria.",
+  "Datas do bloco da DIPRO (RPC e prazos de reajuste) e valores da DIOPE vêm de trecho truncado; conferir na ata.",
+  "Siglas corrigidas por contexto: IDSS, TISS, DIOPS, SIB, SIP, RPC, PEONA, ABI, DUT, NIP e SESI. A sigla NAIC no item 8 é inferência.",
+  "Bloco final: processos, operadoras, relatores e valores não foram lidos; o alcance de cada impedimento é desconhecido. A sessão seguiu com pauta reservada, fora do vídeo."
+ ]
+}

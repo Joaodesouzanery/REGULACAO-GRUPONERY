@@ -1,0 +1,339 @@
+{
+ "meta": {
+  "video_id": "NO3yXrtBg0E",
+  "fonte": "legenda automática do YouTube; falantes inferidos pelo contexto; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "522",
+  "data": "2020-02-12",
+  "formato": "ordinária",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Simone Freire era diretora na data (mandatos.json), mas não é chamada a votar em nenhum item e a sessão não anuncia sua ausência; três diretores votaram.",
+   "Na discussão do item 1, Rodrigo Aguiar registrou (0:01:05 a 0:06:29) posição contrária ao exercício da presidência interina por Rogério Scarabel: vê risco de nulidade dos atos, porque a Lei 9.986/2000, alterada pela Lei 13.848/2019, só permitiria designar substituto nas ausências eventuais, não na vacância. Disse que a manifestação era impessoal, que não pretendia obstar a reunião e pediu registro em ata.",
+   "Rogério Scarabel respondeu (0:06:45) que não há insegurança jurídica: as portarias do Ministério da Saúde (1.202) e da ANS (10.651) têm presunção de legitimidade e autoexecutoriedade, e há parecer da Procuradoria.",
+   "O procurador da ANS (não nomeado) reafirmou a segurança jurídica da substituição e criticou a discussão jurídica em sessão fora do rito de revisão de pareceres (0:08:08 a 0:13:45).",
+   "Bruno Rodrigues falou no item 5 como apresentador técnico da DIOPE, não como diretor: a substituição na DIGES começou em 16/03/2020."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:33",
+   "processo": null,
+   "interessado": "ANS",
+   "assunto": "Aprovação das atas da 1ª Reunião Extraordinária (13/01/2020) e da 2ª Reunião Extraordinária (29/01/2020) da Diretoria Colegiada, realizadas por manifestação eletrônica",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": null,
+   "resultado": "aprovadas (dois votos favoráveis captados; proclamação não captada)",
+   "unanime": null,
+   "resumo_voto": "Rodrigo Aguiar concordou com as duas atas depois de registrar ressalva sobre a presidência interina (ver observações da reunião).",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:00:52",
+     "justificativa": "sem justificativa própria captada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, com registro de posição contrária à presidência interina",
+     "ts": "0:06:32",
+     "justificativa": "de acordo com as duas atas; registrou, à parte, o entendimento de que há insegurança jurídica no exercício da presidência interina após o fim do mandato do Diretor-Presidente",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:06:45",
+     "justificativa": "respondeu à manifestação de Rodrigo Aguiar sobre a presidência; voto sobre as atas não aparece na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:53",
+   "processo": null,
+   "interessado": "ANS (DIPRO)",
+   "assunto": "Informe sobre o ciclo de atualização do Rol de Procedimentos e Eventos em Saúde 2019/2020",
+   "tema": [
+    "rol",
+    "regulação normativa",
+    "informe"
+   ],
+   "relator": null,
+   "resultado": "informe, sem deliberação",
+   "unanime": null,
+   "resumo_voto": "Apresentado por Ana Martins (nome conforme a legenda): 14 reuniões técnicas realizadas de 21 previstas, com 87 unidades de análise discutidas; 14 tecnologias recomendadas pela Conitec, selecionadas nos termos do art. 21 da RN 439, serão avaliadas quanto a impacto orçamentário e capacidade instalada na saúde suplementar; nota técnica de consolidação prevista para julho de 2020.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:19:34",
+   "processo": null,
+   "interessado": "ANS (Auditoria Interna)",
+   "assunto": "Apresentação do Plano Anual de Auditoria Interna (PAINT) de 2020",
+   "tema": [
+    "institucional",
+    "auditoria interna"
+   ],
+   "relator": null,
+   "resultado": "apreciado pelos três diretores",
+   "unanime": true,
+   "resumo_voto": "Plano já submetido à Controladoria-Geral da União no Rio de Janeiro e trazido para apreciação; trabalhos nas áreas finalística (entre eles cadastro de beneficiários e regime de direção fiscal) e meio (entre eles aposentadorias e pensões, patrimônio e infraestrutura), além dos núcleos descentralizados.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprecia o plano",
+     "ts": "0:22:16",
+     "justificativa": "cumprimenta a auditoria pelos trabalhos de melhoria (trecho confuso na legenda)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia o plano",
+     "ts": "0:22:30",
+     "justificativa": "sem justificativa própria captada",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprecia o plano",
+     "ts": "0:22:35",
+     "justificativa": "sem justificativa própria captada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:22:48",
+   "processo": null,
+   "interessado": "ANS (DIGES)",
+   "assunto": "Referendo (art. 17 da resolução administrativa da ANS de 2013 citada na sessão) da decisão ad referendum do Diretor-Presidente Substituto de assumir interinamente a Diretoria de Gestão a partir de 17/01/2020, sem prejuízo do cargo que ocupa",
+   "tema": [
+    "institucional",
+    "referendo",
+    "vacância de diretoria",
+    "governança da diretoria colegiada"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "não concluído: 2 votos a favor e 1 contra; deliberação suspensa por falta de três votos convergentes",
+   "unanime": false,
+   "resumo_voto": "O relator sustentou urgência e continuidade administrativa: a DIGES concentra orçamento, pessoal, contratos e tecnologia; na 1ª reunião extraordinária dois diretores não apresentaram voto e não houve quórum, por isso decidiu ad referendum. Rodrigo Aguiar votou contra, por falta de urgência, de motivação e de processo administrativo. O presidente suspendeu a deliberação.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova o referendo",
+     "ts": "0:47:43",
+     "justificativa": "relevância e urgência da medida; dever de diligência, continuidade do serviço público e falta de alternativa razoável para evitar prejuízo à administração",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:48:17",
+     "justificativa": "mantém o voto dado na reunião extraordinária; por ter dirigido a DIGES conhece o volume de trabalho e vê prejuízo à agência na descontinuidade; a gestão deve estar ligada ao Diretor-Presidente, ordenador de despesa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "diverge, vota contra o referendo",
+     "ts": "0:54:13",
+     "justificativa": "sem urgência que justificasse a reunião extraordinária, pois a vaga existia desde dezembro de 2019; deveria ter sido aplicada a lista de substituição da Lei 13.848/2019; faltaram motivação e processo administrativo; descompasso entre a convalidação desde a vacância e a portaria com efeitos a partir de 17/01/2020; ofensa à legalidade e à colegialidade",
+     "confianca": "alta",
+     "tom": "crítico, fala em ilegalidade"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:55:40",
+   "processo": null,
+   "interessado": "ANS (DIOPE)",
+   "assunto": "Proposta de alteração da RN 137/2006 e de outra resolução normativa de 2015, com nova instrução normativa em substituição à de 2007 da DIOPE, sobre acompanhamento econômico-financeiro das autogestões com mantenedor e garantia dos riscos pelas entidades mantenedoras",
+   "tema": [
+    "regulação normativa",
+    "autogestão",
+    "acompanhamento econômico-financeiro",
+    "garantia de riscos"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade dos três votantes",
+   "unanime": true,
+   "resumo_voto": "Dá mais previsibilidade, transparência e segurança jurídica, sem mudar a concepção da norma: o mantenedor responde diretamente pela continuidade da assistência e é chamado a regularizar em 30 dias quando houver, por exemplo, patrimônio líquido negativo ou indício de inadimplência com prestadores. Houve audiência pública e análise da Procuradoria; nove operadoras estão nessa situação, segundo a apresentação técnica de Bruno Rodrigues.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:56:14",
+     "justificativa": "tornar mais claros o acompanhamento econômico-financeiro e a garantia dos riscos pelas mantenedoras",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "1:03:13",
+     "justificativa": "sem justificativa própria captada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "1:03:16",
+     "justificativa": "sem justificativa própria captada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:03:40",
+   "processo": null,
+   "interessado": "ANS (DIOPE)",
+   "assunto": "Proposta de alterações pontuais da RN 85 (autorização de funcionamento das operadoras de planos de assistência à saúde)",
+   "tema": [
+    "regulação normativa",
+    "autorização de funcionamento",
+    "desburocratização"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade dos três votantes",
+   "unanime": true,
+   "resumo_voto": "Adequação à plataforma de cidadania digital do governo federal: dispensa de autenticação dos atos constitutivos e de cópia de CPF/CNPJ, atualização cadastral por processo eletrônico e pedido de entrada no mercado pelo portal de serviços. Dispensada a consulta pública, apontada pela Procuradoria, por baixo impacto.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "1:05:47",
+     "justificativa": "desburocratização e economia administrativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "1:07:37",
+     "justificativa": "considera a medida louvável; perguntou como seria aferida a autenticidade dos documentos e concordou em dispensar a consulta pública por ser proposta de notório baixo impacto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "1:08:10",
+     "justificativa": "seu questionamento já foi atendido na discussão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:08:32",
+   "processo": null,
+   "interessado": "ANS (DIDES)",
+   "assunto": "Alteração da norma do programa de certificação de boas práticas em atenção à saúde, para corrigir erro material (retirar a menção a dimensões e pontuação mínima), e troca do manual publicado no site pelo efetivamente aprovado",
+   "tema": [
+    "regulação normativa",
+    "certificação de boas práticas",
+    "correção de erro material"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade dos três votantes",
+   "unanime": true,
+   "resumo_voto": "O dispositivo, inspirado na revisão da norma de acreditação, falava em dimensões, mas o programa só tem requisitos e itens de verificação previstos nos manuais; uma entidade acreditadora apontou a contradição. O manual aprovado estava correto; o publicado no site tratava de forma errada a classificação de um item.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "1:10:29",
+     "justificativa": "correção simples de erro material, sem necessidade de novo rito normativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:12:18",
+     "justificativa": "esclareceu os pontos com o relator e não viu modificação substancial da norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "1:13:03",
+     "justificativa": "sem justificativa própria captada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:13:10",
+   "processo": null,
+   "interessado": "diversas operadoras (não nomeadas)",
+   "assunto": "Julgamento em bloco de 280 processos: 254 processos administrativos sancionadores e 26 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "ressarcimento ao SUS",
+    "julgamento em bloco"
+   ],
+   "relator": null,
+   "resultado": "aprovado em bloco, ressalvados os impedimentos de cada diretor",
+   "unanime": true,
+   "resumo_voto": "Votação em bloco, sem leitura de processos, operadoras ou valores.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto nos processos em que está impedido",
+     "ts": "1:13:26",
+     "justificativa": "ressalva de impedimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, exceto nos processos em que decidiu em primeira instância ou relatou em segunda",
+     "ts": "1:13:31",
+     "justificativa": "ressalva de impedimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, exceto nos processos em que está impedido",
+     "ts": "1:13:39",
+     "justificativa": "ressalva de impedimento",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "assunto": "Aprovação da minuta da ata da 521ª Reunião Ordinária da Diretoria Colegiada",
+   "ts": "0:00:18",
+   "motivo": "não informado"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática, com erros em nomes, números de normas e de processos; o processo principal de cada item não foi captado.",
+  "Rogério Scarabel identificado como presidente da sessão por mandatos.json e por ser citado pelo nome como presidente substituto; seus votos são atribuídos por posição (último a votar).",
+  "Simone Freire não aparece na sessão; ausência inferida, não anunciada, e nenhum voto lhe foi atribuído.",
+  "Item 1: a manifestação de Rogério Scarabel sobre as atas e a proclamação não foram captadas.",
+  "Item 3: falas curtas e truncadas; ordem Paulo Rebello, Rodrigo Aguiar, Rogério Scarabel inferida; quantidade de trabalhos de auditoria inconsistente na fala.",
+  "Item 4: o número da resolução administrativa de 2013 e o do voto escrito de Rodrigo Aguiar estão ilegíveis; o voto escrito foi lido em resumo e pode conter mais fundamentos.",
+  "Item 5: a resolução de 2015 e o número da instrução normativa de 2007 não estão claros na legenda.",
+  "Item 6: a legenda diz «n85»; lido como RN 85 pelo assunto.",
+  "Item 7: número da norma não dito.",
+  "Item 8: a legenda registra a ressalva de Rogério Scarabel de forma truncada («exceto aqueles dos quais não tenho qualquer impedimento»); lida como ressalva dos processos em que está impedido. Relatores, operadoras e valores não citados."
+ ]
+}

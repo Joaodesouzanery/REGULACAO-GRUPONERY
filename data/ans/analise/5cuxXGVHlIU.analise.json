@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "video_id": "5cuxXGVHlIU",
+  "fonte": "legenda automática do YouTube; falantes inferidos pelo chamamento nominal e pelo contexto; ts = tempo do vídeo (sessão começa em ~0:02:00)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "16ª Extraordinária",
+  "data": "2020-08-21",
+  "formato": "extraordinária, por videoconferência (inferido)",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Maurício Nunes",
+   "Bruno Rodrigues",
+   "Paulo Rebello",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Pauta de item único: suspensão dos reajustes dos planos de saúde na pandemia de Covid-19.",
+   "Maurício Nunes e Bruno Rodrigues eram diretores substitutos na data (mandatos.json).",
+   "A apresentação técnica foi feita por «Carla», tratada na sessão como diretora-adjunta (provavelmente Carla Soares); não votou.",
+   "Rodrigo Aguiar registrou que a reunião foi agendada com cerca de meia hora de antecedência e se absteve; houve troca de críticas com o presidente da sessão sobre a condução e o acesso aos documentos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:00",
+   "processo": "não captado",
+   "interessado": "Operadoras e beneficiários de planos de saúde (setor de saúde suplementar)",
+   "assunto": "Suspensão da aplicação dos reajustes anuais e por mudança de faixa etária dos planos de saúde, de setembro a dezembro de 2020, para todos os tipos de contratação (individual/familiar, coletivo empresarial e coletivo por adesão), em razão da pandemia de Covid-19",
+   "tema": [
+    "reajuste",
+    "planos de saúde",
+    "regulação normativa",
+    "pandemia de Covid-19",
+    "equilíbrio econômico-financeiro dos contratos"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por maioria: 4 votos favoráveis (um deles, de Paulo Rebello, com divergência parcial sobre os contratos empresariais) e 1 abstenção (Rodrigo Aguiar)",
+   "resumo_voto": "Suspende a aplicação do reajuste financeiro anual e do reajuste por faixa etária de setembro a dezembro de 2020, para todos os tipos de contratação e independentemente do número de vidas, com aferição dos impactos e estudo da recomposição a posteriori para manter o equilíbrio dos contratos. Fundamento: nota técnica da DIOPE, segundo a qual o setor se mantém sólido e as operadoras apresentam os melhores indicadores da última década até o 2º trimestre de 2020. Paulo Rebello pediu para explicitar que, nos contratos empresariais, a operadora pode procurar os contratantes e, com a concordância expressa deles, não aplicar a suspensão; na discussão, a ressalva foi tratada como complemento do que já estava implícito na proposta. Consultada sobre a competência da ANS para suspender reajuste de planos coletivos, a Procuradoria não viu óbice (art. 4º da Lei 9.961/2000).",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova a suspensão dos reajustes de setembro a dezembro de 2020",
+     "ts": "0:09:05",
+     "justificativa": "retração econômica da pandemia ameaça o pagamento das mensalidades e pode sobrecarregar o SUS; a nota técnica mostra o setor sólido até o momento; impactos aferidos e recompostos depois",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "0:19:24",
+     "justificativa": "antes de votar, questionou se a ANS podia suspender reajuste de planos coletivos, cujo percentual nunca regulamentou; votou de acordo após a Procuradoria não ver óbice. Sobre a ressalva de Paulo Rebello, disse entender a colocação, mas não ver divergência, pois a livre negociação já estava na proposta",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "acompanha o relator, aprova a proposta conforme apresentada",
+     "ts": "0:21:33",
+     "justificativa": "trata-se de suspensão de efeitos financeiros, com avaliação do equilíbrio econômico a posteriori; os boletins mostram boa solidez dos planos. Depois ratificou a possibilidade de livre negociação nos contratos empresariais, com concordância do contratante (~0:33:00)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha parcialmente o relator; diverge apenas quanto aos contratos empresariais, para permitir busca ativa e livre negociação",
+     "ts": "0:25:04",
+     "justificativa": "a queda da sinistralidade na quarentena torna não razoável aplicar o reajuste neste ano; nos empresariais, a operadora pode procurar o contratante e, com manifestação expressa deste, não aplicar a suspensão e pactuar livremente. Mantém a recomposição posterior",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "abstém-se",
+     "ts": "0:35:35",
+     "justificativa": "só teve acesso ao processo e à proposta cerca de meia hora antes da reunião; sem conhecer os estudos, não se sentiu apto a enfrentar o mérito. Registrou que a abstenção não comprometia o resultado, já com quatro votos favoráveis; juntou voto escrito",
+     "tom": "crítico à condução do processo (inferência)",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente da sessão não se apresenta; identificado como Rogério Scarabel pelas menções a «dr. Rogério» e «voto do diretor Rogério» e por mandatos.json (Diretor-Presidente Substituto na data).",
+  "A legenda grafa o fim do período como «dezembro de2001»; adotado 2020 pelo contexto.",
+  "A nota técnica citada no voto do relator aparece ora como «diope», ora como «diplo»/«diva»; a separação entre DIOPE (análise econômico-financeira) e DIPRO (proposta) é inferida.",
+  "O complemento de Paulo Rebello sobre contratos empresariais foi ratificado por Bruno Rodrigues e aceito em tese por Maurício Nunes, mas a legenda não capta proclamação formal de sua incorporação ao voto do relator; conferir na ata.",
+  "Paulo Rebello fala primeiro em «concordância tácita» e, ao esclarecer, em «manifestação expressa» dos contratantes; adotada a segunda.",
+  "Na proclamação a legenda traz «34 votos a favor», lido como «3, 4 votos»; quatro votos favoráveis são confirmados pela fala de Rodrigo Aguiar.",
+  "O nome do representante da Procuradoria não é claro na legenda. O número do processo não foi captado; Rodrigo Aguiar cita um «voto número 3 2020».",
+  "No debate final (0:36 a 0:43) as falas se sobrepõem e a atribuição de trechos é incerta. Tempos dos votos aproximados."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "meta": {"video_id": "938dYYAD08A", "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "559", "data": "2021-10-13", "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": ["Paulo Rebello", "Maurício Nunes", "Bruno Rodrigues"],
+  "ausentes": ["Cesar Serra (férias)"],
+  "observacoes": ["Pauta enxuta: aprovação da ata da 558ª reunião, um termo de compromisso de ajuste de conduta (Unimed Cuiabá) e o bloco de 75 processos administrativos.", "Item da Unimed Cuiabá apresentado pelo servidor Marcos (sobrenome não dito), a pedido do relator Maurício Nunes."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:05:05", "processo": "", "interessado": "ANS",
+   "assunto": "Aprovação da ata da 558ª Reunião Ordinária da Diretoria Colegiada (28 de setembro)",
+   "tema": ["institucional", "ata"],
+   "relator": "", "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ata aprovada sem observações.",
+   "votos": [
+    {"diretor": "Bruno Rodrigues", "voto": "aprova", "ts": "0:05:20", "justificativa": "sem observações", "confianca": "media"},
+    {"diretor": "Maurício Nunes", "voto": "aprova", "ts": "0:05:27", "justificativa": "sem observações", "confianca": "media"},
+    {"diretor": "Paulo Rebello", "voto": "aprova", "ts": "0:05:31", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "2", "ts": "0:05:42", "processo": "33910.022815/2018-73", "interessado": "Unimed Cuiabá Cooperativa de Trabalho Médico",
+   "assunto": "Declaração de descumprimento do Termo de Compromisso de Ajuste de Conduta nº 7/2019, celebrado entre a ANS e a Unimed Cuiabá, sobre a inclusão do serviço SOS Unimed Cuiabá para os beneficiários sem solicitação expressa nem termo aditivo",
+   "tema": ["fiscalização e sanções", "termo de compromisso de ajuste de conduta (TCAC)", "processo sancionador", "contratos de planos de saúde", "devolução em dobro a beneficiários"],
+   "relator": "Maurício Nunes", "resultado": "aprovado, sem divergência captada — declarado o descumprimento do termo",
+   "resumo_voto": "A área técnica considerou cumpridas as cláusulas 3ª e 4ª e não comprovadas a 5ª (comunicado às pessoas jurídicas contratantes), a 6ª (comunicado aos beneficiários) e a 7ª (devolução em dobro dos valores cobrados); a 8ª, subsidiária, não foi acionada. O voto declara o descumprimento, determina a retomada do processo sancionador e aplica os §§ 4º, 6º e 7º do art. 13 da RN 372/2015.",
+   "votos": [
+    {"diretor": "Maurício Nunes", "voto": "relator, vota pela declaração de descumprimento do termo", "ts": "0:09:41", "justificativa": "Declara o descumprimento, com retomada do processo sancionador e aplicação dos §§ 4º, 6º e 7º do art. 13 da RN 372/2015; segue a exposição técnica de que faltou comprovar as cláusulas 5ª, 6ª e 7ª", "confianca": "alta"},
+    {"diretor": "Bruno Rodrigues", "voto": "não captado", "ts": "0:10:36", "justificativa": "agradece as explicações; o trecho do voto está truncado na legenda", "confianca": "baixa"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:10:44", "justificativa": "acompanha «da mesma forma» o relator pela declaração de descumprimento do termo", "confianca": "media"}
+   ]
+  },
+  {
+   "id": "3", "ts": "0:11:01", "processo": "", "interessado": "diversos (operadoras não nominadas)",
+   "assunto": "Bloco de 75 processos administrativos: 33 processos sancionadores e 42 processos de ressarcimento ao SUS",
+   "tema": ["fiscalização e sanções", "processo sancionador", "ressarcimento ao SUS", "julgamento em bloco"],
+   "relator": "", "resultado": "aprovado por unanimidade, ressalvados os impedimentos",
+   "resumo_voto": "Bloco aprovado sem leitura individual; cada diretor aprova os processos em que não tem impedimento.",
+   "votos": [
+    {"diretor": "Bruno Rodrigues", "voto": "aprova, exceto os processos em que tem impedimento", "ts": "0:11:18", "justificativa": "aprova todos aqueles em que não tem impedimento", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "aprova, exceto os processos em que tem impedimento", "ts": "0:11:27", "justificativa": "aprova todos aqueles em que não tem impedimento; o verbo do voto não aparece na legenda", "confianca": "media"},
+    {"diretor": "Paulo Rebello", "voto": "aprova, exceto os processos em que tem impedimento", "ts": "0:11:31", "justificativa": "aprova todos aqueles em que não tem impedimento", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na legenda; atribuído a Paulo Rebello, Diretor-Presidente desde 12/07/2021 (mandatos.json), com confiança média.",
+  "O texto preparado marca Cesar Serra como falante, mas é erro de inferência: a própria fala informa que ele estava de férias e ausente.",
+  "Voto de Bruno Rodrigues no item 2 está truncado na legenda («o empregado já tô Maurício das explicações»); registrado como não captado. O presidente diz em seguida «também da mesma forma acompanho o voto do relator», o que sugere acompanhamento, sem prová-lo.",
+  "Valor da multa e prazo citados pelo servidor no item 2 estão ilegíveis na legenda e foram omitidos.",
+  "Número do processo sancionador a ser retomado no item 2 está ilegível na legenda; o número do processo principal foi reconstruído da fala e deve ser conferido na ata.",
+  "A legenda diz que a 558ª reunião foi em 28 de setembro de 2020; o ano provável é 2021.",
+  "A legenda abre o item 2 como «declaração de cumprimento»; o voto do relator e o do presidente dizem descumprimento.",
+  "Os 75 processos do bloco, seus relatores e os impedimentos de cada diretor não foram nominados."
+ ]
+}

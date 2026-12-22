@@ -1,0 +1,38 @@
+{
+ "meta": {"video_id": "xV7_JrkbsDs", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "20ª Extraordinária", "data": "2020-11-24", "formato": "não identificado na legenda",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": ["Rogério Scarabel", "Paulo Rebello", "Cesar Serra", "Maurício Nunes", "Bruno Rodrigues"],
+  "ausentes": [],
+  "observacoes": ["Pauta única: item da DIOPE, relatado por Paulo Rebello.", "Decisão unânime, sem divergência nem pedido de vista."]
+ },
+ "itens": [
+  {
+   "id": "1", "ts": "0:01:43",
+   "processo": "não citado na legenda",
+   "interessado": "Assefaz (operadora de autogestão) e EBC (empresa pública)",
+   "assunto": "Pedido de prorrogação, por até 12 meses, do convênio entre a operadora de autogestão Assefaz e a EBC, até a empresa pública concluir sua licitação",
+   "tema": ["regime especial (direção fiscal)", "autorização de funcionamento de operadora", "autogestão", "convênio com patrocinadora", "planos de saúde"],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade: sem óbice à continuidade do convênio por até 12 meses",
+   "unanime": true,
+   "resumo_voto": "A operadora estava em direção fiscal desde 2016, apesar da regularidade econômico-financeira, por não demonstrar a correlação de ramo de atividade com duas empresas públicas (Terracap e EBC), exigida pelo art. 12, § 1º, da RN 137. Depois que ela rescindiu unilateralmente os dois convênios, a Diretoria encerrou a direção fiscal e concedeu a autorização de funcionamento, em reunião de 3/11. A Terracap obteve prorrogação de 12 meses na reunião colegiada anterior, e a EBC pediu o mesmo por isonomia. O relator não viu óbice à continuidade do convênio, limitada a 12 meses, para a EBC concluir a licitação e para resguardar os empregados; a operadora concordou com o pedido.",
+   "votos": [
+    {"diretor": "Paulo Rebello", "voto": "relator, aprova a continuidade do convênio por até 12 meses", "ts": "0:05:28", "justificativa": "mesmo argumento do caso Terracap: rescisão repentina, com prazo de 60 dias; pandemia; dificuldade dos empregados para encontrar outra operadora; tempo para concluir a licitação", "confianca": "alta"},
+    {"diretor": "Cesar Serra", "voto": "acompanha o relator", "ts": "0:06:41", "justificativa": "sem óbice", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:06:49", "justificativa": "sem óbice", "confianca": "alta"},
+    {"diretor": "Bruno Rodrigues", "voto": "acompanha o relator", "ts": "0:06:56", "justificativa": "sem óbice; comenta que, se a licitação terminar antes dos 12 meses, a própria empresa tende a cancelar o contrato e seguir com o licitado", "confianca": "alta"},
+    {"diretor": "Rogério Scarabel", "voto": "acompanha o relator", "ts": "0:07:23", "justificativa": "sem óbice; antes de colher os votos, confirmou com o relator se o prazo era de 12 meses ou até o fim da licitação", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática: o nome da operadora aparece como «cefas», «cefaz» e «assefaz»; lido como Assefaz, por inferência. «terra Cap» foi lido como Terracap.",
+  "Número do processo não citado.",
+  "Números das reuniões anteriores incertos na legenda («5 37ª», de 3/11, e «58ª»); por isso não foram afirmados no resumo.",
+  "Presidência da sessão inferida: o relator chama o condutor de «Rogério» e mandatos.json registra Rogério Scarabel como Diretor-Presidente Substituto na data.",
+  "Os diretores são chamados só pelo primeiro nome (César, Maurício, Bruno); sobrenomes atribuídos pela composição da Diretoria na data (mandatos.json)."
+ ]
+}

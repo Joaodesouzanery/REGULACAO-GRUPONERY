@@ -1,0 +1,577 @@
+{
+ "meta": {
+  "video_id": "kDaL6vpHKkk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "580",
+  "data": "2022-10-31",
+  "formato": "não informado na sessão",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária iniciada às 14h, segundo a abertura.",
+   "O julgamento em bloco ocorreu antes do item 9, por falha técnica na apresentação deste.",
+   "Carla Soares participou como apresentadora técnica do item 5, não como diretora."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:36",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da ata da 579ª Reunião Ordinária da Diretoria Colegiada (a ata da 20ª Reunião Extraordinária foi excluída da deliberação)",
+   "tema": [
+    "institucional / atas"
+   ],
+   "relator": "sem relator (item conduzido pela presidência)",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Aprovada só a ata da 579ª reunião. A ata da 20ª extraordinária ficou para deliberação posterior, por ainda não estar concluída.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:09:23",
+     "justificativa": "Aprova a ata da 579ª; sobre a da 20ª extraordinária, informa que não recebeu retorno.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:10:08",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:10:12",
+     "justificativa": "Aprova a ata da 579ª, ficando a da 20ª reunião para depois.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:10:32",
+     "justificativa": "Acompanha Alexandre Fioranelli, com a ressalva da ata ainda em confecção.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:10:44",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:55",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Apreciação do relatório da Consulta Pública 92/2022 e da proposta de instrução normativa sobre plano de recuperação assistencial, regime especial de direção técnica e programa de saneamento assistencial (alteração da IN 50 da DIPRO)",
+   "tema": [
+    "regime especial",
+    "direção técnica",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "apreciado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Adequa a IN 50 à RN 479, que instituiu o plano periódico de monitoramento do risco assistencial. Segundo a área técnica, das 986 contribuições recebidas só 48 eram pertinentes (34 não acatadas, 12 acatadas, 2 parcialmente). Foi incluída a possibilidade de prorrogar por até 15 dias o prazo de apresentação do plano de recuperação assistencial.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, vota pela apreciação",
+     "ts": "0:18:05",
+     "justificativa": "Acolhe integralmente a nota técnica da área; aprecia o relatório da consulta pública e a proposta de instrução normativa.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "vota pela apreciação",
+     "ts": "0:18:59",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "vota pela apreciação",
+     "ts": "0:19:17",
+     "justificativa": "Parabeniza a apresentação técnica; sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:19:43",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:19:52",
+     "justificativa": "Aprecia os dois itens mencionados pelo relator.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:20:05",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Apreciação da proposta de resolução normativa sobre critérios para alteração da rede assistencial hospitalar: substituição de entidade hospitalar e redimensionamento de rede por redução",
+   "tema": [
+    "rede hospitalar",
+    "descredenciamento de hospitais",
+    "portabilidade de carências",
+    "regulação normativa"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "apreciado por unanimidade; segue à Procuradoria Federal junto à ANS",
+   "unanime": true,
+   "resumo_voto": "Regulamenta o art. 17 da Lei 9.656/1998. Hospital que integra o grupo responsável por até 80% das internações do plano na região de saúde não poderia ser retirado, só substituído; a exclusão parcial de serviços e a de urgência e emergência passam a ter regra. Prevê portabilidade em até 180 dias após o descredenciamento, comunicação individualizada ao beneficiário e vigência 180 dias após a publicação. Maurício Nunes pediu esclarecimentos e Paulo Rebello anunciou considerações formais antes do envio à Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, vota pela apreciação",
+     "ts": "0:58:33",
+     "justificativa": "Acolhe integralmente o despacho da área técnica; aprecia a proposta, com posterior envio à Procuradoria para análise jurídica e formal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "vota pela apreciação",
+     "ts": "0:59:23",
+     "justificativa": "Elogia as propostas de melhoria na rede.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "vota pela apreciação",
+     "ts": "1:07:31",
+     "justificativa": "Considera a norma de suma importância. Questionou a revogação da IN 46, sugeriu vedar a exclusão de urgência e emergência nos hospitais dentro da regra dos 80% e perguntou sobre substituição durante internação; deu-se por satisfeito com as respostas da área técnica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "vota pela apreciação",
+     "ts": "1:09:46",
+     "justificativa": "Considera o tema tão relevante quanto os reajustes: o consumidor contrata a rede e deve ser protegido.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "vota pela apreciação, com ressalva",
+     "ts": "1:11:58",
+     "justificativa": "Diz estar muito preocupado com os critérios de região de saúde e de limite do município e com beneficiário desassistido; entende que a norma precisa de mais debate e ajustes finos e apresentará considerações formais antes do envio à Procuradoria.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:12:32",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Alteração da ficha técnica do indicador prazo médio de pagamento de eventos (PMPE) do programa de mapeamento do risco assistencial",
+   "tema": [
+    "monitoramento do risco assistencial",
+    "plano de contas padrão",
+    "operadoras de planos de saúde"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Ajusta a fórmula do indicador porque a mudança no plano de contas padrão (RN 528) reduziu as despesas contabilizadas das operações em pós-pagamento, podendo até zerá-las. A nova fórmula acompanha a já adotada pela DIOPE.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:18:17",
+     "justificativa": "Adequação necessária em razão das alterações do plano de contas padrão, conforme a nota técnica 587/2022.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:18:59",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:19:17",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "1:19:29",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:19:37",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:19:45",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Aprovação da resolução normativa que consolida as normas do Sistema de Informações de Produtos (SIP), em cumprimento ao Decreto 10.139/2019",
+   "tema": [
+    "regulação normativa",
+    "consolidação normativa",
+    "sistema de informações de produtos"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade, com ajuste do prazo de vigência",
+   "unanime": true,
+   "resumo_voto": "Consolidação temática sem alteração de mérito, com os apontamentos formais da Procuradoria acatados. Por sugestão de Paulo Rebello, a vigência passa a respeitar o prazo de sete dias da publicação.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "1:21:37",
+     "justificativa": "Aprecia e aprova a proposta de resolução normativa e seu anexo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:22:12",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:22:27",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "1:22:34",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, com ajuste",
+     "ts": "1:23:48",
+     "justificativa": "Aponta que a minuta não trazia o prazo de sete dias para a vigência e propõe incluí-lo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:23:52",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Realização de audiência pública sobre a Agenda Regulatória 2023-2025 em 29/11/2022, das 13h às 18h",
+   "tema": [
+    "agenda regulatória",
+    "participação social",
+    "audiência pública"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "A tomada pública de subsídios prévia recebeu 281 contribuições, agrupadas em 177, segundo a área técnica. A audiência serve para debater as prioridades dos próximos três anos.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "1:28:08",
+     "justificativa": "A agenda promove transparência e previsibilidade no setor regulado; aprova a nota técnica 4/2022 e a audiência pública.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "1:28:33",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator",
+     "ts": "1:28:47",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "1:29:04",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "1:29:18",
+     "justificativa": "Elogia o trabalho da equipe na agenda regulatória.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:29:28",
+   "processo": "",
+   "interessado": "Tribunal de Justiça do Estado de Goiás",
+   "assunto": "Acordo de cooperação técnica entre a ANS e o Tribunal de Justiça do Estado de Goiás, no programa Parceiros da Cidadania",
+   "tema": [
+    "acordo de cooperação técnica",
+    "Parceiros da Cidadania",
+    "judicialização da saúde"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Intercâmbio de informações técnicas sobre a regulação da saúde suplementar; vigência de 36 meses, sem transferência de recursos e sem óbice jurídico da Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:30:35",
+     "justificativa": "O tribunal se manifestou a favor e a Procuradoria não apontou óbice jurídico.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "1:31:03",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "1:31:25",
+     "justificativa": "Considera o programa importante para os beneficiários.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "1:31:35",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "1:31:40",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:31:48",
+   "processo": "33910.027061/2019-29",
+   "interessado": "Secretaria Nacional do Consumidor (Senacon)",
+   "assunto": "Acordo de cooperação técnica entre a ANS e a Senacon, do Ministério da Justiça, no programa Parceiros da Cidadania",
+   "tema": [
+    "acordo de cooperação técnica",
+    "Parceiros da Cidadania",
+    "defesa do consumidor"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O acordo já fora aprovado na 546ª reunião (24/03/2021) e voltou porque a Senacon pediu cláusulas sobre a Lei Geral de Proteção de Dados. Não substitui a NIP pela plataforma consumidor.gov.br; vigência de 36 meses, sem transferência de recursos.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:35:07",
+     "justificativa": "A Procuradoria não viu óbice jurídico às novas cláusulas.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "1:35:55",
+     "justificativa": "Acordo de suma importância, de abrangência nacional; a Senacon trata de matérias afetas à saúde suplementar.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "1:35:58",
+     "justificativa": "Subscreve as palavras de Maurício Nunes.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "1:36:46",
+     "justificativa": "A aproximação ajuda a reduzir a incompreensão do Judiciário e dos operadores do direito sobre medidas que protegem o beneficiário.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "1:37:00",
+     "justificativa": "Sem fundamentação adicional.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:37:02",
+   "processo": "",
+   "interessado": "DIFIS",
+   "assunto": "Consulta pública sobre a proposta de extinção da fase de classificação residual da demanda na Notificação de Intermediação Preliminar (NIP)",
+   "tema": [
+    "fiscalização",
+    "NIP",
+    "consulta pública",
+    "regulação normativa",
+    "análise de impacto regulatório"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "apreciado por unanimidade; consulta pública condicionada à manifestação do Comitê de Qualidade Regulatória até 08/11/2022",
+   "unanime": true,
+   "resumo_voto": "A relatora propôs apreciar a extinção da fase, dispensar a análise de impacto regulatório e autorizar consulta pública de 45 dias; a área técnica citou cerca de 7% de reclassificações ao ano. Maurício Nunes propôs ouvir antes o Comitê sobre a necessidade de avaliação de resultado regulatório (ARR), e a relatora concordou. Sem necessidade de ARR, a consulta fica autorizada; havendo, o processo volta à DIFIS.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, vota pela apreciação, dispensa de AIR e consulta pública; acolhe o encaminhamento ao Comitê",
+     "ts": "2:03:43",
+     "justificativa": "Trata-se de procedimento de apuração, sem novas obrigações aos regulados, e as notas técnicas já trazem os elementos de uma ARR. Aceita a remessa ao Comitê, pedindo a maior brevidade possível.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "vota pela apreciação, com proposta de ouvir antes o Comitê de Qualidade Regulatória",
+     "ts": "2:05:49",
+     "justificativa": "Alterar norma vigente pediria ARR, e não só dispensa de AIR. Declara que não é voto divergente, mas proposta de encaminhamento. Não considera baixo o percentual de 7% de reclassificação e lembra que a fase buscava evitar anulação de autos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "concorda com o encaminhamento ao Comitê",
+     "ts": "2:12:29",
+     "justificativa": "A realidade mudou desde 2019 e a nota técnica justifica a proposta, mas convém passar pelo Comitê.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha a relatora",
+     "ts": "2:16:35",
+     "justificativa": "Aprecia a proposta e pede manifestação do Comitê no menor tempo possível, pela urgência da questão.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "vota pela apreciação e formula o encaminhamento condicionado",
+     "ts": "2:16:55",
+     "justificativa": "Propõe prazo até 8 de novembro para o Comitê e consulta pública já autorizada se a ARR for desnecessária.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:41:48",
+   "processo": "",
+   "interessado": "diversos",
+   "assunto": "Julgamento em bloco de 370 processos administrativos: 72 sancionadores, 288 de ressarcimento ao SUS, 1 de doença e lesão preexistente, 1 de notificação fiscal de lançamento de débito e 8 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "recursos administrativos",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado (bloco)",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos",
+   "unanime": true,
+   "resumo_voto": "Votação em bloco, sem leitura dos processos, feita enquanto se resolvia falha técnica na apresentação do item 9.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova o bloco, salvo impedimentos",
+     "ts": "1:42:13",
+     "justificativa": "Ressalva os processos em que tem impedimento ou que relatou em primeira instância.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova o bloco, salvo impedimentos",
+     "ts": "1:42:24",
+     "justificativa": "Ressalva os que decidiu em primeira instância ou relatou na segunda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova o bloco, salvo impedimentos",
+     "ts": "1:42:35",
+     "justificativa": "Ressalva os impedimentos e os aprovados por ele em primeira instância.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova o bloco, salvo impedimentos",
+     "ts": "1:42:45",
+     "justificativa": "Ressalva os impedimentos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova o bloco, salvo impedimentos",
+     "ts": "1:42:50",
+     "justificativa": "Ressalva os impedimentos.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "processo": "",
+   "assunto": "Ata da 20ª Reunião Extraordinária da Diretoria Colegiada",
+   "motivo": "excluída da deliberação por ainda não estar concluída",
+   "ts": "0:09:45"
+  }
+ ],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na abertura; atribuído a Paulo Rebello, Diretor-Presidente na data segundo data/ans/mandatos.json. Um servidor se dirige a «Doutor Paulo» durante a falha técnica. Confiança média.",
+  "A legenda não separa falantes; os votos foram atribuídos pelas chamadas nominais do presidente. São mais incertos o voto de Paulo Rebello no item 7 e a fala de Jorge Aquino no item 9.",
+  "Processo do item 7 com número incompleto na legenda («33 9103318/22 dígito 87»); não registrado. No item 9, a legenda traz 33910.034963/2012-17, com ano incompatível com norma de 2019 (provavelmente 2022); não registrado como dado.",
+  "A abertura diz «31/10/2012» na legenda; a data correta, 31/10/2022, vem do título e do encerramento.",
+  "Os itens 2 a 6 não tiveram número de processo dito na sessão.",
+  "O número 10 dado ao julgamento em bloco é convenção desta análise; os processos e as empresas do bloco não foram lidos, e os impedimentos não foram especificados."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {"video_id": "8eP32cYB0Eg", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:03:34)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "7ª Extraordinária",
+    "data": "2022-03-30",
+    "formato": "extraordinária, transmitida pelo YouTube",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Maurício Nunes", "Eliane Medeiros"],
+    "ausentes": [],
+    "observacoes": [
+      "Sessão de cerca de 10 minutos com item único: consolidação de atos normativos da Diretoria de Desenvolvimento Setorial (DIDES).",
+      "O presidente explica que a reunião extraordinária se deve ao cumprimento do prazo do Decreto 10.139/2019.",
+      "Apresentação técnica do servidor Pedro (sobrenome incerto na legenda), da assessoria normativa da DIDES, que menciona pautas anteriores sobre o mesmo tema das diretorias de fiscalização e de produtos.",
+      "Em mandatos.json constam só três diretores em exercício nesta data."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:59",
+      "processo": "não informado na legenda",
+      "interessado": "Diretoria de Desenvolvimento Setorial (DIDES)",
+      "assunto": "Proposta de aprovação da consolidação dos atos normativos de competência da Diretoria de Desenvolvimento Setorial, em atendimento ao Decreto 10.139/2019",
+      "tema": ["regulação normativa", "consolidação de normas (Decreto 10.139/2019)", "padrão TISS", "institucional"],
+      "relator": "Maurício Nunes",
+      "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Aprova as propostas de consolidação das normas da DIDES, acatando as sugestões da assessoria normativa da Diretoria de Fiscalização (erro material de remissão interna em uma das minutas). Segundo a apresentação técnica, o levantamento inicial tinha 60 normas, examinadas pela Procuradoria em quatro pareceres; os apontamentos formais foram acatados e o que pudesse ser mudança de mérito ficou para fase posterior, com avaliação de impacto. Ficaram fora desta etapa, entre outros pontos, a retirada da menção ao Inmetro na RN 405 e normas ligadas ao cumprimento de ordem judicial na ação civil pública do parto.",
+      "votos": [
+        {"diretor": "Maurício Nunes", "voto": "relator, aprova", "ts": "0:11:45", "justificativa": "aprova a consolidação nos termos do seu voto, em atendimento ao decreto, acatando as sugestões da assessoria normativa da Diretoria de Fiscalização; agradece à Procuradoria, à equipe da DIDES e à presidência", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:12:21", "justificativa": "declara estar de acordo com as alterações e parabeniza o diretor Maurício e a equipe", "confianca": "alta"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:13:00", "justificativa": "acompanha o voto do diretor Maurício e elogia o trabalho das equipes, que se estendeu até a noite anterior", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "O presidente não é nomeado na legenda; atribuído a Paulo Rebello por mandatos.json (Diretor-Presidente na data), com confiança média.",
+    "A legenda grafa a diretora como «Eliana» e «Eliane»; identificada como Eliane Medeiros por mandatos.json.",
+    "O decreto aparece como «10 139», «10 119/2019» e «10179/2001 2019»; adotado Decreto 10.139/2019, coerente com a primeira menção e o tema.",
+    "Número do voto do relator soa como «97/2000 22/6» (possivelmente 97/2022); não confirmado. Número do processo não é dito.",
+    "O total de normas submetidas soa como «28 enormes» (provavelmente 28 normas); não confirmado.",
+    "Números das normas deixadas para fase posterior («54», «58», «368», «409», «398») estão truncados na legenda; a extensão exata do que foi excluído é incerta."
+  ]
+}

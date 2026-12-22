@@ -1,0 +1,48 @@
+{
+ "meta": {"video_id": "req6XLSvAc8", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo deste vídeo; trechos sem som ou truncados conferidos na outra gravação da mesma sessão (RmATeZgZz4s)", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "8ª Extraordinária",
+  "data": "2021-11-05",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": ["Paulo Rebello", "Bruno Rodrigues", "Maurício Nunes", "Cesar Serra"],
+  "ausentes": [],
+  "observacoes": [
+   "Pauta de item único: incorporação ao rol da cirurgia antiglaucomatosa com implante de stent de drenagem.",
+   "A transmissão no YouTube ficou sem som na maior parte da apresentação técnica e no início do voto do relator; a outra gravação da sessão (RmATeZgZz4s) registra o aviso do problema técnico e o conteúdo completo.",
+   "Apresentação técnica feita por servidora chamada de Marli.",
+   "Maurício Nunes destaca que é a primeira incorporação pelo novo fluxo da Medida Provisória 1.067/2021."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:12:39",
+   "processo": "",
+   "interessado": "ANS (rol de procedimentos; tecnologia recomendada pela Conitec)",
+   "assunto": "Proposta de resolução normativa para incorporar ao rol de procedimentos e eventos em saúde a cirurgia antiglaucomatosa via angular com implante de stent de drenagem por técnica minimamente invasiva, em cumprimento à Medida Provisória 1.067/2021",
+   "tema": ["rol de procedimentos", "regulação normativa", "incorporação de tecnologia (Conitec)", "dispensa de AIR e de participação social"],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a nota técnica nº 4/2021 e a proposta de resolução normativa que inclui no rol o implante de drenagem oftalmológico para glaucoma primário de ângulo aberto leve a moderado, em pacientes que falharam ao uso de pelo menos um colírio. Dispensa a análise de impacto regulatório (art. 4º, II, do Decreto 10.411), o sumário executivo e a participação social: a MP 1.067/2021 fixa prazo de até 30 dias para incluir no rol as tecnologias recomendadas pela Conitec e já com decisão de incorporação ao SUS, sem alternativa regulatória para a agência.",
+   "votos": [
+    {"diretor": "Paulo Rebello", "voto": "relator, aprova", "ts": "0:19:01", "justificativa": "o prazo de 30 dias da medida provisória não permite análise técnica e jurídica aprofundada nem participação social; não há alternativa regulatória ao conteúdo da norma federal; reconhece potencial impacto da incorporação no mercado", "confianca": "media"},
+    {"diretor": "Bruno Rodrigues", "voto": "acompanha o relator", "ts": "0:20:34", "justificativa": "a incorporação é imposta pela MP 1.067; não houve tempo hábil para as análises que o órgão técnico entende necessárias, em prazo que chama de inexequível para qualquer avaliação", "tom": "crítico ao prazo (inferência)", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:22:50", "justificativa": "o § 8º do art. 10 da Lei 9.656, na redação da MP 1.067, diz que as tecnologias «serão incluídas» no rol: não há discricionariedade para se manifestar de forma contrária, resta cumprir", "confianca": "alta"},
+    {"diretor": "Cesar Serra", "voto": "acompanha o relator", "ts": "0:23:56", "justificativa": "cumprimento da medida provisória que alterou a lei; não há alternativa regulatória a não ser incorporar o procedimento", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Mesma sessão gravada em outro vídeo (RmATeZgZz4s, 8ª Reunião Extraordinária, 05/11/2021): se os dois forem analisados, os votos ficam contados em dobro; marcar um deles como duplicata.",
+  "Neste vídeo não há legenda útil antes de 0:12:39 nem entre 0:13:25 e 0:17:06; abertura, apresentação técnica completa e início do voto do relator só constam na outra gravação.",
+  "O relator não é nomeado ao votar: atribuído a Paulo Rebello por mandatos.json (Diretor-Presidente desde 12/07/2021), por conduzir a chamada dos votos e porque, na outra gravação, a servidora o chama de «Paulo» e Cesar Serra se refere ao «diretor Paulo».",
+  "Bruno e Maurício são chamados só pelo primeiro nome; Cesar Serra é identificado por «Serra» na chamada e «César» no agradecimento após o voto. Conferidos com mandatos.json.",
+  "O falante «Cesar Serra» que o arquivo .md atribui ao texto inteiro é erro da inferência automática.",
+  "O voto de Cesar Serra está truncado na legenda; o sentido (acompanha e aprova) é claro.",
+  "O resultado não é proclamado com clareza na legenda; a unanimidade decorre dos quatro votos captados.",
+  "Números corrigidos a partir de erros da legenda: MP «1067/2002» lida como 1.067/2021; Decreto «10411 2002» lido como 10.411 (ano omitido); nota técnica «4 2021» lida como 4/2021. Número do processo não mencionado.",
+  "Data conforme o título da outra gravação (20211105); no encerramento o presidente diz «reunião ordinária», mas o título e a abertura indicam extraordinária."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "meta": {"video_id": "blqSY4GG1PY", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (a legenda começa em 0:08:16, com a sessão já em andamento)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Extraordinária", "data": "2022-01-19", "formato": "videoconferência",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Bruno Rodrigues", "Cesar Serra"],
+    "ausentes": [],
+    "observacoes": [
+      "Pauta de item único, aprovado: inclusão do teste rápido de antígeno para covid-19 no rol de procedimentos.",
+      "Maurício Nunes era diretor substituto na data (data/ans/mandatos.json), mas a legenda não registra seu nome, fala ou voto; presença não confirmada.",
+      "Apresentação técnica feita por servidora chamada apenas de Ana (0:18 a 0:30, aproximadamente).",
+      "Na abertura, o Diretor-Presidente defende a autonomia técnica da agência, o diálogo com o setor e a avaliação de tecnologias em saúde como base do rol."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:08:16",
+      "processo": "", "interessado": "ANS (norma geral; operadoras e beneficiários de planos de saúde)",
+      "assunto": "Alteração da Resolução Normativa nº 465/2021 para incorporar ao rol de procedimentos e eventos em saúde a cobertura obrigatória do teste rápido de detecção de antígeno do SARS-CoV-2 (covid-19), com diretriz de utilização",
+      "tema": ["rol de procedimentos", "cobertura obrigatória", "covid-19", "regulação normativa", "avaliação de tecnologias em saúde", "dispensa de AIR e de participação social prévia"],
+      "relator": "Paulo Rebello",
+      "resultado": "aprovado",
+      "resumo_voto": "Aprova a incorporação do teste de antígeno ao rol, com diretriz de utilização: paciente sintomático (síndrome gripal ou síndrome respiratória aguda grave), entre o 1º e o 7º dia de sintomas. Excluídos: contactantes assintomáticos, menores de 24 meses, quem teve RT-PCR ou teste de antígeno positivo há menos de 30 dias e pedidos para rastreamento, retorno ao trabalho, controle de cura ou suspensão de isolamento. Dispensa a análise de impacto regulatório (art. 4º, II, do Decreto 10.411/2020) e a participação social prévia, que deve ser feita depois, conforme a RN 242/2010 e a Lei 13.848/2019. Contexto: alta de casos com a variante ômicron e recomendação unânime da Cosaúde.",
+      "votos": [
+        {"diretor": "Paulo Rebello", "voto": "relator, aprova", "ts": "0:30:25", "justificativa": "Urgência na pandemia; inclusão recomendada por unanimidade na Cosaúde, com diretriz de utilização para preservar o uso racional dos recursos e evitar uso indiscriminado; dispensa de AIR e participação social realizada depois", "confianca": "alta"},
+        {"diretor": "Bruno Rodrigues", "voto": "acompanha o relator, aprova nos termos do voto condutor", "ts": "0:31:21", "justificativa": "Parabeniza a área técnica pela clareza da apresentação", "confianca": "alta"},
+        {"diretor": "Cesar Serra", "voto": "acompanha o relator, pela incorporação do teste", "ts": "0:31:42", "justificativa": "Elogia a rápida resposta da diretoria de produtos e destaca que houve tempo para a reunião da Cosaúde, que considera fundamental para validar a decisão", "confianca": "media"},
+        {"diretor": "Maurício Nunes", "voto": "não captado", "ts": "0:32:06", "justificativa": "Diretor substituto na data; a legenda não registra chamada, fala ou voto", "confianca": "baixa"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "A legenda começa em 0:08:16, no meio da fala de abertura; verificação de quórum e leitura da pauta, se houve, não foram captadas.",
+    "O presidente não é nomeado ao votar; atribuição a Paulo Rebello por data/ans/mandatos.json (Diretor-Presidente desde 12/07/2021) e por duas menções a «Paulo» na legenda.",
+    "Voto e presença de Maurício Nunes não captados; não foram presumidos. O resultado é registrado como «aprovado», sem afirmar unanimidade.",
+    "A chamada ao segundo votante está truncada («Bruno diretor César também agora»); a atribuição da fala a Cesar Serra é por inferência.",
+    "A legenda erra o número da norma alterada («45 6465 24g 2021»); lido como RN 465, de 24/02/2021, a norma do rol. «com saúde» e «Posto Saúde» foram lidos como Cosaúde.",
+    "Número do processo não mencionado. Data conforme o título do vídeo (data de publicação); a apresentação cita reunião da Cosaúde nos dias 18 e 19, compatível com ela."
+  ]
+}

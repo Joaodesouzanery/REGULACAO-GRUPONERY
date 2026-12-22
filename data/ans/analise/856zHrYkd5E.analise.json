@@ -1,0 +1,402 @@
+{
+ "meta": {
+  "video_id": "856zHrYkd5E",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "492",
+  "data": "2018-09-24",
+  "formato": "presencial",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião de Rogério Scarabel como diretor (DIPRO).",
+   "Cesar Serra participou como diretor-adjunto da DIOPE, na apresentação técnica, sem voto; também falou o gerente de atuária (Washington, sobrenome não captado).",
+   "Na ANS, «apreciada» não equivale a aprovação final: no item 2 os diretores mencionam a aprovação como etapa seguinte."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:02:10",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das minutas de ata da 491ª Reunião de Diretoria Colegiada (27/08/2018) e da 6ª Reunião Extraordinária, por manifestação eletrônica (29/08/2018)",
+   "tema": [
+    "ata",
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovadas",
+   "resumo_voto": "O presidente submete as duas atas e as proclama aprovadas.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:02:30",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «ambas aprovadas», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:02:30",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «ambas aprovadas», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:02:37",
+     "confianca": "baixa",
+     "justificativa": "há manifestação restrita à ata eletrônica («somente eletrônica»), sem identificação segura de quem fala"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:02:40",
+     "confianca": "media",
+     "justificativa": "«de minha parte também»; proclama as atas aprovadas"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:02:46",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Minuta de resolução normativa que altera a RN 393 (provisões técnicas): torna obrigatórias a provisão de eventos ocorridos e não avisados referentes ao SUS (PEONA SUS) e a provisão para insuficiência de contraprestação (PIC), com escalonamento até o fim de 2022",
+   "tema": [
+    "normas",
+    "provisões técnicas",
+    "regulação prudencial",
+    "solvência / capital baseado em risco",
+    "ressarcimento ao SUS",
+    "concorrência"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "apreciada com ressalvas de redação; aprovação final ficou para momento posterior",
+   "resumo_voto": "Matéria da DIOPE, já submetida a consulta pública. O encaminhamento é pela apreciação, não pela aprovação final. A área técnica (Cesar Serra, diretor-adjunto) apresenta a norma como etapa para o capital baseado em risco e corrige erro material na fórmula do anexo 7. Ressalvas de redação apontadas por Rodrigo Aguiar e acompanhadas pelos demais: levar a metodologia da PEONA SUS para um anexo da norma, explicitar o critério do percentual por operadora, incluir os casos indeferidos em primeira instância e detalhar onde os dados serão divulgados.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, pela apreciação",
+     "ts": "0:14:01",
+     "confianca": "alta",
+     "justificativa": "A norma tem coerência regulatória, prepara a migração para o capital baseado em risco e o escalonamento dilui o impacto; o benefício de um mercado mais solvente e sustentável, que protege o consumidor, supera o custo (1:08:14 a 1:11:44)."
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha pela apreciação, com as ressalvas de Rodrigo Aguiar",
+     "ts": "1:17:02",
+     "confianca": "alta",
+     "justificativa": "Não se coloca contra a norma, mas cobra previsão clara do cálculo, aponta risco à concorrência indicado na própria análise de impacto e pede coerência com as demais ações da agência (precificação, portabilidade, alienação de carteira). Diz que cinco dias são insuficientes para analisar a documentação e que usará o prazo até a aprovação."
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pela apreciação, com ressalvas",
+     "ts": "1:18:40",
+     "confianca": "alta",
+     "justificativa": "Reconhece a necessidade da medida, mas tem dúvida sobre a urgência de novas provisões, já que não houve quebradeira na crise; vê efeitos não mensurados sobre número de operadoras, preços e consumidores. Critica a base de 24 meses da PEONA SUS, inflada pela cobrança do passivo do ressarcimento, e a falta de critério de cálculo no texto."
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "favorável à apreciação",
+     "ts": "1:19:18",
+     "confianca": "alta",
+     "justificativa": "Sem considerações adicionais; elogia a qualidade do texto. O presidente registra que os demais diretores acompanharam as ressalvas de redação."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "1:20:42",
+   "processo": "",
+   "interessado": "ANS / Diretoria de Fiscalização (DIFIS)",
+   "assunto": "Alteração do regimento quanto à estrutura administrativa da DIFIS: extinção da coordenadoria criada para o passivo processual e readequação de cargos, com assessoria ligada à diretoria",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "fiscalização"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "apreciada, sem divergência",
+   "resumo_voto": "A coordenadoria foi criada em 2015/2016, com a RN 388, para tratar o passivo processual, que era de 56 mil processos em 2014. Vencido o passivo, tornou-se desnecessária; cargos comissionados são reunidos para uma assessoria que centraliza demandas como extração de informações, imprensa e termos de ajustamento de conduta.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, pela apreciação",
+     "ts": "1:22:41",
+     "confianca": "alta",
+     "justificativa": "A DIFIS não tem mais passivo processual, só o circulante e pequeno resíduo; não se justifica manter a estrutura."
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pela apreciação",
+     "ts": "1:22:56",
+     "confianca": "baixa",
+     "justificativa": "«não tenho nenhuma ressalva»; autoria da fala inferida pela ordem de votação"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "pela apreciação",
+     "ts": "1:22:58",
+     "confianca": "baixa",
+     "justificativa": "«pela apreciação»; autoria da fala inferida pela ordem de votação; há trecho ininteligível em seguida"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora, pela apreciação",
+     "ts": "1:23:05",
+     "confianca": "media",
+     "justificativa": "«de minha parte também apreciado»"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:23:22",
+   "processo": "",
+   "interessado": "São Luís Convênio Médico de Saúde (nome incerto na legenda)",
+   "assunto": "Relatório conclusivo de inquérito administrativo em face da operadora São Luís Convênio Médico de Saúde",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "operadoras"
+   ],
+   "relator": "",
+   "resultado": "apreciado (em bloco)",
+   "resumo_voto": "Quatro relatórios conclusivos de inquérito submetidos em conjunto, sem exposição do conteúdo nem das conclusões.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "pela apreciação",
+     "ts": "1:24:02",
+     "confianca": "media",
+     "justificativa": "«de minha parte também»; proclama os itens apreciados"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:23:28",
+   "processo": "",
+   "interessado": "Viva Planos de Saúde Ltda.",
+   "assunto": "Relatório conclusivo de inquérito administrativo em face da operadora Viva Planos de Saúde Ltda.",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "operadoras"
+   ],
+   "relator": "",
+   "resultado": "apreciado (em bloco)",
+   "resumo_voto": "Quatro relatórios conclusivos de inquérito submetidos em conjunto, sem exposição do conteúdo nem das conclusões.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "pela apreciação",
+     "ts": "1:24:02",
+     "confianca": "media",
+     "justificativa": "«de minha parte também»; proclama os itens apreciados"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:23:32",
+   "processo": "",
+   "interessado": "Unimed Jequié Cooperativa de Trabalho Médico",
+   "assunto": "Relatório conclusivo de inquérito administrativo em face da operadora Unimed Jequié Cooperativa de Trabalho Médico",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "operadoras"
+   ],
+   "relator": "",
+   "resultado": "apreciado (em bloco)",
+   "resumo_voto": "Quatro relatórios conclusivos de inquérito submetidos em conjunto, sem exposição do conteúdo nem das conclusões.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "pela apreciação",
+     "ts": "1:24:02",
+     "confianca": "media",
+     "justificativa": "«de minha parte também»; proclama os itens apreciados"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:23:39",
+   "processo": "",
+   "interessado": "Só Saúde Assistência Médico-Hospitalar Ltda. (nome incerto na legenda)",
+   "assunto": "Relatório conclusivo de inquérito administrativo em face da operadora Só Saúde Assistência Médico-Hospitalar Ltda.",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "operadoras"
+   ],
+   "relator": "",
+   "resultado": "apreciado (em bloco)",
+   "resumo_voto": "Quatro relatórios conclusivos de inquérito submetidos em conjunto, sem exposição do conteúdo nem das conclusões.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:23:55",
+     "confianca": "baixa",
+     "justificativa": "ouve-se «apreciada», sem identificação de quem fala"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "pela apreciação",
+     "ts": "1:24:02",
+     "confianca": "media",
+     "justificativa": "«de minha parte também»; proclama os itens apreciados"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:24:09",
+   "processo": "",
+   "interessado": "Diversas operadoras",
+   "assunto": "Bloco de 500 processos: 459 sancionadores, 35 de ressarcimento ao SUS e 6 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "recursos administrativos",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovados em bloco, ressalvados os impedimentos",
+   "resumo_voto": "Processos votados em bloco («blocão»), sem leitura individual.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, exceto nos processos em que é impedida",
+     "ts": "1:24:23",
+     "confianca": "media",
+     "justificativa": "Aprova aqueles em que não é impedida e que não decidiu em primeira instância; fala atribuída pelo feminino («impedida»)."
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:24:30",
+     "confianca": "baixa",
+     "justificativa": "trecho confuso; ouve-se voto pela aprovação onde não há impedimento e um «não voto», sem separar as falas de Rodrigo Aguiar e Rogério Scarabel"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:24:39",
+     "confianca": "baixa",
+     "justificativa": "trecho confuso; ouve-se voto pela aprovação onde não há impedimento e um «não voto», sem separar as falas de Rodrigo Aguiar e Rogério Scarabel"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:24:46",
+     "confianca": "media",
+     "justificativa": "«de minha parte também aprovados»; menção a impedimento imediatamente antes pode ser de outro diretor"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda; atribuído a Leandro Fonseca por mandatos.json (interino desde maio de 2017). A relatoria do item 2 também é inferida: ele encaminha a matéria da DIOPE.",
+  "Simone Freire não é nomeada com clareza («doutora»); identificada pela diretoria (fiscalização) e por mandatos.json. No item 2, a separação de falas entre ela, Rodrigo Aguiar e Leandro Fonseca é inferida pelo conteúdo e pelas referências cruzadas.",
+  "Paulo Rebello só iniciou o mandato em 10/10/2018 e não participou.",
+  "Votos dos seguidores nas atas, nos inquéritos e no bloco não são separáveis na legenda; registrados como não captados. Nenhuma divergência é audível, mas a unanimidade nesses itens não é afirmada.",
+  "Item 1: há fala sobre aprovar «somente a eletrônica», possivelmente do diretor recém-empossado, que não se pôde atribuir.",
+  "Item 8: a legenda diz «seja parcelamento»; lido como 6 processos porque 459 + 35 + 6 = 500.",
+  "Item 3: após o voto pela apreciação, a legenda traz «ressalvou porém que o avançado», ininteligível; pode haver observação não registrada.",
+  "Siglas PEONA SUS e PIC reconstruídas do contexto («pena sus», «pique»). Nomes de duas operadoras dos inquéritos são incertos. Números de processo não foram lidos."
+ ]
+}

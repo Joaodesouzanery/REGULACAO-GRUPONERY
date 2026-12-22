@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "video_id": "0dgHMISQohg",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "22ª Extraordinária",
+  "data": "2022-12-19",
+  "formato": "não informado na sessão",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Jorge Aquino",
+   "Eliane Medeiros",
+   "Maurício Nunes",
+   "Alexandre Fioranelli"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião extraordinária de pauta única (item da DIOPE), marcada para as 10 horas de 19/12/2022.",
+   "A apresentação técnica foi feita pelo assessor Alexandre Fiori, da área do relator; não confundir com o diretor Alexandre Fioranelli."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:23:53",
+   "processo": "33910.024522/2022-15",
+   "interessado": "DIOPE",
+   "assunto": "Aprovação da proposta de resolução normativa que dispõe sobre os critérios para a definição do capital regulatório das operadoras de planos de saúde",
+   "tema": [
+    "regulação normativa (resolução normativa)",
+    "capital regulatório / garantias financeiras",
+    "operadoras de planos de saúde"
+   ],
+   "relator": "Jorge Aquino",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O processo fora apreciado na reunião da semana anterior e encaminhado à Procuradoria Federal junto à ANS; segundo o assessor Alexandre Fiori, todos os comentários da Procuradoria foram acatados, com alterações apenas de forma, sem mudança de mérito. A principal foi retirar do texto a revogação de uma instrução normativa, que será revogada depois por norma equivalente. O relator votou pela aprovação e os demais acompanharam; Maurício Nunes fez ressalva sobre avançar em incentivos financeiros aos programas de qualidade.",
+   "votos": [
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "relator, aprova",
+     "ts": "0:26:32",
+     "justificativa": "Proposta já amplamente debatida e apreciada pela Diretoria; considera-a madura para aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:26:59",
+     "justificativa": "Vota com o relator, sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, com ressalva",
+     "ts": "0:27:35",
+     "justificativa": "Considera atendidas todas as recomendações da Procuradoria. Ressalva: com a nova regra, que se avance na proposta de incentivos regulatórios financeiros, com fatores reduzidos de capital regulatório (risco de subscrição), de forma escalonada, para programas de indução da qualidade: Promoprev, certificação em atenção primária e parto adequado.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:28:48",
+     "justificativa": "Acompanha o relator, sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:29:14",
+     "justificativa": "Acompanha na integralidade; cumprimenta a equipe da DIOPE pelo cumprimento do cronograma, com divulgação da norma com todos os riscos até 31/12/2022.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na legenda; atribuído a Paulo Rebello, Diretor-Presidente na data segundo data/ans/mandatos.json (confiança média).",
+  "A legenda atribui toda a transcrição a um único falante; os votos foram separados pelas chamadas nominais do presidente.",
+  "Número do processo ouvido duas vezes na legenda, a segunda com ano deformado («2012 15»); adotado 33910.024522/2022-15, da primeira leitura.",
+  "O relator cita o «voto 2 2022» (número incerto); o parecer da Procuradoria («72 barra 2020/gecos») e a instrução normativa que deixou de ser revogada («inns 22 de novembro de 2022») estão ilegíveis na legenda e não foram registrados como dados.",
+  "«Promoprev» é leitura de «promo prévio» na legenda.",
+  "O número da resolução normativa resultante não é dito na sessão."
+ ]
+}

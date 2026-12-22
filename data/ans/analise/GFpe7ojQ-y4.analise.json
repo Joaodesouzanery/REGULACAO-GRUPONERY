@@ -1,0 +1,42 @@
+{
+ "meta": {"video_id": "GFpe7ojQ-y4", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:05:02)", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "16ª Extraordinária",
+  "data": "2022-07-11",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Eliane Medeiros", "Maurício Nunes", "Jorge Aquino"],
+  "ausentes": [],
+  "observacoes": ["Pauta de item único: alteração do Rol para retirar limites de sessões e consultas com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas; aprovada sem divergência.", "Na abertura, o presidente relatou diálogo com a sociedade, inclusive com grupo de mobilizadores nacionais que pediu para abranger todas as deficiências, e não só o autismo.", "Apresentação técnica feita por servidora chamada de Ana (Ana Cristina, na fala de Eliane Medeiros)."]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:39",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Proposta de resolução normativa que altera a RN 465/2021 (Rol de Procedimentos e Eventos em Saúde) para padronizar e ampliar a cobertura de atendimentos com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas, sem limite de número de sessões nem restrição a diagnósticos específicos",
+   "tema": ["Rol de procedimentos", "regulação normativa", "cobertura assistencial", "terapias multidisciplinares", "transtorno do espectro autista", "dispensa de AIR", "participação social"],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acolhe a nota técnica nº 2/2022 da área técnica; dispensa a AIR com fundamento no art. 4º, inciso II, do Decreto 10.411/2020; aprova a participação social de forma diferida, a realizar oportunamente nos prazos da RN 242/2010 e da Lei 13.848/2019; aprova a RN que altera a RN 465/2021, excluindo as diretrizes de utilização vigentes desses atendimentos, que passam a seguir a prescrição do médico assistente.",
+   "votos": [
+    {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:16:57", "justificativa": "tratamento isonômico aos beneficiários; procedimentos de reeducação e reabilitação em fisioterapia já estão no Rol sem diretriz de utilização e sem limite de sessões, prevalecendo a prescrição do médico assistente conforme a necessidade de cada paciente", "confianca": "alta"},
+    {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:18:34", "justificativa": "a proposta dá tratamento isonômico a todos os beneficiários, sem ficar restrita aos diagnosticados com transtorno do espectro autista; aprova também a participação social diferida, a nota técnica nº 2/2022 e a dispensa prevista no Decreto 10.411/2020", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:20:06", "justificativa": "acompanha na forma apresentada; parabeniza o relator e a equipe da DIPRO", "confianca": "media"},
+    {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:20:33", "justificativa": "acompanha integralmente, com elogio ao trabalho da diretoria de produtos", "confianca": "media"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:20:40", "justificativa": "decisão alcança qualquer CID e contempla sessões ilimitadas; atende aos anseios da sociedade com análise técnica e avaliação de tecnologias em saúde, buscando segurança com responsabilidade", "confianca": "media"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros. Número do processo captado de forma incompleta e incoerente («33 910 019 120 2028-1 91»); por isso o campo ficou vazio.",
+  "O nome de Maurício Nunes não é legível na chamada do voto (0:19:48); atribuição por eliminação: os cinco diretores são citados ou identificados, e os votos de Eliane Medeiros, Jorge Aquino, do relator e do presidente têm outros trechos próprios.",
+  "Jorge Aquino identificado pela chamada truncada antes da fala e pelo agradecimento do presidente («Jorge») logo depois (0:20:40).",
+  "O presidente é chamado de «presidente Paulo» (0:08:27); identificado como Paulo Rebello por data/ans/mandatos.json. Seu voto é declarado em 0:20:40 e repetido em 0:22:01.",
+  "A sigla AIR aparece truncada na legenda («dispensa daí R», «dispensa da os»); lida como análise de impacto regulatório pelo fundamento citado (Decreto 10.411/2020). «De forma deferida» foi lido como «diferida».",
+  "A apresentação técnica (0:09:06 a 0:15:31) está muito truncada; números de normas e datas ali citados não foram aproveitados. Na abertura, a legenda registra «1º de julho de 2002» para a regra anterior sobre o CID F84, ano provavelmente errado.",
+  "O resultado não foi proclamado de forma expressa; a unanimidade decorre dos cinco votos captados. O número da RN aprovada e a data de vigência não são citados na legenda."
+ ]
+}

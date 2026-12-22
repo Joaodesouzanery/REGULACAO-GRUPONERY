@@ -1,0 +1,378 @@
+{
+ "meta": {
+  "video_id": "8cJq0bLXhwE",
+  "fonte": "legenda automática do YouTube; falantes inferidos pelas chamadas nominais; ts = tempo do vídeo (sessão começa em 0:08:16)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "573",
+  "data": "2022-06-06",
+  "formato": "videoconferência (inferido)",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Alexandre Fioranelli",
+   "Jorge Aquino"
+  ],
+  "ausentes": [
+   "Maurício Nunes"
+  ],
+  "observacoes": [
+   "Maurício Nunes ausente por falecimento na família, segundo o presidente da sessão.",
+   "Sete itens deliberados e um informe (item 2); nenhuma divergência captada.",
+   "Encerrada por volta de 0:46:50 do vídeo."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:46",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das minutas das atas da 572ª reunião ordinária (16/05/2022) e da 10ª e da 11ª reuniões extraordinárias da Diretoria Colegiada",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado",
+   "resumo_voto": "Atas submetidas pelo presidente da sessão; declaradas lidas e aprovadas, sem observação captada.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "0:09:24",
+     "justificativa": "Sem observações, pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:09:49",
+     "justificativa": "«de acordo»; trecho com falha de conexão.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:09:55",
+     "justificativa": "«lidas e aprovadas com certeza»; legenda truncada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:10:07",
+     "justificativa": "A legenda não registra voto próprio do presidente da sessão neste item.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:10:13",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Informe: divulgação do Plano Periódico de Monitoramento do Risco Assistencial 2022 (art. 5º da RN 479/2022)",
+   "tema": [
+    "risco assistencial",
+    "monitoramento de operadoras",
+    "direção técnica",
+    "suspensão de comercialização"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "informe, sem deliberação",
+   "resumo_voto": "Informe de Alexandre Fioranelli: plano de periodicidade anual, com critérios de priorização das operadoras para visita técnica, suspensão da comercialização de produtos e encaminhamento à direção técnica ou plano de recuperação assistencial. O plano fica disponível na página da ANS.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:13:13",
+   "processo": "33910.015983/2022-99",
+   "interessado": "Tribunal de Justiça do Estado de Alagoas (TJ-AL)",
+   "assunto": "Celebração de convênio de cooperação técnica entre a ANS e o TJ-AL no âmbito do programa Parceiros da Cidadania",
+   "tema": [
+    "cooperação técnica",
+    "judiciário / mediação",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Acordo nos moldes dos já celebrados pela ANS, submetido à Procuradoria Federal; apresentação de Marcos (DIFIS) e voto da relatora pela aprovação.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:14:36",
+     "justificativa": "Pela aprovação, após a apresentação técnica da DIFIS.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:14:48",
+     "justificativa": "«de acordo», sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:14:54",
+     "justificativa": "Pela aprovação; salienta a importância da parceria, que se estende pelo país.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:15:02",
+     "justificativa": "Acompanha a relatora; aponta a conveniência e a oportunidade de manter e ampliar a relação com os órgãos do Judiciário.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:15:24",
+   "processo": "",
+   "interessado": "DIFIS",
+   "assunto": "Nota técnica nº 9/2022 da DIFIS: levantamento (retirada) da medida de 2020 que, em razão da pandemia, flexibilizou temporariamente dispositivos da RN 395/2016 e da RN 412/2016 sobre atendimento presencial obrigatório pelas operadoras",
+   "tema": [
+    "regulação normativa",
+    "atendimento ao beneficiário",
+    "covid-19",
+    "fiscalização"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Encerra a flexibilização e restabelece a obrigatoriedade do atendimento presencial, com 30 dias para adequação das operadoras; a consulta às operadoras indicou que a maior parte já retomou o presencial. A medida pode ser reativada se a pandemia se agravar; a DIFIS se compromete a monitorar.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "0:16:06",
+     "justificativa": "Dá 30 dias para adequação e compromete a DIFIS a fiscalizar e monitorar diante da possível quarta onda de covid-19; esclarece que a flexibilização está sendo retirada e que o prazo é só para quem ainda não tem atendimento presencial.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "acompanha o relator",
+     "ts": "0:18:12",
+     "justificativa": "«de acordo», sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:18:20",
+     "justificativa": "«pela aprovação, de acordo também».",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:19:16",
+     "justificativa": "Pergunta se a medida de 2020 permaneceria por mais 30 dias; após o esclarecimento da relatora, acompanha o voto.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:19:24",
+   "processo": "33910.031697/2018-94",
+   "interessado": "DIFIS",
+   "assunto": "Nota técnica nº 10/2022 da DIFIS: Semana Nacional de orientação aos consumidores e beneficiários de planos de saúde",
+   "tema": [
+    "educação para o consumo",
+    "assimetria de informação",
+    "atendimento ao beneficiário",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado",
+   "resumo_voto": "Amplia para as 12 cidades com núcleos da ANS o projeto iniciado em Belém e previsto para seis capitais; dois dias consecutivos em setembro, em shoppings, com abertura em Belém.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado",
+     "ts": "0:19:26",
+     "justificativa": "Relatora da proposta, que ampliou o evento para dar caráter nacional; a legenda traz só a apresentação da área, sem voto expresso.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:21:24",
+     "justificativa": "Parabeniza a iniciativa; de acordo, aprovado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:21:33",
+     "justificativa": "Considera fundamental o eixo de educação para o consumo; pela aprovação e pela ampliação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:21:47",
+     "justificativa": "A ANS precisa estar cada vez mais próxima dos beneficiários e desmistificar como é vista a regulação da saúde suplementar; coloca a agência à disposição.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:22:31",
+   "processo": "",
+   "interessado": "Escola Nacional de Administração Pública (Enap)",
+   "assunto": "Acordo de cooperação técnica entre a ANS e a Enap para solução tecnológica na plataforma Desafios (contrato público para solução inovadora), com projeto de inovação aberta para o novo aplicativo da ANS",
+   "tema": [
+    "cooperação técnica",
+    "transformação digital",
+    "inovação / marco legal das startups",
+    "institucional"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Projeto estratégico do aplicativo da ANS, selecionado na chamada Desafios da Enap; sem transferência de recursos financeiros e sem ressalva da Procuradoria Federal. Aprovado, com comunicação imediata à Enap para celebração do acordo.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:32:02",
+     "justificativa": "Projeto estratégico já aprovado pela Diretoria Colegiada, sem transferência de recursos entre os partícipes e sem ressalva da Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:33:00",
+     "justificativa": "Parabeniza os servidores de várias diretorias envolvidos e acompanha o relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova",
+     "ts": "0:33:04",
+     "justificativa": "Projeto de grande valor para a ANS e, sobretudo, para os beneficiários; vota pela aprovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova",
+     "ts": "0:33:22",
+     "justificativa": "Iniciativa extraordinária; destaca a tradição da Enap e a redução das assimetrias; pela aprovação.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:33:56",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Tecnologias recomendadas positivamente pela Conitec e incorporadas ao SUS (02/04 a 06/05/2022): inclusão no rol de procedimentos e eventos em saúde, por alteração dos anexos I e II da RN 465/2021 (art. 10, § 10, da Lei 9.656/1998, incluído pela Lei 14.307/2022)",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologias / Conitec",
+    "regulação normativa",
+    "dispensa de AIR"
+   ],
+   "relator": "Alexandre Fioranelli",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprova a nota técnica nº 13/2022 e a resolução normativa. Incorpora: terapia com alfacerliponase para lipofuscinose ceroide neuronal tipo 2, com implante intracerebroventricular de bomba de infusão de fármacos; e aplicação de contraceptivo hormonal injetável, com diretriz de utilização. Não incorpora calcitriol, cinacalcete e sevelâmer (ampliações de uso) nem nirmatrelvir com ritonavir (uso oral domiciliar, coberto em internação). Dispensa AIR, análise de impacto orçamentário e participação social.",
+   "votos": [
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "relator, aprova",
+     "ts": "0:42:27",
+     "justificativa": "Acolhe na íntegra a nota técnica; a lei determina a incorporação em até 60 dias das tecnologias recomendadas pela Conitec e já incorporadas ao SUS, o que justifica dispensar AIR (Decreto 10.411/2020, art. 4º, II), impacto orçamentário e participação social, por não haver alternativa regulatória.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o relator",
+     "ts": "0:45:21",
+     "justificativa": "Acompanha o voto do relator, sem fundamentação adicional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "acompanha o relator",
+     "ts": "0:45:28",
+     "justificativa": "Acompanha integralmente o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "0:45:33",
+     "justificativa": "Acompanha integralmente o voto de Alexandre Fioranelli.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:45:37",
+   "processo": "",
+   "interessado": "diversas operadoras (não nomeadas)",
+   "assunto": "Julgamento em bloco («blocão»): processos administrativos (a legenda traz 157 e 187, este com «processo condicionadores»), 67 processos de ressarcimento ao SUS e 3 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "recursos administrativos",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos",
+   "resumo_voto": "Votação única do bloco, sem leitura de processos, operadoras ou valores; cada diretor ressalva os processos em que está impedido.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova, com ressalva de impedimento",
+     "ts": "0:46:00",
+     "justificativa": "Aprova todos em que não tenha proferido decisão em primeira instância ou relatado em segunda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alexandre Fioranelli",
+     "voto": "aprova, com ressalva de impedimento",
+     "ts": "0:46:12",
+     "justificativa": "Aprova todos em que não tenha qualquer tipo de impedimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Jorge Aquino",
+     "voto": "aprova, com ressalva de impedimento",
+     "ts": "0:46:20",
+     "justificativa": "Aprova, menos aqueles em que tem algum tipo de impedimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, com ressalva de impedimento",
+     "ts": "0:46:25",
+     "justificativa": "Aprova os processos em que não tenha qualquer tipo de impedimento.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda não nomeia formalmente quem preside; atribuído a Paulo Rebello, Diretor-Presidente na data (mandatos.json), chamado de «Paulo» e «Doutor Paulo» na sessão.",
+  "Legenda sem marcação de falante: votos atribuídos pela ordem das chamadas (Eliane, Alexandre, Jorge, presidente); o marcador do .md atribui tudo a Alexandre Fioranelli, o que não procede.",
+  "Item 1: voto próprio de Paulo Rebello não captado; falhas de conexão no trecho.",
+  "Item 4: a relatora defende a medida, mas a palavra «aprovo» não aparece; voto com confiança média.",
+  "Item 5: voto expresso da relatora, Eliane Medeiros, não captado; por isso o resultado é «aprovado», sem afirmar unanimidade.",
+  "Números de processo dos itens 3 e 5 reconstituídos da legenda; o do item 4 está ilegível («33 910 05 08 o bar 2020-21 quatro») e foi omitido. Conferir na pauta.",
+  "Os ids seguem a ordem da sessão; o informe ocupa o id 2, por isso a numeração pode diferir da pauta oficial.",
+  "Item 7: nomes de medicamentos corrigidos a partir de grafia deturpada da legenda (alfacerliponase, nirmatrelvir); números de relatórios da Conitec não transcritos.",
+  "Item 8: operadoras, valores, relatores e impedimentos por processo não são lidos; a quantidade de processos administrativos (157 e 187) é incerta na legenda."
+ ]
+}

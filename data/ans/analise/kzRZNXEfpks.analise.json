@@ -1,0 +1,738 @@
+{
+ "meta": {
+  "video_id": "kzRZNXEfpks",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos sem nome aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "508",
+  "data": "2019-05-28",
+  "formato": "não identificado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Simone Freire",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião após a posse de Leandro Fonseca como Diretor-Presidente titular, no mesmo dia.",
+   "A sessão abriu com duas questões de ordem sobre o regimento interno, ambas não acolhidas.",
+   "Paulo Rebello passou da Diretoria de Gestão para a DIOPE nesta reunião (0:23:51).",
+   "Resultados dados sem contagem nominal de votos."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:14",
+   "processo": "não captado",
+   "interessado": "ANS",
+   "assunto": "Aprovação da ata da 507ª reunião ordinária da Diretoria Colegiada (6 de maio de 2019)",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não se aplica",
+   "resultado": "ata aprovada",
+   "resumo_voto": "Ata submetida e aprovada, sem ressalva registrada.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:34",
+     "justificativa": "«minha parte aprovada». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:00:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:00:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:01",
+   "processo": "não captado",
+   "interessado": "ANS / Diretoria Colegiada",
+   "assunto": "Questão de ordem: pedido de trazer à reunião presencial os itens de um circuito deliberativo eletrônico em aberto (art. 39, § 8º, do regimento interno, como dito na sessão)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "circuito deliberativo"
+   ],
+   "relator": "não se aplica",
+   "resultado": "pedido indeferido pela presidência; itens permanecem no circuito eletrônico",
+   "resumo_voto": "Um diretor (pelo contexto, Rodrigo Aguiar) sustenta que o regimento obriga a levar a matéria à próxima reunião quando um diretor pede e que a recusa teria de ser motivada. A presidência entende que o circuito segue aberto, que a dúvida jurídica foi resolvida pela procuradoria e indefere. O procurador diz que o circuito podia prosseguir, mas que a solicitação deve ser objeto de decisão motivada. Decisão da presidência, sem votação dos diretores.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "indefere o pedido",
+     "ts": "0:09:23",
+     "justificativa": "O circuito está em aberto, a votação ainda pode ocorrer e a dúvida suscitada foi equacionada pela procuradoria; havendo necessidade de mais prazo, o assunto volta a ser deliberado.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:01:01",
+     "justificativa": "Suscitante provável, pelo contexto (o item chamado era da DIDES); a legenda não o nomeia. Argumento do suscitante: direito a resposta a pedido regimental, segurança jurídica e prazo insuficiente para analisar o mérito; anuncia medidas nas esferas adequadas.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:09:41",
+   "processo": "não captado",
+   "interessado": "ANS / Diretoria Colegiada",
+   "assunto": "Questão de ordem: inversão da pauta para deliberar primeiro a designação das diretorias, diante da posse do Diretor-Presidente",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "ordem da pauta"
+   ],
+   "relator": "não se aplica",
+   "resultado": "inversão não acolhida; pauta mantida na ordem original",
+   "resumo_voto": "O suscitante (pelo contexto, o mesmo da questão anterior) alega que a posse vincula o Diretor-Presidente à Diretoria de Gestão e que Paulo Rebello já não seria diretor dela, o que afetaria relatorias e votos. A presidência responde que a pauta segue a norma, com apreciações antes das deliberações. A procuradoria pondera que o voto é do diretor, e não da diretoria, e que é comum manter a relatoria designada quando o item foi pautado. Sem votação dos diretores.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "mantém a ordem da pauta",
+     "ts": "0:11:27",
+     "justificativa": "A pauta segue a norma interna (apreciações primeiro, deliberações depois) e a troca de diretoria não impede a apreciação.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:09:43",
+     "justificativa": "Suscitante provável, pelo contexto; a legenda não o nomeia. Argumento do suscitante: risco de insegurança jurídica na relatoria e no voto.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:15:42",
+   "processo": "não captado",
+   "interessado": "ANS / DIPRO",
+   "assunto": "Apreciação de alteração do anexo da resolução regimental: transformação de cargos da DIPRO",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "cargos e estrutura"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "pedido de vista; apreciação suspensa",
+   "resumo_voto": "O relator apresenta a transformação de cargos sem mudança de competências, com pequeno acréscimo coberto por sobra de alteração de 2018 da própria diretoria. Há questionamento sobre a falta de quadro comparativo e sobre documento juntado na véspera, fora do prazo de sete dias da pauta.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pede vista",
+     "ts": "0:20:21",
+     "justificativa": "Vai reapresentar o item junto com a proposta da DIDES: vê descumprimento do prazo regimental de instrução e alteração de valores não prevista em pacto prévio entre os diretores; quer base uniforme. Autoria inferida da referência à proposta da DIDES.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, propõe a alteração",
+     "ts": "0:15:44",
+     "justificativa": "Não há alteração de organograma nem de competências; o acréscimo é aproveitamento de sobra de 2018, e o documento juntado na véspera apenas o demonstra.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:21:31",
+     "justificativa": "Sem voto: apreciação suspensa por pedido de vista.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:21:31",
+     "justificativa": "Sem voto: apreciação suspensa por pedido de vista.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "0:21:31",
+     "justificativa": "Sem voto: apreciação suspensa por pedido de vista.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:21:39",
+   "processo": "não captado",
+   "interessado": "ANS / Presidência (PRESI)",
+   "assunto": "Apreciação de alteração do anexo da resolução regimental: conversão de um cargo comissionado em três outros na Presidência",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "cargos e estrutura"
+   ],
+   "relator": "não identificado",
+   "resultado": "apreciado, sem objeção registrada",
+   "resumo_voto": "Conversão de um cargo em três outros, com sobra de recursos devolvida à gestão de recursos humanos; sem mudança de competência, segundo o esclarecimento dado.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "apresenta a proposta e a considera apreciada",
+     "ts": "0:21:42",
+     "justificativa": "Apenas conversão de cargos, sem uso de verba adicional e com sobra devolvida. Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:22:24",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:22:24",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:22:24",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:22:24",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:23:17",
+   "processo": "não captado",
+   "interessado": "Operadora não identificada na legenda",
+   "assunto": "Apreciação do relatório conclusivo da comissão de inquérito de operadora, com envio dos autos ao Ministério Público",
+   "tema": [
+    "regime especial",
+    "comissão de inquérito",
+    "operadoras"
+   ],
+   "relator": "não identificado",
+   "resultado": "apreciado, sem objeção registrada",
+   "resumo_voto": "Conclusão do inquérito da operadora e envio dos autos ao Ministério Público submetidos à apreciação dos diretores.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "considera apreciado",
+     "ts": "0:23:49",
+     "justificativa": "«de minha parte também apreciado». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:23:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:23:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:23:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:23:39",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:23:51",
+   "processo": "não captado",
+   "interessado": "Paulo Rebello; ANS / DIOPE",
+   "assunto": "Designação de diretorias após a posse do Diretor-Presidente: Paulo Rebello para a DIOPE",
+   "tema": [
+    "institucional",
+    "designação de diretoria"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovada a designação de Paulo Rebello para a DIOPE",
+   "resumo_voto": "Com a posse, o Diretor-Presidente assume a Diretoria de Gestão por previsão regimental e a DIOPE fica vaga; Paulo Rebello, então na Diretoria de Gestão, é indicado para ela.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "de acordo",
+     "ts": "0:24:48",
+     "justificativa": "Nome ouvido na legenda junto de «de acordo».",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "propõe e aprova a designação",
+     "ts": "0:24:40",
+     "justificativa": "A DIOPE é a única diretoria vaga, por determinação regimental; agradece à equipe da DIOPE, da qual foi diretor.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:24:44",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:24:44",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:24:44",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:25:12",
+   "processo": "não captado",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Referendo da decisão que prorrogou por cinco dias, para 20 de maio de 2019, o prazo de envio do DIOPS do primeiro trimestre de 2019",
+   "tema": [
+    "normas",
+    "DIOPS",
+    "informações econômico-financeiras",
+    "prorrogação de prazo",
+    "referendo"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "votação não conclusiva na legenda: ao menos uma manifestação anunciada por escrito; resultado não proclamado de forma clara",
+   "resumo_voto": "Decisão tomada pelo então Diretor-Presidente substituto por falha técnica na recepção do DIOPS, identificada no último dia do prazo (15 de maio). Diretores não nomeados questionam a falta de nota técnica da área de TI nos autos, a comunicação por mensagem, a concentração da decisão em uma pessoa e a urgência alegada; um deles confirma ter ouvido da área que o problema existia.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, propõe o referendo",
+     "ts": "0:25:21",
+     "justificativa": "Problema identificado no último dia de envio impedia operadoras de enviar os dados; exigia decisão imediata, e prorrogações de prazo são comuns.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:34:26",
+     "justificativa": "Houve questionamentos e o anúncio de manifestação por escrito, sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:34:26",
+     "justificativa": "Houve questionamentos e o anúncio de manifestação por escrito, sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:34:26",
+     "justificativa": "Houve questionamentos e o anúncio de manifestação por escrito, sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:34:26",
+     "justificativa": "Houve questionamentos e o anúncio de manifestação por escrito, sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:34:51",
+   "processo": "não captado",
+   "interessado": "Administradora de benefícios (na legenda, «Caso e Central de Administração de Plano de Saúde»)",
+   "assunto": "Celebração de termo de compromisso entre a ANS e administradora de benefícios, para informar o número de vidas administradas",
+   "tema": [
+    "fiscalização",
+    "termo de compromisso",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem objeção registrada",
+   "resumo_voto": "Termo com base em instrução normativa da DIFIS, para que a administradora informe regularmente as vidas que administra, exclusivamente para o cálculo do índice de fiscalização; minuta já ajustada conforme orientação da procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, propõe a aprovação",
+     "ts": "0:34:57",
+     "justificativa": "Minuta ajustada à orientação da procuradoria; é o quarto termo do ano e o 39º no total, segundo a legenda.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:35:57",
+     "justificativa": "«de minha parte também [sem] óbice, aprovado». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:35:50",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:35:50",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:35:50",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:36:00",
+   "processo": "não captado",
+   "interessado": "Procon Amapá",
+   "assunto": "Acordo de cooperação entre a ANS e o Procon do Amapá (programa Parceiros da Cidadania)",
+   "tema": [
+    "fiscalização",
+    "cooperação institucional",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado, sem objeção registrada",
+   "resumo_voto": "Seria renovação, mas houve perda de prazo e a procuradoria recomendou firmar acordo novo.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, propõe a aprovação",
+     "ts": "0:36:05",
+     "justificativa": "O Procon já é parceiro; firma-se como acordo novo por recomendação da procuradoria, após perda de prazo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:36:38",
+     "justificativa": "«minha parte também, sem óbices». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:36:32",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:36:32",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:36:32",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:36:43",
+   "processo": "não captado",
+   "interessado": "ANS / Diretoria de Gestão (DIGES)",
+   "assunto": "Alteração do regimento interno: transformação de cargos da Diretoria de Gestão",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "cargos e estrutura"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado, sem objeção registrada",
+   "resumo_voto": "Transformação de cargos sem alteração de competências e com sobra de recursos; esclarecida dúvida sobre a manifestação relativa à verba.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:36:50",
+     "justificativa": "Não há alteração de competência e há sobra de recursos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:37:18",
+     "justificativa": "«de minha parte também está aprovado». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:37:20",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:37:20",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:37:20",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:38:10",
+   "processo": "não captado",
+   "interessado": "ANS / Diretoria de Gestão (DIGES); operadoras, prestadores e demais usuários externos",
+   "assunto": "Autorização de consulta pública sobre norma do processo administrativo eletrônico na ANS (SEI para usuários externos)",
+   "tema": [
+    "normas",
+    "consulta pública",
+    "processo eletrônico"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "autorizada a consulta pública, sem objeção registrada",
+   "resumo_voto": "A proposta trata de documentos digitais, protocolo, cadastro de usuário externo (obrigatório para representantes de operadoras), intimação eletrônica com prazo de consulta de 15 dias em vez de 5, e reuniões por videoconferência; altera a RN 408 e revoga a RN 411, conforme a legenda. Um diretor não nomeado sugere manter o PTA como reserva e criar canal eletrônico semelhante para prestadores.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, propõe a consulta pública",
+     "ts": "0:38:25",
+     "justificativa": "Moderniza o processo e integra o público externo ao SEI; praticamente não há mais processo físico na agência.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "autoriza a consulta pública",
+     "ts": "0:55:25",
+     "justificativa": "Corrobora o trabalho conduzido por Paulo Rebello e pela área técnica. Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:55:15",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:55:15",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:55:15",
+     "justificativa": "Ouvem-se manifestações sem nome; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:56:48",
+   "processo": "não captado",
+   "interessado": "Operadoras; contratantes de planos coletivos pessoa física equiparada a empresa",
+   "assunto": "Alteração de resolução normativa e de instrução normativa sobre o SIB (sistema de informações de beneficiários): substituição do CEI pelo CAEPF",
+   "tema": [
+    "normas",
+    "SIB",
+    "cadastro de beneficiários",
+    "planos coletivos"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "pedido de vista (diretor não identificado)",
+   "resumo_voto": "Adequação de nomenclatura à norma da Receita Federal que substituiu o cadastro específico do INSS (CEI) pelo cadastro de atividade econômica da pessoa física; procuradoria sem óbice. Discute-se a identificação de administradoras de benefícios e do contratante, e um diretor pede vista por não ter podido apreciar a matéria antes.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:56:52",
+     "justificativa": "Mera adequação formal de nomenclatura, que não é originária da ANS.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:02:29",
+     "justificativa": "Sem voto captado; um diretor não nomeado pediu vista (1:01:47 e 1:02:29) e a legenda não permite identificá-lo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:02:29",
+     "justificativa": "Sem voto captado; um diretor não nomeado pediu vista (1:01:47 e 1:02:29) e a legenda não permite identificá-lo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:02:29",
+     "justificativa": "Sem voto captado; um diretor não nomeado pediu vista (1:01:47 e 1:02:29) e a legenda não permite identificá-lo.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "não captado",
+     "ts": "1:02:29",
+     "justificativa": "Sem voto captado; um diretor não nomeado pediu vista (1:01:47 e 1:02:29) e a legenda não permite identificá-lo.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:02:31",
+   "processo": "não captado",
+   "interessado": "Operadoras diversas",
+   "assunto": "Julgamento em bloco de 906 processos: 241 sancionadores, 655 de ressarcimento ao SUS, 2 de taxa de saúde suplementar e 8 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovados em bloco, ressalvados os impedimentos declarados",
+   "resumo_voto": "Bloco aprovado sem leitura individual; diretores ressalvam processos em que estão impedidos ou em que atuaram na decisão de primeira instância.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, salvo os processos em que está impedida",
+     "ts": "1:03:04",
+     "justificativa": "Atribuição inferida do feminino «impedida»; Simone Freire é a única diretora na data.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova, salvo os processos em que está impedido",
+     "ts": "1:03:20",
+     "justificativa": "«aprovada aqueles nos quais eu não estou impedido». Voto de quem conduz a sessão, atribuído ao Diretor-Presidente por inferência.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:02:57",
+     "justificativa": "Ouvem-se aprovações sem nome, uma delas com ressalva dos processos em que o votante decidiu em primeira instância; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "1:02:57",
+     "justificativa": "Ouvem-se aprovações sem nome, uma delas com ressalva dos processos em que o votante decidiu em primeira instância; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:02:57",
+     "justificativa": "Ouvem-se aprovações sem nome, uma delas com ressalva dos processos em que o votante decidiu em primeira instância; a legenda não permite atribuir a fala a este diretor.",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "R1",
+   "ts": "0:15:27",
+   "assunto": "Alteração de quadros do anexo da resolução regimental (DIDES)",
+   "relator": "Rodrigo Aguiar",
+   "motivo": "Fica para a próxima reunião, por segurança jurídica após as questões de ordem; trecho da legenda ruim, retirada inferida."
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática sem identificação de falantes; o rótulo «Bruno Rodrigues» no arquivo de leitura é erro: ele só foi diretor substituto a partir de 2020.",
+  "Presidência atribuída a Leandro Fonseca pela fala «minha posse como diretor presidente» e por mandatos.json (titular desde 28/05/2019).",
+  "Presenças: Leandro, Rodrigo, Rogério, Simone e Paulo são citados ou tratados pelo nome na sessão; os cinco constam em mandatos.json na data.",
+  "Votos dos demais diretores aparecem como falas curtas sem nome e ficam «não captado», sem presunção de acompanhamento.",
+  "Autoria das questões de ordem e do pedido de vista no item da DIPRO atribuída a Rodrigo Aguiar por contexto (DIDES), não por nome.",
+  "Item 8 (referendo do DIOPS): a legenda não traz proclamação clara do resultado; conferir na ata.",
+  "Item 13 (SIB): autor do pedido de vista não identificado.",
+  "Item 6: nome da operadora ilegível na legenda. Item 9: nome da administradora incerto.",
+  "A legenda diz 2009 onde o ano é 2019; números de normas, cargos e valores podem estar errados. Números de processo não são lidos.",
+  "A numeração dos itens é desta análise, não a da pauta oficial."
+ ]
+}

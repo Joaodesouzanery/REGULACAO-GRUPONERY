@@ -1,0 +1,453 @@
+{
+ "meta": {
+  "video_id": "Cm6XCQ66HUk",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:05:24); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "500",
+  "data": "2019-01-31",
+  "formato": "não informado (reunião ordinária)",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido por data/ans/mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel",
+   "Paulo Rebello"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Início com cerca de 20 minutos de atraso, por problema técnico.",
+   "Informe sem deliberação (0:06:10), da diretoria de Rogério Scarabel, apresentado por servidor da área técnica: início do monitoramento das alterações de rede hospitalar pedidas pelo sistema eletrônico, em vigor desde 1º de março de 2018, sem mudança dos critérios de redimensionamento e substituição; haverá oficinas com as operadoras.",
+   "Única divergência da sessão: item 3, sobre submeter a norma do processo regulatório à consulta pública."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:05:46",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 499ª Reunião Ordinária da Diretoria Colegiada (17/01/2019)",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não se aplica",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Ata aprovada sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:05:58",
+     "confianca": "media",
+     "justificativa": "aprovação dita em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:05:58",
+     "confianca": "media",
+     "justificativa": "aprovação dita em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:05:58",
+     "confianca": "media",
+     "justificativa": "aprovação dita em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:05:58",
+     "confianca": "media",
+     "justificativa": "aprovação dita em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:06:08",
+     "confianca": "media",
+     "justificativa": "«de minha parte também aprovada»"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:08:40",
+   "processo": "",
+   "interessado": "UPE Assistência Odontológica S.A. (nome conforme a legenda, incerto)",
+   "assunto": "Apreciação do relatório conclusivo de inquérito administrativo da COIN sobre a operadora, a ser encaminhado ao Ministério Público",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo",
+    "operadora odontológica"
+   ],
+   "relator": "não identificado (item da Presidência, oriundo da COIN)",
+   "resultado": "apreciado, com encaminhamento ao Ministério Público",
+   "resumo_voto": "Relatório levado ao colegiado somente para apreciação; será encaminhado ao Ministério Público para as providências cabíveis.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "considera apreciado",
+     "ts": "0:09:11",
+     "confianca": "media",
+     "justificativa": "manifestação em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "considera apreciado",
+     "ts": "0:09:11",
+     "confianca": "media",
+     "justificativa": "manifestação em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "considera apreciado",
+     "ts": "0:09:11",
+     "confianca": "media",
+     "justificativa": "manifestação em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "considera apreciado",
+     "ts": "0:09:11",
+     "confianca": "media",
+     "justificativa": "manifestação em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "considera apreciado (proclama)",
+     "ts": "0:09:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:09:24",
+   "processo": "",
+   "interessado": "ANS (Diretoria de Desenvolvimento Setorial)",
+   "assunto": "Proposta normativa que disciplina o processo regulatório na ANS: análise de impacto regulatório (AIR), participação social e avaliação do resultado regulatório",
+   "tema": [
+    "normas",
+    "análise de impacto regulatório",
+    "participação social",
+    "consulta pública"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "proposta apreciada com ajustes de redação e encaminhada à consulta pública por maioria (3 a 2); relator vencido quanto à consulta pública",
+   "resumo_voto": "O relator propôs norma única para todo o processo regulatório, com AIR como regra (dois níveis, hipóteses de não aplicação e de dispensa), participação social dirigida e ampla e avaliação de resultado. Acolheu ajustes formais e defendeu a edição sem nova consulta pública, pois a proposta segue o guia da Casa Civil, já submetido a consulta. Leandro Fonseca abriu divergência apenas quanto à consulta pública, seguido por Paulo Rebello e Rogério Scarabel. Prazo de 30 dias mencionado na mesa.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova a norma sem nova consulta pública; vencido quanto à consulta pública",
+     "ts": "0:40:05",
+     "confianca": "alta",
+     "justificativa": "texto baseado nas diretrizes da Casa Civil, já submetidas a consulta pública com 538 contribuições; duas consultas internas; não impõe obrigação ao setor regulado; sugestões dos diretores em sua maioria incorporadas. Lamentou novo adiamento, mas registrou que a decisão da maioria é soberana"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator, com ajustes de redação e sem consulta pública; vencida quanto à consulta pública",
+     "ts": "0:35:52",
+     "confianca": "alta",
+     "justificativa": "sugeriu ajustes nos arts. 12, 14, 30, 31, 32 e 40; a ANS já segue manual do Executivo federal, elaborado e consultado, e nova consulta adiaria desnecessariamente a norma",
+     "tom": "crítica ao adiamento (inferência)"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "diverge em parte: acompanha o conteúdo, com realização de consulta pública",
+     "ts": "0:45:48",
+     "confianca": "alta",
+     "justificativa": "divergência de conteúdo (de pedido de vista anterior) superada; a consulta dá bom exemplo e torna o normativo mais legítimo e maduro, por tratar de como a ANS interage com a sociedade"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "diverge em parte: acompanha a divergência de Leandro Fonseca pela consulta pública",
+     "ts": "0:42:50",
+     "confianca": "alta",
+     "justificativa": "a RN 242 (número conforme a legenda), que será revogada, passou por consulta pública; nova resolução com novas ações pede nova consulta; no restante, superou a preferência por norma só sobre AIR"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator no conteúdo, com ressalvas, e vota pela consulta pública",
+     "ts": "0:45:29",
+     "confianca": "media",
+     "justificativa": "norma que visa dialogar com a sociedade deve ser submetida a ela; sugeriu no art. 17 que a proposta de ato normativo só acompanhe a análise quando necessária"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:51:16",
+   "processo": "",
+   "interessado": "administradora de benefícios (nome não compreensível na legenda)",
+   "assunto": "Celebração de termo de compromisso entre a ANS e administradora, que informará à Diretoria de Fiscalização a quantidade de vidas que administra",
+   "tema": [
+    "fiscalização",
+    "termo de compromisso",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Termo ligado à norma de intervenção fiscalizatória; processo avaliado pela Procuradoria; voto pela aprovação.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:51:44",
+     "confianca": "alta",
+     "justificativa": "processo já avaliado pela Procuradoria"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora",
+     "ts": "0:51:53",
+     "confianca": "media",
+     "justificativa": "nenhum questionamento"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:51:57",
+     "confianca": "media",
+     "justificativa": "aprovação dita em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora",
+     "ts": "0:51:57",
+     "confianca": "media",
+     "justificativa": "aprovação dita em coro, sem nome na legenda"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:52:00",
+     "confianca": "media",
+     "justificativa": "«de minha parte também aprovado»"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:52:03",
+   "processo": "",
+   "interessado": "associação ouvida como «ama associação metropolitanos» (nome incerto)",
+   "assunto": "Celebração de termo de compromisso de ajuste de conduta (TCAC) por operação sem autorização de funcionamento (artigo 18), com ingresso da entidade no mercado regulado",
+   "tema": [
+    "sanções",
+    "TCAC",
+    "autorização de funcionamento"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado",
+   "resumo_voto": "A entidade obterá registro e autorização, registrará produtos em condições não piores que as atuais, informará beneficiários e contratantes e cumprirá exigências de garantia de atendimento e econômico-financeiras. Vigência de 25 meses; pagamento de R$ 57.500, dito como 5% do valor da multa (valores da legenda).",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:54:54",
+     "confianca": "alta",
+     "justificativa": "é o tipo de infração em que o TCAC é mais útil à sociedade: traz para a regulação e o controle uma população que estava à margem"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:55:08",
+     "confianca": "media",
+     "justificativa": "«de minha parte também aprovado»"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:55:03",
+     "confianca": "baixa",
+     "justificativa": "só uma aprovação sem nome é audível antes da do presidente"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:55:03",
+     "confianca": "baixa",
+     "justificativa": "só uma aprovação sem nome é audível antes da do presidente"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:55:03",
+     "confianca": "baixa",
+     "justificativa": "só uma aprovação sem nome é audível antes da do presidente"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta 1",
+   "ts": "0:55:13",
+   "processo": "Contrato administrativo 25/2017",
+   "interessado": "Plansul Planejamento e Consultoria",
+   "assunto": "Prorrogação do contrato de mão de obra terceirizada (assistentes administrativos) para atendimento presencial nos núcleos da ANS",
+   "tema": [
+    "institucional",
+    "contrato administrativo",
+    "atendimento ao público"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovada a não renovação do contrato",
+   "resumo_voto": "Voto alterado na mesa para não renovar o contrato, de cerca de R$ 1,9 milhão, em razão da otimização do recurso público e do dimensionamento da força de trabalho.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, pela não renovação",
+     "ts": "0:56:12",
+     "confianca": "alta",
+     "justificativa": "otimização do recurso público e dimensionamento da força de trabalho"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "0:57:25",
+     "confianca": "alta",
+     "justificativa": "a princípio defendia a manutenção, pleito dos núcleos, e havia levantamento para corte de 25%; concorda com a necessidade de reduzir gasto público"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "0:57:55",
+     "confianca": "media",
+     "justificativa": "atendimento mais qualificado com o próprio corpo técnico e economia de recursos públicos"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:58:30",
+     "confianca": "baixa",
+     "justificativa": "voto individual não distinguível na legenda"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:58:30",
+     "confianca": "baixa",
+     "justificativa": "voto individual não distinguível na legenda"
+    }
+   ]
+  },
+  {
+   "id": "Extrapauta 2",
+   "ts": "0:58:41",
+   "processo": "",
+   "interessado": "ANS (Núcleo do Ceará)",
+   "assunto": "Indicação da servidora Fernanda Gomes Pinto para a chefia do Núcleo da ANS no Ceará",
+   "tema": [
+    "institucional",
+    "nomeação"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Substitui a chefe atual, que pediu desligamento por questões particulares; indicada é especialista em regulação do próprio núcleo.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, indica a servidora",
+     "ts": "0:59:18",
+     "confianca": "alta",
+     "justificativa": "especialista em regulação que já trabalha no núcleo; transição planejada"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "de acordo com a indicação",
+     "ts": "0:59:45",
+     "confianca": "media",
+     "justificativa": "concordância dita em sequência, sem nome na legenda"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "de acordo com a indicação",
+     "ts": "0:59:45",
+     "confianca": "media",
+     "justificativa": "concordância dita em sequência, sem nome na legenda"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "de acordo com a indicação",
+     "ts": "0:59:45",
+     "confianca": "media",
+     "justificativa": "concordância dita em sequência, sem nome na legenda"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "de acordo com a indicação",
+     "ts": "0:59:50",
+     "confianca": "media",
+     "justificativa": "agradece à chefe que sai e deseja sucesso à indicada"
+    }
+   ]
+  },
+  {
+   "id": "Bloco",
+   "ts": "1:00:05",
+   "processo": "",
+   "interessado": "diversos (não individualizados)",
+   "assunto": "Julgamento em bloco de 27 processos: 18 sancionadores e 9 de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "recursos administrativos"
+   ],
+   "relator": "não identificado (vários processos)",
+   "resultado": "aprovados em bloco, ressalvados os impedimentos",
+   "resumo_voto": "Aprovação conjunta; diretores votam apenas nos processos em que não estão impedidos. Os processos não são individualizados.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, salvo nos processos em que há impedimento",
+     "ts": "1:00:17",
+     "confianca": "media",
+     "justificativa": "manifestações em sequência, sem nome na legenda; ressalva de impedimento dita por parte dos diretores"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, salvo nos processos em que há impedimento",
+     "ts": "1:00:17",
+     "confianca": "media",
+     "justificativa": "manifestações em sequência, sem nome na legenda; ressalva de impedimento dita por parte dos diretores"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, salvo nos processos em que há impedimento",
+     "ts": "1:00:17",
+     "confianca": "media",
+     "justificativa": "manifestações em sequência, sem nome na legenda; ressalva de impedimento dita por parte dos diretores"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova nos processos em que não está formalmente impedida",
+     "ts": "1:00:49",
+     "confianca": "media",
+     "justificativa": "registra que relatou recursos de ressarcimento e atuou na primeira instância dos sancionadores"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "de acordo, ressalvados os impedimentos",
+     "ts": "1:00:53",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: votos e condução atribuídos a Leandro Fonseca por mandatos.json (interino desde maio de 2017) e pelo contexto do item 3.",
+  "No item 3, Simone Freire foi identificada pela menção à sua assessoria e à DIFIS e pelo gênero; Paulo Rebello, pela Diretoria de Gestão; Rogério Scarabel, pela proclamação do resultado, que cita Paulo e Rogério como seguidores da divergência.",
+  "Nos itens 1, 2, 4, Extrapauta 2 e Bloco, as aprovações são ditas em coro ou sequência; a atribuição por diretor é inferida da contagem de vozes.",
+  "Itens 5 e Extrapauta 1: votos de parte dos diretores não captados pela legenda; não foram presumidos.",
+  "Nomes incertos: UPE Assistência Odontológica, associação do TCAC e administradora do termo de compromisso.",
+  "Números de processo não são ditos. A numeração dos itens é nossa, pela ordem de julgamento. Números de normas, artigos e valores vêm da legenda automática.",
+  "O prazo de 30 dias da consulta pública foi mencionado na mesa, mas não repetido na proclamação do resultado.",
+  "Os 27 processos do bloco não são identificados, nem os impedimentos por processo."
+ ]
+}

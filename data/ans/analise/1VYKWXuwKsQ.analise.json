@@ -1,0 +1,409 @@
+{
+ "meta": {
+  "video_id": "1VYKWXuwKsQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "493",
+  "data": "2018-10-08",
+  "formato": "não informado na legenda",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido de mandatos.json)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar",
+   "Rogério Scarabel"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 3 da pauta foi só informe da DIDES, sem deliberação (0:13:25): prorrogação por 20 dias do prazo de impugnações do 71º ABI (ressarcimento ao SUS); prazos de recurso não foram prorrogados.",
+   "Os itens 2, 4 e 5 são apreciação de proposta normativa, etapa anterior à aprovação final.",
+   "Paulo Rebello ainda não havia iniciado o mandato (início em 10/10/2018)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:35",
+   "processo": "não citado",
+   "interessado": "ANS",
+   "assunto": "Aprovação da ata da 492ª reunião ordinária de Diretoria Colegiada (24/09/2018)",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Ata aprovada sem debate.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:01:00",
+     "justificativa": "aprovação dita em sequência, sem nome na legenda; nenhum argumento individual identificado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:01:00",
+     "justificativa": "aprovação dita em sequência, sem nome na legenda; nenhum argumento individual identificado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:01:00",
+     "justificativa": "aprovação dita em sequência, sem nome na legenda; nenhum argumento individual identificado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:01:00",
+     "justificativa": "conduz a sessão e submete a ata à aprovação",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:01:05",
+   "processo": "não citado",
+   "interessado": "Diretoria de Normas e Habilitação das Operadoras (DIOPE)",
+   "assunto": "Apreciação de proposta normativa sobre o plano de contas padrão das operadoras (revogação da RN 290 e alteração de outra RN), após audiência pública de 14/09/2018",
+   "tema": [
+    "normas",
+    "plano de contas",
+    "normas contábeis das operadoras",
+    "participação social"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "apreciada, com ajuste na minuta; segue para a Procuradoria",
+   "resumo_voto": "Bruno Rodrigues (área técnica) relatou a audiência pública: 41 presentes, 80 manifestações reunidas em 53 questões (30 sugestões e 23 pedidos de esclarecimento ou críticas); 3 sugestões acolhidas e 17 não acolhidas. A proposta torna obrigatória a publicação das demonstrações financeiras nos sites das operadoras e dispensa o jornal, prevê envio eletrônico, traz regras para o teste de adequação de passivo e revisa o manual contábil. Diante do conflito apontado com instrução normativa que não prevê o envio eletrônico, combinou-se incluir na minuta a alteração da IN conjunta nº 7. É etapa de apreciação, não a aprovação final da norma.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, aprecia com ajuste",
+     "ts": "0:12:55",
+     "justificativa": "acolhe incluir na minuta a alteração da instrução normativa conjunta, pois não faria sentido adotar o envio eletrônico e continuar recebendo papel",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprecia, com questionamentos",
+     "ts": "0:07:20",
+     "justificativa": "apontou possível conflito com a instrução normativa que trata do envio de informações e perguntou se o desmembramento das contas preservaria a comparabilidade dos dados com os produtos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia",
+     "ts": "0:12:50",
+     "justificativa": "aprovação dita em sequência, sem nome na legenda; nenhum argumento individual identificado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprecia",
+     "ts": "0:12:50",
+     "justificativa": "aprovação dita em sequência, sem nome na legenda; nenhum argumento individual identificado",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:14:43",
+   "processo": "não citado",
+   "interessado": "Diretoria de Desenvolvimento Setorial (DIDES)",
+   "assunto": "Apreciação de proposta normativa do Programa de Certificação de Boas Práticas em Atenção à Saúde, com a primeira certificação em Atenção Primária à Saúde (APS)",
+   "tema": [
+    "normas",
+    "atenção primária à saúde",
+    "certificação de operadoras",
+    "consulta pública",
+    "qualidade assistencial"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "apreciada; relator avaliará os ajustes de redação sugeridos",
+   "resumo_voto": "Consulta pública de 5 de junho a 19 de julho com 338 contribuições; segundo a área técnica, mais da metade foi acatada total ou parcialmente. O programa prevê certificação por entidades acreditadoras reconhecidas e projetos-piloto. Nos debates: efeito do descredenciamento da acreditadora (sobretudo por fraude) sobre certificados já emitidos; possibilidade de rever a metodologia antes de cinco anos em caso justificado; regra de transição das acreditadoras; garantia de que o beneficiário só seja obrigado a usar a porta de entrada se houver previsão em contrato; e crítica à razão de consultas de generalistas e especialistas como indicador. O relator disse que pensaria uma previsão genérica para fraude e uma disposição geral de revisão excepcional.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprecia",
+     "ts": "0:14:45",
+     "justificativa": "a norma dá estabilidade para as operadoras investirem na mudança do modelo assistencial; o programa é voluntário e a porta de entrada só obriga quando prevista em contrato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia, com sugestões de redação",
+     "ts": "0:31:45",
+     "justificativa": "pediu possibilidade de atuação rápida em caso de fraude da acreditadora, abertura para revisão justificada antes de cinco anos e maior precisão sobre o início do processo de reconhecimento (voz inferida)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprecia",
+     "ts": "0:32:00",
+     "justificativa": "sem ressalvas; parte das contribuições de sua diretoria foi acatada, inclusive a que condiciona a obrigatoriedade à previsão em contrato",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia",
+     "ts": "0:48:45",
+     "justificativa": "conduz a sessão e dá a matéria por apreciada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:48:53",
+   "processo": "não citado",
+   "interessado": "Diretoria de Desenvolvimento Setorial (DIDES)",
+   "assunto": "Apreciação de proposta normativa do fator de qualidade aplicado ao reajuste dos contratos entre operadoras e prestadores (Lei 13.003)",
+   "tema": [
+    "reajuste",
+    "normas",
+    "fator de qualidade",
+    "contratos entre operadoras e prestadores",
+    "consulta pública"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "apreciada",
+   "resumo_voto": "Exclui o redutor de 85% do IPCA e adota níveis de 105%, 110% e 115%; quem não cumpre critério fica com o IPCA. A verificação dos critérios passa da ANS para as operadoras, e a agência atua em caso de reclamação. Foram 112 contribuições na consulta pública, além de manifestações do Ministério da Fazenda e de federação de hospitais. A área técnica apresentou retificação da minuta sobre o critério do padrão TISS (ao menos 75% das guias em versão vigente). Um diretor registrou dúvida sobre o poder de indução de qualidade quando já se garante 100% do IPCA, mas aceitou a justificativa técnica; outro perguntou o parâmetro dos novos percentuais, e o relator respondeu que foi escolha gradativa e fundamentada, sem parâmetro estabelecido.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprecia",
+     "ts": "1:01:00",
+     "justificativa": "o redutor de 85% contrariava a regra que considera a inflação e criava círculo vicioso para o prestador; a gradação maior vem com critérios mais exigentes e a ANS passa a atuar de forma reativa",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprecia, com dúvida registrada",
+     "ts": "1:05:15",
+     "justificativa": "dúvida sobre a indução de qualidade ao garantir o mínimo de 100% do IPCA; aceita a justificativa técnica da área (voz inferida, sem nome na legenda)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprecia",
+     "ts": "1:05:10",
+     "justificativa": "aprovação dita em sequência, sem nome na legenda; nenhum argumento individual identificado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprecia",
+     "ts": "1:08:58",
+     "justificativa": "dá a matéria por apreciada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:09:01",
+   "processo": "não citado",
+   "interessado": "Diretoria de Desenvolvimento Setorial (DIDES); prestadores hospitalares e operadoras",
+   "assunto": "Nota técnica sobre a cobrança de medicamentos por prestadores hospitalares diante de resolução da CMED e autorização para instaurar câmara técnica",
+   "tema": [
+    "normas",
+    "contratos entre operadoras e prestadores",
+    "medicamentos",
+    "CMED",
+    "câmara técnica"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade, com ajuste no texto da nota",
+   "resumo_voto": "Resposta a mais de 20 ofícios sobre resolução da CMED. A nota afirma que a regulamentação vigente da ANS (RN 363) não veda a cobrança de serviços nem o uso de tabelas de referência entre operadoras e prestadores. É medida transitória até a câmara técnica construir solução definitiva, que pode alterar a RN 363. Suprimido trecho do parágrafo 17 que reproduzia norma de outro órgão.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "1:09:20",
+     "justificativa": "dar segurança ao mercado no período transitório e levar o tema ao colegiado e à câmara técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "acompanha o relator",
+     "ts": "1:16:50",
+     "justificativa": "considera a câmara técnica excelente medida, oferece a participação da diretoria de fiscalização e propõe canal eletrônico de demandas para prestadores, nos moldes da NIP",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, com sugestão de ajuste acolhida",
+     "ts": "1:17:05",
+     "justificativa": "receio de que descrever normas de outros órgãos na nota gere interpretações divergentes; defendeu que a ANS apresente só o próprio entendimento (voz inferida)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:25:15",
+     "justificativa": "aprova a nota e autoriza a instauração da câmara técnica",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:25:25",
+   "processo": "não citado",
+   "interessado": "Diretoria de Fiscalização (DIFIS)",
+   "assunto": "Aprovação de minuta de resolução regimental que altera o regimento interno, proposta pela DIFIS",
+   "tema": [
+    "normas",
+    "regimento interno",
+    "institucional"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Texto idêntico ao já apreciado, após passar pela Procuradoria. Um diretor (não nomeado na legenda) aprovou com ressalva de procedimento: pela segunda vez alteração de regimento chega sem a análise formal prevista. Foi respondido que houve análise jurídica, sem desconformidade, e que a análise formal deve ser feita sempre.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:25:30",
+     "justificativa": "matéria idêntica à já apreciada e avaliada pela Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "1:26:00",
+     "justificativa": "aprovação dita sem nome na legenda; a ressalva sobre a falta de análise formal é dele ou de Rogério Scarabel",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "1:26:55",
+     "justificativa": "aprovação dita sem nome na legenda; a ressalva sobre a falta de análise formal é dele ou de Rodrigo Aguiar",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:27:35",
+     "justificativa": "de sua parte também aprovado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:27:45",
+   "processo": "não citado",
+   "interessado": "Operadora Nossa Saúde (nome conforme a legenda)",
+   "assunto": "Declaração de cumprimento integral de termo de ajuste de conduta (TAC nº 3; ano incerto na legenda)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC",
+    "mecanismos de regulação",
+    "negativa de cobertura"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade: declarado o cumprimento integral, com arquivamento",
+   "resumo_voto": "A área de fiscalização relatou que a operadora procurou o beneficiário, ofertou o procedimento negado e pagou indenização de 2.600 reais; alterou os contratos quanto à coparticipação em internação hospitalar e comunicou os contratantes; e ficou nas faixas 1 e depois 0 do monitoramento da garantia de atendimento. Proposto o arquivamento do processo de ajuste e do sancionador.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:30:25",
+     "justificativa": "fiscalização comprovou o cumprimento das obrigações do termo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "1:30:35",
+     "justificativa": "aprovação dita sem nome na legenda; um diretor não identificado elogiou a equipe de fiscalização",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "1:30:35",
+     "justificativa": "aprovação dita sem nome na legenda; um diretor não identificado elogiou a equipe de fiscalização",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:31:10",
+     "justificativa": "de sua parte também aprovado",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:31:15",
+   "processo": "não citado",
+   "interessado": "Diversas operadoras (não citadas)",
+   "assunto": "Bloco de 1.325 processos: 740 sancionadores, 576 de ressarcimento ao SUS, 6 de taxa de saúde suplementar e 3 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "taxa de saúde suplementar",
+    "parcelamento",
+    "julgamento em bloco"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos de cada diretor",
+   "resumo_voto": "Votação em bloco, sem leitura de processos, partes ou valores. Os diretores aprovaram com exceção dos processos em que tenham impedimento ou tenham atuado em primeira instância; a legenda não diz quais.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, exceto processos em que tenha impedimento",
+     "ts": "1:31:50",
+     "justificativa": "ressalva genérica de impedimento ou atuação em primeira instância; processos não especificados e voz sem nome na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, exceto processos em que tenha impedimento",
+     "ts": "1:31:50",
+     "justificativa": "ressalva genérica de impedimento ou atuação em primeira instância; processos não especificados e voz sem nome na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, exceto processos em que tenha impedimento",
+     "ts": "1:31:50",
+     "justificativa": "ressalva genérica de impedimento ou atuação em primeira instância; processos não especificados e voz sem nome na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova, exceto processos em que tenha impedimento",
+     "ts": "1:32:20",
+     "justificativa": "aprova os processos em que não tem impedimento",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Diretor-Presidente não é nomeado na legenda; atribuído a Leandro Fonseca por data/ans/mandatos.json (interino desde maio de 2017).",
+  "Presença inferida de mandatos.json e das vozes: Rodrigo, Rogério e Simone são tratados pelo nome; não há chamada nominal.",
+  "Aprovações sucessivas, sem nome: votos com confiança baixa são atribuição por composição do colegiado, não por identificação da voz.",
+  "Item 4: as perguntas sobre contrato e macroindicadores (0:32:10 a 0:48:45) podem ser de Leandro Fonseca ou de Rogério Scarabel; não atribuídas no voto.",
+  "Item 5: a dúvida sobre indução de qualidade foi atribuída a Simone Freire por inferência; a pergunta sobre o parâmetro dos percentuais (1:06:25) ficou sem autor.",
+  "Item 7: a legenda não permite dizer com segurança qual unidade deixou de fazer a análise formal nem qual diretor fez a ressalva.",
+  "Item 8: número e ano do TAC (legenda: 3 2007), nome da operadora e artigos citados são incertos.",
+  "Item 2: o número da resolução alterada junto com a revogação da RN 290 está truncado na legenda.",
+  "Bruno Rodrigues falou como área técnica, não como diretor (só foi diretor substituto a partir de 2020). O falante inicial marcado no .md como Bruno Rodrigues é erro de inferência.",
+  "Números de processo não são citados."
+ ]
+}

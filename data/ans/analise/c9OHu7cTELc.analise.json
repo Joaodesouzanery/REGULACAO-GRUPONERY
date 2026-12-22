@@ -1,0 +1,501 @@
+{
+ "meta": {
+  "video_id": "c9OHu7cTELc",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos sem chamada nominal aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "491",
+  "data": "2018-08-27",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino; inferido)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Simone Freire",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 10 da pauta (0:50:00), só informe, sem deliberação: prorrogação de prazo do aviso de beneficiário identificado (ressarcimento ao SUS), por instabilidade de sistema.",
+   "Rogério Scarabel foi nomeado no DOU do próprio dia 27/08/2018, mas não é citado na sessão; não foi contado como presente.",
+   "Simone Freire apresenta também a matéria da DIPRO, além da fiscalização.",
+   "Sessão pública de cerca de 1h08."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:12",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das minutas de ata da 490ª Reunião Ordinária (30/07/2018) e da 5ª Reunião Extraordinária por manifestação eletrônica (25/07/2018)",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "",
+   "resultado": "aprovadas, sem divergência registrada",
+   "resumo_voto": "Atas submetidas em conjunto e aprovadas sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:00:41",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:00:41",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:41",
+     "justificativa": "proclamou a aprovação como presidente da sessão; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:48",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Referendo da decisão do diretor-presidente substituto que prorrogou por 30 dias a Consulta Pública 69, sobre a atualização do rol de procedimentos e eventos em saúde",
+   "tema": [
+    "rol",
+    "consulta pública",
+    "regulação normativa"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "referendada, sem divergência registrada",
+   "resumo_voto": "A prorrogação seguiu manifestação prévia da própria diretora da área (sigla ilegível na legenda, provável DIPRO).",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova o referendo",
+     "ts": "0:01:05",
+     "justificativa": "submete a decisão, tomada conforme manifestação prévia da diretora da área",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:01:13",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:01:13",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:01:42",
+   "processo": "",
+   "interessado": "ANS (Núcleo do Paraná)",
+   "assunto": "Prorrogação do contrato de aluguel do imóvel do Núcleo da ANS no Paraná",
+   "tema": [
+    "institucional",
+    "contrato administrativo",
+    "aluguel de imóvel"
+   ],
+   "relator": "não identificado (matéria apresentada pelo diretor adjunto João Alves)",
+   "resultado": "aprovada, com validação pelo Ministro da Saúde se não houver tempo para autorização prévia",
+   "resumo_voto": "Houve redução do valor do aluguel e há previsão de rescisão; a urgência vem do vencimento no início de setembro. Um dos dois contratos foi prorrogado por 24 meses e o outro por 60, conforme a negociação com cada proprietário. Em caso de negociação citado para o Paraná, a rescisão só é possível a partir do 13º mês, por exigência do proprietário.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:05:23",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:05:23",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:05:33",
+     "justificativa": "seguiu a pauta após a aprovação; sem fundamentação própria",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:01:46",
+   "processo": "",
+   "interessado": "ANS (Núcleo de Pernambuco)",
+   "assunto": "Prorrogação do contrato de aluguel do imóvel do Núcleo da ANS em Pernambuco",
+   "tema": [
+    "institucional",
+    "contrato administrativo",
+    "aluguel de imóvel"
+   ],
+   "relator": "não identificado (matéria apresentada pelo diretor adjunto João Alves)",
+   "resultado": "aprovada, com validação pelo Ministro da Saúde se não houver tempo para autorização prévia",
+   "resumo_voto": "Houve redução do valor do aluguel e há previsão de rescisão; a urgência vem do vencimento no início de setembro. Um dos dois contratos foi prorrogado por 24 meses e o outro por 60, conforme a negociação com cada proprietário. Apresentação conjunta com o item do núcleo do Paraná.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:05:23",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "0:05:23",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:05:33",
+     "justificativa": "seguiu a pauta após a aprovação; sem fundamentação própria",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:05:40",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Minuta de resolução normativa que atualiza o plano de contas e as normas contábeis das operadoras e autorização para realizar audiência pública",
+   "tema": [
+    "normas",
+    "regulação normativa",
+    "normas contábeis",
+    "audiência pública",
+    "operadoras"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "audiência pública autorizada; minuta ainda não apreciada, volta à diretoria depois da audiência",
+   "resumo_voto": "Apresentação de Bruno Rodrigues, gerente-geral de acompanhamento de mercado: publicação das demonstrações financeiras no site da operadora em vez de jornal, teste de adequação de passivos, novas contas (corresponsabilidade, ressarcimento ao SUS, depósitos judiciais) e ajustes em normas correlatas. Rodrigo Aguiar e Simone Freire apontaram falhas de instrução. Discutiu-se consulta ou audiência pública; prevaleceu a audiência aberta, pela extensão e tecnicidade do material.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, propõe a audiência pública",
+     "ts": "0:34:20",
+     "justificativa": "tema muito técnico e material extenso, com quatro anexos, tornam complicada a consulta item por item; a audiência é aberta e serve para colher as últimas contribuições antes da apreciação e da Procuradoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "autoriza a audiência pública, com ressalvas",
+     "ts": "0:28:17",
+     "justificativa": "falta sumário executivo e quadro comparativo na exposição de motivos; manter aplicáveis pronunciamentos contábeis (CPC) já revogados gera insegurança jurídica e pede instrumento próprio da ANS",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova apenas a realização da audiência pública, com ressalvas",
+     "ts": "0:38:04",
+     "justificativa": "processo frágil e sem acesso aos autos; a lei exige publicação em jornal e não há manifestação da Procuradoria nos documentos; faltam impacto regulatório e cronograma de sistema; pede ampla participação da sociedade, não só do comitê contábil; há descompasso entre nota técnica e minuta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:39:17",
+   "processo": "",
+   "interessado": "ANS (DIPRO e DIDES)",
+   "assunto": "Proposta conjunta da DIPRO e da DIDES de alteração da Resolução Regimental 1: transferência de competências entre as duas diretorias e reorganização administrativa da DIPRO",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "reorganização administrativa",
+    "rol"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "matéria apreciada, sem objeção; volta para aprovação",
+   "resumo_voto": "DIPRO passa de duas gerências-gerais e seis gerências para uma gerência-geral e quatro gerências, com novas coordenações ligadas ao rol (acompanhamento econômico e revisão de tecnologias). Projetos de mudança do modelo de assistência passam à DIDES. Critérios da rede hospitalar ficam com a DIPRO e os dos prestadores não hospitalares com a DIDES.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, apresenta e propõe a alteração",
+     "ts": "0:39:36",
+     "justificativa": "elimina retrabalho e desperdício de recurso público entre unidades com processos similares; resolve a divergência de competência sobre rede de prestadores após consulta à Procuradoria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "pela apreciação, como coproponente",
+     "ts": "0:47:13",
+     "justificativa": "proposta conjunta com a DIDES; a fala do presidente registra que os dois outros diretores já estão pela apreciação",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "sem objeção à apreciação",
+     "ts": "0:47:20",
+     "justificativa": "declara não ter óbice, por serem os outros dois os proponentes",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:48:36",
+   "processo": "",
+   "interessado": "Administradora de benefícios (nome incerto na legenda)",
+   "assunto": "Termo de compromisso entre a ANS e administradora para informe do número de vidas",
+   "tema": [
+    "fiscalização",
+    "termo de compromisso",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Segue os moldes dos termos anteriores e já foi analisado pela Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:48:43",
+     "justificativa": "mesmos moldes dos termos anteriores; analisado pela Procuradoria",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:49:05",
+     "justificativa": "chamado nominalmente; sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:49:07",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:49:22",
+   "processo": "",
+   "interessado": "Ministério Público do Rio Grande do Norte",
+   "assunto": "Aditivo de prorrogação do acordo de cooperação técnica entre a ANS e o Ministério Público do Rio Grande do Norte",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorroga acordo que a ANS já tem com o parceiro. Votado em conjunto com o outro acordo (itens 8 e 9).",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:49:22",
+     "justificativa": "prorroga acordo que a ANS já tem com o parceiro",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:49:52",
+     "justificativa": "sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:49:56",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:49:31",
+   "processo": "",
+   "interessado": "Defensoria Pública do Estado de Pernambuco",
+   "assunto": "Acordo de cooperação técnica entre a ANS e a Defensoria Pública do Estado de Pernambuco (programa Parceiros da Cidadania)",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Novo parceiro, soma-se ao Ministério Público de Pernambuco; integração importante pelas peculiaridades do estado. Votado em conjunto com o outro acordo (itens 8 e 9).",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:49:31",
+     "justificativa": "novo parceiro, soma-se ao Ministério Público de Pernambuco; integração importante pelas peculiaridades do estado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:49:52",
+     "justificativa": "sem fundamentação própria",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:49:56",
+     "justificativa": "voto de quem preside; sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:51:07",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Resolução normativa que revoga a RN 433, para convalidar decisão anterior da diretoria",
+   "tema": [
+    "normas",
+    "regulação normativa",
+    "revogação de norma"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovada, sem divergência registrada",
+   "resumo_voto": "A Procuradoria indicou a necessidade de editar norma específica para retirar a RN 433 do ordenamento e dispensou consignar convalidação ou repristinação de artigos.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a revogação",
+     "ts": "0:51:21",
+     "justificativa": "segue a manifestação da Procuradoria sobre o rito: novo normativo que apenas revoga a RN 433",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "0:52:20",
+     "justificativa": "consultados os diretores sobre a forma da minuta, ouve-se só que não há questão; voto e autoria não ficam claros",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:52:24",
+     "justificativa": "voto de quem preside («de minha parte também»); sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:52:35",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde e entidades acreditadoras",
+   "assunto": "Autorização para consulta pública da minuta de resolução normativa que atualiza o programa de acreditação de operadoras (substitui a RN 277/2011)",
+   "tema": [
+    "normas",
+    "regulação normativa",
+    "consulta pública",
+    "acreditação de operadoras",
+    "qualidade"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "consulta pública autorizada, sem divergência registrada",
+   "resumo_voto": "A proposta inclui operadoras odontológicas, cria manual de interpretação e dimensão de gestão organizacional, fixa exigências para as entidades acreditadoras, reduz a validade máxima de quatro para três anos e liga o acesso ao IDSS. Só 42 operadoras médico-hospitalares estavam acreditadas, segundo a apresentação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, vota pela autorização da consulta pública",
+     "ts": "1:02:15",
+     "justificativa": "revisão robusta e fundamentada; operadora de excelência precisa antes ser organização de excelência, com mais governança e transparência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "não captado",
+     "ts": "1:05:59",
+     "justificativa": "voto não audível; as sugestões de redação e as dúvidas sobre validade do certificado, vínculo com outros monitoramentos e alteração da RN 124 (1:02:20 a 1:06:00) são provavelmente dela, entregues como contribuição à consulta",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova o envio à consulta pública",
+     "ts": "1:07:41",
+     "justificativa": "sem problemas em seguir; aponta para exame posterior da Procuradoria a regra que mantém a RN 277, já revogada, como opção por 180 dias",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:07:53",
+   "processo": "",
+   "interessado": "Diversas operadoras",
+   "assunto": "Bloco de processos administrativos: 745 sancionadores, 678 de ressarcimento ao SUS e demais processos de cobrança e parcelamento",
+   "tema": [
+    "sanções",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "recursos administrativos"
+   ],
+   "relator": "",
+   "resultado": "aprovados em bloco, sem divergência registrada",
+   "resumo_voto": "Processos votados em bloco, sem leitura de números, interessados ou relatores.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, exceto os processos em que votou em primeira instância",
+     "ts": "1:08:12",
+     "justificativa": "ressalva os processos em que já havia decidido em primeira instância; autoria inferida",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "não captado",
+     "ts": "1:08:12",
+     "justificativa": "voto individual não audível ou não identificável na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "1:08:23",
+     "justificativa": "voto de quem preside («de minha parte também aprovados»); sem fundamentação própria",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não se apresenta; atribuído a Leandro Fonseca por data/ans/mandatos.json e por ser chamado de Leandro no item 5 (0:15:14).",
+  "Presença inferida: só Leandro, Simone e Rodrigo são citados como diretores; não há chamada nominal nem registro de ausências.",
+  "Legenda sem separação de falantes: autoria das falas inferida por conteúdo e ordem. Os rótulos do texto preparado (Bruno Rodrigues) estão errados na abertura; ele era gerente-geral e só apresenta o item 5.",
+  "Itens 1 a 4, 11, 12 e 13: votos individuais que a legenda não permite atribuir ficaram como «não captado», embora o resultado tenha sido proclamado sem divergência.",
+  "Itens 3 e 4: a legenda diz ora Pará, ora Paraná; adotado Paraná, repetido na apresentação. Não fica claro qual contrato é de 24 e qual é de 60 meses.",
+  "Item 5: relatoria atribuída a Leandro Fonseca por ser matéria da DIOPE conduzida por ele; não declarada no áudio.",
+  "Item 6: número inferido da sequência da pauta. A fala que lamenta não incluir outras mudanças no regimento (0:47:26) não tem autor identificável.",
+  "Item 7: nome da administradora ilegível («nsg aqui»).",
+  "Item 13: quantidades vêm da legenda automática; as de cobrança e parcelamento estão truncadas e foram omitidas. A fala sobre primeira instância foi atribuída a Simone Freire por inferência.",
+  "Números de processo não são lidos na sessão."
+ ]
+}

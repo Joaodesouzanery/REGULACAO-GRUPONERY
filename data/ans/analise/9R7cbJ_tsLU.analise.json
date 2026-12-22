@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "video_id": "9R7cbJ_tsLU",
+  "fonte": "legenda automática do YouTube; vídeo-resumo institucional (narração com trechos da sessão), 1min48s",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "17ª Extraordinária",
+  "data": "2020-09-14",
+  "formato": "videoconferência (encontro virtual)",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Maurício Nunes",
+   "Bruno Rodrigues",
+   "Cesar Serra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Vídeo-resumo publicado em 18/09/2020; a reunião foi em 14/09/2020 (segunda-feira).",
+   "Na abertura, quem preside dá as boas-vindas a Cesar Serra, servidor da ANS que entrou como diretor substituto (0:00:21).",
+   "A gravação da mesma reunião está em outro vídeo: lzQW7EMxj4Q. Não somar os dois como deliberações distintas."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:37",
+   "processo": "não captado",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Designação dos diretores substitutos para os cargos de diretoria vagos e distribuição das diretorias entre titulares e substitutos",
+   "tema": [
+    "institucional",
+    "composição da diretoria",
+    "designação de diretores substitutos"
+   ],
+   "relator": "não captado",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Configuração aprovada, segundo a narração: Rogério Scarabel permanece na Diretoria de Normas e Habilitação dos Produtos e acumula o cargo de Diretor-Presidente Substituto; Paulo Rebello permanece em Normas e Habilitação das Operadoras; Maurício Nunes, Fiscalização (substituto); Bruno Rodrigues, Gestão (substituto); Cesar Serra, Desenvolvimento Setorial (substituto).",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "0:01:00",
+     "justificativa": "voto individual não aparece no vídeo-resumo; a narração informa apenas aprovação por unanimidade entre os cinco diretores",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "0:01:00",
+     "justificativa": "voto individual não aparece no vídeo-resumo; a narração informa apenas aprovação por unanimidade entre os cinco diretores",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "0:01:00",
+     "justificativa": "voto individual não aparece no vídeo-resumo; a narração informa apenas aprovação por unanimidade entre os cinco diretores",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "não captado",
+     "ts": "0:01:00",
+     "justificativa": "voto individual não aparece no vídeo-resumo; a narração informa apenas aprovação por unanimidade entre os cinco diretores",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "não captado",
+     "ts": "0:01:00",
+     "justificativa": "voto individual não aparece no vídeo-resumo; a narração informa apenas aprovação por unanimidade entre os cinco diretores",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Vídeo-resumo: não mostra a deliberação, o relator nem os votos individuais, que ficam como «não captado». A unanimidade entre os cinco diretores vem da narração (0:01:00).",
+  "Presença dos cinco diretores inferida da narração («unanimidade entre os cinco diretores») e da lista de cargos, coerente com data/ans/mandatos.json.",
+  "Presidente da sessão não nomeado na legenda; atribuído a Rogério Scarabel por mandatos.json (Diretor-Presidente Substituto na data), confiança média.",
+  "A legenda diz «14 de setembro de 2021», mas a publicação é de 18/09/2020, 14/09/2020 foi segunda-feira (como diz a narração) e Cesar Serra assumiu em 08/09/2020; adotado 2020-09-14.",
+  "Nomes na legenda com grafia distinta (César Serra, Paulo Rebelo, scarabel) normalizados pela lista do config."
+ ]
+}

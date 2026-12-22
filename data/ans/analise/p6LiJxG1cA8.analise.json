@@ -1,0 +1,488 @@
+{
+ "meta": {
+  "video_id": "p6LiJxG1cA8",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "528",
+  "data": "2020-06-09",
+  "formato": "videoconferência (parte 1 da gravação)",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Rodrigo Aguiar",
+   "Bruno Rodrigues (diretor substituto)",
+   "Maurício Nunes (diretor substituto)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião prevista para 25/05/2020, adiada por problema de saúde do Diretor-Presidente substituto, segundo ele próprio na abertura.",
+   "Primeira reunião ordinária de Maurício Nunes como diretor substituto, na vaga aberta pelo fim do mandato de Simone Freire.",
+   "Item 8 rejeitado por 4 votos a 1, vencido o relator Rodrigo Aguiar.",
+   "O vídeo é a parte 1 e termina no meio do debate do item 9."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:39",
+   "processo": "não informado na legenda",
+   "interessado": "Diretoria Colegiada da ANS",
+   "assunto": "Aprovação das minutas das atas da 527ª Reunião Ordinária (12/05/2020) e da 10ª (14/05), 11ª (27/05), 12ª (29/05) e 13ª (01/06/2020) Reuniões Extraordinárias",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "não identificado",
+   "resultado": "aprovado (Maurício Nunes não votou a ata de reunião anterior à sua designação)",
+   "resumo_voto": "Atas aprovadas sem comentários. Maurício Nunes aprovou as três extraordinárias de que participou e não votou a da ordinária 527ª, pois ainda não era diretor.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova as atas das extraordinárias; não vota a ata da 527ª ordinária",
+     "ts": "0:05:29",
+     "justificativa": "não era diretor na ocasião da ordinária; declara ter aprovado as três extraordinárias",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:06:10",
+     "justificativa": "sem comentários sobre as atas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:07:38",
+     "justificativa": "nenhuma observação sobre as atas; antes, dá boas-vindas a Maurício Nunes na área de fiscalização",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:07:58",
+     "justificativa": "sem observações; deseja sucesso a Maurício Nunes",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:08:05",
+     "justificativa": "sem justificativa adicional (presidente da sessão)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:08:08",
+   "processo": "não informado na legenda",
+   "interessado": "Diretoria de Gestão (DIGES)",
+   "assunto": "Alteração do regimento interno na parte da DIGES (atribuições, competências das gerências e quadro de cargos)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "normas"
+   ],
+   "relator": "Bruno Rodrigues",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Mudança parcial, restrita à DIGES: aproveita cargos disponíveis, integra escritório de projetos, melhoria de processos e inovação em uma gerência para apoiar o projeto INSS digital (como a legenda grafa; provável ANS Digital) e cria duas coordenações em outra. A apresentação (Eduardo Calazans, diretor-adjunto) avisou de erros materiais no quadro de cargos, a retificar antes da publicação, sem efeito no mérito.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:08:25",
+     "justificativa": "proposta já em estudo na diretoria, pactuada com áreas e servidores envolvidos, sem impacto fora da DIGES",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:14:56",
+     "justificativa": "sem justificativa adicional registrada; a legenda está truncada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:15:03",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:15:06",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:15:10",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:15:14",
+   "processo": "não informado na legenda",
+   "interessado": "Rede TransformaGov no Rio de Janeiro",
+   "assunto": "Adesão da ANS ao protocolo de intenções da rede TransformaGov Rio de Janeiro, com indicação de duas representantes",
+   "tema": [
+    "institucional",
+    "cooperação entre órgãos"
+   ],
+   "relator": "Bruno Rodrigues",
+   "resultado": "aprovado por unanimidade, com os nomes indicados",
+   "resumo_voto": "Rede local de troca de experiências, cursos e parcerias; não equivale à adesão ao programa federal nem envolve troca de bases de dados. Procuradoria não apontou óbice. Indicadas como representantes Juliana e Andreia (sobrenomes incertos na legenda).",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "relator, propõe a adesão",
+     "ts": "0:15:39",
+     "justificativa": "troca de experiências e aproximação com outras instituições em projetos ligados ao TransformaGov",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, aprova a proposta e os nomes",
+     "ts": "0:20:40",
+     "justificativa": "pergunta se os nomes também seriam aprovados e concorda com ambos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, aprova a proposta e os nomes",
+     "ts": "0:21:34",
+     "justificativa": "de acordo com os nomes apresentados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:21:42",
+     "justificativa": "inclusive quanto aos nomes indicados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "0:21:54",
+     "justificativa": "também em relação aos nomes indicados",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:22:01",
+   "processo": "não informado na legenda",
+   "interessado": "Rede Recicla Porto",
+   "assunto": "Adesão da ANS ao convênio de cooperação técnica Recicla Porto, voltado à sustentabilidade",
+   "tema": [
+    "institucional",
+    "sustentabilidade",
+    "cooperação entre órgãos"
+   ],
+   "relator": "Bruno Rodrigues",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Convênio iniciado em abril de 2019 entre órgãos públicos do Rio de Janeiro, para capacitação conjunta e compras compartilhadas ligadas à sustentabilidade, sem transferência de recursos financeiros.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "relator, propõe a adesão",
+     "ts": "0:22:09",
+     "justificativa": "cooperação técnica e troca de experiência em sustentabilidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:24:12",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:24:15",
+     "justificativa": "comenta as reuniões anteriores sobre o assunto (trecho truncado)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:24:31",
+     "justificativa": "segue o voto do relator",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:24:41",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:24:45",
+   "processo": "não informado na legenda",
+   "interessado": "Diretoria de Normas e Habilitação das Operadoras (DIOPE)",
+   "assunto": "Item da DIOPE retirado de pauta (o assunto não é enunciado na sessão)",
+   "tema": [
+    "operadoras",
+    "retirado de pauta"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Retirado para adequar questões técnicas e operacionais de um sistema que não ficou pronto no prazo e para aguardar respostas das operadoras a requerimento de informações expedido pela diretoria.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, retira de pauta",
+     "ts": "0:24:53",
+     "justificativa": "sistema não ficou pronto no tempo desejado; aguarda informações requeridas às operadoras",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:25:28",
+   "processo": "não informado na legenda",
+   "interessado": "Entidades acreditadoras e operadoras no programa de acreditação",
+   "assunto": "Auditorias remotas no Programa de Acreditação de Operadoras durante a pandemia e prorrogação excepcional de certidões vencidas entre 16/03 e 16/09/2020",
+   "tema": [
+    "acreditação de operadoras",
+    "covid-19",
+    "normas"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Auditoria remota admitida só para manutenção, sob condições (termo de concordância, análise de riscos, segurança da informação) e até 31/12/2020; novas acreditações e reacreditações seguem presenciais. Certidões que vencem no período (sete operadoras, segundo a área técnica) ficam prorrogadas por 180 dias, com auditoria remota de manutenção e posterior recertificação presencial. Incorporada sugestão de Bruno Rodrigues de ressalva no site da ANS.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:33:55",
+     "justificativa": "a complexidade da acreditação não permite auditoria remota, mas a de manutenção evita que operadoras já acreditadas percam a acreditação por causa da pandemia",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:36:04",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "acompanha o relator, aprova conforme a proposta",
+     "ts": "0:41:17",
+     "justificativa": "havia questionado novas adesões, o marco temporal, o bônus na margem de solvência e a divulgação comercial; aprova após os esclarecimentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:41:26",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:42:23",
+     "justificativa": "pergunta se haveria auditoria remota de manutenção na prorrogação de 180 dias; esclarecido, aprova",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:42:40",
+   "processo": "não informado na legenda",
+   "interessado": "Hospital Moinhos de Vento (PROADI-SUS)",
+   "assunto": "Ajuste no projeto do consórcio nacional de indicadores de qualidade hospitalar: contratação da coordenadora técnica com recursos do próprio projeto",
+   "tema": [
+    "qualidade hospitalar",
+    "PROADI-SUS",
+    "institucional"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A coordenadora técnica, idealizadora do projeto, deixou de ser funcionária do hospital e passaria a ser contratada com recursos do projeto, sem alterar o valor total. Segundo a área técnica, a comissão do projeto anuiu, com registro de que a DIGES não se pronunciou.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a aprovação",
+     "ts": "0:42:43",
+     "justificativa": "sem acréscimo de custos; a participação da idealizadora do projeto dá continuidade ao cronograma na fase conclusiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:48:33",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:48:38",
+     "justificativa": "fala truncada na legenda (transcrita como afrontado, provável aprovado)",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator, aprova",
+     "ts": "0:48:46",
+     "justificativa": "sem justificativa adicional registrada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator, vota pela aprovação",
+     "ts": "0:48:48",
+     "justificativa": "menciona manifestação de concordância de outra diretoria com a alteração",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:49:04",
+   "processo": "não informado na legenda",
+   "interessado": "Operadoras e prestadores de serviços de saúde (contratualização)",
+   "assunto": "Proposta de resolução normativa sobre a contratualização entre operadoras e prestadores, em substituição às RN 363 e 364 (códigos de ética, tabelas referenciais e reajuste)",
+   "tema": [
+    "contratualização operadora-prestador",
+    "reajuste de prestadores",
+    "normas",
+    "defesa da concorrência"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "rejeitado por maioria (4 a 1); vencido o relator Rodrigo Aguiar",
+   "resumo_voto": "O relator defendeu texto construído em câmara técnica, audiência e consulta públicas. Os demais apontaram recomendações não acolhidas do CADE, do Ministério da Economia e da Procuradoria sobre o art. 4º (códigos de ética), o art. 10 (tabelas referenciais) e o art. 18, I (vedação a reajuste que mantenha ou reduza o valor nominal), além de decisão judicial sobre a data do reajuste. O relator recusou retirar a proposta; levada a voto, foi rejeitada, sem impedir nova apresentação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, vota pela aprovação; vencido",
+     "ts": "2:44:38",
+     "justificativa": "as contribuições foram analisadas e parcialmente acolhidas; retirar os dispositivos sobre conselhos profissionais seria retrocesso; tabelas são instrumento usado por mais de 90% do setor e sua exclusão elevaria custos de transação; reajuste no aniversário do contrato respeita a anualidade da Lei 13.003; não retira de pauta porque considera a proposta madura",
+     "tom": "firme (inferência)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "diverge do relator, vota pela rejeição",
+     "ts": "2:44:52",
+     "justificativa": "pontos trazidos pelo CADE, pela SEAE e pelo parecer da Procuradoria não foram acatados; antes sugerira retirar para ajustes e ouvir de novo os órgãos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "diverge do relator, vota pela rejeição",
+     "ts": "2:45:11",
+     "justificativa": "os dispositivos criam incentivos perversos à livre concorrência e repasse de preços ao consumidor; soma-se às preocupações de Paulo Rebello; lamenta deliberar daquela forma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "diverge do relator, vota pela rejeição",
+     "ts": "2:46:11",
+     "justificativa": "falta avaliação de resultado regulatório e AIR nível 2, sem estudo econômico; contraria advertências do CADE, do Ministério da Economia e da Procuradoria e decisão judicial; critica a falta de consenso, sem prejuízo de nova proposta",
+     "tom": "crítico (inferência)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "diverge do relator, acompanha a maioria pela rejeição",
+     "ts": "2:47:48",
+     "justificativa": "não conformidades técnicas apontadas por CADE, Ministério da Economia, Procuradoria e Ministério Público Federal; superadas, a norma pode ser reapresentada",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "2:50:48",
+   "processo": "não informado na legenda",
+   "interessado": "Operadoras e prestadores de serviços de saúde (contratualização)",
+   "assunto": "Proposta de instrução normativa sobre o recebimento e o tratamento eletrônico de demandas de prestadores contra operadoras em matéria de contratualização",
+   "tema": [
+    "contratualização operadora-prestador",
+    "fiscalização",
+    "normas"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "não concluído neste vídeo: a gravação (parte 1) termina durante a discussão",
+   "resumo_voto": "O relator sustenta que a norma não fica prejudicada pela rejeição do item 8, pois pode apoiar-se nas RN 363 e 364 vigentes e transforma em eletrônico um processo analógico. Maurício Nunes critica a falta de análise de impacto regulatório mais robusta e estima mais de 400 mil demandas por ano. O vídeo acaba antes da votação.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, vota pela aprovação",
+     "ts": "2:50:55",
+     "justificativa": "a norma regulamenta recebimento de demandas já existente e independe da norma rejeitada; notificações e denúncias anônimas já têm disciplina própria na RN 388",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "2:55:14",
+     "justificativa": "manifesta preocupação com a falta de análise de impacto mais robusta, o volume e a complexidade das demandas (glosas, reajustes, atrasos) e o risco de a ANS virar um grande cartório; o voto formal não aparece",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "não captado",
+     "ts": "3:01:34",
+     "justificativa": "gravação termina antes do voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "3:01:34",
+     "justificativa": "gravação termina antes do voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "não captado",
+     "ts": "3:01:34",
+     "justificativa": "gravação termina antes do voto",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "5",
+   "ts": "0:24:45",
+   "assunto": "Item da DIOPE (assunto não enunciado)",
+   "relator": "Paulo Rebello",
+   "motivo": "adequação de questões técnicas e operacionais de sistema e espera de informações requeridas às operadoras"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática com muitos erros de nomes, siglas e números; os números de processo não são lidos na sessão.",
+  "O vídeo termina durante a fala de Maurício Nunes no item 9: votos e resultado ficam para a parte 2 e constam como «não captado». O voto do relator nesse item vem de fala curta e truncada (2:50:55).",
+  "O Diretor-Presidente substituto não é nomeado ao conduzir a maior parte da sessão; identificado como Rogério Scarabel por data/ans/mandatos.json e pela fala que lhe passa a palavra (2:06:43).",
+  "Os falantes sugeridos no .md (Simone Freire, Cesar Serra, Carla Soares) foram descartados: não eram diretores em 09/06/2020 segundo mandatos.json.",
+  "Item 1: na ata, a fala de 0:07:02 foi atribuída a Rodrigo Aguiar e a de 0:07:50 a Paulo Rebello pela sequência (queda de conexão de Paulo e retorno); atribuição por inferência.",
+  "Item 5: a legenda não traz o assunto do processo retirado.",
+  "Item 7: o nome da coordenadora técnica aparece com grafias diferentes e foi omitido.",
+  "Item 8: a contagem dos números de artigos segue as falas; valores e percentuais citados são os da legenda."
+ ]
+}

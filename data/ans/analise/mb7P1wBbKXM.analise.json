@@ -1,0 +1,494 @@
+{
+ "meta": {
+  "video_id": "mb7P1wBbKXM",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts de votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "480",
+  "data": "2018-02-02",
+  "formato": "não informado",
+  "presidente_da_sessao": "Leandro Fonseca (Diretor-Presidente interino)",
+  "diretores_presentes": [
+   "Leandro Fonseca",
+   "Karla Coelho",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [
+   "Simone Freire"
+  ],
+  "observacoes": [
+   "Primeira reunião de 2018.",
+   "Item 6 (0:18:01), só informe de Rodrigo Aguiar, sem deliberação: prorrogação de prazos de impugnação e recurso no ressarcimento ao SUS por instabilidade do sistema.",
+   "Extrapauta (1:14:40), só informe de Rodrigo Aguiar, sem deliberação: prorrogação até o fim de fevereiro do envio de dados do padrão TISS, por instabilidade do sistema."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:25",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta de ata da 479ª Reunião de Diretoria Colegiada, de 15/12/2017",
+   "tema": [
+    "ata",
+    "institucional"
+   ],
+   "relator": "",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Ata submetida pelo presidente e aprovada sem ressalvas.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:00:43",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova",
+     "ts": "0:00:43",
+     "justificativa": "voto individual não audível na legenda; aprovação declarada pelo presidente",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova",
+     "ts": "0:00:50",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:00:56",
+   "processo": "",
+   "interessado": "Unimed Vale do Piquiri",
+   "assunto": "Nota Técnica 369 da DIOPE: recurso da operadora contra a exclusão do programa de conformidade regulatória",
+   "tema": [
+    "recursos administrativos",
+    "programa de conformidade regulatória",
+    "operadoras"
+   ],
+   "relator": "não identificado (matéria da DIOPE)",
+   "resultado": "aprovada a manutenção da exclusão da operadora do programa",
+   "resumo_voto": "A nota técnica sugere manter a exclusão por falta de depósito ligado a ação judicial da operadora (trecho confuso na legenda).",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova a nota técnica",
+     "ts": "0:01:52",
+     "justificativa": "sem dúvida sobre a matéria",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova a nota técnica",
+     "ts": "0:01:54",
+     "justificativa": "chamada nominalmente pelo presidente; resposta não audível na legenda",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova a nota técnica",
+     "ts": "0:02:05",
+     "justificativa": "proclamou a manutenção da exclusão",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:02:15",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Instrução normativa da DIPRO sobre o envio eletrônico de pedidos de alteração de rede hospitalar",
+   "tema": [
+    "normas",
+    "rede hospitalar",
+    "processo eletrônico"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Torna eletrônico o pedido, sem mudança de mérito nos critérios de análise; cálculo automático da guia de recolhimento; envio obrigatório pelo sistema previsto para o primeiro dia de março. Apresentação do gerente-geral Rafael (sobrenome incerto).",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, aprova",
+     "ts": "0:14:32",
+     "justificativa": "o processo totalmente eletrônico torna a análise mais rápida e ágil, com eficiência e eficácia, sem mudança de critérios",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:14:24",
+     "justificativa": "tema se arrastava há muitos anos na agência, objeto de críticas das operadoras e dos órgãos de controle",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:14:30",
+     "justificativa": "vai na linha correta de busca de mais eficiência e melhor entrega à sociedade",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:14:40",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Instrução normativa da DIPRO que altera as INs 49 e 53 (visita técnico-assistencial)",
+   "tema": [
+    "normas",
+    "monitoramento do risco assistencial",
+    "visita técnico-assistencial"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "aprovada por unanimidade",
+   "resumo_voto": "Retira a necessidade de divulgação prévia do plano periódico, que causava defasagem de até 15 meses para as primeiras ações, e permite priorizar visitas com os dados do monitoramento. Apresentação de Carla Soares, diretora-adjunta.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, aprova",
+     "ts": "0:16:50",
+     "justificativa": "item importante do monitoramento do risco assistencial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:16:42",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:16:46",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:16:58",
+   "processo": "",
+   "interessado": "CAPESESP (Caixa de Previdência e Assistência dos Servidores da Fundação Nacional de Saúde)",
+   "assunto": "Nota técnica sobre recurso da operadora contra o resultado do monitoramento da garantia de atendimento (suspensão de planos), 2º trimestre de 2017",
+   "tema": [
+    "recursos administrativos",
+    "garantia de atendimento",
+    "suspensão de comercialização"
+   ],
+   "relator": "Karla Coelho",
+   "resultado": "aprovada a nota técnica por unanimidade",
+   "resumo_voto": "A relatora explica que o monitoramento usa as reclamações recebidas e a fiscalização e resulta em suspensão de planos. O sentido da nota (provimento ou não do recurso) não foi dito.",
+   "votos": [
+    {
+     "diretor": "Karla Coelho",
+     "voto": "relatora, aprova a nota técnica",
+     "ts": "0:17:13",
+     "justificativa": "resultado do monitoramento baseado nas reclamações e na fiscalização",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora",
+     "ts": "0:17:45",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha a relatora",
+     "ts": "0:17:45",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:19:27",
+   "processo": "",
+   "interessado": "Operadoras e beneficiários de planos de saúde",
+   "assunto": "Apreciação da proposta de resolução normativa sobre mecanismos financeiros de regulação (coparticipação e franquia)",
+   "tema": [
+    "normas",
+    "coparticipação e franquia",
+    "mecanismos de regulação",
+    "isenções"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "apreciada; segue à Procuradoria, com ajustes de redação a fazer antes da aprovação",
+   "resumo_voto": "Limites mensal e anual de exposição financeira; percentual máximo reduzido de 40% para 30%; acordos ou convenções coletivas podem exceder limites em até 50%; vacância de 120 dias. Debate sobre não cobrar na internação por acidente pessoal ou complicação gestacional; o relator defendeu a previsibilidade, mas aceitou ajustar o texto conforme o colegiado. Apresentação do diretor-adjunto Daniel Pereira.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a norma e aceita ajustar a redação",
+     "ts": "0:34:12",
+     "justificativa": "mais variabilidade de produtos e concorrência, previsibilidade desde a contratação; não vê a cobrança como barreira de acesso, mas acolhe a orientação do colegiado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator, com sugestões",
+     "ts": "0:31:12",
+     "justificativa": "elogia a nova versão; questiona cobrança em internação por acidente pessoal, em que o beneficiário não decide, e sugere rever a lista de isenções (ex.: teste da orelhinha)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator, com sugestões",
+     "ts": "0:40:15",
+     "justificativa": "concorda com Leandro Fonseca: vedar a cobrança em urgência por acidente pessoal ou complicação gestacional (art. 35-C da Lei 9.656), pois não há risco moral; pede tratar o percentual na nota técnica de registro de produto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:58:33",
+   "processo": "",
+   "interessado": "Operadoras e beneficiários de planos de saúde",
+   "assunto": "Apreciação de minuta de súmula normativa que revoga a Súmula Normativa 7 (vedação a bonificação ou desconto por não utilização do plano)",
+   "tema": [
+    "normas",
+    "bonificação",
+    "súmula normativa"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "apreciada por unanimidade",
+   "resumo_voto": "A minuta apenas revoga a vedação, sem fixar requisitos para o bônus; regras mais precisas poderiam vir depois, com dados do mercado.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, propõe a revogação",
+     "ts": "1:00:54",
+     "justificativa": "operadoras devem ter liberdade para usar mecanismos positivos; sem dados do mercado, basta revogar a vedação por ora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "acompanha o relator, com ressalva",
+     "ts": "1:03:04",
+     "justificativa": "favorável à revogação, mas alerta para não estimular o não uso de procedimentos preventivos, como mamografia e colonoscopia",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "1:05:15",
+     "justificativa": "elogia a iniciativa na linha de uma desregulamentação inteligente",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:05:42",
+   "processo": "",
+   "interessado": "ANS (Secretaria-Geral)",
+   "assunto": "Uso de servidores temporários em processos sancionadores iniciados após a vigência da RN 388, inclusive em segunda instância",
+   "tema": [
+    "institucional",
+    "servidores temporários",
+    "processo sancionador"
+   ],
+   "relator": "não identificado (matéria da Secretaria-Geral)",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A Procuradoria não viu ilegalidade: lei e portaria do concurso não fixam marco temporal, e a escolha é juízo de conveniência e oportunidade.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "de acordo",
+     "ts": "1:07:39",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "de acordo",
+     "ts": "1:07:44",
+     "justificativa": "de acordo com o encaminhamento sugerido",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "de acordo",
+     "ts": "1:07:47",
+     "justificativa": "chamada nominalmente; resposta truncada na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:08:08",
+   "processo": "",
+   "interessado": "ANS (Secretaria-Geral)",
+   "assunto": "Apreciação de alteração de resolução regimental: quadro de cargos e atribuições dos Núcleos da ANS (anexos 1 e 8)",
+   "tema": [
+    "institucional",
+    "regimento interno",
+    "núcleos da ANS"
+   ],
+   "relator": "não identificado (matéria da Secretaria-Geral)",
+   "resultado": "apreciada, com opção pela segunda proposta de redação; segue à Procuradoria",
+   "resumo_voto": "Funde dois cargos em um e simplifica a atribuição de atividades aos núcleos por plano de trabalho aprovado pela Diretoria; a segunda proposta também retira a questão territorial. Aguarda ainda o retorno da diretora de Fiscalização.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "de acordo com a segunda proposta",
+     "ts": "1:13:21",
+     "justificativa": "a legenda deste trecho é confusa",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "de acordo com a segunda proposta",
+     "ts": "1:13:27",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "de acordo com a segunda proposta",
+     "ts": "1:13:27",
+     "justificativa": "voto individual não distinguível na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:13:38",
+   "processo": "",
+   "interessado": "Liderança Limpeza e Conservação",
+   "assunto": "Referendo da decisão da Presidência que prorrogou a vigência de contrato com a empresa",
+   "tema": [
+    "institucional",
+    "contratos administrativos",
+    "referendo"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Decisão tomada pela Presidência no período de férias, após a reunião de 15/12/2017. Itens 11 e 12 votados em conjunto.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, pede o referendo",
+     "ts": "1:14:15",
+     "justificativa": "decisão necessária em razão do período de férias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "referenda",
+     "ts": "1:14:28",
+     "justificativa": "de acordo com a decisão da Presidência",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "referenda",
+     "ts": "1:14:28",
+     "justificativa": "de acordo com a decisão da Presidência",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:13:38",
+   "processo": "",
+   "interessado": "Conservadora Rio Limpe (grafia incerta)",
+   "assunto": "Referendo da decisão da Presidência que prorrogou a vigência de contrato com a empresa",
+   "tema": [
+    "institucional",
+    "contratos administrativos",
+    "referendo"
+   ],
+   "relator": "Leandro Fonseca",
+   "resultado": "referendado por unanimidade",
+   "resumo_voto": "Decisão tomada pela Presidência no período de férias, após a reunião de 15/12/2017. Itens 11 e 12 votados em conjunto.",
+   "votos": [
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "relator, pede o referendo",
+     "ts": "1:14:15",
+     "justificativa": "decisão necessária em razão do período de férias",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "referenda",
+     "ts": "1:14:28",
+     "justificativa": "de acordo com a decisão da Presidência",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "referenda",
+     "ts": "1:14:28",
+     "justificativa": "de acordo com a decisão da Presidência",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "1:16:08",
+   "processo": "",
+   "interessado": "Diversas operadoras",
+   "assunto": "Bloco de 420 processos administrativos sancionadores",
+   "tema": [
+    "sanções",
+    "processo sancionador",
+    "votação em bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovados em bloco por unanimidade",
+   "resumo_voto": "Aprovação em bloco, sem leitura individual dos processos.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova em bloco",
+     "ts": "1:16:23",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Karla Coelho",
+     "voto": "aprova em bloco",
+     "ts": "1:16:23",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Leandro Fonseca",
+     "voto": "aprova em bloco",
+     "ts": "1:16:25",
+     "justificativa": "não detalhou fundamentos",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática sem separação de falantes: a autoria dos votos curtos (aprovado, de acordo) foi inferida pela ordem das falas e pelos chamados nominais; confiança média ou baixa.",
+  "O presidente não se identifica; Leandro Fonseca foi atribuído por data/ans/mandatos.json (presidente interino desde maio de 2017) e por ser chamado de doutor Leandro no debate do item 7.",
+  "Simone Freire tinha mandato na data, mas não é citada como presente; a ausência foi inferida da fala no item 10 sobre aguardar o retorno da diretora de fiscalização.",
+  "Item 2: fundamento da exclusão e nome de quem apresentou estão confusos na legenda; o relator não foi declarado.",
+  "Item 5: a legenda não diz se a nota técnica dá ou nega provimento ao recurso; CAPESESP foi inferida do nome por extenso.",
+  "Item 10: a escolha da segunda proposta foi inferida de trecho confuso (apreciado pela proposta do seu presidente).",
+  "Nomes de empresas, números de normas e a quantidade de 420 processos vêm da legenda e podem conter erro; números de processo não foram ditos."
+ ]
+}

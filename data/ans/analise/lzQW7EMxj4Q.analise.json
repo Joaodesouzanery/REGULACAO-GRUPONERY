@@ -1,0 +1,45 @@
+{
+ "meta": {"video_id": "lzQW7EMxj4Q", "fonte": "legenda automática do YouTube; falantes inferidos pela condução da mesa e pelas falas de passagem de palavra", "versao_esquema": 1},
+ "reuniao": {
+  "numero": "17ª Extraordinária",
+  "data": "2020-09-14",
+  "formato": "reunião transmitida",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": ["Rogério Scarabel", "Paulo Rebello", "Maurício Nunes", "Bruno Rodrigues", "Cesar Serra"],
+  "ausentes": [],
+  "observacoes": [
+   "Primeira reunião da Diretoria Colegiada com Cesar Serra como diretor substituto, após o término do mandato de Rodrigo Aguiar.",
+   "Pauta única: designação de Bruno Rodrigues e distribuição das diretorias entre titulares e substitutos; aprovada sem divergência.",
+   "O procurador-chefe (chamado de Daniel na legenda) confirmou, antes e depois da votação, a conformidade jurídica do procedimento."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:04:37",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Designação de Bruno Martins Rodrigues para responder por diretoria da ANS, após a convocação pela Portaria nº 322 (DOU de 14/09/2020), e distribuição das diretorias entre os diretores titulares e substitutos",
+   "tema": ["institucional", "composição da diretoria", "diretores substitutos / lista tríplice", "vacância", "Lei 13.848/2019 (Lei Geral das Agências)"],
+   "relator": "",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Fica definida a distribuição: Cesar Serra na DIDES, Maurício Nunes na DIFIS, Bruno Rodrigues na DIGES, Paulo Rebello na DIOPE e Rogério Scarabel na DIPRO. Contexto exposto pelo presidente: a lei limita a substituição a 180 dias contínuos e não trata do caso em que os demais integrantes da lista já ocupam outros cargos vagos; a Procuradoria orientou que a lei não vincula o diretor a uma diretoria específica, cabendo à colegiada distribuí-las. Segundo o procurador-chefe, o prazo de 180 dias corresponde ao cargo para o qual houve a designação (Bruno Rodrigues substituía Leandro Fonseca). Bruno Rodrigues retorna para novo período de 180 dias.",
+   "votos": [
+    {"diretor": "Cesar Serra", "voto": "apresenta a proposta e vota pela designação: Maurício Nunes na DIFIS, Bruno Rodrigues na DIGES e ele próprio na DIDES, sem alteração de Paulo Rebello (DIOPE) e Rogério Scarabel (DIPRO)", "ts": "0:11:37", "justificativa": "Dar estabilidade e continuidade aos trabalhos nas diretorias.", "confianca": "alta"},
+    {"diretor": "Maurício Nunes", "voto": "acompanha a proposta de Cesar Serra", "ts": "0:13:05", "justificativa": "Vota pela designação de Cesar Serra na DIDES e de Bruno Rodrigues na DIGES e pela manutenção dele próprio na DIFIS, de Paulo Rebello e de Rogério Scarabel nas respectivas diretorias.", "confianca": "alta"},
+    {"diretor": "Bruno Rodrigues", "voto": "acompanha a proposta de Cesar Serra", "ts": "0:14:16", "justificativa": "O principal objetivo da nova lei das agências, com a figura do diretor substituto, é manter a estabilidade; considera acertado que os diretores sigam nas suas diretorias e que Cesar Serra ocupe a vaga aberta.", "confianca": "alta"},
+    {"diretor": "Paulo Rebello", "voto": "acompanha a proposta de Cesar Serra", "ts": "0:16:13", "justificativa": "Acompanha no sentido da sua manutenção na DIOPE, Rogério Scarabel na DIPRO, Bruno Rodrigues na DIGES, Maurício Nunes na DIFIS e Cesar Serra na DIDES.", "confianca": "alta"},
+    {"diretor": "Rogério Scarabel", "voto": "acompanha a proposta apresentada e proclama o resultado", "ts": "0:16:36", "justificativa": "Acompanha a proposta e confirma com a Procuradoria a conformidade jurídica antes de proclamar o resultado.", "confianca": "alta"}
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "A legenda registra «14 de setembro de 2021» na abertura; adotada a data 2020-09-14 (título do vídeo), coerente com o término do mandato de Rodrigo Aguiar em 05/09/2020 e com o parecer de 2020 citado.",
+  "Não houve relator designado; Cesar Serra votou primeiro e a mesa tratou o voto dele como a proposta. O campo relator ficou vazio.",
+  "O cabeçalho do .md sugere Leandro Fonseca e Rodrigo Aguiar como falantes; ambos já tinham encerrado o mandato e são apenas citados.",
+  "Presidência atribuída a Rogério Scarabel: é chamado de «Doutor Rogério» na sessão e mandatos.json o indica como Diretor-Presidente Substituto na data.",
+  "Siglas das diretorias (DIDES, DIFIS, DIGES, DIOPE, DIPRO) saem deformadas na legenda; foram reconstruídas pelos nomes por extenso ditos por Bruno Rodrigues e Rogério Scarabel.",
+  "Número do parecer da Procuradoria mal captado na legenda (algo como 52/2020); não registrado no item. Nome do procurador-chefe captado só como «Daniel»."
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "video_id": "oGnldqbArpo",
+  "fonte": "legenda automática do YouTube; falantes inferidos pela chamada nominal de votos; ts de votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "529",
+  "data": "2020-06-25",
+  "formato": "videoconferência (gravada, sem transmissão ao vivo)",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Maurício Nunes",
+   "Bruno Rodrigues",
+   "Paulo Rebello",
+   "Rodrigo Aguiar"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 2 (0:03:09), informe da DIGES sem votação: Bruno Rodrigues apresenta o protocolo eletrônico da ANS, com início previsto para 13 de julho; Maurício Nunes pergunta sobre os apontamentos do despacho 55 da DIFIS e, ao fim (0:42:31), Bruno esclarece que eles se referem a outro processo, o da norma do processo eletrônico.",
+   "Item 3 (0:12:48), informe da DIDES sem votação: Rodrigo Aguiar e a gerente Celina apresentam dados preliminares da TISS do 1º trimestre de 2020, com queda da despesa assistencial, mais forte em odontologia.",
+   "No item 5, o procurador, chamado de Daniel, considera adequada a forma de cumprimento da decisão judicial (0:39:45) e informa que a ANS prepara recurso (0:40:11)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:31",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das minutas de ata da 528ª Reunião Ordinária e da 14ª Reunião Extraordinária da Diretoria Colegiada",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "",
+   "resultado": "aprovadas; ata da 528ª com ressalva isolada de Rodrigo Aguiar, que não se manifestou sobre a ata da 14ª extraordinária",
+   "resumo_voto": "Atas aprovadas na forma apresentada pela secretaria. Rodrigo Aguiar aprovou a da 528ª com ressalva à redação do item 7 (trecho sobre votos apresentados para ajustes), que os demais não acompanharam.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova na forma apresentada, sem acompanhar a ressalva",
+     "ts": "0:02:29",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova as duas atas na forma apresentada, sem acompanhar a ressalva",
+     "ts": "0:02:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova na forma apresentada",
+     "ts": "0:02:50",
+     "confianca": "media",
+     "justificativa": "vota com a proposta apresentada pela secretaria; trecho final da fala truncado na legenda"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova a ata da 528ª com ressalva; não se manifesta sobre a ata da 14ª extraordinária",
+     "ts": "0:01:30",
+     "confianca": "alta",
+     "justificativa": "estava de férias na 14ª extraordinária; na 528ª, entende que o trecho do item 7 sobre votos apresentados para ajustes é fundamentação, não encaminhamento do voto, e deveria ser retirado"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova as duas atas na forma apresentada, sem acompanhar a ressalva",
+     "ts": "0:02:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:28:40",
+   "processo": "",
+   "interessado": "Tribunal de Justiça do Estado do Rio Grande do Sul",
+   "assunto": "Primeiro termo aditivo ao acordo de cooperação com o TJRS, no âmbito do programa Parceiros da Cidadania: prorrogação por mais 36 meses",
+   "tema": [
+    "acordo de cooperação",
+    "Parceiros da Cidadania",
+    "institucional",
+    "Poder Judiciário"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Prorroga o acordo por mais 36 meses, sem transferência de recursos financeiros; o relator informa que já houve análise jurídica e que o processo está instruído.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova",
+     "ts": "0:29:20",
+     "confianca": "alta",
+     "justificativa": "prorrogação sem transferência de recursos, com análise jurídica feita e processo instruído"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:30:16",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, de acordo com o relator",
+     "ts": "0:30:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:31:02",
+     "confianca": "media",
+     "justificativa": "voto curto, com legenda truncada"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:31:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5.1",
+   "ts": "0:31:14",
+   "processo": "",
+   "interessado": "Associação de defesa dos usuários de planos de saúde (autora da ação civil pública; nome truncado na legenda)",
+   "assunto": "Extrapauta: incorporação extraordinária do exame sorológico de Covid-19 (pesquisa de anticorpos) ao Rol de Procedimentos (anexos I e II da RN 428/2017), com diretriz de utilização, em cumprimento de decisão judicial da 6ª Vara da Seção Judiciária de Pernambuco",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologia",
+    "Covid-19",
+    "cumprimento de decisão judicial",
+    "regulação normativa"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui a pesquisa de anticorpos no Rol, com cobertura obrigatória nas segmentações ambulatorial, hospitalar e referência, para paciente que apresente ou tenha apresentado síndrome gripal ou síndrome respiratória aguda grave. A decisão judicial determinou a inclusão; a ANS detalha a forma de cumprimento e informa que prepara recurso.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova",
+     "ts": "0:39:03",
+     "confianca": "media",
+     "justificativa": "trouxe a votação porque a decisão judicial não trata das particularidades regulatórias e dos impactos da inclusão"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:37:00",
+     "confianca": "alta",
+     "justificativa": "é cumprimento de decisão judicial: tem de cumprir, sem questionar"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova, conforme apresentado",
+     "ts": "0:38:37",
+     "confianca": "alta",
+     "justificativa": "é decisão judicial, e cabe à ANS apenas detalhar o cumprimento (adaptação da TUSS e diretriz de utilização)"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:38:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha o relator",
+     "ts": "0:38:49",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "ts": "0:34:23",
+   "processo": "",
+   "interessado": "ANS (operadoras e prestadores em geral)",
+   "assunto": "Extrapauta, voto complementar: inclusão do código do exame sorológico de Covid-19 na TUSS e flexibilização excepcional do prazo mínimo de três meses para implantação (RN 305, art. 27, como citado na sessão)",
+   "tema": [
+    "TISS/TUSS",
+    "Covid-19",
+    "cumprimento de decisão judicial",
+    "regulação normativa"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Inclui o código na TUSS para adoção imediata por operadoras e prestadores, afastando neste caso o prazo de três meses, em razão da decisão judicial e da pandemia.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:38:58",
+     "confianca": "alta",
+     "justificativa": "a codificação e o afastamento do prazo são necessários para monitorar o procedimento e atender adequadamente à determinação judicial"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:37:13",
+     "confianca": "alta",
+     "justificativa": "de acordo com a flexibilização da regra quanto à codificação"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:38:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:38:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha o relator",
+     "ts": "0:39:08",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:41:19",
+   "processo": "",
+   "interessado": "Diversas operadoras (não nomeadas na sessão)",
+   "assunto": "Bloco: 148 processos sancionadores, 48 de ressarcimento ao SUS, 2 de parcelamento de ressarcimento ao SUS e 4 de taxa de saúde suplementar",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "parcelamento",
+    "taxa de saúde suplementar",
+    "julgamento em bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos individuais",
+   "resumo_voto": "Votação em bloco, sem leitura dos processos nem indicação de relatores; cada diretor aprovou os processos em que não está impedido.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova, exceto aqueles em que está impedido",
+     "ts": "0:41:42",
+     "confianca": "alta",
+     "justificativa": "exclui da aprovação os processos em que está impedido"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova, exceto aqueles em que está impedido",
+     "ts": "0:41:50",
+     "confianca": "media",
+     "justificativa": "exclui da aprovação os processos em que está impedido"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto aqueles em que proferiu decisão em instância anterior",
+     "ts": "0:41:58",
+     "confianca": "alta",
+     "justificativa": "ressalva os processos em que proferiu decisão em primeira ou segunda instância"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, exceto aqueles em que proferiu decisão de primeira instância ou relatou em segunda",
+     "ts": "0:42:08",
+     "confianca": "media",
+     "justificativa": "ressalva os processos em que atuou em instância anterior; final da fala truncado na legenda"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, exceto aqueles em que está impedido",
+     "ts": "0:42:14",
+     "confianca": "media",
+     "justificativa": "exclui da aprovação os processos em que está impedido"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente da sessão não é nomeado na abertura; atribuído a Rogério Scarabel por data/ans/mandatos.json e por ser chamado de Rogério (0:34:27 e 0:40:11). Por isso seus votos têm confiança média.",
+  "Os diretores são chamados pelo primeiro nome; os sobrenomes foram inferidos dos mandatos vigentes em 25/06/2020.",
+  "Números de processo não são lidos na sessão; o relator das atas e os do bloco não são indicados.",
+  "A abertura menciona a data da 528ª como nove de julho de 2020, incompatível com a data desta reunião (25/06/2020): provável erro de fala ou de legenda.",
+  "No item 5, o nome da associação autora, o do exame, os marcadores de anticorpos e o número da RN 428/2017 no anexo II estão truncados na legenda; a leitura foi feita pelo contexto. O item foi dividido em 5.1 e 5.2 porque houve dois votos com relatores distintos, embora a votação tenha sido conjunta.",
+  "No item 5, a relatoria da incorporação foi atribuída a Rogério Scarabel porque a matéria é da DIPRO, sua diretoria, e ele a assume (0:39:00); a apresentação foi do servidor chamado de Teófilo.",
+  "No bloco, a sessão não identifica processos, empresas, valores nem impedimentos de cada diretor; os quantitativos vêm da legenda automática.",
+  "Legenda automática: siglas e números podem conter erros, e votos curtos têm minuto aproximado."
+ ]
+}

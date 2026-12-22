@@ -1,0 +1,43 @@
+{
+  "meta": {"video_id": "M-a_EMcBEA8", "fonte": "legenda automática do YouTube; falantes inferidos pelo encadeamento das falas; ts = tempo do vídeo (sessão começa ~0:07:44)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "14ª Extraordinária", "data": "2022-06-23", "formato": "extraordinária, com participação por vídeo (Maurício Nunes fala em «tirar a imagem» para a conexão não travar)",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Alexandre Fioranelli", "Eliane Medeiros", "Maurício Nunes", "Jorge Aquino"],
+    "ausentes": [],
+    "observacoes": [
+      "Reunião de item único, sobre cobertura de técnicas, métodos e abordagens para transtorno do espectro autista e demais transtornos globais do desenvolvimento (CID-10 F84).",
+      "Na abertura, o Diretor-Presidente defende a prerrogativa da ANS de definir as coberturas obrigatórias, afirma que o caráter exemplificativo do rol tenderia a elevar os preços e agradece o diálogo com a Câmara dos Deputados e o Senado.",
+      "No encerramento, a partir de 0:38:16, há agradecimento à equipe do grupo de trabalho, com menção a Carla Soares (então servidora da equipe técnica, não diretora)."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:13:54",
+      "processo": "não informado (Nota Técnica nº 9/2022 do grupo de trabalho, diretoria DIPRO)",
+      "interessado": "ANS / DIPRO (operadoras de planos de saúde e beneficiários com CID-10 F84)",
+      "assunto": "Nota técnica do grupo de trabalho sobre terapias com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas; comunicado e ofício-circular às operadoras; e proposta de resolução normativa que altera a RN 465/2021 (art. 6º) para assegurar cobertura das técnicas, métodos e abordagens indicados pelo profissional assistente a beneficiários com transtorno do espectro autista e outros transtornos globais do desenvolvimento",
+      "tema": ["rol de procedimentos", "cobertura assistencial", "transtorno do espectro autista", "regulação normativa", "dispensa de AIR", "participação social"],
+      "relator": "Alexandre Fioranelli",
+      "resultado": "aprovado por unanimidade (cinco votos convergentes; sem proclamação formal captada)",
+      "resumo_voto": "Aprova a Nota Técnica nº 9/2022; publicação de comunicado no sítio da ANS de que as operadoras que já atendem beneficiários com CID-10 F84 em determinada técnica, método ou abordagem, por decisão judicial, liberalidade ou outra hipótese, não podem suspender o tratamento, sob pena de configurar negativa de cobertura; ofício-circular com o mesmo teor; inclusão do comunicado como ponto de pauta na próxima Câmara de Saúde Suplementar; dispensa de AIR (art. 4º do Decreto 10.411/2020), por baixo impacto; participação social diferida; e aprovação da resolução normativa que altera a RN 465/2021. O relator sustenta que o rol, em regra, não define a técnica a ser empregada, escolha que cabe ao profissional assistente.",
+      "votos": [
+        {"diretor": "Alexandre Fioranelli", "voto": "relator, aprova", "ts": "0:28:22", "justificativa": "escolha da técnica é prerrogativa do profissional assistente; igualdade entre todos os beneficiários com CID-10 F84; suspender tratamento já concedido configura negativa de cobertura; norma de baixo impacto, por explicitar entendimento técnico da ANS", "tom": "técnico", "confianca": "alta"},
+        {"diretor": "Eliane Medeiros", "voto": "acompanha o relator", "ts": "0:30:56", "justificativa": "ressalta a dedicação do relator e da equipe, a abrangência a todos os transtornos e a conquista das famílias; ANS aberta ao diálogo com todos os atores do setor", "tom": "elogioso", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:34:00", "justificativa": "destaca o diálogo com o Parlamento, o caráter técnico da agência e o foco em avaliação de tecnologia em saúde e no interesse público", "confianca": "alta"},
+        {"diretor": "Jorge Aquino", "voto": "acompanha o relator", "ts": "0:34:49", "justificativa": "referenda as palavras de Eliane Medeiros; regular o setor é desafio permanente para todos os envolvidos", "confianca": "alta"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha integralmente o relator", "ts": "0:36:08", "justificativa": "visão mais ampla de técnicas, abordagens e metodologias para o espectro autista e os transtornos globais; ganho efetivo para a sociedade, com assistência de qualidade, em tempo oportuno e de forma sustentável", "tom": "elogioso", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática com muitos erros em nomes, números de normas e datas; a referência a outra nota técnica (nº 1/2022) e a alguns dispositivos legais está truncada no dispositivo do voto.",
+    "Paulo Rebello não é anunciado ao votar: a atribuição decorre de presidir a sessão e votar por último, de Eliane Medeiros citá-lo como presidente e de mandatos.json (Diretor-Presidente desde 12/07/2021). Confiança média.",
+    "A legenda não capta proclamação do resultado; a unanimidade foi deduzida dos cinco votos convergentes.",
+    "O nome da diretora aparece como «Adriana» na abertura, erro provável da legenda para Eliane, chamada corretamente depois.",
+    "O número do processo não é dito, e o número da resolução normativa aprovada não é citado na sessão.",
+    "O prazo de 180 dias citado na fundamentação (monitoramento e estudos do grupo de trabalho) está em trecho truncado e não foi incluído no resumo.",
+    "O agradecimento final à equipe técnica (0:38:16) não tem falante identificado com segurança."
+  ]
+}

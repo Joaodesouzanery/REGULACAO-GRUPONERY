@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "video_id": "PZDMTRPSO9I",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:08:05); ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "571",
+  "data": "2022-04-25",
+  "formato": "reunião ordinária transmitida por videoconferência",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Eliane Medeiros",
+   "Maurício Nunes"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão às 14h; na abertura foi informado o falecimento de um servidor da agência.",
+   "Só três diretores se manifestam ou são chamados a votar.",
+   "Paulo Rebello se apresenta no item 9 como diretor interino da área de normas e habilitação das operadoras."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:08:45",
+   "processo": "",
+   "interessado": "ANS (institucional)",
+   "assunto": "Aprovação das minutas de ata da 7ª reunião extraordinária (30/03/2022) e da reunião ordinária anterior da Diretoria Colegiada (abril de 2022)",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado",
+   "resumo_voto": "Atas aprovadas sem observação registrada.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:09:07",
+     "justificativa": "sem observação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova, sem observação",
+     "ts": "0:09:01",
+     "justificativa": "trecho truncado na legenda, compatível com «sem observação»",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:09:07",
+     "justificativa": "«também», segundo a legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:09:13",
+   "processo": "",
+   "interessado": "Procuradoria Federal junto à ANS",
+   "assunto": "Informe sobre a consolidação dos atos normativos da Procuradoria Federal junto à ANS (revisão do estoque regulatório)",
+   "tema": [
+    "normas",
+    "revisão do estoque regulatório",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "informe, sem deliberação captada",
+   "resumo_voto": "O procurador-geral explicou que se trata de atualização e adaptação às normas em vigor: envio eletrônico de processos, competência para analisar instrumentos de negociação (TAC e termos de compromisso) alinhada ao regimento interno e exclusão de normas desnecessárias, sem alteração substancial de conteúdo.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:13:48",
+   "processo": "",
+   "interessado": "DIPRO",
+   "assunto": "Apreciação da proposta de resolução normativa que regulamenta a notificação por inadimplência do beneficiário (relatório da Consulta Pública 88/2021)",
+   "tema": [
+    "normas",
+    "notificação por inadimplência",
+    "consulta pública",
+    "agenda regulatória",
+    "contratos de planos de saúde"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "apreciado; relatório da consulta pública aprovado e minuta segue para a Procuradoria, com apontamentos das áreas a enviar",
+   "resumo_voto": "Tema da agenda regulatória 2019/2021, prorrogada até 2022. A área técnica informou 577 contribuições: 149 acatadas, 36 acatadas parcialmente e 392 não acatadas. A minuta admite meios eletrônicos (e-mail certificado, SMS, aplicativo de mensagens, ligação gravada), carta, preposto e edital; exige comprovação da ciência, garante ao menos 10 dias ininterruptos para pagar, veda rescisão durante internação e prevê vigência em 90 dias. O relator acolheu as notas técnicas 63 e 64 e ressalvou que é preciso aguardar os apontamentos das diretorias de gestão e de fiscalização. Depois da Procuradoria, a minuta volta para aprovação final.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova o relatório da consulta pública e dá a proposta por apreciada",
+     "ts": "0:48:26",
+     "justificativa": "acolhe integralmente as notas técnicas 63 e 64; aguarda as manifestações das diretorias de gestão e de fiscalização",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado",
+     "ts": "0:49:15",
+     "justificativa": "fala truncada, com menção a atender as considerações",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "dá por apreciada, com considerações da fiscalização a encaminhar",
+     "ts": "0:49:29",
+     "justificativa": "vai encaminhar as considerações da fiscalização",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:49:42",
+   "processo": "",
+   "interessado": "Comissão de Ética da ANS",
+   "assunto": "Apreciação do relatório de atividades 2021 e do plano de trabalho 2022 da Comissão de Ética da ANS",
+   "tema": [
+    "institucional",
+    "ética"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "apreciado",
+   "resumo_voto": "A apresentadora relatou que as ações planejadas foram quase todas executadas em 2021 e que o plano de 2022 tem 48 ações, 39 delas de educação para a ética, com foco em aferição de conhecimento, riscos de desvio ético e indicadores de gestão.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "dá por apreciados o relatório e o plano",
+     "ts": "1:02:33",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado",
+     "ts": "1:02:42",
+     "justificativa": "só se ouve um «também», sem autor identificável",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "1:02:42",
+     "justificativa": "só se ouve um «também», sem autor identificável",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:02:53",
+   "processo": "",
+   "interessado": "Ouvidoria da ANS",
+   "assunto": "Apreciação do relatório de gestão da Ouvidoria de 2021",
+   "tema": [
+    "institucional",
+    "ouvidoria"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "apreciado",
+   "resumo_voto": "A Ouvidoria informou queda de 8,4% nas manifestações em relação a 2020, tempo médio de resposta reduzido de 5,3 para 4,7 dias, primeiras consultas ao conselho de usuários e resposta de 90,5% das operadoras com ouvidoria cadastrada ao relatório das ouvidorias.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "dá por apreciado",
+     "ts": "1:16:37",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado",
+     "ts": "1:16:39",
+     "justificativa": "é chamada a se manifestar, mas a resposta sai ininteligível",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "1:16:44",
+     "justificativa": "manifestação ininteligível na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:16:51",
+   "processo": "",
+   "interessado": "Ouvidoria da ANS",
+   "assunto": "Plano de trabalho da Ouvidoria para 2022",
+   "tema": [
+    "institucional",
+    "ouvidoria"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "apresentado; manifestação dos diretores não captada",
+   "resumo_voto": "Prevê qualidade e linguagem simples nas respostas, relatórios trimestrais, novas consultas ao conselho de usuários, avaliação de serviços digitais, revisão da gestão de riscos e revisão da resolução administrativa 65 e da RN 323.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "1:24:06",
+     "justificativa": "a legenda passa direto ao item seguinte",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "não captado",
+     "ts": "1:24:06",
+     "justificativa": "a legenda passa direto ao item seguinte",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "1:24:06",
+     "justificativa": "a legenda passa direto ao item seguinte",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "1:24:06",
+   "processo": "",
+   "interessado": "ANS (Gerência de Planejamento)",
+   "assunto": "Aprovação do Relatório Anual de Gestão e de Atividades da ANS, exercício 2021",
+   "tema": [
+    "institucional",
+    "prestação de contas",
+    "TCU"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Relatório único, em formato de relato integrado, que atende ao TCU e à Lei 13.848/2019. A área técnica informou que incorporará as contribuições da Diretoria de Fiscalização, sobretudo de formatação.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "1:29:37",
+     "justificativa": "agradece a todos que contribuíram para o trabalho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova",
+     "ts": "1:29:49",
+     "justificativa": "parabeniza a equipe (legenda grafa «Doutora Helena»)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "1:29:56",
+     "justificativa": "elogia o trabalho; voto sem nome do votante na legenda",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "1:30:05",
+   "processo": "",
+   "interessado": "Central de Serviços de Registro e Depósito aos Mercados Financeiro e de Capitais S.A.",
+   "assunto": "Minuta de acordo de cooperação técnica e plano de trabalho entre a ANS e a central depositária para custódia de ativos garantidores das operadoras",
+   "tema": [
+    "ativos garantidores",
+    "regulação prudencial",
+    "acordo de cooperação técnica"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "O acordo detalha o envio diário de informações e o bloqueio e desbloqueio de ativos. A área técnica o descreveu como nova opção de custódia de títulos privados, ao lado da B3, e disse que os ajustes pontuais da Procuradoria foram atendidos.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "1:33:17",
+     "justificativa": "aprova a minuta do acordo e o plano de trabalho",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "favorável",
+     "ts": "1:33:26",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "1:33:34",
+     "justificativa": "voto sem nome do votante na legenda",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:33:40",
+   "processo": "",
+   "interessado": "DIOPE",
+   "assunto": "Propostas de consolidação dos atos normativos de competência da Diretoria de Normas e Habilitação das Operadoras (DIOPE)",
+   "tema": [
+    "normas",
+    "revisão do estoque regulatório",
+    "regulação prudencial",
+    "autorização de funcionamento de operadoras"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado em parte: normas listadas aprovadas; as demais e a RDC 39 retiradas para ajustes",
+   "resumo_voto": "A área técnica informou redução de 68 para 34 atos, sem mudança prática. O relator aprovou a consolidação das normas que enumerou e retirou de pauta as que receberam apontamentos das diretorias de fiscalização e de normas de produtos, além da RDC 39, para análise posterior.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova as normas enumeradas e retira de pauta as que têm ressalvas",
+     "ts": "1:43:29",
+     "justificativa": "ressalvas pontuais da fiscalização e da área de produtos serão analisadas depois; atua como diretor interino da DIOPE",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "de acordo com a forma apresentada pelo relator",
+     "ts": "1:45:33",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "1:45:48",
+     "justificativa": "só se identifica um «de acordo», atribuído a Eliane Medeiros, chamada antes",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:45:51",
+   "processo": "",
+   "interessado": "DIGES",
+   "assunto": "Consolidação dos atos normativos da Diretoria de Gestão (processo eletrônico, parcelamento de débitos, cobrança de créditos de baixo valor, normas de pessoal)",
+   "tema": [
+    "normas",
+    "revisão do estoque regulatório",
+    "institucional"
+   ],
+   "relator": "Eliane Medeiros",
+   "resultado": "aprovado (inferido da legenda, muito falha neste trecho)",
+   "resumo_voto": "A apresentadora descreveu ajustes de redação e terminologia, incorporação de orientações do órgão central de pessoal e manutenção das normas de licitações e contratos até haver maturidade sobre a nova lei.",
+   "votos": [
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "relatora, aprova",
+     "ts": "1:54:06",
+     "justificativa": "fala em nome da diretoria de gestão; atribuição inferida",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "não captado",
+     "ts": "1:54:24",
+     "justificativa": "ouve-se observação sobre a redação das normas (destaque de palavras), sem voto claro e sem autor nomeado",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, «da mesma forma»",
+     "ts": "1:54:48",
+     "justificativa": "parabeniza pela apresentação; atribuído a quem conduz a sessão",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:54:57",
+   "processo": "33910.040…92/2019-10 (número incompleto na legenda)",
+   "interessado": "Proativa Assessoria (nome aproximado, Eireli)",
+   "assunto": "Declaração de cumprimento de termo de compromisso de ajustamento de conduta (TAC) por operação de plano de saúde sem autorização da ANS (art. 18 da RN 124/2006)",
+   "tema": [
+    "TAC",
+    "fiscalização e sanções",
+    "operação sem autorização"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A empresa optou por sair do mercado. A área técnica pediu esclarecimentos sobre três cláusulas (sexta a oitava) e, após nota técnica 56, considerou regulares as explicações.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova a declaração de cumprimento",
+     "ts": "1:57:04",
+     "justificativa": "cumprimento verificado pela área técnica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "acompanha o voto, pela declaração de cumprimento",
+     "ts": "1:57:47",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator",
+     "ts": "1:57:53",
+     "justificativa": "vota nos mesmos termos, conforme trecho truncado",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:57:58",
+   "processo": "",
+   "interessado": "Operadora de planos odontológicos (nome incerto na legenda)",
+   "assunto": "Celebração de termo de compromisso de ajustamento de conduta (TAC) com operadora odontológica por falha no envio de informações do padrão TISS (art. 35 da RN 124/2006)",
+   "tema": [
+    "TAC",
+    "fiscalização e sanções",
+    "padrão TISS",
+    "planos odontológicos"
+   ],
+   "relator": "Maurício Nunes",
+   "resultado": "aprovado",
+   "resumo_voto": "Um processo sancionador envolvido. A operadora aceitou a minuta padrão; a Procuradoria opinou pela aprovação com ressalvas, integralmente atendidas segundo a área técnica.",
+   "votos": [
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "relator, aprova a celebração",
+     "ts": "1:59:12",
+     "justificativa": "ressalvas da Procuradoria atendidas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Eliane Medeiros",
+     "voto": "aprova a proposta",
+     "ts": "1:59:54",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "não captado",
+     "ts": "2:00:10",
+     "justificativa": "a legenda passa ao encerramento sem voto próprio",
+     "confianca": "baixa"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "9 (parte)",
+   "assunto": "Normas da DIOPE com apontamentos das diretorias de fiscalização e de normas de produtos, incluída a RDC 39",
+   "motivo": "Retiradas pelo relator para ajustes e nova apreciação",
+   "ts": "1:43:58"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: nomes, siglas e números podem estar errados. A numeração dos itens segue a ordem da pauta; só o item 9 é anunciado com clareza.",
+  "Paulo Rebello é chamado de «diretor Paulo» e «Presidente»; a identificação foi completada por mandatos.json. Votos sem nome na legenda foram atribuídos pela ordem de fala, com confiança media ou baixa.",
+  "Votos não ouvidos com clareza ficaram como «não captado»; não se presumiu unanimidade nos itens 3, 4, 5, 6, 9, 10 e 12.",
+  "Alexandre Fioranelli e Jorge Aquino constam em mandatos.json com início em 25/04/2022, dia da reunião, mas não são citados nem votam; não foram listados como presentes nem ausentes.",
+  "Na legenda, Maurício Nunes relata os itens da fiscalização e Eliane Medeiros parece responder pela gestão, o que difere dos cargos em mandatos.json (Eliane na DIFIS, Maurício na DIDES). A relatoria do item 10 é inferência baseada nisso.",
+  "Relatoria dos itens 1 e 3 a 8 atribuída a Paulo Rebello por ele apresentar o item e votar primeiro; nem sempre a palavra relator é dita.",
+  "Item 9: normas enumeradas segundo a legenda, sem conferência: IN DIOPE 34 e 55; RN 400, 203, 430, 443, 467, 311, 392, 306, 307, 300, 451, 117 e 431; súmula 1; outras ilegíveis.",
+  "Item 11: número do processo incompleto e nome da empresa aproximado. Item 12: a legenda grafa a operadora como «do IB Odontologia» e «sk2p Odontologia»; o processo sai ilegível.",
+  "Item 1: o número e a data da reunião ordinária anterior saem truncados na legenda («574 de Abril»)."
+ ]
+}

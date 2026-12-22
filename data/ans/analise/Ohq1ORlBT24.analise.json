@@ -1,0 +1,41 @@
+{
+  "meta": {"video_id": "Ohq1ORlBT24", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (fala começa em 0:01:43)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "5ª Extraordinária", "data": "2022-03-22", "formato": "presencial, com transmissão",
+    "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+    "diretores_presentes": ["Paulo Rebello", "Maurício Nunes", "Eliane Medeiros"],
+    "ausentes": [],
+    "observacoes": [
+      "Primeira reunião com Eliane Medeiros e com Maurício Nunes como titular; a sessão é, na maior parte, de boas-vindas.",
+      "Na abertura, o presidente informa que atas de reuniões anteriores de 2022, inclusive a da 4ª extraordinária, já estavam aprovadas e assinadas, em razão do término do mandato dos diretores substitutos; não houve votação de ata na sessão.",
+      "O presidente diz que ainda faltam dois diretores, com nomes a serem sabatinados.",
+      "O procurador Daniel Tostes é citado como presente."
+    ]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:02:45",
+      "processo": "", "interessado": "ANS (Diretoria Colegiada)",
+      "assunto": "Designação dos três diretores para as diretorias da ANS, até a chegada de outros dois: Eliane Medeiros na Diretoria de Gestão; Paulo Rebello nas diretorias de Normas e Habilitação dos Produtos e das Operadoras; Maurício Nunes na sua diretoria (DIDES, por inferência), acumulando a Fiscalização",
+      "tema": ["institucional", "composição da diretoria", "designação de diretores"],
+      "relator": "Paulo Rebello",
+      "resultado": "aprovado (2 votos favoráveis captados de 3; proclamação do resultado não captada)",
+      "resumo_voto": "O presidente propõe a distribuição das diretorias, definida em reunião prévia entre os três diretores. Cada um fica com a sua diretoria em definitivo e as demais são acumuladas porque ainda faltam dois diretores.",
+      "votos": [
+        {"diretor": "Paulo Rebello", "voto": "relator, propõe a designação", "ts": "0:04:32", "justificativa": "com apenas três diretores, é preciso acumular diretorias até a chegada dos outros dois", "confianca": "media"},
+        {"diretor": "Eliane Medeiros", "voto": "não captado", "ts": "0:06:23", "justificativa": "fala de agradecimento e apresentação; a legenda não traz manifestação expressa sobre a proposta", "confianca": "baixa"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha a proposta do presidente", "ts": "0:11:47", "justificativa": "dá boas-vindas a Eliane Medeiros e diz acompanhar a proposta, sem outro fundamento captado", "confianca": "alta"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Legenda automática muito ruim; nomes das diretorias reconstruídos pelo contexto. A diretoria própria de Maurício Nunes aparece como «no PC thoreau»/«no colo e distrair»: DIDES é inferência apoiada em data/ans/mandatos.json.",
+    "Na distribuição, o presidente não diz o próprio nome de forma legível («e o permanecer entre a diretoria...»): a atribuição das diretorias de produtos e de operadoras a Paulo Rebello é inferência.",
+    "data/ans/mandatos.json registra Eliane Medeiros na DIFIS desde 15/03/2022, mas na fala ela é designada para a Diretoria de Gestão e a fiscalização fica com Maurício Nunes; conferir na ata.",
+    "Presidente da sessão identificado por mandatos.json e pelas falas dos colegas («nosso Presidente o Dr Paulo Ribeiro», isto é, Rebello); confiança média.",
+    "Voto de Eliane Medeiros não captado; não foi presumido, e por isso a unanimidade não está confirmada.",
+    "Entre 0:11:59 e 0:12:24 a legenda quase não tem texto: a proclamação do resultado pode estar nesse trecho.",
+    "Data da reunião tomada do cabeçalho (data de publicação do vídeo); a legenda não traz a data falada."
+  ]
+}

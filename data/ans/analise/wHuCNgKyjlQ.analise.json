@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "video_id": "wHuCNgKyjlQ",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:10:50)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "555",
+  "data": "2021-08-11",
+  "formato": "não informado na legenda; transmitida pelo YouTube",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Rogério Scarabel",
+   "Bruno Rodrigues",
+   "Cesar Serra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Sessão curta (cerca de 5 minutos): ata da 554ª reunião, bloco de 201 processos administrativos e um informe sobre processo com pedido de vista.",
+   "Os diretores cumprimentaram os advogados da agência pelo Dia do Advogado (11 de agosto); Rogério Scarabel citou o procurador Daniel Tostes.",
+   "Maurício Nunes, diretor substituto na data segundo mandatos.json, não é citado nem chamado a votar na legenda."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:11:10",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da ata da 554ª Reunião Ordinária de Diretoria Colegiada",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "",
+   "resultado": "aprovado por unanimidade dos votantes",
+   "resumo_voto": "Ata da reunião anterior aprovada sem observações.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:12:40",
+     "justificativa": "sem observações; saudou antes os advogados da agência",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:13:32",
+     "justificativa": "sem observações quanto à ata",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "aprova",
+     "ts": "0:13:46",
+     "justificativa": "sem justificativa adicional",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:14:31",
+     "justificativa": "manifestou-se sobre a ata só depois da votação do bloco de processos",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:50",
+   "processo": "bloco de 201 processos administrativos (números não lidos)",
+   "interessado": "diversos (não nomeados)",
+   "assunto": "Votação em bloco de 201 processos administrativos: 95 sancionadores, 102 de ressarcimento ao SUS, 3 de doença ou lesão preexistente e 1 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "doença ou lesão preexistente",
+    "parcelamento de ressarcimento ao SUS",
+    "votação em bloco"
+   ],
+   "relator": "",
+   "resultado": "aprovado, com ressalva de cada diretor quanto aos processos em que esteja impedido",
+   "resumo_voto": "Bloco aprovado sem leitura de votos individuais nem indicação de relatores; todos os votantes ressalvaram os próprios impedimentos.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova, com ressalva de impedimentos",
+     "ts": "0:14:13",
+     "justificativa": "ressalva os processos em que tenha algum impedimento (não especificados)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova, com ressalva de impedimentos",
+     "ts": "0:14:20",
+     "justificativa": "ressalva os processos em que tenha algum impedimento (não especificados)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "aprova, com ressalva de impedimentos",
+     "ts": "0:14:27",
+     "justificativa": "ressalva os processos em que tenha algum impedimento (não especificados)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, com ressalva de impedimentos",
+     "ts": "0:14:37",
+     "justificativa": "ressalva os processos em que tenha algum impedimento (não especificados)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:14:49",
+   "processo": "não identificado com segurança (legenda: «33 910 01 312/2001 2066»)",
+   "interessado": "não informado",
+   "assunto": "Informe sobre processo com pedido de vista de Bruno Rodrigues na reunião anterior: a vista será transformada em pedido de diligência",
+   "tema": [
+    "pedido de vista",
+    "diligência",
+    "institucional"
+   ],
+   "relator": "não identificado",
+   "resultado": "sem deliberação: informada a conversão do pedido de vista em pedido de diligência",
+   "resumo_voto": "Bruno Rodrigues antecipou que o pedido de vista será convertido em diligência, por necessidade de esclarecimentos surgida na área técnica; o presidente mandou fazer as anotações.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "informa conversão do pedido de vista em pedido de diligência",
+     "ts": "0:14:49",
+     "justificativa": "transparência e previsibilidade; a área técnica apontou necessidade de esclarecimento envolvendo a procuradoria e a diretoria relatora",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática, sem identificação de falantes; nomes e números podem conter erros.",
+  "Presidente da sessão: a legenda traz só «Paulo» na saudação de Rogério Scarabel; atribuído a Paulo Rebello, Diretor-Presidente desde 12/07/2021 segundo mandatos.json; votos com confiança média.",
+  "Bloco de 201 processos: números, interessados, relatores, mérito e impedimentos de cada diretor não foram lidos na sessão.",
+  "Número do processo do item 3 truncado na legenda; interessado, assunto de mérito e diretoria relatora não foram ditos de forma clara. Os demais diretores não votaram nesse item.",
+  "Maurício Nunes era diretor substituto na data, mas a legenda não registra presença, ausência nem voto dele: voto não captado, sem presunção."
+ ]
+}

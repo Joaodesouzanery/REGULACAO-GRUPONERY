@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "video_id": "DMyJzy_0rwY",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:05:47)",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "569",
+  "data": "2022-03-15",
+  "formato": "não informado na sessão",
+  "presidente_da_sessao": "Paulo Rebello (Diretor-Presidente; inferido por mandatos.json)",
+  "diretores_presentes": [
+   "Paulo Rebello",
+   "Bruno Rodrigues",
+   "Maurício Nunes",
+   "Cesar Serra"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Reunião ordinária das 14 horas, com cerca de 3 minutos de sessão; pauta votada em bloco.",
+   "O presidente explica que a reunião foi marcada porque houve erro no cálculo do término do mandato dos diretores substitutos, que se encerraria no próprio dia 15/03/2022; a última reunião com todos seria a de 11/03/2022.",
+   "Agradecimentos e despedidas já haviam sido feitos em 11/03/2022."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:06:45",
+   "processo": "",
+   "interessado": "ANS (Diretoria Colegiada)",
+   "assunto": "Aprovação da minuta da ata da 3ª reunião extraordinária da Diretoria Colegiada, de 11/03/2022",
+   "tema": [
+    "institucional",
+    "ata"
+   ],
+   "relator": "",
+   "resultado": "aprovado",
+   "resumo_voto": "Ata colocada em votação; aprovada sem alteração registrada na legenda.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova",
+     "ts": "0:07:03",
+     "justificativa": "por mim aprovado (consultado sobre alterações na ata)",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova",
+     "ts": "0:07:09",
+     "justificativa": "",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "não captado",
+     "ts": "0:07:11",
+     "justificativa": "chamado a votar; a legenda não separa a resposta dele da fala do presidente",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:07:13",
+     "justificativa": "aprova também da sua parte",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:07:16",
+   "processo": "",
+   "interessado": "diversos (não nomeados na sessão)",
+   "assunto": "Julgamento em bloco de processos administrativos: sancionadores (131 pautados, menos 86 excluídos), 205 de ressarcimento ao SUS e 8 de parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "processo administrativo sancionador",
+    "ressarcimento ao SUS",
+    "parcelamento de ressarcimento ao SUS",
+    "recursos administrativos"
+   ],
+   "relator": "",
+   "resultado": "aprovado em bloco, ressalvados os impedimentos de cada diretor",
+   "resumo_voto": "Dos 344 processos pautados, o presidente excluiu 86 sancionadores por impedimento e falta de quórum. Os demais foram aprovados em bloco; cada diretor aprovou apenas aqueles em que não tem impedimento. Não houve leitura de voto nem indicação de relator por processo.",
+   "votos": [
+    {
+     "diretor": "Bruno Rodrigues",
+     "voto": "aprova, exceto nos processos em que tem impedimento",
+     "ts": "0:08:13",
+     "justificativa": "ressalva impedimento legal ou decisão por ele proferida em primeira instância",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Maurício Nunes",
+     "voto": "aprova, exceto nos processos em que tem impedimento",
+     "ts": "0:08:23",
+     "justificativa": "aprova todos em que não tenha qualquer tipo de impedimento",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Cesar Serra",
+     "voto": "aprova, exceto nos processos em que tem impedimento",
+     "ts": "0:08:30",
+     "justificativa": "legenda truncada; ressalva qualquer tipo de impedimento de sua parte",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto nos processos em que tem impedimento",
+     "ts": "0:08:34",
+     "justificativa": "aprova todos em que não tenha qualquer tipo de impedimento",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:07:31",
+   "processo": "",
+   "interessado": "diversos (não nomeados na sessão)",
+   "assunto": "Exclusão de pauta de 86 processos sancionadores por impedimento de diretores e falta de quórum",
+   "tema": [
+    "fiscalização e sanções",
+    "processo administrativo sancionador",
+    "impedimento e quórum"
+   ],
+   "relator": "",
+   "resultado": "retirado de pauta",
+   "resumo_voto": "O presidente excluiu 86 dos 131 processos sancionadores em razão do impedimento do diretor César e da falta de quórum: nesses processos ele próprio, Bruno ou Maurício proferiu a decisão de primeiro grau e fica impedido de decidir em segundo grau. Não houve votação da exclusão.",
+   "votos": []
+  }
+ ],
+ "retirados": [
+  "86 processos sancionadores (números não citados): impedimento de diretores e falta de quórum (0:07:31)"
+ ],
+ "limites_da_analise": [
+  "Presidente não nomeado na legenda: atribuído a Paulo Rebello por mandatos.json (Diretor-Presidente de 12/07/2021 a 21/12/2024), confiança média.",
+  "Voto de Cesar Serra na ata (item 1) não captado; no item 2 a fala dele está truncada na legenda (0:08:30).",
+  "Os diretores são chamados só pelo primeiro nome (Bruno, Maurício, César); identificados por mandatos.json. O fim das substituições de Bruno Rodrigues e Cesar Serra consta ali como 14/03/2022, mas ambos são chamados a votar em 15/03/2022 e o presidente diz que o mandato dos substitutos se encerra nesse dia.",
+  "Eliane Medeiros consta em mandatos.json com início em 15/03/2022, mas não é citada na sessão; não foi registrada como presente nem ausente.",
+  "Números, interessados, relatores e mérito dos processos em bloco não são ditos; não se sabe em quais processos cada diretor estava impedido.",
+  "A legenda traz «230 205» processos de ressarcimento; adotado 205, que fecha a soma de 344 (131 + 205 + 8). O número 569 aparece como «1569» na abertura e «569» no encerramento; o ano da ata aparece como «2002», lido como 2022.",
+  "A legenda diz «empreendimento» do diretor César, lido como «impedimento» pelo contexto."
+ ]
+}

@@ -1,0 +1,1059 @@
+{
+ "meta": {
+  "video_id": "7fRjJ1rtVq4",
+  "fonte": "legenda automática do YouTube; falantes inferidos pela chamada nominal de votos; ts de votos aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "523",
+  "data": "2020-03-04",
+  "formato": "presencial",
+  "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+  "diretores_presentes": [
+   "Rogério Scarabel",
+   "Paulo Rebello",
+   "Rodrigo Aguiar",
+   "Simone Freire"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Item 2 (0:01:20), informe sem votação: Denise Domingos apresenta o Decreto 10.139/2019, sobre revisão e consolidação de atos normativos, com cinco etapas a definir em portaria.",
+   "Item 3 (0:08:50), informe sem votação: Berenice Pantaleão apresenta a consulta interna sobre o novo normativo do programa de gestão (teletrabalho); o presidente esclarece (0:16:05) que a aprovação só ocorrerá no retorno.",
+   "A Diretoria de Gestão estava sem titular; quatro diretores votaram, o que permitiu o empate no item 4."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:00:07",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação das atas da 521ª e da 522ª Reuniões Ordinárias da Diretoria Colegiada",
+   "tema": [
+    "institucional",
+    "atas"
+   ],
+   "relator": "",
+   "resultado": "aprovadas; Simone Freire não votou a ata da 522ª, por estar em férias",
+   "resumo_voto": "As duas atas foram postas em votação em separado. Todos estavam aptos a votar a da 521ª; na da 522ª (12/02/2020) Simone Freire não votou.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova as duas atas",
+     "ts": "0:00:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova as duas atas",
+     "ts": "0:00:48",
+     "justificativa": "voto na ata da 522ª (0:01:11) atribuído pela ordem de chamada",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova a ata da 521ª; não vota a da 522ª",
+     "ts": "0:00:50",
+     "justificativa": "estava em férias na data da 522ª reunião",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova as duas atas",
+     "ts": "0:00:53",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "0:16:22",
+   "processo": "",
+   "interessado": "ANS / Diretoria de Gestão (DIGES)",
+   "assunto": "Referendo da decisão do Diretor-Presidente Substituto de assumir interinamente, a partir de 17/01/2020, as funções da Diretoria de Gestão, sem prejuízo do cargo que ocupa",
+   "tema": [
+    "institucional",
+    "governança da diretoria",
+    "interinidade na DIGES"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "empate em 2 a 2; decisão suspensa até a nomeação de novo diretor",
+   "resumo_voto": "Matéria trazida de reunião anterior, em que Rogério Scarabel (voto condutor) e Paulo Rebello votaram a favor e Rodrigo Aguiar contra. Faltava o voto de Simone Freire, que acompanhou Rodrigo Aguiar. Com o empate, a decisão ficou suspensa, seguindo orientação de nota da Procuradoria Federal junto à ANS, à espera da nomeação de novo diretor.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, vota pelo referendo da própria designação",
+     "ts": "0:16:52",
+     "justificativa": "voto condutor proferido em reunião anterior e relembrado na proclamação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha o relator (voto proferido em reunião anterior)",
+     "ts": "0:16:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "diverge: contrário à designação (voto proferido em reunião anterior)",
+     "ts": "0:17:01",
+     "justificativa": "razões não lidas nesta sessão",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "diverge do relator: acompanha integralmente o voto de Rodrigo Aguiar",
+     "ts": "0:17:12",
+     "justificativa": "razões próprias não expostas; voto captado na fala do presidente",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "0:18:36",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Minutas de resolução normativa e de instrução normativa que declaram a revogação de normas implicitamente revogadas ou com eficácia ou validade prejudicada",
+   "tema": [
+    "regulação normativa",
+    "revisão do estoque regulatório"
+   ],
+   "relator": "Rogério Scarabel",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Item da Presidência que retorna após pedido de vista da Diretoria de Fiscalização, que concordou com tudo. Única alteração: citar também o Decreto 10.139/2019 na fundamentação, ao lado da LC 95/1998 e do Decreto 9.191/2017.",
+   "votos": [
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "relator, aprova",
+     "ts": "0:21:02",
+     "justificativa": "sem outras manifestações",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "voto-vista: aprova, sem alterações (voto já juntado ao processo)",
+     "ts": "0:20:16",
+     "justificativa": "a área técnica informa que a DIFIS concordou com tudo",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, com a inclusão do Decreto 10.139/2019",
+     "ts": "0:20:24",
+     "justificativa": "pede a menção ao decreto na parte dispositiva e que a vigência uma semana após a publicação se adeque a ele",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:20:51",
+     "justificativa": "trecho da fala confuso na legenda",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "0:21:08",
+   "processo": "",
+   "interessado": "Operadoras de planos de assistência à saúde",
+   "assunto": "Proposta de resolução normativa sobre os critérios para definição do capital regulatório das operadoras (capital baseado em risco), com revogação da RN 209 e da instrução normativa sobre modelo próprio",
+   "tema": [
+    "regulação normativa",
+    "capital regulatório e solvência",
+    "capital baseado em risco",
+    "margem de solvência"
+   ],
+   "relator": "Paulo Rebello",
+   "resultado": "aprovado por unanimidade; Rodrigo Aguiar mudou o voto contrário anterior",
+   "resumo_voto": "Nova minuta com cronograma de inclusão dos riscos (de crédito, operacional e legal, e de mercado) até o fim da transição em 2022; congelamento da margem de solvência em 75% para as operadoras que anteciparem a adoção do capital baseado em risco; retirada da proposta de modelo próprio de capital, porque só uma operadora apresentou modelo desde 2007 e pelo custo de análise. A minuta foi refeita após pedido de vista em diligência de Simone Freire e reunião entre as diretorias.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "relator, aprova",
+     "ts": "0:21:22",
+     "justificativa": "norma mais previsível e transparente, fruto de projeto iniciado em 2010 e coerente com experiências internacionais; o modelo padrão deve se consolidar antes do modelo próprio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova a nova minuta",
+     "ts": "0:34:40",
+     "justificativa": "a matéria mudou substancialmente e as alterações atendem às diligências, entre elas segmentação assistencial e escalonamento de prazos",
+     "tom": "colaborativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova; reconsidera o voto contrário anterior",
+     "ts": "0:34:55",
+     "justificativa": "as alterações contemplam todos os apontamentos do voto anterior; a norma, antes não amadurecida, agora está",
+     "tom": "colaborativo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova; ratifica o voto anterior",
+     "ts": "0:35:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "0:36:40",
+   "processo": "",
+   "interessado": "Associação Paulista de Medicina",
+   "assunto": "Termo de autorização de uso e divulgação da marca da ANS em evento sobre telemedicina e saúde digital",
+   "tema": [
+    "institucional",
+    "telemedicina e saúde digital",
+    "uso da marca da ANS"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Rodrigo Aguiar propõe o termo, em modelo simplificado previamente acertado com a Procuradoria, com participação ativa da ANS nos debates do evento.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:36:50",
+     "justificativa": "evento pertinente a tema priorizado na agenda regulatória, ligado à ampliação de acesso de qualidade",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:38:02",
+     "justificativa": "preocupações levantadas no ano anterior foram superadas; atribuição pela ordem de votação",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:38:11",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:38:14",
+     "justificativa": "voto atribuído pela ordem; fala muito curta na legenda",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:38:17",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde e entidades acreditadoras",
+   "assunto": "Resolução normativa que revisa o Programa de Acreditação de Operadoras (RN 277/2011)",
+   "tema": [
+    "regulação normativa",
+    "acreditação de operadoras",
+    "governança e gestão de riscos",
+    "capital regulatório e solvência"
+   ],
+   "relator": "Rodrigo Aguiar",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Revisão iniciada em 2016, com consulta pública em 2018. Quatro dimensões, com a nova de gestão organizacional; validade máxima de três anos; manual; critérios de qualificação de auditores; termo de ausência de conflito de interesses; itens próprios para odontologia e autogestão. Incentivo: redução da exigência mensal de margem de solvência até dezembro de 2022 e, a partir de janeiro de 2023, fatores reduzidos de capital para acreditadas que cumpram a RN 443.",
+   "votos": [
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "relator, aprova",
+     "ts": "0:38:24",
+     "justificativa": "fortalece governança, gestão de riscos e controles internos e converge com a norma de capital regulatório",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:51:52",
+     "justificativa": "a exposição já informou o fluxo de trabalho com a DIOPE",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova",
+     "ts": "0:52:02",
+     "justificativa": "observações feitas na fase de apreciação foram todas incorporadas",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:52:12",
+     "justificativa": "dúvida sobre o artigo do benefício regulatório (pontuação extra no índice de desempenho) foi esclarecida",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "0:53:35",
+   "processo": "",
+   "interessado": "Cristina David Cardoso Ferreira (nome conforme a legenda)",
+   "assunto": "Designação de servidora para a função de chefe do Núcleo da ANS em Minas Gerais",
+   "tema": [
+    "institucional",
+    "pessoal"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Designação conforme atribuição do regimento interno, com agradecimento à servidora Débora, que respondia pelo núcleo.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:53:47",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova",
+     "ts": "0:54:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova",
+     "ts": "0:54:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova",
+     "ts": "0:54:18",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "0:54:21",
+   "processo": "",
+   "interessado": "Uniconsult (administradora de benefícios)",
+   "assunto": "Declaração de cumprimento de termo de ajustamento de conduta (TAC): atuação sem autorização de funcionamento (art. 18 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "autorização de funcionamento"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A área técnica concluiu pelo cumprimento: criada pessoa jurídica com ingresso regular no mercado, encerrada a atividade da anterior, demonstrações contábeis regulares e valor devido recolhido.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:56:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:56:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:56:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:56:54",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "0:56:56",
+   "processo": "",
+   "interessado": "Unimed Ponta Grossa",
+   "assunto": "Declaração de cumprimento de termo de ajustamento de conduta (TAC): garantias legais nos contratos (art. 66 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "contratos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A operadora deixou de usar os contratos com vícios, adotou novos modelos, comunicou os consumidores, manteve a faixa exigida no monitoramento da garantia de atendimento e enviou as demonstrações contábeis.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:57:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:57:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:58:00",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:58:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "0:58:04",
+   "processo": "",
+   "interessado": "Multiclínica (nome conforme a legenda)",
+   "assunto": "Declaração de cumprimento de termo de ajustamento de conduta (TAC): redução de rede (art. 88 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "rede assistencial"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A operadora comprovou que não reincidiu, melhorou procedimentos internos, regularizou o redimensionamento e a substituição de prestadores, comunicou os beneficiários e manteve a faixa exigida no monitoramento.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "0:59:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:59:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:59:26",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "0:59:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "0:59:29",
+   "processo": "",
+   "interessado": "Hapvida",
+   "assunto": "Declaração de cumprimento de termo de ajustamento de conduta (TAC): produto em desacordo com o registro (art. 20 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "registro de produtos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A operadora ficou dentro da meta da taxa de NIP, cadastrou os vínculos com prestadores, corrigiu o cadastro de beneficiários e comunicou as alterações no portal e por correspondência.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:00:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:00:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:00:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:00:45",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "1:00:47",
+   "processo": "",
+   "interessado": "Cassi (Caixa de Assistência dos Funcionários do Banco do Brasil)",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): limitação de sessões de tratamento psicoterápico (art. 66 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "cobertura assistencial",
+    "rol de procedimentos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A Cassi deixará de impor limite quantitativo irregular a sessões de psicoterapia, adequará o regulamento, publicará a correção no portal, informará os beneficiários lesados e pagará 10% da multa (cerca de R$ 52 mil). Vigência de três meses.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:02:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:02:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:02:43",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:02:47",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "1:02:49",
+   "processo": "",
+   "interessado": "Vision Med",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): duas minutas, sobre acesso à cobertura e sobre reembolso (art. 77 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "cobertura assistencial",
+    "reembolso"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Volta à pauta após pedido de vista para esclarecimentos. As minutas fixam metas de taxa de NIP, reembolso integral corrigido e indenização de R$ 4 mil a cada beneficiário prejudicado, faixa mínima no monitoramento e pagamento de 10% das multas. Vigência de 13 meses (acesso) e 14 meses (reembolso).",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:05:53",
+     "justificativa": "é o tipo de TAC que gosta de apresentar: cada beneficiário atingido será ressarcido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "favorável (voto já apresentado em reunião anterior)",
+     "ts": "1:06:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:06:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:06:16",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "1:06:19",
+   "processo": "",
+   "interessado": "Hapvida",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): obrigações de natureza contratual (art. 78 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "contratos"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Metas de taxa de NIP, comunicação e correção de cada caso, indenização de R$ 3 mil por beneficiário, faixa mínima no monitoramento e pagamento de 10% das multas (cerca de R$ 63 mil). Vigência de 10 meses. Processos já julgados em segunda instância foram retirados da minuta, com aceite da operadora.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:09:25",
+     "justificativa": "a negociação não interrompe o processo sancionador; os processos já julgados em segunda instância não poderiam mais integrar o TAC, e a operadora aceitou a minuta ajustada",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:09:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:09:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:09:39",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "1:09:41",
+   "processo": "",
+   "interessado": "Fundação assistencial de empregados (nome não captado com segurança)",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): não envio de informações periódicas no padrão TISS (art. 35 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "informações periódicas",
+    "TISS"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Um dos dois primeiros TACs sobre TISS, construídos com a DIDES. A operadora enviará os dados pendentes e manterá em dia as informações periódicas; pagamento majorado para 20% da multa (cerca de R$ 15,6 mil). Vigência de 13 meses.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:11:46",
+     "justificativa": "agradece à DIDES; achou-se forma de aproveitar a informação enviada depois e otimizar os processos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:12:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:12:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:12:24",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "1:12:27",
+   "processo": "",
+   "interessado": "Entidade ligada à Companhia Espírito-Santense de Saneamento (Cesan)",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): não envio de informações periódicas no padrão TISS, período anterior",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "informações periódicas",
+    "TISS"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Minuta semelhante à do item 17: envio dos dados pendentes, regularidade no SIP e no SIB e pagamento de 20% da multa (cerca de R$ 40 mil). Vigência de 13 meses.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:13:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:13:27",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:13:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:13:31",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "1:13:37",
+   "processo": "",
+   "interessado": "Aastec, associação de profissionais técnicos da educação (nome conforme a legenda)",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): atuação como administradora de benefícios sem autorização (art. 18 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "autorização de funcionamento",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "A associação encerrará a atividade de administradora de benefícios, alterará o objeto social, transferirá os contratos a administradora regular e comunicará os envolvidos; pagamento de 10% das multas (R$ 90 mil). Vigência de três meses.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:15:21",
+     "justificativa": "no art. 18, ou o TAC traz a empresa para a regulação ou organiza a saída ordenada do mercado, com a carteira passada a administradora regular",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:15:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:15:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:16:38",
+     "justificativa": "pergunta, antes de votar, se o TAC já prevê a saída do mercado e é esclarecido (autoria da pergunta inferida)",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "1:16:38",
+   "processo": "",
+   "interessado": "Associação de seguridade social de servidores públicos (nome conforme a legenda)",
+   "assunto": "Celebração de termo de ajustamento de conduta (TAC): atuação como administradora de benefícios sem autorização (art. 18 da RN 124)",
+   "tema": [
+    "fiscalização e sanções",
+    "TAC (termo de ajustamento de conduta)",
+    "autorização de funcionamento",
+    "administradora de benefícios"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Cláusulas praticamente idênticas às do item 19: saída do mercado, transferência dos contratos, comunicação e pagamento de R$ 90 mil. Vigência de três meses.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:17:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:17:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:05",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "1:18:05",
+   "processo": "",
+   "interessado": "Ministério Público do Pará",
+   "assunto": "Renovação de acordo de cooperação com o Ministério Público do Pará",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "Parceiros da Cidadania"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Renovação de parceria do programa da Diretoria de Fiscalização.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:18:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:38",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "ts": "1:18:41",
+   "processo": "",
+   "interessado": "Ministério Público do Ceará",
+   "assunto": "Renovação de acordo de cooperação com o Ministério Público do Ceará",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "Parceiros da Cidadania"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Renovação de parceria do programa Parceiros da Cidadania.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:18:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:18:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "ts": "1:18:59",
+   "processo": "",
+   "interessado": "Procon do Pará (conforme a legenda)",
+   "assunto": "Celebração de termo de cooperação com o Procon",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "Parceiros da Cidadania"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "O órgão já era parceiro, mas demorou a responder e o prazo venceu; por isso a forma é de nova parceria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:19:43",
+     "justificativa": "importância do órgão de defesa do consumidor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:19:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:19:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:19:49",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "ts": "1:19:51",
+   "processo": "",
+   "interessado": "Secretaria Nacional do Consumidor (Senacon)",
+   "assunto": "Celebração de termo de cooperação técnica com a Senacon",
+   "tema": [
+    "institucional",
+    "cooperação técnica",
+    "Parceiros da Cidadania",
+    "defesa do consumidor"
+   ],
+   "relator": "Simone Freire",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Parceria negociada por cerca de quatro anos e reanalisada com a Procuradoria.",
+   "votos": [
+    {
+     "diretor": "Simone Freire",
+     "voto": "relatora, aprova",
+     "ts": "1:21:02",
+     "justificativa": "parceria extremamente relevante, porque a Senacon fala com todos os órgãos de defesa do consumidor do país",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:21:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:21:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "acompanha a relatora, aprova",
+     "ts": "1:21:17",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "25.1",
+   "ts": "1:21:25",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco: apreciação de relatório final de inquérito administrativo (dois processos)",
+   "tema": [
+    "regime especial",
+    "inquérito administrativo"
+   ],
+   "relator": "",
+   "resultado": "apreciados",
+   "resumo_voto": "Dois processos apenas para apreciação, sem identificação das operadoras na sessão.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "considera apreciados",
+     "ts": "1:22:10",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "considera apreciados",
+     "ts": "1:22:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "considera apreciados",
+     "ts": "1:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "considera apreciados",
+     "ts": "1:22:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "25.2",
+   "ts": "1:21:31",
+   "processo": "",
+   "interessado": "",
+   "assunto": "Bloco: processos sancionadores, ressarcimento ao SUS, doença ou lesão preexistente e parcelamento de ressarcimento ao SUS",
+   "tema": [
+    "fiscalização e sanções",
+    "recursos administrativos",
+    "ressarcimento ao SUS",
+    "doença ou lesão preexistente"
+   ],
+   "relator": "",
+   "resultado": "aprovado em bloco, com ressalva de impedimentos por processo",
+   "resumo_voto": "Votação em bloco sem leitura dos processos. A legenda registra 673 processos sancionadores, 22 de ressarcimento ao SUS, 2 de doença ou lesão preexistente e 16 de parcelamento de ressarcimento.",
+   "votos": [
+    {
+     "diretor": "Paulo Rebello",
+     "voto": "aprova, exceto os que votou em primeira instância",
+     "ts": "1:22:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Rodrigo Aguiar",
+     "voto": "aprova, exceto os que votou em primeira instância ou relatou em segunda",
+     "ts": "1:22:27",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Simone Freire",
+     "voto": "aprova, exceto os que julgou em primeira instância ou relatou em segunda",
+     "ts": "1:22:40",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Rogério Scarabel",
+     "voto": "aprova os processos em que não há impedimento",
+     "ts": "1:22:53",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "O presidente não é nomeado na legenda; Rogério Scarabel foi inferido por data/ans/mandatos.json (Diretor-Presidente Substituto na data), pela ordem de votação e pelo conteúdo do item 4.",
+  "A legenda diz 1523, 1521 e 1522 para reuniões que o título e o contexto indicam como 523ª, 521ª e 522ª.",
+  "Relator indicado pela diretoria que conduziu o item; nos itens 4 e 5 é a Presidência.",
+  "Item 4: os votos de Rogério Scarabel, Paulo Rebello e Rodrigo Aguiar vêm de reunião anterior e foram relatados pelo presidente; as razões da divergência não foram lidas.",
+  "Item 5: o voto de Simone Freire já estava no processo; não há voto oral dela captado com clareza.",
+  "Item 6: o presidente falou em três votos favoráveis já dados e Simone Freire corrigiu para dois a favor e um contrário.",
+  "Item 7: os votos de Paulo Rebello e Rogério Scarabel foram atribuídos pela ordem de chamada, com legenda truncada.",
+  "Item 15: a legenda não permite identificar quem havia pedido vista; valores das multas do termo de acesso não ficaram claros e foram omitidos.",
+  "Nomes incertos: Uniconsult, Multiclínica, Vision Med, Aastec, as entidades dos itens 17, 18 e 20, o Procon do item 23 e a servidora do item 9.",
+  "Itens 25.1 e 25.2: numeração criada na análise. A legenda cita ainda o número 36 junto aos sancionadores, sem sentido claro; os quantitativos dependem de conferência na ata, e os impedimentos por processo não foram detalhados.",
+  "Números de processo não foram ditos na sessão."
+ ]
+}

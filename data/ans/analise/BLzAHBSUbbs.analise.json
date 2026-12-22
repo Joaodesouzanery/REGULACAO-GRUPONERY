@@ -1,0 +1,37 @@
+{
+  "meta": {"video_id": "BLzAHBSUbbs", "fonte": "legenda automática do YouTube; falantes inferidos pelo contexto; ts = tempo do vídeo (sessão começa em 0:03:28)", "versao_esquema": 1},
+  "reuniao": {
+    "numero": "1ª Extraordinária de 2021", "data": "2021-03-15", "formato": "não informado na legenda",
+    "presidente_da_sessao": "Rogério Scarabel (Diretor-Presidente Substituto)",
+    "diretores_presentes": ["Rogério Scarabel", "Paulo Rebello", "Maurício Nunes (diretor substituto)", "Bruno Rodrigues (diretor substituto)", "Cesar Serra (diretor substituto)"],
+    "ausentes": [],
+    "observacoes": ["Pauta única: designação das diretorias pelas quais respondem os três diretores substitutos.", "Houve duas rodadas: manifestação de cada diretor (0:05:17 a 0:07:34) e, depois de o presidente formular o voto (0:08:23), votação para consolidar (0:08:59 a 0:09:23)."]
+  },
+  "itens": [
+    {
+      "id": "1", "ts": "0:03:47",
+      "processo": null, "interessado": "ANS (Diretoria Colegiada)",
+      "assunto": "Designação dos diretores substitutos para as diretorias: manutenção de Bruno Martins Rodrigues na Diretoria de Gestão, Maurício Nunes da Silva na Diretoria de Fiscalização e Cesar Brenha Rocha Serra na Diretoria de Desenvolvimento Setorial",
+      "tema": ["institucional", "composição da diretoria", "diretores substitutos"],
+      "relator": "Rogério Scarabel", "resultado": "aprovado por unanimidade",
+      "resumo_voto": "Publicada no dia portaria que convocou os três servidores como substitutos nas vagas de Simone Freire, Rodrigo Aguiar e Leandro Fonseca. Como o Regimento atribui ao colegiado a designação das diretorias, o presidente convocou a reunião e propôs manter cada substituto na diretoria em que já atuava, por estabilidade e continuidade durante a pandemia.",
+      "votos": [
+        {"diretor": "Rogério Scarabel", "voto": "relator, aprova a manutenção", "ts": "0:08:29", "justificativa": "o momento pede estabilidade e continuidade; toda mudança exige tempo de aprendizagem, que não há por causa da pandemia", "confianca": "alta"},
+        {"diretor": "Cesar Serra", "voto": "acompanha o relator", "ts": "0:09:02", "justificativa": "agravamento recente do momento recomenda continuidade do trabalho nas três diretorias com substitutos; optou por permanecer no Desenvolvimento Setorial (0:05:17)", "confianca": "alta"},
+        {"diretor": "Maurício Nunes", "voto": "acompanha o relator", "ts": "0:09:09", "justificativa": "já responde pela Diretoria de Fiscalização e defende a permanência pela continuidade do trabalho (0:05:48)", "confianca": "media"},
+        {"diretor": "Bruno Rodrigues", "voto": "acompanha o relator", "ts": "0:09:12", "justificativa": "votou pela manutenção: o momento pede estabilidade e continuidade dos trabalhos (0:06:14)", "confianca": "media"},
+        {"diretor": "Paulo Rebello", "voto": "acompanha o relator", "ts": "0:09:17", "justificativa": "não é o momento de fazer alteração, para não haver descontinuidade no trabalho dos três substitutos (0:06:51)", "confianca": "media"}
+      ]
+    }
+  ],
+  "retirados": [],
+  "limites_da_analise": [
+    "Presidente da sessão não se apresenta; é chamado de «Rogério» nas falas e mandatos.json registra Rogério Scarabel como Diretor-Presidente Substituto na data. Tratado como relator porque apresentou a matéria e formulou o voto; a legenda não usa a palavra relator.",
+    "«Paulo» identificado como Paulo Rebello por mandatos.json.",
+    "Na votação final (0:09:02 a 0:09:23) a legenda está truncada, sobretudo para Bruno Rodrigues e Paulo Rebello; o sentido do voto se apoia também na manifestação anterior, clara, de cada um.",
+    "A legenda diz portaria «79», de «doze de maio de dois mil e 21», data posterior à reunião (15/03/2021); provável erro por março. Número e data não conferidos.",
+    "Nome de Cesar Brenha Rocha Serra sai deformado na legenda («César abrem a rocha Serra»); grafia conforme mandatos.json.",
+    "A lista de falantes no cabeçalho do .md inclui Leandro Fonseca, Simone Freire e Rodrigo Aguiar, que já não eram diretores e só foram citados como origem das vagas.",
+    "Número de processo não mencionado."
+  ]
+}
