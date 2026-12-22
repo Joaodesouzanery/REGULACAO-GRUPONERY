@@ -19,11 +19,11 @@ Total: **23** · sem /workshop: 2; sem /diretoria: 2; sem /audiencia: 4; 2026/di
 - 2011-11-23 · diretoria · Reunião da Diretoria Colegiada da ANP - 23.11.2011 · https://www.youtube.com/watch?v=XeAG7xOINrU · **ainda não baixado (rodar a coleta no Mac)**
 - 2011-04-19 · audiencia · ANP - Audiência Pública - Novo contrato passará a vigorar na 11ª Rodada · https://www.youtube.com/watch?v=9MF8Fjn3X48 · **ainda não baixado (rodar a coleta no Mac)**
 - 2011-04-19 · audiencia · ANP - Audiência Pública - Minuta de Contrato trata de bloco exploratório · https://www.youtube.com/watch?v=XCMGvzFKhnk · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · Reunião de Diretoria Colegiada n° 1197 (Retomada) - 21 de dezembro de 2026 · https://www.youtube.com/watch?v=d8IlUiwJx1Y · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · diretoria · Reunião de Diretoria Colegiada Extraordinária n° 73 - 16 de dezembro de 2026 · https://www.youtube.com/watch?v=62D914MuD8M · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · diretoria · Reunião de Diretoria Colegiada n° 1197 (Retomada) - 21 de dezembro de 2026 · https://www.youtube.com/watch?v=d8IlUiwJx1Y · **bloqueio temporário do YouTube (tentar de novo)**
+- s/data · diretoria · Reunião de Diretoria Colegiada Extraordinária n° 73 - 16 de dezembro de 2026 · https://www.youtube.com/watch?v=62D914MuD8M · **bloqueio temporário do YouTube (tentar de novo)**
 - s/data · workshop · NA · https://www.youtube.com/watch?v=SeYWHzNt3XE · **privado**
 - s/data · workshop · NA · https://www.youtube.com/watch?v=uZjnkGZ5gHg · **privado**
 - s/data · audiencia · NA · https://www.youtube.com/watch?v=NR67sLQ5koY · **privado**
 - s/data · audiencia · NA · https://www.youtube.com/watch?v=pxEewE4ORKA · **privado**
-- s/data · audiencia · Audiência Pública n° 26/2026 · https://www.youtube.com/watch?v=bUXdUxoKRUI · **ainda não baixado (rodar a coleta no Mac)**
-- s/data · audiencia · Audiência Pública n° 22/2026 · https://www.youtube.com/watch?v=qX7cJziY2kA · **ainda não baixado (rodar a coleta no Mac)**
+- s/data · audiencia · Audiência Pública n° 26/2026 · https://www.youtube.com/watch?v=bUXdUxoKRUI · **bloqueio temporário do YouTube (tentar de novo)**
+- s/data · audiencia · Audiência Pública n° 22/2026 · https://www.youtube.com/watch?v=qX7cJziY2kA · **bloqueio temporário do YouTube (tentar de novo)**
