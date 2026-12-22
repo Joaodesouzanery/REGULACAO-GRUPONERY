@@ -11,15 +11,15 @@ Gerado por `python3 pipeline/quadro_agencias.py` (skill **quadro-agencias**). Re
 | ANTAQ | 118 | 113 | 113 | 0 | 5 | 143 | 140 | 137 | 3 | 2026-12-10 | 2026-12-13 | não localizada | — | 12/18 | ok |
 | ANM | 124 | 118 | 118 | 0 | 6 | 34 | 34 | 34 | 0 | 2026-12-07 | 2026-12-13 | não localizada | — | 9/18 | ok |
 | ANP | 243 | 240 | 240 | 0 | 3 | 224 | 214 | 0 | 214 | 2026-12-04 | 2026-12-13 | 2027-01-22 | — | 21/22 | ok |
-| ANA | 156 | 152 | 152 | 0 | 4 | 24 | 24 | 0 | 24 | 2026-09-14 | 2026-12-13 | não localizada | — | 23/25 | sem vídeo novo desde 2026-09-14 |
+| ANA | 156 | 152 | 152 | 0 | 4 | 24 | 24 | 0 | 24 | 2026-09-14 | 2026-12-13 | não localizada | — | 25/25 | sem vídeo novo desde 2026-09-14 |
 | ANAC | 199 | 187 | 187 | 0 | 12 | 23 | 23 | 0 | 23 | 2026-08-17 | 2026-12-13 | não localizada | — | 14/17 | sem vídeo novo desde 2026-08-17 |
 | ANATEL | 146 | 133 | 133 | 0 | 13 | 71 | 70 | 70 | 0 | 2026-12-03 | 2026-12-13 | não localizada | — | 14/19 | ok |
 | ANVISA | 298 | 288 | 288 | 0 | 10 | 24 | 23 | 0 | 23 | 2026-11-25 | 2026-12-13 | não localizada | — | 20/20 | ok |
-| ANS | 197 | 193 | 95 | 98 | 4 | 69 | 69 | 1 | 68 | 2026-12-07 | 2026-12-13 | não localizada | 2018,2019,2020,2021 | 17/18 | ok |
+| ANS | 197 | 193 | 193 | 0 | 4 | 69 | 69 | 1 | 68 | 2026-12-07 | 2026-12-13 | não localizada | — | 17/18 | ok |
 | ANPD | 0 | 0 | 0 | 0 | 0 | 20 | 20 | 20 | 0 | 2026-12-10 | 2026-12-13 | não localizada | — | 0/7 | ok |
 | ARTESP | — | — | — | — | — | — | — | — | — | — | — | — | — | —/— | sem coleta ainda |
 
-**Totais:** diretoria 2427 vídeos, 2345 com texto, 2246 analisadas, **99 faltam analisar**, 82 sem texto; eventos 1108, 531 analisados, **541 faltam analisar**.
+**Totais:** diretoria 2427 vídeos, 2345 com texto, 2344 analisadas, **1 faltam analisar**, 82 sem texto; eventos 1108, 531 analisados, **541 faltam analisar**.
 
 ## Fila de análise (prioridade comercial e custo)
 
@@ -31,5 +31,5 @@ Gerado por `python3 pipeline/quadro_agencias.py` (skill **quadro-agencias**). Re
 | 4 | ANTT | 1 | 1 |
 | 5 | ANAC | 0 | 23 |
 | 6 | ANA | 0 | 24 |
-| 7 | ANS | 98 | 68 |
+| 7 | ANS | 0 | 68 |
 | 8 | ANVISA | 0 | 23 |

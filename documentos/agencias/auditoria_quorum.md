@@ -33,3 +33,5 @@ Releitura cega de todas as menções a empate na transcrição, duas revisões i
 - ANM: cinco votações empatadas (seis processos) conferidas nas atas 79ª, 80ª, 86ª e 89ª; nenhuma parou.
 - Corrigidos: descrição do auto 1/2022 da CEEE-D, alcance do empate das contas Covid, Abradee (houve vista), decisão do Minha Casa Minha Vida (23/07/2024).
 - Limites: sem atas da ANEEL; legenda automática; placar deduzido em três empates; algumas gravações ainda sem análise.
+
+**22/12/2026, atualização:** a 593ª reunião da ANS (14/08/2023, 5 presentes) entrou na base depois da auditoria. O total passa de 888 para 889 sessões; a transcrição não traz empate, desempate nem quórum, e nenhum caso muda.

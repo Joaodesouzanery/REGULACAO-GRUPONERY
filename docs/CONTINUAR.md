@@ -135,3 +135,8 @@ Legenda automática (erros de nomes/números), falantes inferidos, minuto aproxi
 - **Pendências:** `pipeline/pendencias.py` cobre as 11 agências com o mesmo recorte do quadro (ANEEL 2019+). Faltam analisar: ANS 100 reuniões; eventos (ANEEL 185, ANP 214, ANS 69…); boletins de nov/2026 de ANTT, ANM, ANTAQ.
 - **Normas:** `python3 pipeline/normas_indexar.py` (banco `data/normas/normas.db`, regerável, fora do git) e `normas_indexar.py busca "<regex>" --ag <ag> --dias 30`. O Radar ganhou página «normas no Diário Oficial que citam o seu tema». Só nov–dez/2026 coletados; 2018–2025 pendente (Mac, INLABS).
 - **Planos:** `docs/PLANOS_E_DOCUMENTOS.md` e `.xlsx` (gerados por `pipeline/tabela_planos.py` a partir de `proposta_pacotes_docx.py`); valem as cotas Bronze/Prata/Ouro/Platinum.
+
+## 22/12/2026: ANS completa e base da ANPD
+- **ANS:** 100 reuniões de 2018–2022 analisadas; 193 no total. Conferência cega `ans_2018_22`: relator e resultado 80% (16/20); voto 87% quando audível (40/46). 2018–2019 votam em coro: não usar para perfil individual.
+- **ANPD:** 176 circuitos deliberativos de 2021–2026 lidos das atas oficiais; ver `agencias/anpd/qualidade/conferencia_atas_cd.md`. Atualizar: `python3 pipeline/baixar_atas_anpd.py`, `python3 pipeline/atas_anpd_para_analise.py`, `bash pipeline/ag.sh anpd python3 pipeline/05_indexar.py`.
+- **Falta:** ANTT `6A8-zT0Sipw` (Whisper no Mac); atas da ANEEL (site bloqueado daqui); razões de voto da ANPD.

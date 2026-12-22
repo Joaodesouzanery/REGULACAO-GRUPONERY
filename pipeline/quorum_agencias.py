@@ -3,7 +3,7 @@
 
 Uso: python3 pipeline/quorum_agencias.py [--desde 2023-01-01] [--md documentos/agencias/quorum_medido.md]
 
-Por agência com regulacao.db (ANPD e ARTESP não têm base de votos):
+Por agência com regulacao.db (a ANPD decide por circuito eletrônico, base feita das atas; ARTESP não tem base de votos):
  - SESSÕES por nº de diretores PRESENTES (tabela presenca, que inclui substitutos). Vídeos da mesma sessão
    (ANEEL publica Parte 1, Parte 2 e a gravação integral) entram uma vez, com o maior nº de presentes;
  - CASOS de empate ou falta do 3º voto: lista curada data/quorum_casos.json, separada por causa (vaga × ausência × impedimento);
@@ -23,7 +23,9 @@ CASOS = json.load(open("data/quorum_casos.json"))["casos"]
 
 def bancos():
     yield "antt", "data/regulacao.db"
-    for db in sorted(glob.glob("data/*/regulacao.db")): yield db.split("/")[1], db
+    for db in sorted(glob.glob("data/*/regulacao.db")):
+        if "/anpd/" in db: continue  # decide por circuito eletrônico, sem sessão: não entra na contagem de sessões
+        yield db.split("/")[1], db
 
 
 def link(vid, s):
@@ -63,7 +65,7 @@ def medir(ag, db):
 R = [medir(ag, db) for ag, db in bancos()]
 pct = lambda x, y: f"{100 * x / y:.0f}%" if y else "—"
 md = [f"# Quórum medido na base de votos (desde {a.desde})", "",
-      f"Gerado por `python3 pipeline/quorum_agencias.py` em {datetime.date.today():%d/%m/%Y} e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; ANPD e ARTESP não têm base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.", "",
+      f"Gerado por `python3 pipeline/quorum_agencias.py` em {datetime.date.today():%d/%m/%Y} e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; a ANPD fica fora desta tabela de sessões, porque decide por circuito eletrônico (176 circuitos de 2021 a 2026 lidos nas atas, todos sem voto contrário); ARTESP não tem base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.", "",
       "## 1. Sessões por número de diretores presentes", "",
       "A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravação integral, comuns na ANEEL) entram uma vez, com o maior número de presentes. A ANS tem uma sessão com 6 presentes, contada em «5 ou mais».", "",
       "| Agência | vídeos | sessões | 5 ou mais | 4 | 3 | 2 ou menos | com número par (4 ou 2) |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
@@ -94,7 +96,7 @@ md += bloco("Vaga somada à ausência de um diretor (só três presentes)", "Mes
 md += bloco("Ausência, férias, missão ou vista, com quem votar depois", "Não é falta de diretor: o voto saiu quando a pessoa voltou.", sel(lambda x: x == "ausência" or x.startswith("voto pendente")))
 md += bloco("Empates resolvidos na hora pelo voto de qualidade (ANM)", "Quatro votantes porque o diretor Caio Seabra foi afastado por decisão judicial; a agência disse em 15/10/2025 que isso não é vacância. Nenhum processo parou. Conferido nas atas oficiais da 79ª, 80ª, 86ª e 89ª reuniões.", sel(lambda x: x.startswith("diretor afastado")))
 md += bloco("Citam empate, mas não travaram por falta de diretor", "Colegiado completo: na ANATEL o presidente deu o último voto; na ANP havia três posições diferentes.", sel(lambda x: x.startswith("colegiado completo")))
-md += ["", "Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC, ANA e ANS (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos já lidas)."]
+md += ["", "Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC, ANA e ANS (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos de 2021 a 2026)."]
 md += ["", "## 3. Itens que não foram decididos na sessão: 4 presentes × 5 presentes", "",
        "Critério estrito: retirado de pauta, vista pedida ou concedida, adiado, sobrestado e votação suspensa. «Voto-vista» já consumado e suspensão de sanção ou efeito suspensivo **não** contam (o critério anterior contava e inflava, sobretudo na ANAC).", "",
        "| Agência | itens com 5 presentes | % não decididos | itens com 4 presentes | % não decididos |", "|---|---:|---:|---:|---:|"]

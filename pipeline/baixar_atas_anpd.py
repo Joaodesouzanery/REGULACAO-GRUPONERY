@@ -59,10 +59,11 @@ for x in I:
     for u in x["arquivos"]:
         n = re.sub(r"[^\w.-]", "_", re.search(r"([^/]+\.pdf)", u).group(1)); ano = re.search(r"20\d\d", n) or re.search(r"20\d\d", u)
         if a.ano and not (ano and ano.group(0) == a.ano): continue
+        if n in ("ata.pdf", "votos.pdf"): n = re.search(r"/([^/]+)/[^/]+\.pdf", u).group(1) + "_" + n  # nomes repetidos em 2021: usa a pasta
         s = f"{TXT}/{n[:-4]}.txt"
         if os.path.exists(s): continue
         p = f"{PDF}/{n}"
         if not os.path.exists(p) and get(u, p) is None: falha += 1; print("falha", u); continue
-        t = texto(p)
+        t = re.sub(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b", "[CPF omitido]", texto(p))
         open(s, "w").write(f"FONTE: {u}\n\n{t}"); ok += 1; time.sleep(0.7)
 print("baixados:", ok, "falhas:", falha)

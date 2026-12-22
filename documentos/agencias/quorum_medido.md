@@ -1,6 +1,6 @@
 # Quórum medido na base de votos (desde 2023-01-01)
 
-Gerado por `python3 pipeline/quorum_agencias.py` em 22/12/2026 e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; ANPD e ARTESP não têm base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.
+Gerado por `python3 pipeline/quorum_agencias.py` em 22/12/2026 e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; a ANPD fica fora desta tabela de sessões, porque decide por circuito eletrônico (176 circuitos de 2021 a 2026 lidos nas atas, todos sem voto contrário); ARTESP não tem base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.
 
 ## 1. Sessões por número de diretores presentes
 
@@ -15,8 +15,7 @@ A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravaç
 | ANEEL | 305 | 194 | 68 | 88 | 37 | 1 | 88 (45%) |
 | ANM | 58 | 55 | 29 | 24 | 1 | 1 | 25 (45%) |
 | ANP | 93 | 91 | 53 | 33 | 5 | 0 | 33 (36%) |
-| ANPD | 0 | 0 | 0 | 0 | 0 | 0 | 0 (—) |
-| ANS | 92 | 92 | 59 | 25 | 7 | 1 | 27 (29%) |
+| ANS | 93 | 93 | 60 | 25 | 7 | 1 | 27 (29%) |
 | ANTAQ | 44 | 44 | 33 | 9 | 2 | 0 | 9 (20%) |
 | ANVISA | 83 | 79 | 40 | 23 | 16 | 0 | 23 (29%) |
 
@@ -121,7 +120,7 @@ Até a decisão: mediana de 0 dias, de 0 a 28 (5 de 5 com decisão rastreada).
 | ANATEL | [26/10/2023](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9928s) | Winity e Telefônica | Presidente deu o último voto | 3 x 2 | [26/10/2023](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9928s): decidido na sessão, com cinco votos | 0 | só vídeo |
 | ANATEL | [03/08/2023](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s) | Telefônica, TIM e Claro (3 itens) | Presidente deu o último voto | 3 x 2 | [03/08/2023](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s): decidido na sessão, com cinco votos | 0 | só vídeo |
 
-Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC, ANA e ANS (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos já lidas).
+Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC, ANA e ANS (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos de 2021 a 2026).
 
 ## 3. Itens que não foram decididos na sessão: 4 presentes × 5 presentes
 
@@ -136,8 +135,7 @@ Critério estrito: retirado de pauta, vista pedida ou concedida, adiado, sobrest
 | ANEEL | 501 | 22% | 689 | 17% |
 | ANM | 1283 | 16% | 685 | 7% |
 | ANP | 469 | 17% | 285 | 11% |
-| ANPD | 0 | — | 0 | — |
-| ANS | 447 | 3% | 127 | 2% |
+| ANS | 457 | 3% | 127 | 2% |
 | ANTAQ | 1041 | 10% | 230 | 11% |
 | ANVISA | 500 | 8% | 202 | 5% |
 
