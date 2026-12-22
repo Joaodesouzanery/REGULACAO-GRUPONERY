@@ -1,58 +1,151 @@
 {
-  "meta": {"video_id": "G0DL8AwPocI", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados", "versao_esquema": 1},
-  "reuniao": {
-    "numero": "4/2018 (parte 2)", "data": "2018-11-29", "formato": "presencial",
-    "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido)",
-    "diretores_presentes": ["William Dib", "Fernando Garcia", "Renato Porto", "Alessandra Soares"],
-    "ausentes": [],
-    "observacoes": ["Parte 2 da 4ª Reunião Ordinária Pública de 2018, retomada às 15h08 e encerrada por volta das 16h58 (a legenda diz 2016 por erro).", "Três recursos administrativos de registro, todos relatados por Renato Porto, com sustentação oral.", "Item 3.2.5: pedido de vista de Fernando Garcia. Item 3.2.7: negado provimento por unanimidade. Item 3.2.9: mantido em pauta para a próxima reunião, para conferir se o estudo de bioequivalência foi protocolado."]
-  },
-  "itens": [
-    {
-      "id": "3.2.5", "ts": "0:00:29",
-      "processo": "não identificado", "interessado": "Luxbiotech Farmacêutica Ltda.",
-      "assunto": "Recurso administrativo contra indeferimento de renovação de registro do produto Pomaglós creme protetor infantil, por pedido protocolado fora do prazo (31/03/2017 contra registro vencido em 24/11/2017 conforme a contagem da agência); discussão sobre contar o prazo por dia, mês e ano",
-      "tema": ["registro de produtos", "renovação de registro", "recursos administrativos", "cosméticos", "contagem de prazo"],
-      "relator": "Renato Porto", "resultado": "pedido de vista (Fernando Garcia); sem deliberação",
-      "resumo_voto": "O relator, acompanhando o parecer da Procuradoria, votou por negar provimento: o prazo conta-se em dia, mês e ano da publicação no DOU. A empresa sustentou que o despacho trazia só mês e ano e que a norma é dúbia (RDC 212 posterior). Fernando Garcia pediu vista por coerência com pedido anterior.",
-      "votos": [
-        {"diretor": "Renato Porto", "voto": "relator, nega provimento", "ts": "0:03:10", "justificativa": "Contagem do prazo em dia, mês e ano, em interpretação sistêmica do decreto 8077 e da RDC 250; prazo de natureza material, a empresa deveria ter pedido a renovação até seis meses antes do vencimento. Acompanha o parecer da Procuradoria.", "confianca": "media"},
-        {"diretor": "Fernando Garcia", "voto": "pede vista", "ts": "0:13:55", "justificativa": "Pediu vista do processo por uma questão de coerência com pedido de vista de processo anterior do mesmo relator; o nome na legenda aparece como Fernando Mendes.", "confianca": "media"}
-      ]
-    },
-    {
-      "id": "3.2.7", "ts": "0:14:05",
-      "processo": "não identificado", "interessado": "empresa não identificada (representante Márcio Raposo de Almeida)",
-      "assunto": "Recurso administrativo contra indeferimento da renovação de registro de medicamento similar (Ceftriaxona, pó para solução injetável): estudos de fotoestabilidade e de estabilidade após reconstituição, controle de qualidade pelo importador (RDC 10/2011) e equivalência farmacêutica",
-      "tema": ["registro de medicamentos", "medicamento similar", "renovação de registro", "recursos administrativos", "estabilidade", "equivalência farmacêutica"],
-      "relator": "Renato Porto", "resultado": "recurso não provido por unanimidade",
-      "resumo_voto": "O relator manteve o indeferimento: estudos de estabilidade incompletos, sem ensaios microbiológicos nem justificativa satisfatória, controle de qualidade incompleto pelo importador e equivalência farmacêutica feita com medicamento genérico, não com o similar. Os demais diretores acompanharam.",
-      "votos": [
-        {"diretor": "Renato Porto", "voto": "relator, nega provimento", "ts": "0:26:20", "justificativa": "Estudos de fotoestabilidade e de estabilidade após reconstituição sem todos os testes; falta de justificativa técnica para a ausência de ensaio microbiológico; importador sem teste completo de controle de qualidade (RDC 10/2011); estudo de equivalência farmacêutica de outro medicamento (genérico).", "confianca": "media"},
-        {"diretor": "Alessandra Soares", "voto": "acompanha o relator", "ts": "0:26:28", "justificativa": "Acompanhou o voto do relator.", "confianca": "media"},
-        {"diretor": "Fernando Garcia", "voto": "acompanha o relator", "ts": "0:26:33", "justificativa": "Acompanhou o voto do relator.", "confianca": "media"},
-        {"diretor": "William Dib", "voto": "acompanha o relator", "ts": "0:26:39", "justificativa": "Presidente da sessão, declarou aprovado por unanimidade; voto inferido do encerramento.", "confianca": "baixa"}
-      ]
-    },
-    {
-      "id": "3.2.9", "ts": "0:26:50",
-      "processo": "não identificado", "interessado": "União Química Farmacêutica Nacional S.A.",
-      "assunto": "Recurso administrativo contra indeferimento de petição de registro de medicamento similar (maleato de dexclorfeniramina, solução oral), por estudos de estabilidade incompletos, estudo de estabilidade em uso, ausência de estudo de biodisponibilidade relativa e pedido de bioisenção",
-      "tema": ["registro de medicamentos", "medicamento similar", "recursos administrativos", "estabilidade", "bioequivalência / bioisenção"],
-      "relator": "Renato Porto", "resultado": "mantido em pauta para deliberação em reunião posterior",
-      "resumo_voto": "O relator votou por negar provimento, pela falta do estudo de biodisponibilidade relativa. A empresa sustentou que o estudo foi anexado ao recurso. O Diretor-Presidente decidiu verificar o processo físico e manteve o item em pauta.",
-      "votos": [
-        {"diretor": "Renato Porto", "voto": "relator, nega provimento", "ts": "0:43:30", "justificativa": "Somente a ausência de estudo de bioequivalência/biodisponibilidade relativa sustenta o indeferimento; o estudo consta do sistema como finalizado em ago/2017, mas não foi peticionado. Estabilidade e conservantes, por si sós, justificariam só retorno à área técnica.", "confianca": "media"},
-        {"diretor": "William Dib", "voto": "mantém em pauta", "ts": "0:49:45", "justificativa": "Vai conferir de novo, no processo físico, se o estudo de bioequivalência foi protocolado; critica o desleixo caso não tenha sido; fica para a próxima reunião.", "confianca": "media"}
-      ]
-    }
+ "meta": {
+  "video_id": "G0DL8AwPocI",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "4/2018 (parte 2)",
+  "data": "2018-02-20",
+  "formato": "presencial",
+  "presidente_da_sessao": "William Dib (Diretor-Presidente; inferido)",
+  "diretores_presentes": [
+   "William Dib",
+   "Fernando Garcia",
+   "Renato Porto",
+   "Alessandra Soares"
   ],
-  "retirados": [],
-  "limites_da_analise": [
-    "Legenda automática muito ruidosa: números de processo, nomes das empresas e de alguns produtos não identificados ou incertos.",
-    "Presidente não nomeado na legenda: atribuído a William Dib (Diretor-Presidente desde out/2018, conforme mandatos.json), confiança média.",
-    "A legenda atribui falas a Jarbas Barbosa e Marcus Aurelio Araújo, que não eram diretores em nov/2018 (mandato de Jarbas terminou em jul/2018); considerados erros de inferência de falante e não incluídos. Cabeçalho da legenda cita Fernando Mendes, entendido como Fernando Garcia (Fernando Mendes Garcia Neto).",
-    "Alessandra Soares aparece como diretora presente e votando no 3.2.7; nos itens 3.2.5 e 3.2.9 não há manifestação registrada de Alessandra Soares nem de Fernando Garcia (3.2.9), por isso não há voto.",
-    "Os ts de votos de seguidores e dos votos de relator são aproximados. O ano 2016 dito no encerramento é erro da legenda."
-  ]
+  "ausentes": [],
+  "observacoes": [
+   "Parte 2 da 4ª Reunião Ordinária Pública de 2018, retomada às 15h08 e encerrada por volta das 16h58 (a legenda diz 2016 por erro).",
+   "Três recursos administrativos de registro, todos relatados por Renato Porto, com sustentação oral.",
+   "Item 3.2.5: pedido de vista de Fernando Garcia. Item 3.2.7: negado provimento por unanimidade. Item 3.2.9: mantido em pauta para a próxima reunião, para conferir se o estudo de bioequivalência foi protocolado."
+  ],
+  "data_incerta": true
+ },
+ "itens": [
+  {
+   "id": "3.2.5",
+   "ts": "0:00:29",
+   "processo": "não identificado",
+   "interessado": "Luxbiotech Farmacêutica Ltda.",
+   "assunto": "Recurso administrativo contra indeferimento de renovação de registro do produto Pomaglós creme protetor infantil, por pedido protocolado fora do prazo (31/03/2017 contra registro vencido em 24/11/2017 conforme a contagem da agência); discussão sobre contar o prazo por dia, mês e ano",
+   "tema": [
+    "registro de produtos",
+    "renovação de registro",
+    "recursos administrativos",
+    "cosméticos",
+    "contagem de prazo"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "pedido de vista (Fernando Garcia); sem deliberação",
+   "resumo_voto": "O relator, acompanhando o parecer da Procuradoria, votou por negar provimento: o prazo conta-se em dia, mês e ano da publicação no DOU. A empresa sustentou que o despacho trazia só mês e ano e que a norma é dúbia (RDC 212 posterior). Fernando Garcia pediu vista por coerência com pedido anterior.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento",
+     "ts": "0:03:10",
+     "justificativa": "Contagem do prazo em dia, mês e ano, em interpretação sistêmica do decreto 8077 e da RDC 250; prazo de natureza material, a empresa deveria ter pedido a renovação até seis meses antes do vencimento. Acompanha o parecer da Procuradoria.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "pede vista",
+     "ts": "0:13:55",
+     "justificativa": "Pediu vista do processo por uma questão de coerência com pedido de vista de processo anterior do mesmo relator; o nome na legenda aparece como Fernando Mendes.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3.2.7",
+   "ts": "0:14:05",
+   "processo": "não identificado",
+   "interessado": "empresa não identificada (representante Márcio Raposo de Almeida)",
+   "assunto": "Recurso administrativo contra indeferimento da renovação de registro de medicamento similar (Ceftriaxona, pó para solução injetável): estudos de fotoestabilidade e de estabilidade após reconstituição, controle de qualidade pelo importador (RDC 10/2011) e equivalência farmacêutica",
+   "tema": [
+    "registro de medicamentos",
+    "medicamento similar",
+    "renovação de registro",
+    "recursos administrativos",
+    "estabilidade",
+    "equivalência farmacêutica"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "recurso não provido por unanimidade",
+   "resumo_voto": "O relator manteve o indeferimento: estudos de estabilidade incompletos, sem ensaios microbiológicos nem justificativa satisfatória, controle de qualidade incompleto pelo importador e equivalência farmacêutica feita com medicamento genérico, não com o similar. Os demais diretores acompanharam.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento",
+     "ts": "0:26:20",
+     "justificativa": "Estudos de fotoestabilidade e de estabilidade após reconstituição sem todos os testes; falta de justificativa técnica para a ausência de ensaio microbiológico; importador sem teste completo de controle de qualidade (RDC 10/2011); estudo de equivalência farmacêutica de outro medicamento (genérico).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Alessandra Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:26:28",
+     "justificativa": "Acompanhou o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Fernando Garcia",
+     "voto": "acompanha o relator",
+     "ts": "0:26:33",
+     "justificativa": "Acompanhou o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "acompanha o relator",
+     "ts": "0:26:39",
+     "justificativa": "Presidente da sessão, declarou aprovado por unanimidade; voto inferido do encerramento.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "3.2.9",
+   "ts": "0:26:50",
+   "processo": "não identificado",
+   "interessado": "União Química Farmacêutica Nacional S.A.",
+   "assunto": "Recurso administrativo contra indeferimento de petição de registro de medicamento similar (maleato de dexclorfeniramina, solução oral), por estudos de estabilidade incompletos, estudo de estabilidade em uso, ausência de estudo de biodisponibilidade relativa e pedido de bioisenção",
+   "tema": [
+    "registro de medicamentos",
+    "medicamento similar",
+    "recursos administrativos",
+    "estabilidade",
+    "bioequivalência / bioisenção"
+   ],
+   "relator": "Renato Porto",
+   "resultado": "mantido em pauta para deliberação em reunião posterior",
+   "resumo_voto": "O relator votou por negar provimento, pela falta do estudo de biodisponibilidade relativa. A empresa sustentou que o estudo foi anexado ao recurso. O Diretor-Presidente decidiu verificar o processo físico e manteve o item em pauta.",
+   "votos": [
+    {
+     "diretor": "Renato Porto",
+     "voto": "relator, nega provimento",
+     "ts": "0:43:30",
+     "justificativa": "Somente a ausência de estudo de bioequivalência/biodisponibilidade relativa sustenta o indeferimento; o estudo consta do sistema como finalizado em ago/2017, mas não foi peticionado. Estabilidade e conservantes, por si sós, justificariam só retorno à área técnica.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "William Dib",
+     "voto": "mantém em pauta",
+     "ts": "0:49:45",
+     "justificativa": "Vai conferir de novo, no processo físico, se o estudo de bioequivalência foi protocolado; critica o desleixo caso não tenha sido; fica para a próxima reunião.",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Legenda automática muito ruidosa: números de processo, nomes das empresas e de alguns produtos não identificados ou incertos.",
+  "Presidente não nomeado na legenda: atribuído a William Dib (Diretor-Presidente desde out/2018, conforme mandatos.json), confiança média.",
+  "A legenda atribui falas a Jarbas Barbosa e Marcus Aurelio Araújo, que não eram diretores em nov/2018 (mandato de Jarbas terminou em jul/2018); considerados erros de inferência de falante e não incluídos. Cabeçalho da legenda cita Fernando Mendes, entendido como Fernando Garcia (Fernando Mendes Garcia Neto).",
+  "Alessandra Soares aparece como diretora presente e votando no 3.2.7; nos itens 3.2.5 e 3.2.9 não há manifestação registrada de Alessandra Soares nem de Fernando Garcia (3.2.9), por isso não há voto.",
+  "Os ts de votos de seguidores e dos votos de relator são aproximados. O ano 2016 dito no encerramento é erro da legenda.",
+  "Data corrigida em 22/12/2026: 2018-11-29 era a publicação do vídeo; 4ª ROP de 2018, mesma sessão de jBlqtJsZ4so."
+ ]
 }

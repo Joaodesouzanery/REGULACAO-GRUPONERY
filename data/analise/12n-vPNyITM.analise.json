@@ -8,13 +8,13 @@
   "numero": "893",
   "data": "2021-03-23",
   "formato": "videoconferência",
-  "presidente_da_sessao": "Marcelo Vinaud (Diretor-Geral; inferido)",
+  "presidente_da_sessao": "Alexandre Porto (diretor-geral em exercício; Menezes o chama de «Alexandre» em 0:09:40)",
   "diretores_presentes": [
-   "Marcelo Vinaud",
+   "Alexandre Porto",
    "Weber Ciloni",
    "Davi Barreto",
    "Eduardo Marra",
-   "Alexandre Porto (legenda: «Menezes»)"
+   "Menezes (nome incerto)"
   ],
   "ausentes": [],
   "observacoes": [
@@ -50,12 +50,12 @@
     "pedágio / reajuste tarifário",
     "reequilíbrio contratual"
    ],
-   "relator": "Marcelo Vinaud",
+   "relator": "Alexandre Porto",
    "resultado": "aprovado por unanimidade",
    "resumo_voto": "Reajuste de 4,52% (IPCA defasado 2 meses; data-base 15/02); fator D (redutor) de 1,67% por desempenho e atraso de obras; fator C com efeitos de provisão e receitas; pleito da concessionária por impacto da pandemia só será apreciado na próxima revisão ordinária.",
    "votos": [
     {
-     "diretor": "Marcelo Vinaud",
+     "diretor": "Alexandre Porto",
      "voto": "relator, aprova",
      "ts": "0:05:39",
      "justificativa": "recomposição do equilíbrio econômico-financeiro; fator D redutor aplicado; pandemia fica para a próxima revisão",
@@ -80,7 +80,7 @@
      "confianca": "media"
     },
     {
-     "diretor": "Alexandre Porto",
+     "diretor": "Menezes (nome incerto)",
      "voto": "de acordo",
      "ts": "0:09:40",
      "confianca": "media"
@@ -98,12 +98,12 @@
     "fiscalização e sanções",
     "regulação normativa"
    ],
-   "relator": "Weber Ciloni",
+   "relator": "Alexandre Porto",
    "resultado": "vista coletiva (art. 121 RI); deliberação na próxima reunião",
    "resumo_voto": "Súmula 4: voto pela aprovação (princípio pacta sunt servanda; PF/ANTT viu viabilidade). Súmula 3: voto por rejeitar, por mudar posicionamento anterior da agência sem entendimento pacífico, e recomenda debater o tema na audiência pública do regulamento das concessões rodoviárias.",
    "votos": [
     {
-     "diretor": "Weber Ciloni",
+     "diretor": "Alexandre Porto",
      "voto": "relator: aprova súmula 4; rejeita súmula 3; abre vista coletiva",
      "ts": "0:10:08",
      "justificativa": "súmula deve refletir entendimento pacífico, o que não há quanto à multa moratória; tema deve ir à participação social; sanções contratuais prevalecem por coerência com o contrato",
@@ -146,13 +146,13 @@
      "confianca": "media"
     },
     {
-     "diretor": "Alexandre Porto",
+     "diretor": "Menezes (nome incerto)",
      "voto": "de acordo com o relator",
      "ts": "0:22:34",
      "confianca": "media"
     },
     {
-     "diretor": "Marcelo Vinaud",
+     "diretor": "Alexandre Porto",
      "voto": "de acordo",
      "ts": "0:22:37",
      "confianca": "baixa"
@@ -196,13 +196,13 @@
      "confianca": "baixa"
     },
     {
-     "diretor": "Alexandre Porto",
+     "diretor": "Menezes (nome incerto)",
      "voto": "de acordo com o relator",
      "ts": "0:28:15",
      "confianca": "media"
     },
     {
-     "diretor": "Marcelo Vinaud",
+     "diretor": "Alexandre Porto",
      "voto": "de acordo",
      "ts": "0:28:17",
      "confianca": "baixa"
@@ -213,8 +213,9 @@
  "retirados": [],
  "limites_da_analise": [
   "Ata da 892ª aprovada por unanimidade (0:04:18).",
-  "Nomes de diretores pela legenda automática (ex.: «Eduardo Marra», «Menezes») são incertos; atribuição de «Menezes» a Alexandre Porto é inferência pela composição do colegiado.",
+  "Nomes de diretores pela legenda automática (ex.: «Eduardo Marra», «Menezes») são incertos; «Menezes» vota separado do presidente da sessão e não é Alexandre Porto.",
   "Na votação do 2.1.1 houve um lapso do falante (confundiu a matéria com a «vista coletiva») e retomou; votos de quem só acompanha têm ts aproximado.",
-  "Número do processo das súmulas e do reservado confuso na legenda."
+  "Número do processo das súmulas e do reservado confuso na legenda.",
+  "Correção de 22/12/2026: presidente antes registrado como Marcelo Vinaud, cujo mandato acabou em 18/02/2021; é Alexandre Porto, que respondia pela direção-geral."
  ]
 }

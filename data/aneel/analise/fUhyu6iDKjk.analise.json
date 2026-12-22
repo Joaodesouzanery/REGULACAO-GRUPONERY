@@ -8,16 +8,15 @@
   "numero": "22",
   "data": "2019-06-25",
   "formato": "reunião pública ordinária, parte 1 (manhã; suspensa às 3:49:56 para almoço, retorno às 14h30)",
-  "presidente_da_sessao": "Ricardo Tili (Diretor-Geral substituto; inferido pela fala «falta só o ricardo»)",
+  "presidente_da_sessao": "Sandoval Feitosa (Diretor-Geral substituto)",
   "diretores_presentes": [
-   "Ricardo Tili",
    "Sandoval Feitosa",
    "Rodrigo Limp",
    "Efrain Cruz"
   ],
   "ausentes": [],
   "observacoes": [
-   "A abertura diz haver três diretores aptos a deliberar, mas quatro atuam na sessão (Tili, Sandoval, Limp, Efrain); incerto.",
+   "Quórum de três diretores declarado na abertura (Sandoval Feitosa, na função de Diretor-Geral substituto, Rodrigo Limp e Efrain Cruz).",
    "Pauta de 45 itens; retirados os itens 7 e 13; sustentações orais e preferências para itens 12, 14, 5 e 15 (legenda confusa); ordem: bloco, 12, 14, 10, Cocel, 6, 11, 8, 2.",
    "Itens restantes da pauta (29, 15, 3, 4, 5, 16 e outros) ficam para a Parte 2 do vídeo, fora deste arquivo."
   ]
@@ -40,17 +39,10 @@
    "resumo_voto": "O Diretor-Geral substituto votou pela aprovação dos itens do bloco e proclamou unanimidade; processos individuais do bloco não são lidos nem identificados.",
    "votos": [
     {
-     "diretor": "Ricardo Tili",
-     "voto": "aprova os itens do bloco e proclama unanimidade",
-     "ts": "0:10:26",
-     "justificativa": "proclamou que a diretoria colegiada aprovou por unanimidade os processos do bloco",
-     "confianca": "alta"
-    },
-    {
      "diretor": "Sandoval Feitosa",
-     "voto": "acompanha (pela proclamação de unanimidade)",
+     "voto": "aprova os itens do bloco e proclama unanimidade",
      "ts": "0:10:36",
-     "confianca": "baixa"
+     "confianca": "media"
     },
     {
      "diretor": "Rodrigo Limp",
@@ -102,12 +94,6 @@
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "0:36:02",
      "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "0:36:02",
-     "confianca": "media"
     }
    ]
   },
@@ -147,12 +133,6 @@
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "1:07:09",
      "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "1:07:09",
-     "confianca": "media"
     }
    ]
   },
@@ -186,12 +166,6 @@
     },
     {
      "diretor": "Efrain Cruz",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "1:34:41",
-     "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "1:34:41",
      "confianca": "media"
@@ -231,12 +205,6 @@
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "1:56:50",
      "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "1:56:50",
-     "confianca": "media"
     }
    ]
   },
@@ -270,12 +238,6 @@
     },
     {
      "diretor": "Efrain Cruz",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "2:14:17",
-     "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "2:14:17",
      "confianca": "media"
@@ -315,12 +277,6 @@
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "2:55:14",
      "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "2:55:14",
-     "confianca": "media"
     }
    ]
   },
@@ -354,12 +310,6 @@
     },
     {
      "diretor": "Efrain Cruz",
-     "voto": "acompanha o relator (pela proclamação)",
-     "ts": "3:03:41",
-     "confianca": "media"
-    },
-    {
-     "diretor": "Ricardo Tili",
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "3:03:41",
      "confianca": "media"
@@ -401,13 +351,6 @@
      "ts": "3:33:11",
      "justificativa": "negócio firmado na vigência da MP, embora sem efeitos antes da homologação",
      "confianca": "baixa"
-    },
-    {
-     "diretor": "Ricardo Tili",
-     "voto": "não esclarecido",
-     "ts": "3:41:50",
-     "justificativa": "comentou a questão da retroatividade e propôs submeter à votação sem o item 2; voto final não identificável",
-     "confianca": "baixa"
     }
    ]
   }
@@ -424,9 +367,9 @@
  ],
  "limites_da_analise": [
   "Legenda automática sem falantes: votos de quem só acompanha vêm da proclamação do presidente, confiança media/baixa.",
-  "Nomes: Rodrigo Limp e Ricardo Tili vêm da legenda («rodrigo limpe/limpo», «ricardo»); Efrain Cruz como «efraim pereira da cruz»; a legenda também chama Efrain de «franco/flamengo».",
-  "Presidente da sessão (Diretor-Geral substituto) inferido como Ricardo Tili; não é dito o nome do titular ausente.",
-  "Item 2: sem maioria qualificada; voto de Ricardo Tili e de Rodrigo Limp não são claros; número de votos fecha em 4 mas a distribuição é incerta.",
+  "Nomes: Rodrigo Limp vem da legenda («rodrigo limpe/limpo»); Efrain Cruz como «efraim pereira da cruz»; a legenda também chama Efrain de «franco/flamengo».",
+  "Presidente da sessão (Diretor-Geral substituto) identificado como Sandoval Feitosa: a abertura cumprimenta só Limp e Efrain, com quórum de três, e no item 2 quem preside é o relator («eu como diretor trarei essa deliberação», 3:49:40); não é dito o nome do titular ausente.",
+  "Item 2: sem maioria qualificada (três votos no mesmo sentido); o voto de Rodrigo Limp não é claro.",
   "Item 14: proclamação na legenda diz «conhecer», contradiz o voto lido «não conhecer»; adotado não conhecer.",
   "Item 6: data final inconsistente na legenda (2020 no voto, 2022 na proclamação).",
   "Números de processo vêm da legenda e podem estar errados; item da Cocel sem número dito.",

@@ -2,11 +2,11 @@
   "meta": {"video_id": "fdjpZtxi_eo", "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:04:54); ts de votos de seguidores aproximados", "versao_esquema": 1},
   "reuniao": {
     "numero": "36", "data": "2019-10-01", "formato": "presencial (sede da ANEEL, Brasília)",
-    "presidente_da_sessao": "Sandoval Feitosa (Diretor-Geral)",
-    "diretores_presentes": ["Sandoval Feitosa", "Elisa Bastos", "Ricardo Tili"],
+    "presidente_da_sessao": "Rodrigo Limp (presidente substituto)",
+    "diretores_presentes": ["Sandoval Feitosa", "Elisa Bastos", "Rodrigo Limp"],
     "ausentes": [],
     "observacoes": [
-      "36ª Reunião Pública Ordinária de 2019. O Diretor-Geral abre dizendo que há três diretores presentes, aptos a deliberar (quórum). Os nomes dos outros dois são inferidos: Elisa Bastos (relatora, tratada como doutora Elisa/diretora) e Ricardo Tili (aparece como falante no cabeçalho do trecho de abertura). Efrain Cruz e Rodrigo Limp são citados como relatores de outros processos, não como presentes.",
+      "36ª Reunião Pública Ordinária de 2019. Quem preside abre dizendo que há três diretores presentes, aptos a deliberar (quórum): Rodrigo Limp (saudado como «doutor Rodrigo, presidente substituto» em 0:17:50), Sandoval Feitosa e Elisa Bastos (relatores). Efrain Cruz é citado como relator de outro processo, não como presente.",
       "Pauta publicada com 24 itens; bloco de itens aprovado sem destaque; pedidos de preferência para os itens 2 e 3; sustentação oral no item 2 (PLD). O item 4 foi retirado de pauta (sem detalhe do processo).",
       "Os 7 itens individuais abaixo foram deliberados por unanimidade. Os números de pauta são os ditos pela mesa quando audíveis (2, 3, 5, 7); os demais ficaram incertos na legenda e levam identificador descritivo.",
       "Encerrada por volta de 3:36:55 do vídeo."
@@ -19,12 +19,12 @@
       "assunto": "Aprovação em bloco dos itens da pauta sem destaque, conforme atos e votos publicados com antecedência",
       "tema": ["institucional"],
       "relator": "diversos",
-      "resultado": "Aprovado o bloco por unanimidade (proclamação do Diretor-Geral)",
-      "resumo_voto": "Os três diretores votaram pela aprovação de todos os itens do bloco; o Diretor-Geral proclamou a decisão.",
+      "resultado": "Aprovado o bloco por unanimidade (proclamação do presidente substituto)",
+      "resumo_voto": "Os três diretores votaram pela aprovação de todos os itens do bloco; o presidente substituto proclamou a decisão.",
       "votos": [
-        {"diretor": "Sandoval Feitosa", "voto": "aprova o bloco (proclama)", "ts": "0:08:33", "justificativa": "Proclamou que a ANEEL decidiu pela aprovação dos itens do bloco.", "confianca": "media"},
+        {"diretor": "Rodrigo Limp", "voto": "aprova o bloco (proclama)", "ts": "0:08:33", "justificativa": "Proclamou que a ANEEL decidiu pela aprovação dos itens do bloco.", "confianca": "media"},
         {"diretor": "Elisa Bastos", "voto": "aprova o bloco", "ts": "0:08:20", "justificativa": "Voto pela aprovação do bloco (falas individuais sem nome na legenda).", "confianca": "baixa"},
-        {"diretor": "Ricardo Tili", "voto": "aprova o bloco", "ts": "0:08:26", "justificativa": "Voto pela aprovação dos itens do bloco (falas individuais sem nome na legenda).", "confianca": "baixa"}
+        {"diretor": "Sandoval Feitosa", "voto": "aprova o bloco", "ts": "0:08:26", "justificativa": "Voto pela aprovação dos itens do bloco (falas individuais sem nome na legenda).", "confianca": "baixa"}
       ]
     },
     {
@@ -37,8 +37,8 @@
       "resumo_voto": "A relatora adotou dois tetos (estrutural pelo percentil 95 do excedente do produtor e horário pela média ponderada do CVU das térmicas a diesel), mínimo mantendo a lógica Itaipu/TEO, ajuste uniforme das 24 horas e avaliação de resultado regulatório. Sustentação oral do conselho de consumidores da Copel pediu retirar o PLD horário; a Procuradoria disse que a questão é discricionária e não jurídica; a relatora e a equipe técnica (apresentação de Felipe) rebateram que o preço horário já foi definido pelo setor/MME. Os demais elogiaram o trabalho e votaram com a relatora.",
       "votos": [
         {"diretor": "Elisa Bastos", "voto": "relator, aprova", "ts": "0:46:00", "justificativa": "Defendeu que a regra atual não é imutável por previsibilidade, que a metodologia do mínimo e dos tetos é mais coerente tecnicamente, que o PLD horário foi escolha do setor com data para começar em 1/1/2021 e que seja feito AIR do teto horário em 2020; agradeceu às áreas.", "confianca": "alta"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "1:06:50", "justificativa": "Reforçou os elogios ao conselho de consumidores e à relatora; considerou prudente já fixar os limites para a operação sombra, dando previsibilidade e permitindo aprimoramentos ao longo do ano.", "confianca": "media"},
-        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator", "ts": "1:09:37", "justificativa": "Destacou a participação do conselho de consumidores (incentivou a vinda) e parabenizou a relatora; como Diretor-Geral colheu os votos e proclamou a decisão por unanimidade.", "confianca": "media"}
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "1:06:50", "justificativa": "Reforçou os elogios ao conselho de consumidores e à relatora; considerou prudente já fixar os limites para a operação sombra, dando previsibilidade e permitindo aprimoramentos ao longo do ano.", "confianca": "media"},
+        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator", "ts": "1:09:37", "justificativa": "Destacou a participação do conselho de consumidores (incentivou a vinda) e parabenizou a relatora.", "confianca": "media"}
       ]
     },
     {
@@ -51,8 +51,8 @@
       "resumo_voto": "A relatora propôs manter a PTF e diferenciar só pela variação vertical de mercado, janela 2003-2018, mediana da média geométrica (1,445% a.a. segundo a legenda), com Pd dinâmico para o grupo B; não acolheu a variável de geração distribuída agora, remetendo à próxima revisão do Fator X e ao resultado da AP 1/2019 (sob relatoria de Rodrigo Limp). Apresentação técnica de Lucas (SRM) com estimativa de ganho a compartilhar de cerca de R$ 319 milhões. Sem sustentação oral; Procuradoria sem parecer formal, opinou pela abertura. Registrou-se que é a primeira consulta pública sob a lei das agências (13.848).",
       "votos": [
         {"diretor": "Elisa Bastos", "voto": "relator, aprova", "ts": "1:10:53", "justificativa": "Excluiu a variável de GD por falta de evidência de impacto na produtividade e dependência da revisão do sistema de compensação, remetendo à próxima revisão do Fator X.", "confianca": "alta"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "1:40:20", "justificativa": "Observou que o tema é relevante para os consumidores e parabenizou a exposição técnica e a relatora.", "confianca": "media"},
-        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator", "ts": "1:41:09", "justificativa": "Registrou que é a primeira consulta pública após a lei das agências e que 45 dias é o prazo mínimo legal; proclamou a decisão por unanimidade.", "confianca": "media"}
+        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator", "ts": "1:40:20", "justificativa": "Observou que o tema é relevante para os consumidores e parabenizou a exposição técnica e a relatora.", "confianca": "media"},
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "1:41:09", "justificativa": "Registrou que é a primeira consulta pública após a lei das agências e que 45 dias é o prazo mínimo legal; proclamou a decisão por unanimidade.", "confianca": "media"}
       ]
     },
     {
@@ -66,7 +66,7 @@
       "votos": [
         {"diretor": "Sandoval Feitosa", "voto": "relator, aprova", "ts": "1:43:02", "justificativa": "Votou por homologar e adjudicar, pois todos os vendedores atenderam aos requisitos de habilitação e estavam adimplentes com obrigações intrassetoriais.", "confianca": "alta"},
         {"diretor": "Elisa Bastos", "voto": "acompanha o relator", "ts": "1:50:01", "justificativa": "Acompanhou o relator (fala sem nome na legenda; ordem de votação).", "confianca": "baixa"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "1:50:01", "justificativa": "Acompanhou o relator (fala sem nome na legenda; ordem de votação).", "confianca": "baixa"}
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "1:50:01", "justificativa": "Acompanhou o relator (fala sem nome na legenda; ordem de votação).", "confianca": "baixa"}
       ]
     },
     {
@@ -80,7 +80,7 @@
       "votos": [
         {"diretor": "Sandoval Feitosa", "voto": "relator, aprova (nega provimento)", "ts": "1:51:10", "justificativa": "Entendeu que o regulador deve agir de forma firme e objetiva, sem manter projetos sem viabilidade técnica ou financeira; transferência só se comprovada efetividade e vantajosidade para o consumidor, o que não houve.", "confianca": "alta"},
         {"diretor": "Elisa Bastos", "voto": "acompanha o relator", "ts": "2:22:30", "justificativa": "Acompanhou o relator (fala sem nome na legenda; ordem de votação).", "confianca": "baixa"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "2:22:30", "justificativa": "Acompanhou o relator (fala sem nome na legenda; ordem de votação).", "confianca": "baixa"}
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "2:22:30", "justificativa": "Acompanhou o relator (fala sem nome na legenda; ordem de votação).", "confianca": "baixa"}
       ]
     },
     {
@@ -94,7 +94,7 @@
       "votos": [
         {"diretor": "Sandoval Feitosa", "voto": "relator, aprova (nega provimento)", "ts": "2:28:37", "justificativa": "Desligamento do agente da CCEE se impõe pela extinção das outorgas; matérias de fato e de direito já discutidas na ANEEL.", "confianca": "alta"},
         {"diretor": "Elisa Bastos", "voto": "acompanha o relator", "ts": "2:34:55", "justificativa": "Acompanhou o relator (fala sem nome na legenda).", "confianca": "baixa"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "2:34:55", "justificativa": "Acompanhou o relator (fala sem nome na legenda).", "confianca": "baixa"}
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "2:34:55", "justificativa": "Acompanhou o relator (fala sem nome na legenda).", "confianca": "baixa"}
       ]
     },
     {
@@ -107,8 +107,8 @@
       "resumo_voto": "A relatora entendeu que não há prova de negativa de licenciamento para circuitos simples, que a alteração unilateral quebra a isonomia do leilão e a confiabilidade planejada, que a proposta de reforço em rede de distribuidora de terceiros não tem amparo legal (art. 4 da Lei 9.074) e que o caso difere do da Xingu Rio, trazido tempestivamente. Fiscalização paralela (PA 48500.006250/2018) sob relatoria de Efrain Cruz. Procuradoria: presunção de legitimidade do ato.",
       "votos": [
         {"diretor": "Elisa Bastos", "voto": "relator, aprova (nega provimento)", "ts": "2:36:05", "justificativa": "A pendência é reversível (poucos km) e acolher o pleito causaria prejuízo ao processo licitatório e aos consumidores; empresa não ficaria em desequilíbrio por cumprir o contrato.", "confianca": "alta"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "3:14:25", "justificativa": "Acompanhou a relatora (fala sem nome na legenda).", "confianca": "baixa"},
-        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator", "ts": "3:14:30", "justificativa": "Acompanhou a relatora e proclamou a decisão por unanimidade.", "confianca": "media"}
+        {"diretor": "Sandoval Feitosa", "voto": "acompanha o relator", "ts": "3:14:25", "justificativa": "Acompanhou a relatora (fala sem nome na legenda).", "confianca": "baixa"},
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "3:14:30", "justificativa": "Acompanhou a relatora e proclamou a decisão por unanimidade.", "confianca": "media"}
       ]
     },
     {
@@ -122,7 +122,7 @@
       "votos": [
         {"diretor": "Sandoval Feitosa", "voto": "relator, aprova", "ts": "3:15:57", "justificativa": "Entendeu que a SCG aplicou a dosimetria adequada e que a suspensão só para as SPEs pode ter pouca eficácia, exigindo estudo; retificou para incluir SFR e SCT.", "confianca": "alta"},
         {"diretor": "Elisa Bastos", "voto": "acompanha o relator", "ts": "3:35:42", "justificativa": "Parabenizou o voto do relator e disse que o estudo trará parâmetros mais sólidos de dosimetria.", "confianca": "media"},
-        {"diretor": "Ricardo Tili", "voto": "acompanha o relator", "ts": "3:36:00", "justificativa": "Reforçou as palavras da diretora e a importância de incluir SFR e SCT, pois casos análogos ocorrem na transmissão.", "confianca": "media"}
+        {"diretor": "Rodrigo Limp", "voto": "acompanha o relator", "ts": "3:36:00", "justificativa": "Reforçou as palavras da diretora e a importância de incluir SFR e SCT, pois casos análogos ocorrem na transmissão.", "confianca": "media"}
       ]
     }
   ],
@@ -131,7 +131,7 @@
   ],
   "limites_da_analise": [
     "Legenda automática com muitos erros de números, siglas e nomes; valores de PLD (R$ 556,58 e R$ 1.141,85 por MWh) e número de processos conferidos com a leitura do dispositivo, mas podem conter erros.",
-    "Presença: o Diretor-Geral diz que há três diretores; Sandoval Feitosa (preside), Elisa Bastos (relatora, chamada de doutora Elisa) e Ricardo Tili (cabeçalho do falante na abertura) foram inferidos. O nome do terceiro diretor não é dito expressamente na abertura; atribuição de falas a Ricardo Tili é inferida pela ordem (relator, demais diretores, DG por último).",
+    "Presença: a mesa diz que há três diretores; Rodrigo Limp preside (chamado de «doutor Rodrigo, presidente substituto» na sustentação oral, 0:17:50), com Sandoval Feitosa e Elisa Bastos (relatores nomeados). Os nomes não são ditos na abertura; a atribuição das falas é inferida pela ordem (relator, outro diretor, presidente por último, que proclama).",
     "Os votos individuais de acompanhamento sem nome na legenda foram atribuídos pela proclamação por unanimidade e pela ordem de votação; confiança baixa nos itens leilão, Catanduva, 7, bloco; minuto aproximado.",
     "Números de pauta incertos para os itens do leilão A-4 e de Catanduva (a legenda da ordem de julgamento está truncada: 23, 15, 6 e 7); item 7 e item 5 foram ditos pela mesa.",
     "O processo de Catanduva foi anunciado como seis processos, mas só dois números foram legíveis (48500.003752/2014-21 e 48500.003755/2014-65). Número do processo do Fator X incompleto (dígitos finais ilegíveis).",

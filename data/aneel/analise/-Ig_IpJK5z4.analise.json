@@ -8,12 +8,12 @@
   "numero": "46",
   "data": "2018-12-11",
   "formato": "presencial",
-  "presidente_da_sessao": "Ricardo Tili",
+  "presidente_da_sessao": "André Pepitone",
   "diretores_presentes": [
    "Sandoval Feitosa",
    "Rodrigo Limp",
    "Efrain Cruz",
-   "Ricardo Tili"
+   "André Pepitone"
   ],
   "ausentes": [],
   "observacoes": [
@@ -58,7 +58,7 @@
      "confianca": "baixa"
     },
     {
-     "diretor": "Ricardo Tili",
+     "diretor": "André Pepitone",
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "0:26:55",
      "confianca": "media",
@@ -102,7 +102,7 @@
      "confianca": "baixa"
     },
     {
-     "diretor": "Ricardo Tili",
+     "diretor": "André Pepitone",
      "voto": "acompanha o relator (pela proclamação)",
      "ts": "0:43:13",
      "confianca": "media",
@@ -120,7 +120,7 @@
     "recursos administrativos"
    ],
    "relator": "Rodrigo Limp",
-   "resultado": "resultado mantido; votos apurados: Rodrigo Limp, Efrain Cruz e Ricardo Tili",
+   "resultado": "resultado mantido; votos apurados: Rodrigo Limp, Efrain Cruz e André Pepitone",
    "resumo_voto": "Item deliberado na Parte 1 (objeto e interessado não aparecem nesta parte); aqui só se registra o impedimento de Sandoval Feitosa e a contagem de três votos.",
    "votos": [
     {
@@ -143,7 +143,7 @@
      "confianca": "baixa"
     },
     {
-     "diretor": "Ricardo Tili",
+     "diretor": "André Pepitone",
      "voto": "voto computado",
      "ts": "0:44:44",
      "confianca": "baixa"
@@ -154,9 +154,9 @@
  "retirados": [],
  "limites_da_analise": [
   "Legenda automática com erros de nomes (Rodrigo Limp aparece como limpe/limpa; Efrain como frain).",
-  "Presidente da sessão inferido como Ricardo Tili (fala de encerramento e voto no item 12); cargo de Diretor-Geral não confirmado no texto.",
+  "Presidente da sessão não nomeado nesta parte; identificado como André Pepitone, Diretor-Geral que preside a Parte 1 da mesma reunião (quórum de quatro: Pepitone, Sandoval, Efrain e Limp).",
   "Presença de Elisa Bastos nas votações não confirmada; no item 12 apuraram-se só três votos.",
-  "Votos de Efrain Cruz e Tili nos itens 2 e 3 inferidos da proclamação por unanimidade; ts aproximados.",
+  "Votos de Efrain Cruz e Pepitone nos itens 2 e 3 inferidos da proclamação por unanimidade; ts aproximados.",
   "Itens 2 e 3: nº de votos igual ao dos quatro diretores identificados como presentes.",
   "Item 12: processo e interessado desconhecidos nesta parte; atribuição de votos pela fala (Rodrigo, Efrain e o presidente)."
  ]
