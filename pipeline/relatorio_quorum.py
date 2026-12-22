@@ -17,7 +17,7 @@ def dias(x): return (dt.date.fromisoformat(x["decidido_em"]) - dt.date.fromisofo
 def link(v, t): return f"https://www.youtube.com/watch?v={v}&t={int(t)}s"
 
 # ---- números ----
-VAGA = [x for x in CASOS if x["ag"] == "aneel" and "cadeira vaga" in x["causa"] and not x["causa"].startswith("ausência") and "voto pendente" not in x["causa"]]
+VAGA = [x for x in CASOS if x["ag"] == "aneel" and "cadeira vaga" in x["causa"] and not x["causa"].startswith("ausência") and "voto pendente" not in x["causa"] and not x.get("resolvido_no_dia")]
 soma = lambda L: sum(x["n_processos"] for x in L)
 MAIS = [x for x in CASOS if x["ag"] == "aneel" and x["causa"] == "ausência + cadeira vaga"]
 ANV = [x for x in CASOS if x["causa"] == "cadeira vaga (só três diretores)"]
@@ -73,7 +73,7 @@ def mosaico(saida, cols=4, lin=3, W=2024, H=1476, vao=10):
         t = Image.open(p).convert("RGB"); fx, fy = foco.get(s, [.5, .5]); r = max(cw / t.width, ch / t.height); t = t.resize((round(t.width * r) + 1, round(t.height * r) + 1), Image.LANCZOS)
         x, y = int((t.width - cw) * fx), int((t.height - ch) * fy); im.paste(t.crop((x, y, x + cw, y + ch)), ((k % cols) * (cw + vao), (k // cols) * (ch + vao)))
     im.save(saida, "JPEG", quality=88); return saida
-os.makedirs("documentos/agencias", exist_ok=True)
+SAIDA = "documentos/projetos/diretorias_incompletas"; os.makedirs(SAIDA, exist_ok=True)
 MOS = mosaico("docs/marca/setores/mosaico_quorum.jpg")
 
 CSS = f"""<style>
@@ -141,9 +141,9 @@ P.append(pg("ANVISA e ANM", "Dois contrastes: três votos obrigatórios e voto d
     + '</div><p>O quinto diretor estava afastado por decisão judicial; a cadeira não estava vaga. Hoje a situação é outra: a direção-geral está vaga e só três pessoas votam.</p></div></div>',
     "Conferido nas atas oficiais da ANM (79ª, 80ª e 86ª reuniões) e, na 89ª, na gravação. CFEM: compensação paga pela exploração mineral. Guia de utilização: autorização para extrair antes da concessão de lavra."))
 # regra de desempate
-REG = [("ANTT e ANTAQ", "Diretor-Geral", "Lei 10.233/2001, art. 67"), ("ANM", "Diretor-Geral", "Lei 13.575/2017, art. 11, § 2º"), ("ANAC", "Diretor-Presidente", "Lei 11.182/2005, art. 10"), ("ANPD", "Diretor-Presidente", "Decreto 12.881/2026, Anexo I, art. 10"), ("ANVISA", "Diretor-Presidente", "Lei 9.782/1999, art. 16, IV"), ("ANS", "Diretor-Presidente", "Lei 9.961/2000, art. 11, V; ao menos 3 votos iguais"), ("ANA", "Diretor-Presidente", "Lei 9.984/2000, art. 13, V"), ("ANEEL", "não localizado", "Decreto 2.335/1997: três votos favoráveis"), ("ANP", "não localizado", "Decreto 2.455/1998: três votos convergentes"), ("ANATEL", "não localizado", "Lei 9.472/1997, art. 20: maioria absoluta")]
+REG = [("ANTT e ANTAQ", "Diretor-Geral", "Lei 10.233/2001, art. 67"), ("ANM", "Diretor-Geral", "Lei 13.575/2017, art. 11, § 2º"), ("ANAC", "Diretor-Presidente", "Lei 11.182/2005, art. 10"), ("ANPD", "Diretor-Presidente", "Decreto 12.881/2026, Anexo I, art. 10"), ("ANVISA", "Diretor-Presidente", "Lei 9.782/1999, art. 16, IV"), ("ANS", "Diretor-Presidente", "Lei 9.961/2000, art. 11, V; ao menos 3 votos iguais"), ("ANA", "Diretor-Presidente", "Lei 9.984/2000, art. 13, V"), ("ANEEL", "não localizado", "Decreto 2.335/1997: três votos favoráveis"), ("ANP", "não localizado", "Decreto 2.455/1998: três votos convergentes"), ("ANATEL", "não localizado", "Lei 9.472/1997, art. 20: maioria absoluta"), ("ANCINE", "Diretor-Presidente", "RDC ANCINE 102/2020 (a confirmar alteração)")]
 P.append(pg("Regras", "O que acontece quando a votação empata", '<div style="display:grid;grid-template-columns:1.35fr 1fr;gap:.45in"><div>' + d.tabela(["Agência", "Quem desempata", "Onde está"], [[f"<b>{a}</b>", E(b), E(c)] for a, b, c in REG], ["24%", "27%", "49%"]) + '</div><div><h3>Por que o empate importa</h3><p>A lei geral das agências manda decidir por <b>maioria absoluta dos votos dos membros</b> (Lei 13.848/2019, art. 7º, § 1º). Com cinco cadeiras, isso costuma significar três votos.</p><p>Com cinco votantes, um 2 a 2 acaba no quinto voto. Com quatro, 3 a 1 decide, mas um 2 a 2 só se resolve se alguém puder desempatar. Com três, a unanimidade vira obrigatória quando a norma exige três votos.</p><h3>O ponto sem resposta</h3><p>A lei não diz se a maioria se conta sobre as cadeiras existentes ou sobre os membros em exercício. Isso pesa na ANPD, onde só dois votam.</p></div></div>',
-    "Quadro para leitura geral, sem valor de parecer jurídico. «Não localizado» quer dizer que não encontramos a regra nos textos consultados. ANCINE: regra não verificada. Na ANPD, não localizamos norma que diga se o presidente interino tem o voto de desempate."))
+    "Quadro para leitura geral, sem valor de parecer jurídico. «Não localizado» quer dizer que não encontramos a regra nos textos consultados. Na ANPD, não localizamos norma que diga se o presidente interino tem o voto de desempate."))
 # diretorias com fotos
 def fimtxt(a, n, tipo):
     m = m_de(a, n)
@@ -181,13 +181,14 @@ P.append(pg("Próximos prazos", "Mandatos e substituições que terminam em doze
 lst = " · ".join(f"{NM(a)} {SES[a]['sessoes']}" for a in sorted(SES, key=lambda a: -SES[a]["sessoes"]))
 P.append("@@METODO@@")
 def metodo():
-    return pg("Método", "Como foi feito, limites e créditos", f'<div class="duas"><div><h3>O que foi analisado</h3><p><b>{TOT} sessões</b> públicas de diretoria desde janeiro de 2023, em dez agências: {lst}.</p><p>A ANPD não transmite as sessões; lemos as atas de 176 votações eletrônicas, de 2021 a 2026, sem voto contrário a quem relatou. Da ANCINE, informamos só a composição. As sessões vão até a última analisada em cada agência, entre outubro e dezembro de 2026.</p><h3>Como os casos foram contados</h3><p>Cada item de pauta conta uma vez. Só entra como falta de diretor o que parou por cadeira vaga; ausência, férias, missão e pedido de vista ficam à parte. Os sete do grupo Âmbar entram, embora um diretor também tenha se declarado suspeito.</p><p>Cada empate foi relido na gravação da sessão, e em ata quando disponível. A composição vem do Diário Oficial da União, das páginas das agências e, em alguns substitutos, de notícias.</p></div><div><h3>Limites</h3><ul><li>É uma contagem mínima: pode haver casos não localizados.</li><li>Não tivemos acesso às atas da ANEEL. Em 3 dos 16 empates, o placar foi deduzido das manifestações na sessão.</li><li>Algumas gravações não têm áudio aproveitável ou estão fora do ar.</li><li>Parte dos atos de convocação de substitutos não traz a data de término, e alguns não foram lidos.</li></ul><h3>Créditos das imagens</h3><p style="font-size:9.6pt;line-height:1.35">{CREDITOS()}</p></div></div>',
+    return pg("Método", "Como foi feito, limites e créditos", f'<div class="duas"><div><h3>O que foi analisado</h3><p><b>{TOT} sessões</b> públicas de diretoria desde janeiro de 2023, em dez agências: {lst}.</p><p>A ANPD não transmite as sessões; lemos as atas de 176 votações eletrônicas, de 2021 a 2026, sem voto contrário a quem relatou. Da ANCINE, informamos só a composição. As sessões vão até a última analisada em cada agência, entre outubro e dezembro de 2026.</p><h3>Como os casos foram contados</h3><p>Cada item de pauta conta uma vez. Só entra como falta de diretor o que parou por cadeira vaga; ausência, férias, missão e pedido de vista ficam à parte. Os sete do grupo Âmbar entram, embora um diretor também tenha se declarado suspeito.</p><p>Cada empate foi relido na gravação da sessão, e em ata quando disponível. A composição vem do Diário Oficial da União, das páginas das agências e, em alguns substitutos, de notícias.</p></div><div><h3>Limites</h3><ul><li>É uma contagem mínima: pode haver casos não localizados.</li><li>Não tivemos acesso às atas da ANEEL. Em 3 dos {sum(x["n_processos"] for x in VAGA if x["empate"])} empates, o placar foi deduzido das manifestações na sessão.</li><li>Algumas gravações não têm áudio aproveitável ou estão fora do ar.</li><li>Parte dos atos de convocação de substitutos não traz a data de término, e alguns não foram lidos.</li></ul><h3>Créditos das imagens</h3><p style="font-size:9.6pt;line-height:1.35">{CREDITOS()}</p></div></div>',
         "Documento informativo, sem valor de parecer jurídico.")
 def CREDITOS():
     c = json.load(open("data/quorum_mosaico_creditos.json")) if os.path.exists("data/quorum_mosaico_creditos.json") else []
-    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros); os de Symone Araújo, Julio Nishida, Amanda Gondim e Felipe Queiroz têm origem a confirmar. Setores: " + ("; ".join(c) + "; imagens recortadas" if c else "a completar") + "."
+    s = "Retratos: páginas e canais oficiais das agências e Agência Senado (Andressa Anholete, entre outros); os de Ana Paula Fioreze vêm de notícia da ANA; os de Symone Araújo, Julio Nishida, Amanda Gondim e Felipe Queiroz têm origem a confirmar. Setores: " + ("; ".join(c) + "; imagens recortadas" if c else "a completar") + "."
     if SEM_FOTO: s += f" Sem retrato oficial em boa resolução, mostrados com as iniciais: {', '.join(dict.fromkeys(SEM_FOTO))}."
     return s
 P[-1] = metodo()
 print("setores sem imagem:", FALTA, "| sem foto:", SEM_FOTO); print("números:", N_V, N_M, L19, N_D, MED, MIN, MAX, TOT, S, SEM, NC, soma(OUT))
-print(d.documento(P, "Diretorias incompletas: processos parados e quem pode votar hoje", "documentos/agencias/diretorias_incompletas"))
+if __name__ == "__main__":
+    print(d.documento(P, "Diretorias incompletas: processos parados e quem pode votar hoje", SAIDA + "/diretorias_incompletas"))

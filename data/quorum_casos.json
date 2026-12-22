@@ -14,13 +14,15 @@
    "causa": "cadeira vaga",
    "video": "6mu5123YTI8",
    "t": 4922,
-   "decidido_em": null,
-   "desfecho": null,
-   "video_decisao": null,
-   "t_decisao": null,
+   "decidido_em": "2024-07-16",
+   "desfecho": "empresas retiraram o pedido à tarde; homologado por unanimidade",
+   "video_decisao": "23teYK_otG8",
+   "t_decisao": 7507,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "volta à pauta não rastreada na base"
+   "obs": "empate de manhã, decidido no mesmo dia: não conta como processo parado",
+   "resolvido_no_dia": true,
+   "situacao_22_12": "decidido no mesmo dia"
   },
   {
    "ag": "aneel",
@@ -40,7 +42,8 @@
    "t_decisao": 5040,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -60,7 +63,8 @@
    "t_decisao": 4204,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -80,7 +84,8 @@
    "t_decisao": 7250,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "um dos quatro votos tinha sido dado em sessão anterior"
+   "obs": "um dos quatro votos tinha sido dado em sessão anterior",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -100,7 +105,8 @@
    "t_decisao": 9121,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -120,7 +126,8 @@
    "t_decisao": 5442,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -141,7 +148,9 @@
    "lista_19": false,
    "selo": "vídeo + imprensa",
    "obs": "em 01/10/2024 (vídeo 3qiBtNsJWGY) a maioria (3 x 1) aprovou a transferência nos termos da área técnica; o plano da empresa seguiu empatado",
-   "desfecho_parcial": "transferência aprovada em 01/10/2024 por outra proposta; plano da empresa seguiu empatado"
+   "desfecho_parcial": "plano da empresa seguiu empatado; a transferência saiu por 3 x 1 em 01/10/2024, em outros termos; processo extinto em 11/10/2024 (imprensa)",
+   "extinto_em": "2024-10-11",
+   "situacao_22_12": "extinto"
   },
   {
    "ag": "aneel",
@@ -162,7 +171,9 @@
    "lista_19": false,
    "selo": "só vídeo",
    "obs": "empate mantido em 01/10/2024; volta à pauta não rastreada",
-   "desfecho_parcial": "empate mantido em 01/10/2024; decisão não localizada"
+   "desfecho_parcial": "proposta empatada sem desempate; processo declarado extinto em 11/10/2024 (imprensa)",
+   "extinto_em": "2024-10-11",
+   "situacao_22_12": "extinto"
   },
   {
    "ag": "aneel",
@@ -182,7 +193,8 @@
    "t_decisao": 4931,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "placar do bloco deduzido"
+   "obs": "placar do bloco deduzido",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -202,7 +214,8 @@
    "t_decisao": 5268,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "placar do bloco deduzido"
+   "obs": "placar do bloco deduzido",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -222,7 +235,8 @@
    "t_decisao": 2996,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "só os itens 3, 4 e 5 empataram; a consulta pública foi aprovada por unanimidade no mesmo dia"
+   "obs": "só os itens 3, 4 e 5 empataram; a consulta pública foi aprovada por unanimidade no mesmo dia",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -243,7 +257,8 @@
    "lista_19": true,
    "selo": "vídeo + imprensa",
    "obs": "em 18/02/2025 formou-se maioria, mas houve pedido de vista; decisão final não rastreada",
-   "desfecho_parcial": "maioria formada em 18/02/2025, com pedido de vista; decisão final não localizada"
+   "desfecho_parcial": "maioria formada em 18/02/2025, com pedido de vista; decisão final não localizada",
+   "situacao_22_12": "desfecho não localizado"
   },
   {
    "ag": "aneel",
@@ -263,7 +278,8 @@
    "t_decisao": 11143,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "placar do bloco deduzido"
+   "obs": "placar do bloco deduzido",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -283,7 +299,8 @@
    "t_decisao": 3672,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "só parte dos pedidos empatou"
+   "obs": "só parte dos pedidos empatou",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -303,7 +320,8 @@
    "t_decisao": 10838,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -323,7 +341,8 @@
    "t_decisao": 3974,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": "data e motivo do empate ditos na sessão de 04/02/2025"
+   "obs": "data e motivo do empate ditos na sessão de 04/02/2025",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -343,7 +362,8 @@
    "t_decisao": 7490,
    "lista_19": true,
    "selo": "vídeo + imprensa",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -363,7 +383,8 @@
    "t_decisao": 2130,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "Diretor-Geral ausente e um diretor suspeito, com a quinta cadeira vaga"
+   "obs": "Diretor-Geral ausente e um diretor suspeito, com a quinta cadeira vaga",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -383,7 +404,8 @@
    "t_decisao": 12213,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -404,7 +426,8 @@
    "lista_19": false,
    "selo": "só vídeo",
    "obs": "em 16/07/2024 houve pedido de vista; decisão posterior (Despacho 1798/2025) sem data rastreada",
-   "desfecho_parcial": "Despacho 1.798/2025, depois de pedido de vista; reconsideração provida em parte em 01/12/2026"
+   "desfecho_parcial": "Despacho 1.798/2025, depois de pedido de vista; reconsideração provida em parte em 01/12/2026",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -424,7 +447,8 @@
    "t_decisao": null,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "retirado em 16/07/2024"
+   "obs": "retirado em 16/07/2024",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -444,7 +468,9 @@
    "t_decisao": 6363,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "placar confirmado na sessão de 03/12/2024; parte da espera foi pedido de vista de 20/08/2024"
+   "obs": "placar confirmado na sessão de 03/12/2024; parte da espera foi pedido de vista de 20/08/2024",
+   "situacao_22_12": "decidido",
+   "nota": "parte da espera foi pedido de vista"
   },
   {
    "ag": "aneel",
@@ -464,7 +490,8 @@
    "t_decisao": 839,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -484,7 +511,8 @@
    "t_decisao": 13050,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anvisa",
@@ -504,7 +532,8 @@
    "t_decisao": 10783,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "a consulta pública principal foi aprovada; só esse ponto ficou suspenso até a recomposição do quórum; o colegiado voltou a cinco em setembro de 2025"
+   "obs": "a consulta pública principal foi aprovada; só esse ponto ficou suspenso até a recomposição do quórum; o colegiado voltou a cinco em setembro de 2025",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -524,7 +553,8 @@
    "t_decisao": 9203,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -544,7 +574,8 @@
    "t_decisao": 6903,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -564,7 +595,8 @@
    "t_decisao": 5979,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -584,7 +616,8 @@
    "t_decisao": 3329,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -604,7 +637,8 @@
    "t_decisao": 2124,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "cadeira já vaga, mas o ex-diretor havia votado; faltava só o voto de quem estava em missão"
+   "obs": "cadeira já vaga, mas o ex-diretor havia votado; faltava só o voto de quem estava em missão",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -624,7 +658,8 @@
    "t_decisao": 8746,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -644,7 +679,8 @@
    "t_decisao": 4513,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -664,7 +700,8 @@
    "t_decisao": 13409,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "aneel",
@@ -684,7 +721,8 @@
    "t_decisao": null,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "retorno não rastreado"
+   "obs": "retorno não rastreado",
+   "situacao_22_12": "desfecho não localizado"
   },
   {
    "ag": "anvisa",
@@ -704,7 +742,8 @@
    "t_decisao": 16524,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": "o presidente abriu mão do desempate"
+   "obs": "o presidente abriu mão do desempate",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anm",
@@ -724,7 +763,8 @@
    "t_decisao": 15371,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": "diretoria completa no dia"
+   "obs": "diretoria completa no dia",
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anm",
@@ -744,7 +784,8 @@
    "t_decisao": 5244,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anm",
@@ -764,7 +805,8 @@
    "t_decisao": 7382,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anm",
@@ -784,7 +826,8 @@
    "t_decisao": 15566,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anm",
@@ -804,7 +847,8 @@
    "t_decisao": 7095,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anm",
@@ -824,7 +868,8 @@
    "t_decisao": 20918,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anatel",
@@ -844,7 +889,8 @@
    "t_decisao": 8027,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anatel",
@@ -864,7 +910,8 @@
    "t_decisao": 9928,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anatel",
@@ -884,7 +931,8 @@
    "t_decisao": 9819,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anatel",
@@ -904,7 +952,8 @@
    "t_decisao": 4822,
    "lista_19": false,
    "selo": "só vídeo",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   },
   {
    "ag": "anp",
@@ -924,7 +973,8 @@
    "t_decisao": 10569,
    "lista_19": false,
    "selo": "vídeo + ata",
-   "obs": null
+   "obs": null,
+   "situacao_22_12": "decidido"
   }
  ]
 }

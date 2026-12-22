@@ -27,7 +27,7 @@ Lista curada em `data/quorum_casos.json` (releitura cega de 22/12/2026, um caso 
 
 A quinta cadeira ficou sem ninguém depois da saída de Hélvio Guerra (maio de 2024) até a estreia da substituta Ludimila Lima (28/01/2025). 19 destes processos são os que a própria ANEEL contou como «empatados por falta de quórum na diretoria» ([vídeo de 01/07/2025](https://www.youtube.com/watch?v=zwmZqcBj-Tc&t=1647s)); os outros quatro são DEMEI/Eletrocar, Transmissora Acre, Amazonas Energia e Eletronorte. Nos sete da Âmbar houve também uma suspeição. A lista dos 19 foi publicada em 13/01/2025 pela [agência eixos](https://eixos.com.br/energia-eletrica/diretora-substituta-da-aneel-pode-desempatar-processos-de-quitacao-de-emprestimos-e-descontos-por-uso-da-rede-veja-lista-completa/).
 
-Até a decisão: mediana de 70 dias, de 49 a 203 (19 de 23 com decisão rastreada).
+Até a decisão: mediana de 70 dias, de 0 a 203 (20 de 23 com decisão rastreada).
 
 | Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
 |---|---|---|---|---|---|---:|---|
@@ -47,7 +47,7 @@ Até a decisão: mediana de 70 dias, de 49 a 203 (19 de 23 com decisão rastread
 | ANEEL | [03/09/2024](https://www.youtube.com/watch?v=0YT2fUpwTyE&t=7405s) | PCH Cazuza Ferreira | Prazo da outorga (Lei 14.120/2021) (um dos quatro votos tinha sido dado em sessão anterior) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=7250s): indeferido por maioria | 147 | vídeo + imprensa |
 | ANEEL | [27/08/2024](https://www.youtube.com/watch?v=maSjttQyFhI&t=5224s) | CEEE-D | Auto de infração 1/2022 da AGERGS: multa ou advertência por não enviar no prazo informações sobre o temporal de 06/03/2022 | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=4204s): multa mantida por maioria | 154 | vídeo + imprensa |
 | ANEEL | [23/07/2024](https://www.youtube.com/watch?v=gcVkwhTOgcE&t=6854s) | São Martinho | Interligação das usinas Boa Vista e São Martinho | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=5040s): negado por maioria | 189 | vídeo + imprensa |
-| ANEEL | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=4922s) | DEMEI e Eletrocar | Reajuste tarifário 2024 (volta à pauta não rastreada na base) | 2 x 2 | não rastreada |  | só vídeo |
+| ANEEL | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=4922s) | DEMEI e Eletrocar | Reajuste tarifário 2024 (empate de manhã, decidido no mesmo dia: não conta como processo parado) | 2 x 2 | [16/07/2024](https://www.youtube.com/watch?v=23teYK_otG8&t=7507s): empresas retiraram o pedido à tarde; homologado por unanimidade | 0 | só vídeo |
 
 ### Duas cadeiras vagas (ANVISA, dezembro de 2024 a agosto de 2025): 1 processo
 
