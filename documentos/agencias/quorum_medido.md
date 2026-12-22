@@ -1,6 +1,6 @@
 # Quórum medido na base de votos (desde 2023-01-01)
 
-Gerado por `python3 pipeline/quorum_agencias.py` em 20/12/2026 e conferido pela auditoria de 20/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; ANPD e ARTESP não têm base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.
+Gerado por `python3 pipeline/quorum_agencias.py` em 22/12/2026 e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; ANPD e ARTESP não têm base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.
 
 ## 1. Sessões por número de diretores presentes
 
@@ -20,27 +20,108 @@ A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravaç
 | ANTAQ | 44 | 44 | 33 | 9 | 2 | 0 | 9 (20%) |
 | ANVISA | 83 | 79 | 40 | 23 | 16 | 0 | 23 (29%) |
 
-## 2. Empates: casos distintos (não registros)
+## 2. Processos sem decisão por empate ou falta do terceiro voto, por causa
 
-Um **caso** é um processo (ou item) que a sessão descreve como empate, desempate ou voto de qualidade; o mesmo processo lido em dois vídeos ou em duas reuniões conta uma vez. **Voto de qualidade** só nas agências em que a norma o prevê (ANTT, ANTAQ, ANM, ANAC, ANA); nas demais, o empate se desfaz pelo voto do último votante (na ANATEL, o presidente), sem norma de voto de qualidade localizada.
+Lista curada em `data/quorum_casos.json` (releitura cega de 22/12/2026, um caso por processo; vídeos da mesma sessão contam uma vez). Só a primeira tabela responde «parou porque falta diretor».
 
-| Agência | registros que citam empate | casos distintos | sem deliberação | desfeito por voto de qualidade (norma) | desfeito pelo último votante / desempate | evitado ou só citado |
-|---|---:|---:|---:|---:|---:|---:|
-| ANTT | 0 | 0 | 0 | 0 | 0 | 0 |
-| ANA | 0 | 0 | 0 | 0 | 0 | 0 |
-| ANAC | 0 | 0 | 0 | 0 | 0 | 0 |
-| ANATEL | 6 | 4 | 0 | 0 | 4 | 0 |
-| ANEEL | 31 | 25 | 23 | 0 | 1 | 1 |
-| ANM | 6 | 6 | 0 | 5 | 1 | 0 |
-| ANP | 1 | 1 | 0 | 0 | 1 | 0 |
-| ANPD | 0 | 0 | 0 | 0 | 0 | 0 |
-| ANS | 0 | 0 | 0 | 0 | 0 | 0 |
-| ANTAQ | 0 | 0 | 0 | 0 | 0 | 0 |
-| ANVISA | 3 | 2 | 1 | 0 | 1 | 0 |
+### Cadeira vaga (ANEEL, maio de 2024 a janeiro de 2025): 23 processos
 
-Por ano (casos): ANATEL 2023: 2, 2024: 1, 2026: 1; ANEEL 2023: 2, 2024: 17, 2025: 3, 2026: 3; ANM 2025: 2, 2026: 4; ANP 2026: 1; ANVISA 2023: 2
+A quinta cadeira ficou sem ninguém depois da saída de Hélvio Guerra (maio de 2024) até a estreia da substituta Ludimila Lima (28/01/2025). 19 destes processos são os que a própria ANEEL contou como «empatados por falta de quórum na diretoria» ([vídeo de 01/07/2025](https://www.youtube.com/watch?v=zwmZqcBj-Tc&t=1647s)); os outros quatro são DEMEI/Eletrocar, Transmissora Acre, Amazonas Energia e Eletronorte. Nos sete da Âmbar houve também uma suspeição. A lista dos 19 foi publicada em 13/01/2025 pela [agência eixos](https://eixos.com.br/energia-eletrica/diretora-substituta-da-aneel-pode-desempatar-processos-de-quitacao-de-emprestimos-e-descontos-por-uso-da-rede-veja-lista-completa/).
 
-Limite: a detecção depende de o resultado, o resumo ou a justificativa dizerem «empate», «empatado», «desempate» ou «voto de qualidade»; empates descritos de outro jeito não entram, e a contagem de casos é por nº de processo lido da legenda (erro de leitura pode separar um caso em dois).
+Até a decisão: mediana de 70 dias, de 49 a 203 (19 de 23 com decisão rastreada).
+
+| Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
+|---|---|---|---|---|---|---:|---|
+| ANEEL | [10/12/2024](https://www.youtube.com/watch?v=p_V-R366tX0&t=27779s) | PCH Mantovilis | Excludente de responsabilidade por atraso (data e motivo do empate ditos na sessão de 04/02/2025) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=3974s): indeferido por maioria | 49 | vídeo + imprensa |
+| ANEEL | [10/12/2024](https://www.youtube.com/watch?v=OmKQFBnGDBU&t=17601s) | Geradores da MP 1.212 (CP 28/2024) | Postergação dos contratos de uso da transmissão | 2 x 2 | [01/07/2025](https://www.youtube.com/watch?v=zwmZqcBj-Tc&t=7490s): aprovada resolução por maioria | 203 | vídeo + imprensa |
+| ANEEL | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=2198s) | Barra Bonita Óleo e Gás | Extinção de processos da UTE Barra Bonita I (placar do bloco deduzido) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=11143s): extinto por perda de objeto, por maioria | 70 | vídeo + imprensa |
+| ANEEL | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=8591s) | Echoenergia e Neoenergia | Prazo da REN 1.080/2023 (só parte dos pedidos empatou) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=3672s): indeferido por maioria | 70 | vídeo + imprensa |
+| ANEEL | [19/11/2024](https://www.youtube.com/watch?v=eLVLEmlZ-6k&t=8693s) | Grupo Âmbar (EPP e Edlux X) (7 processos) | Extinção de sete processos por perda de objeto | 1 x 2, com uma suspeição | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=10838s): extintos por maioria | 70 | vídeo + imprensa |
+| ANEEL | [29/10/2024](https://www.youtube.com/watch?v=XDe2usRj5Q0&t=1112s) | CEEE-D | Recurso contra auto de infração 2/2022 da AGERGS (placar do bloco deduzido) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=4931s): multa mantida por maioria | 91 | vídeo + imprensa |
+| ANEEL | [29/10/2024](https://www.youtube.com/watch?v=XDe2usRj5Q0&t=1112s) | Atmo Comercializadora | Efeito suspensivo contra desligamento da CCEE (placar do bloco deduzido) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=5268s): efeito suspensivo concedido por maioria | 91 | vídeo + imprensa |
+| ANEEL | [29/10/2024](https://www.youtube.com/watch?v=XDe2usRj5Q0&t=7073s) | CCEE e distribuidoras | Contas Covid e Escassez Hídrica: envio do caso à CGU, ao Congresso e ao TCU (só os itens 3, 4 e 5 empataram; a consulta pública foi aprovada por unanimidade no mesmo dia) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=2996s): por maioria, não enviar | 91 | vídeo + imprensa |
+| ANEEL | [29/10/2024](https://www.youtube.com/watch?v=XDe2usRj5Q0&t=9279s) | Casa dos Ventos e Parnaíba Geração | TUST do ciclo 2023-2024 (em 18/02/2025 formou-se maioria, mas houve pedido de vista; decisão final não rastreada) | 2 x 2 | não rastreada |  | vídeo + imprensa |
+| ANEEL | [27/09/2024](https://www.youtube.com/watch?v=EdGyWXxFIs0&t=16278s) | Amazonas Energia | Transferência do controle societário (plano da empresa) (em 01/10/2024 (vídeo 3qiBtNsJWGY) a maioria (3 x 1) aprovou a transferência nos termos da área técnica; o plano da empresa seguiu empatado) | 2 x 2 | não rastreada |  | vídeo + imprensa |
+| ANEEL | [27/09/2024](https://www.youtube.com/watch?v=EdGyWXxFIs0&t=17097s) | Eletronorte, Amazonas Energia e CCEE | Conversão de contratos de termelétricas (CP 22/2024) (empate mantido em 01/10/2024; volta à pauta não rastreada) | 2 x 2 | não rastreada |  | só vídeo |
+| ANEEL | [24/09/2024](https://www.youtube.com/watch?v=tXK9fRz8vcU&t=8320s) | Kamai Solar Power | Cautelar para orçamento de conexão de 7 usinas solares | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=5442s): cautelar negada | 126 | vídeo + imprensa |
+| ANEEL | [17/09/2024](https://www.youtube.com/watch?v=8kVPPBxd7Rk&t=8619s) | Transmissora Acre | Flexibilização do contrato de concessão 11/2020 | 2 x 2 | [10/12/2024](https://www.youtube.com/watch?v=WCXtTuoWY2s&t=9121s): acatado em parte por maioria (3 x 1), ainda com quatro diretores | 84 | só vídeo |
+| ANEEL | [03/09/2024](https://www.youtube.com/watch?v=0YT2fUpwTyE&t=7405s) | PCH Cazuza Ferreira | Prazo da outorga (Lei 14.120/2021) (um dos quatro votos tinha sido dado em sessão anterior) | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=7250s): indeferido por maioria | 147 | vídeo + imprensa |
+| ANEEL | [27/08/2024](https://www.youtube.com/watch?v=maSjttQyFhI&t=5224s) | CEEE-D | Auto de infração 1/2022 da AGERGS: multa ou advertência por não enviar no prazo informações sobre o temporal de 06/03/2022 | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=4204s): multa mantida por maioria | 154 | vídeo + imprensa |
+| ANEEL | [23/07/2024](https://www.youtube.com/watch?v=gcVkwhTOgcE&t=6854s) | São Martinho | Interligação das usinas Boa Vista e São Martinho | 2 x 2 | [28/01/2025](https://www.youtube.com/watch?v=L6ZbLyfEICo&t=5040s): negado por maioria | 189 | vídeo + imprensa |
+| ANEEL | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=4922s) | DEMEI e Eletrocar | Reajuste tarifário 2024 (volta à pauta não rastreada na base) | 2 x 2 | não rastreada |  | só vídeo |
+
+### Duas cadeiras vagas (ANVISA, dezembro de 2024 a agosto de 2025): 1 processo
+
+Não é empate: com três diretores, qualquer divergência impede os três votos exigidos. A presidência avisou em [05/02/2025](https://www.youtube.com/watch?v=gBV0W7-RBBQ&t=1689s) que, sem três votos coincidentes, a deliberação ficaria suspensa até a composição do colegiado.
+
+Até a decisão: mediana de 308 dias, de 308 a 308 (1 de 1 com decisão rastreada).
+
+| Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
+|---|---|---|---|---|---|---:|---|
+| ANVISA | [26/03/2025](https://www.youtube.com/watch?v=KlH1Km6FSAk&t=10542s) | RDC 660/2022 (importação de produtos de cannabis) | Incluir a mudança da norma na consulta pública da RDC 327 (a consulta pública principal foi aprovada; só esse ponto ficou suspenso até a recomposição do quórum; o colegiado voltou a cinco em setembro de 2025) | sem três votos (três diretores, duas cadeiras vagas) | [28/01/2026](https://www.youtube.com/watch?v=P23Ig88vx_k&t=10783s): aberto o processo de revisão, por unanimidade | 308 | só vídeo |
+
+### Vaga somada à ausência de um diretor (só três presentes): 5 processos
+
+Mesmo período; a mesa citou a ausência, mas com a cadeira ocupada haveria quatro votos.
+
+Até a decisão: mediana de 14 dias, de 7 a 126 (4 de 5 com decisão rastreada).
+
+| Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
+|---|---|---|---|---|---|---:|---|
+| ANEEL | [13/08/2024](https://www.youtube.com/watch?v=uz86LqeSd9U&t=3105s) | PCH Lúcia Cherobim | Excludente de responsabilidade | 2 x 1 (faltou o 3º voto) | [20/08/2024](https://www.youtube.com/watch?v=gYVnjL9-Y90&t=839s): provido em parte, 3 x 1 | 7 | só vídeo |
+| ANEEL | [30/07/2024](https://www.youtube.com/watch?v=98fX2CP7x-Q&t=6948s) | Azulão Geração (UTE Jaguatirica II) | Excludente de responsabilidade | provável 2 x 1 | [03/12/2024](https://www.youtube.com/watch?v=EXzAaDz1x-I&t=6363s): provido em parte por unanimidade | 126 | só vídeo |
+| ANEEL | [09/07/2024](https://www.youtube.com/watch?v=VJKFCjhb-9Q&t=9714s) | Petrobras (UTE Nova Piratininga) | Custos da usina em 2021 (em 16/07/2024 houve pedido de vista; decisão posterior (Despacho 1798/2025) sem data rastreada) | 1 x 2 (faltou o 3º voto) | não rastreada |  | só vídeo |
+| ANEEL | [09/07/2024](https://www.youtube.com/watch?v=VJKFCjhb-9Q&t=29464s) | Consulta Pública 3/2024 | Regras do Minha Casa Minha Vida (retirado em 16/07/2024) | 1 x 1 x 1 | [23/07/2024](): aprovado por unanimidade | 14 | só vídeo |
+| ANEEL | [02/07/2024](https://www.youtube.com/watch?v=VK7QoNG4WJ4&t=9666s) | Dunamis | Cronograma de usinas fotovoltaicas | 2 x 1 (faltou o 3º voto) | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=12213s): negado por maioria | 14 | só vídeo |
+
+### Ausência, férias, missão ou vista, com quem votar depois: 12 processos
+
+Não é falta de diretor: o voto saiu quando a pessoa voltou.
+
+Até a decisão: mediana de 42 dias, de 7 a 541 (11 de 12 com decisão rastreada).
+
+| Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
+|---|---|---|---|---|---|---:|---|
+| ANEEL | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=16440s) | São Francisco Transmissão | Transferência de controle e cronograma | 2 x 2 | [11/08/2026](https://www.youtube.com/watch?v=34M8aLZY57k&t=13409s): aprovado por maioria | 42 | só vídeo |
+| ANEEL | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=8375s) | Hospital Haroldo Juaçaba | Compensação financeira (retorno não rastreado) | 2 x 2 | não rastreada |  | só vídeo |
+| ANEEL | [13/05/2025](https://www.youtube.com/watch?v=7LRVRCVyf1g&t=441s) | Eletricidade da Amazônia | Prorrogação do contrato 192/98 | 2 x 2 | [20/05/2025](https://www.youtube.com/watch?v=pOwwTTVncx8&t=4513s): provido por maioria | 7 | só vídeo |
+| ANEEL | [11/02/2025](https://www.youtube.com/watch?v=IGPSW33IiHA&t=6594s) | Abradee | Cautelar sobre perdas não técnicas | 2 x 2 | [18/02/2025](https://www.youtube.com/watch?v=L6NLXMpzLL8&t=8746s): negada por maioria | 7 | só vídeo |
+| ANM | [02/12/2024](https://www.youtube.com/watch?v=gcl-4SBqMu0&t=4456s) | Ical | Prazo para cumprir exigência (diretoria completa no dia) | 2 x 2 | [27/05/2026](https://www.youtube.com/watch?v=cJ4QPb_jVZs&t=15371s): negado por maioria, 3 x 2 | 541 | vídeo + ata |
+| ANEEL | [12/11/2024](https://www.youtube.com/watch?v=Dn7JfPVjIic&t=25489s) | Abradee e Neoenergia | Prazo de aporte (REN 948/2021) | 2 x 1 em um ponto | [20/05/2025](https://www.youtube.com/watch?v=pOwwTTVncx8&t=13050s): decidido por maioria nesse ponto | 189 | só vídeo |
+| ANEEL | [10/09/2024](https://www.youtube.com/watch?v=ajea66yqJpY&t=495s) | ONS e transmissoras | Encargos de uso da transmissão (CP 75/2020) (cadeira já vaga, mas o ex-diretor havia votado; faltava só o voto de quem estava em missão) | 2 x 2 | [17/09/2024](https://www.youtube.com/watch?v=8kVPPBxd7Rk&t=2124s): decidido por maioria | 7 | só vídeo |
+| ANEEL | [16/04/2024](https://www.youtube.com/watch?v=Od2lXz8l758&t=7627s) | Belo Monte Transmissora | Cancelamento de liberações e redução de receita | 2 x 2 | [28/05/2024](https://www.youtube.com/watch?v=SON4hNr9oVc&t=3329s): provido em parte, 3 x 2 | 42 | só vídeo |
+| ANEEL | [12/03/2024](https://www.youtube.com/watch?v=ZfFga5mHzWw&t=8064s) | Enel Rio | Reajuste tarifário 2024 | 2 x 2 | [19/03/2024](https://www.youtube.com/watch?v=C_yXsuqfFN8&t=5979s): homologado, 3 x 2 | 7 | só vídeo |
+| ANEEL | [12/12/2023](https://www.youtube.com/watch?v=rpYRLb5eUDE&t=36492s) | Coremas I a III | Compartilhamento de instalações | 2 x 2 | [30/01/2024](https://www.youtube.com/watch?v=er9N7y5E_R4&t=6903s): decidido por maioria | 49 | só vídeo |
+| ANVISA | [19/07/2023](https://www.youtube.com/watch?v=Lqx555i8MDw&t=24513s) | Norma interna | Revisão da Portaria 488/2021 (o presidente abriu mão do desempate) | 2 x 2 | [02/08/2023](https://www.youtube.com/watch?v=F84CJUgxIrc&t=16524s): aprovado por unanimidade | 14 | só vídeo |
+| ANEEL | [11/07/2023](https://www.youtube.com/watch?v=bW9p0mAUux0&t=11535s) | UTEs Camaçari Muricy 2 e Pecém 2 | Características técnicas | 2 x 2 | [17/10/2023](https://www.youtube.com/watch?v=FwdI7J21BHQ&t=9203s): aprovado, 3 x 2 | 98 | só vídeo |
+
+### Empates resolvidos na hora pelo voto de qualidade (ANM): 6 processos
+
+Quatro votantes porque o diretor Caio Seabra foi afastado por decisão judicial; a agência disse em 15/10/2025 que isso não é vacância. Nenhum processo parou. Conferido nas atas oficiais da 79ª, 80ª, 86ª e 89ª reuniões.
+
+| Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
+|---|---|---|---|---|---|---:|---|
+| ANM | [30/09/2026](https://www.youtube.com/watch?v=hZP6lChllO8&t=7095s) | Martins (extração de areia) | Registro de licença | 2 x 2 | [30/09/2026](https://www.youtube.com/watch?v=hZP6lChllO8&t=7095s): resolvido na sessão pelo voto de qualidade do Diretor-Geral | 0 | vídeo + ata |
+| ANM | [30/09/2026](https://www.youtube.com/watch?v=hZP6lChllO8&t=20918s) | Centro-Oeste Golden Mine | Guia de utilização (ouro) | 2 x 2 | [30/09/2026](https://www.youtube.com/watch?v=hZP6lChllO8&t=20918s): resolvido na sessão pelo voto de qualidade do Diretor-Geral | 0 | vídeo + ata |
+| ANM | [30/06/2026](https://www.youtube.com/watch?v=1-hle_rf12Y&t=15566s) | Empresa cimenteira | Cobrança de CFEM | 2 x 2 | [30/06/2026](https://www.youtube.com/watch?v=1-hle_rf12Y&t=15566s): resolvido na sessão pelo voto de qualidade do Diretor-Geral | 0 | vídeo + ata |
+| ANM | [17/12/2025](https://www.youtube.com/watch?v=47nlOlfELSQ&t=7382s) | Guidon Brasil (2 processos) | Prorrogação de alvará e auto de infração | 2 x 2 | [17/12/2025](https://www.youtube.com/watch?v=47nlOlfELSQ&t=7382s): resolvido na sessão pelo voto de qualidade do Diretor-Geral | 0 | vídeo + ata |
+| ANM | [26/11/2025](https://www.youtube.com/watch?v=uTZCHK8PV6E&t=5244s) | Titular do processo 896684/2001 | Relatório final de pesquisa | 2 x 2 | [26/11/2025](https://www.youtube.com/watch?v=uTZCHK8PV6E&t=5244s): resolvido na sessão pelo voto de qualidade do Diretor-Geral | 0 | vídeo + ata |
+
+### Citam empate, mas não travaram por falta de diretor: 5 processos
+
+Colegiado completo: na ANATEL o presidente deu o último voto; na ANP havia três posições diferentes.
+
+Até a decisão: mediana de 0 dias, de 0 a 28 (5 de 5 com decisão rastreada).
+
+| Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
+|---|---|---|---|---|---|---:|---|
+| ANP | [13/03/2026](https://www.youtube.com/watch?v=Ls8VtnIGOSM&t=20147s) | Ação regulatória 3.3 (armazenagem) | Resolução ANP 852/2021 | 2 x 1 x 1 | [10/04/2026](https://www.youtube.com/watch?v=uzA1iXXIlZM&t=10569s): aprovado por maioria, 3 x 2 | 28 | vídeo + ata |
+| ANATEL | [12/03/2026](https://www.youtube.com/watch?v=Fh_-jKvscgY&t=4822s) | TIM | Presidente deu o último voto | 3 x 1 x 1 | [12/03/2026](https://www.youtube.com/watch?v=Fh_-jKvscgY&t=4822s): decidido na sessão, com cinco votos | 0 | só vídeo |
+| ANATEL | [08/02/2024](https://www.youtube.com/watch?v=HcR8J_TiZWY&t=9819s) | Surf Telecom | Presidente deu o último voto | 3 x 2 | [08/02/2024](https://www.youtube.com/watch?v=HcR8J_TiZWY&t=9819s): decidido na sessão, com cinco votos | 0 | só vídeo |
+| ANATEL | [26/10/2023](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9928s) | Winity e Telefônica | Presidente deu o último voto | 3 x 2 | [26/10/2023](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9928s): decidido na sessão, com cinco votos | 0 | só vídeo |
+| ANATEL | [03/08/2023](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s) | Telefônica, TIM e Claro (3 itens) | Presidente deu o último voto | 3 x 2 | [03/08/2023](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s): decidido na sessão, com cinco votos | 0 | só vídeo |
+
+Sem nenhum caso encontrado desde 2023 nas sessões analisadas: ANTT, ANTAQ, ANAC, ANA e ANS (busca da palavra «empate» em todas as transcrições) e ANPD (atas dos circuitos deliberativos já lidas).
 
 ## 3. Itens que não foram decididos na sessão: 4 presentes × 5 presentes
 
@@ -62,43 +143,3 @@ Critério estrito: retirado de pauta, vista pedida ou concedida, adiado, sobrest
 
 Leitura: n pequeno (< 30 itens) não permite comparar; vista e retirada têm várias causas, não só a composição do colegiado.
 
-### Casos «sem deliberação por empate»: quando o processo voltou
-
-| Agência | casos sem deliberação | com nova aparição rastreada | dias até voltar (mediana · máx.) |
-|---|---:|---:|---|
-| ANEEL | 23 | 11 | 71 · 203 (valores: 6, 7, 28, 42, 50, 71, 83, 98, 111, 155, 203) |
-| ANVISA | 1 | 1 | 14 · 14 (valores: 14) |
-
-A nova aparição só é achada quando o número do processo foi lido na legenda, e a data de volta pode ser a da próxima sessão em que o item reaparece (não prova decisão). É um piso, não o total; «não rastreada» não quer dizer que o processo continuou parado.
-
-## 4. Casos de empate (os 5 mais recentes de cada agência; o link abre no minuto do último voto registrado do item)
-
-- **ANATEL** 2026-03-12, reunião 951, item PV-10/11 (4 presentes na lista) · desfeito pelo desempate do último votante (sem voto de qualidade em norma localizada): Recursos contra despachos decisórios 291/2025 e 428/2022 que aplicaram multas por descumprimento do RGC (cobra → «provido (descaracterização das infrações), voto de qualidade/desempate do presidente Relator: dar provimento e descaracterizar as infrações. Pieranti (vista) divergiu: culpa exclusiva de terceiros não afasta a infração. Holanda divergiu par» [vídeo](https://www.youtube.com/watch?v=Fh_-jKvscgY&t=4817s)
-- **ANATEL** 2024-02-08, reunião 929, item 71 (5 presentes na lista) · desfeito pelo desempate do último votante: Pedido de reconsideração contra o Acórdão 327/2023 que indeferiu a anuência prévia para transferência do contr → «aprovado por maioria (vencidos: Artur Coimbra e Raphael Garcia): pedido de reconsideração indeferido, mantida a negativa de anuência; versões públicas dos documentos determinadas Relator Freire: admite o pedido, afasta as preliminares (cont» [vídeo](https://www.youtube.com/watch?v=HcR8J_TiZWY&t=9815s)
-- **ANATEL** 2023-10-26, reunião 926, item vista-Winit (5 presentes na lista) · desfeito pelo desempate do último votante: Pedido de anuência prévia para contrato de exploração industrial de radiofrequências (EIR) e contrato de cessã → «aprovado por maioria (vencidos: Alexandre Freire, relator, e Artur Coimbra, na versão do relator com as contribuições de Artur; prevalece o voto de Moisés Moreira) Vicente (vista) acompanha o relator com os acréscimos de Moisés (voto 10/202» [vídeo](https://www.youtube.com/watch?v=kXj4iOXHYLQ&t=9923s)
-- **ANATEL** 2023-08-03, reunião 924, item pedido de vista 1 (5 presentes na lista) · desfeito pelo desempate do último votante: Recurso contra sanção por descumprimento do art. 4º, par. 6º da Resolução Conjunta Aneel/Anatel 4/2014 (cronog → «aprovado por maioria (vencidos: Alexandre Freire e Artur Coimbra); recurso conhecido e negado provimento, mantida multa de R$ 1,2 milhão da SCO Voto-vista de Moisés Moreira: conhecer e negar provimento, afastando a metodologia de obrigações» [vídeo](https://www.youtube.com/watch?v=8vbEOP2Ms8g&t=8027s)
-- **ANEEL** 2026-11-17, reunião 23, item 11 (5 presentes na lista) · desfeito pelo voto do último votante (Diretor-Geral; sem 3 votos convergentes antes): Recurso administrativo da Voltalia contra o despacho 1956/2026 da SCE, que indeferiu a outorga de autorização  → «decidido por maioria: recurso conhecido e provido em parte (voto divergente de Gentil Nogueira prevaleceu, com o voto de desempate do Diretor-Geral) Resultado proclamado: reformar o despacho 1956/2026 e emitir as outorgas de autorização par» [vídeo](https://www.youtube.com/watch?v=QHzI-Brg1_I&t=12653s)
-- **ANEEL** 2026-06-30, reunião 13ª Reunião Pública Ordinária de 2026, item 6 (4 presentes na lista) · empate evitado (o relator mudou o voto e houve maioria): Pedido de reconsideração contra despacho que aprovou avaliação inicial de propostas de P&D da Chamada 23 (hidr → «negado provimento por maioria (voto-vista de Willam Frota); Gentil mudou o voto para evitar empate Fase de votação. Relator havia votado pelo provimento, acompanhado por Agnes; Willam apresentou voto-vista negando provimento. Fernando decla» [vídeo](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=8282s)
-- **ANEEL** 2026-06-30, reunião 13ª Reunião Pública Ordinária de 2026, item 8 (4 presentes na lista) · sem deliberação por empate: Anuência prévia à transferência de controle societário indireto com alteração do cronograma de implantação (CC → «sem deliberação: empate 2x2; retorna com a diretora Agnes presente Gentil (relator) anui e aprova novo cronograma até 30/08/2027 (precedente ETTM); aceita acrescentar que o novo cronograma não elide responsabilidade pelo atraso. Fernando (v» [vídeo](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=16444s)
-- **ANEEL** 2025-05-13, reunião 16ª Reunião Pública Ordinária de 2025 (Parte 1), item 5 (4 presentes na lista) · sem deliberação por empate: Recurso administrativo contra o Despacho 2258/2022 da SRM que negou prorrogação/manutenção dos efeitos tarifár → «permanece empatado; sem três votos convergentes, sem resultado Processo iniciado na RPO de 6/5/2025 e empatado; nesta sessão um diretor declarou acompanhar o voto divergente e o processo segue empatado.» [vídeo](https://www.youtube.com/watch?v=7LRVRCVyf1g&t=399s)
-- **ANEEL** 2025-05-13, reunião 16ª RPO 2025 (parte 2), item 1 (4 presentes na lista) · sem deliberação por empate: Reajuste tarifário anual 2025 da CPFL Santa Cruz: voto-vista sobre pedido de diferimento positivo de cerca de  → «sem decisão (empate); retorna automaticamente na próxima pauta Na 8ª RPO (18/3/2025) Agnes votou por homologar efeito médio de -3,44% sem diferimento, acompanhada por Ludimila; Mosna pediu vista. Voto-vista de Mosna: com base nas contribuiç» [vídeo](https://www.youtube.com/watch?v=jy7jE2z1FL0&t=6257s)
-- **ANM** 2026-09-30, reunião 89, item 1.2.1 (4 presentes na lista) · desfeito por voto de qualidade (previsto em norma): Voto-vista em pedido de reconsideração contra decisão colegiada (78ª RO) que manteve indeferimento de registro → «aprovado por maioria (voto-vista do DG), com empate 2 a 2 decidido pelo voto de qualidade do Diretor-Geral Revisor Mauro Sousa: não conhece do pedido de reconsideração (decisão colegiada em última instância exaure a esfera; art. 61 do regim» [vídeo](https://www.youtube.com/watch?v=hZP6lChllO8&t=7095s)
-- **ANM** 2026-09-30, reunião 89, item 4.1.1 (4 presentes na lista) · desfeito por voto de qualidade (previsto em norma): Voto-vista: recurso por retificação de titularidade e de prazo (1 para 3 anos) da prorrogação da guia de utili → «aprovado por maioria o voto do relator (Paniago), com empate 2 a 2 decidido pelo voto de qualidade do Diretor-Geral Relator (88ª RO) acolhia integralmente: retificar titularidade e prazo de 3 anos. Voto-vista de José Fernando: acompanha a r» [vídeo](https://www.youtube.com/watch?v=hZP6lChllO8&t=20931s)
-- **ANM** 2026-06-30, reunião 86, item 1.1.1 (4 presentes na lista) · desfeito por voto de qualidade (previsto em norma): Voto-vista em recurso contra CFEM de argila (jan/1991–dez/2007) para cimento: alegada falta de isonomia no pon → «aprovado por maioria com voto de qualidade do Diretor-Geral: prevalece o voto-vista de Mauro Sousa (acompanha o mérito do relator e acrescenta envio à SAR para apurar inconsistências em cobranças análogas) Relator (85ª ROP, voto GAB D4 117)» [vídeo](https://www.youtube.com/watch?v=1-hle_rf12Y&t=15534s)
-- **ANM** 2026-03-25, reunião 83ª Reunião Ordinária Pública, item 2.7.2 (4 presentes na lista) · desfeito pelo voto ordinário do último votante (Fábio Borges; não é voto de qualidade): Voto-vista (vista de Tasso Mendonça) em recurso contra inabilitação em edital de disponibilidade (art. 32 da P → «aprovado por maioria o voto-vista (provimento; autos à SOT) Paniago diverge de CS 407; Mauro reitera divergência de sessão anterior; empate 2x2 desfeito por Fábio; Caio e Guilherme vencidos; José Fernando não vota.» [vídeo](https://www.youtube.com/watch?v=iiNV2edIFTw&t=17884s)
-- **ANM** 2025-12-17, reunião 80ª Reunião Ordinária Pública, item 4.3.1–4.3.2 (4 presentes na lista) · desfeito por voto de qualidade (previsto em norma): Voto-vista: recurso contra indeferimento de prorrogação de alvará de pesquisa e auto de infração por não apres → «aprovado por maioria o voto-vista (empate desfeito por voto de qualidade do DG) Relator Roger reformou o indeferimento (ingresso judicial tempestivo para acesso à área) mas manteve a multa; José Fernando acompanha a reforma e diverge para c» [vídeo](https://www.youtube.com/watch?v=47nlOlfELSQ&t=7361s)
-- **ANP** 2026-04-10, reunião 1180, item 1 (5 presentes na lista) · desfeito pelo desempate do último votante: Ação regulatória 3.3: serviço de armazenagem (cessão de espaço) por produtores/refinarias e alteração da Resol → «Aprovado por maioria (3x2): AIR aprovado, opção regulatória 6 destacada como mais adequada; consulta pública de 45 dias e audiência pública sobre minuta compatível com a opção 6 (artigos 26 e 42 conforme AIR), com dois ajustes propostos pel» [vídeo](https://www.youtube.com/watch?v=uzA1iXXIlZM&t=10569s)
-- **ANVISA** 2023-12-08, reunião 20 (continuação), item 2.6 (5 presentes na lista) · desfeito pelo desempate do último votante: Retorno de vista: proposta de RDC sobre investigações clínicas com dispositivos médicos no Brasil (revisão da  → «aprovado por maioria nos termos do voto-vista Vista de Meiruze Freitas em 10/05/2023 (relator original Alex Campos, voto 57/2023). Voto-vista 326/2023 restringe a abrangência a investigações clínicas para fins de registro de dispositivos cl» [vídeo](https://www.youtube.com/watch?v=1CldF0yynD0&t=15255s)
-- **ANVISA** 2023-07-19, reunião 10, item 2.5.5 (5 presentes na lista) · sem deliberação por empate: Revisão da Portaria 488/2021 (competências e procedimentos de revisão e consolidação de atos normativos, Decre → «decisão sobrestada para a próxima reunião (empate 2 a 2 com ausência de Alex Campos; sem uso do voto de qualidade) Voto-vista (nº 190/2023) rejeita a minuta original e apresenta nova portaria: abertura única pela ASREG, ferramenta automatiz» [vídeo](https://www.youtube.com/watch?v=Lqx555i8MDw&t=24441s)
-
-## 5. Itens que a auditoria tirou da contagem
-
-- ANEEL 2024-07-09, item 10: 3 presentes, relator vencido por 2×1 sem 3 votos convergentes
-- ANEEL 2024-10-29, item bloco: bloco-espelho (itens 6 e 17 já contados)
-- ANEEL 2024-10-30, item bloco: bloco-espelho (itens 6 e 17 já contados)
-- ANEEL 2024-11-19, item bloco: bloco de 8 itens; placar 1×2, não 2×2
-- ANEEL 2024-10-01, item R-2RPE-1: ratificação de votos da 2ª RPE (27/09)
-- ANEEL 2024-10-01, item R-2RPE-2: ratificação de votos da 2ª RPE (27/09)
-- ANEEL 2024-10-02, item RPE2-item1: ratificação de votos da 2ª RPE (27/09)
-- ANEEL 2024-10-02, item RPE2-item2: ratificação de votos da 2ª RPE (27/09)
-- ANEEL 2025-09-16, item 9: conclusão de julgamento já empatado em sessão anterior (resolve caso antigo, não é caso novo)

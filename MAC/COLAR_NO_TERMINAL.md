@@ -17,7 +17,13 @@ Cada lote sobe sozinho ao GitHub (`-> enviado ao GitHub`). Se aparecer `PUSH FAL
 
 ## 2) DOU completo (INLABS): mede a retenção e baixa os últimos 35 dias das 12 agências
 ```bash
-cd ~/REGULACAO-GRUPONERY && python3 pipeline/baixar_dou_mac.py --todas --dias 35 --com-periodos --periodos-desde 2026-01-01 --com-teste ; git add data && git commit -qm "DOU: atos novos e log" ; git fetch origin && git merge -X theirs --no-edit origin/claude/antt-directors-speeches-analysis-93r9hi && git push origin HEAD
+cd ~/REGULACAO-GRUPONERY && git config http.version HTTP/1.1 && caffeinate -i python3 pipeline/baixar_dou_mac.py --todas --dias 35 --com-periodos --periodos-desde 2026-01-01 --com-teste
+```
+
+Quando terminar, envie:
+
+```bash
+cd ~/REGULACAO-GRUPONERY && git add data && git commit -qm "DOU: atos novos" ; for i in 1 2 3 4; do git pull --no-rebase --no-edit && git push origin HEAD && break; sleep 10; done
 ```
 **Onde digitar a senha:** só quando o próprio script perguntar. Vai aparecer `E-mail da INLABS:` (digite e Enter) e `Senha (não aparece enquanto digita; Enter ao terminar):` (digite e Enter; o cursor não anda, é normal). São 3 tentativas; a senha só fica na memória e é pedida uma única vez. **Nunca digite a senha fora dessas perguntas**: no zsh vira comando e dá `not an identifier`. Se o login falhar 3 vezes, confira e-mail e senha entrando em https://inlabs.in.gov.br.
 
@@ -50,20 +56,20 @@ cd ~/REGULACAO-GRUPONERY && git add -A && git commit -qm "Mac: salva local" ; gi
 ## 7) NORMAS das agências (DOU Seção 1, INLABS): resoluções, deliberações, portarias normativas e consultas públicas
 Mede quanto tempo a INLABS guarda e baixa as normas de toda a janela disponível (de 2018 em diante, se a retenção permitir). Pede e-mail e senha da INLABS no Terminal.
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i python3 pipeline/baixar_dou_mac.py --normas --todas --com-teste --de 2018-01-01 && git add data/normas && git commit -m "Normas DOU" && git pull --no-edit && git push
+cd ~/REGULACAO-GRUPONERY ; git pull --no-rebase --no-edit ; caffeinate -i python3 pipeline/baixar_dou_mac.py --normas --todas --com-teste --de 2018-01-01 && git add data/normas && git commit -m "Normas DOU" && git pull --no-edit && git push
 ```
 Depois, toda semana (janela curta):
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull && python3 pipeline/baixar_dou_mac.py --normas --todas --dias 14 && git add data/normas && git commit -m "Normas DOU (semana)" && git pull --no-edit && git push
+cd ~/REGULACAO-GRUPONERY ; git pull --no-rebase --no-edit ; python3 pipeline/baixar_dou_mac.py --normas --todas --dias 14 && git add data/normas && git commit -m "Normas DOU (semana)" && git pull --no-edit && git push
 ```
 
 ## 8) Whisper das 4 reuniões de 2026 sem legenda
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash pipeline/whisper_mac.sh 6A8-zT0Sipw && caffeinate -i bash pipeline/whisper_mac.sh --agencia aneel vgBMssq2VXk BZXASlI3HQ8 && caffeinate -i bash pipeline/whisper_mac.sh --agencia anp s8KIUTdq0o8
+cd ~/REGULACAO-GRUPONERY ; git pull --no-rebase --no-edit ; caffeinate -i bash pipeline/whisper_mac.sh 6A8-zT0Sipw && caffeinate -i bash pipeline/whisper_mac.sh --agencia aneel vgBMssq2VXk BZXASlI3HQ8 && caffeinate -i bash pipeline/whisper_mac.sh --agencia anp s8KIUTdq0o8
 ```
 
 ## 9. Atas e pautas de 2026 que a nuvem não abre (ANTT, ANEEL, ANAC, ANATEL, ANA, ANS, ANTAQ)
 Só leitura pública, sem senha. Leva alguns minutos (pausa entre pedidos para não ser bloqueado).
 ```bash
-cd ~/REGULACAO-GRUPONERY && git pull --no-edit && python3 pipeline/atas_mac.py && git add data/atas_mac && git commit -m "Atas 2026: Mac" && git push
+cd ~/REGULACAO-GRUPONERY ; git pull --no-rebase --no-edit ; python3 pipeline/atas_mac.py && git add data/atas_mac && git commit -m "Atas 2026: Mac" && git push
 ```

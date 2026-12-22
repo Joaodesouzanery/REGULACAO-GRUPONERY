@@ -1,5 +1,12 @@
 # Como continuar o trabalho em outro chat
 
+## Estado em 22/12/2026 (quórum, mandatos, ANPD, ANS)
+- Quórum: casos curados em `data/quorum_casos.json`; `quorum_agencias.py` lê dali. Auditoria em `documentos/agencias/auditoria_quorum.md`.
+- Mandatos: atos do DOU até 21/12/2026 aplicados; faltam ler Mendes (ANCINE), Nishida (ANP), Moreira (ANVISA), Ianelli (ANAC), Fioreze (ANA).
+- ANPD: `baixar_atas_anpd.py` (pauta, ata e votos; OCR para ata em imagem) e `atas_anpd_para_analise.py` (ata vira `.analise.json`). Em andamento: baixar o resto, indexar, conferir amostra, preencher `atas_url`.
+- ANS: 100 reuniões antigas em análise (10 do piloto válidas, 90 em lote). Depois: validar, indexar, completude e conferência cega de 20 itens.
+- ANTT 1 (`6A8-zT0Sipw`): sem legenda; depende do Whisper no Mac.
+
 ## Para o usuário (conectar este repositório em outro chat do Claude)
 1. Abra um chat/sessão do Claude Code conectado ao repositório `Joaodesouzanery/REGULACAO-GRUPONERY` (branch `claude/antt-directors-speeches-analysis-93r9hi` — o mais recente; `claude/director-profile-analysis-jnfixz` é a versão anterior).
 2. O Claude lê `CLAUDE.md` automaticamente. Diga: «leia docs/CONTINUAR.md e continue de onde paramos» ou faça diretamente suas perguntas.

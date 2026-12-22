@@ -21,3 +21,15 @@ Conferência independente (agente `auditor-respostas`, SQL próprio nos bancos `
 **Nota de leitura.** Com 5 presentes, o «desempate» é só o último voto fechando um 2×2 de quatro votos: não trava o processo. O travamento aparece com 4 presentes e sem voto de qualidade (ANEEL, ANP): o item fica «sem deliberação» até o quinto diretor voltar.
 
 **Limites.** Só reuniões analisadas e transmitidas; processos que não chegaram à pauta não aparecem; «nova aparição» só quando o número do processo foi lido; a detecção depende das palavras «empate», «desempate», «empatado» ou «voto de qualidade» no texto da análise; o número de casos distintos tem margem de erro de 2 a 3.
+
+
+## Segunda auditoria (22/12/2026)
+
+Releitura cega de todas as menções a empate na transcrição, duas revisões independentes e conferência final na gravação. Fonte única dos casos: `data/quorum_casos.json`.
+
+- Os casos passaram a ser separados por causa: cadeira vaga, ausência ou vista, voto de qualidade. Só cadeira vaga responde «parou porque falta diretor».
+- ANEEL: 23 processos por cadeira vaga (16 em 2 x 2 e 7 da Âmbar), 19 com decisão localizada, mediana de 70 dias (49 a 203). Mais 5 em que a vaga se somou à ausência de um diretor. Os 19 da contagem da agência batem um a um com a lista da agência eixos (13/01/2025).
+- ANVISA: caso novo, 26/03/2025 (norma de importação de cannabis), suspenso com três diretores até recompor o quórum.
+- ANM: cinco votações empatadas (seis processos) conferidas nas atas 79ª, 80ª, 86ª e 89ª; nenhuma parou.
+- Corrigidos: descrição do auto 1/2022 da CEEE-D, alcance do empate das contas Covid, Abradee (houve vista), decisão do Minha Casa Minha Vida (23/07/2024).
+- Limites: sem atas da ANEEL; legenda automática; placar deduzido em três empates; algumas gravações ainda sem análise.

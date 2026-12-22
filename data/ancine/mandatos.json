@@ -39,7 +39,7 @@
   "confianca": "media",
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
-  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)"
+  "verificar": "portaria de convocação não lida no DOU; período 03/07 a 30/12/2026 vem de pesquisa"
  },
  {
   "diretor": "Alex Braga Muniz",
@@ -68,5 +68,20 @@
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
   "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)"
+ },
+ {
+  "diretor": "Fernanda Galantine",
+  "nome_completo": "Fernanda Nunes Galantine",
+  "cargo": "Diretora substituta (vaga de Alex Braga Muniz)",
+  "situacao": "substituto",
+  "inicio": "2026-11-04",
+  "fim": null,
+  "fim_legal": null,
+  "ato_dou": "Portaria ANCINE nº 181-E, de 20/10/2026 (DOU 04/11/2026, Seção 2)",
+  "fonte": "cópia local do DOU: data/fontes_dou/ancine/2026-11-04_do2_24574033.txt",
+  "confianca": "alta",
+  "confirmado": "sim",
+  "verificar": "o texto não traz data de fim",
+  "dou_conferido": "2026-12-22"
  }
 ]

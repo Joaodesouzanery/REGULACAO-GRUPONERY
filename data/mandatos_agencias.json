@@ -8,7 +8,7 @@
     "vaga_desde": "2026-01-15",
     "ex_titular": "Veronica Sánchez",
     "fim_proximo_mandato": "2031-01-15",
-    "substituto": "Cristiane Collet Battiston (interina)",
+    "substituto": "Larissa Oliveira Rêgo (interina; assina ao menos desde a Portaria ANA 565, DOU 26/11/2026)",
     "tipo": "vaga"
    },
    {
@@ -20,14 +20,14 @@
    },
    {
     "nome": "Larissa Oliveira Rêgo",
-    "cargo": "Diretora",
+    "cargo": "Diretora (Diretora-Presidente interina)",
     "inicio": "2025-09-01",
     "fim": "2029-07-17",
     "tipo": "titular"
    },
    {
     "nome": "Cristiane Collet Battiston",
-    "cargo": "Diretora (Diretora-Presidente interina)",
+    "cargo": "Diretora",
     "inicio": "2025-09-02",
     "fim": "2030-01-15",
     "tipo": "titular"
@@ -90,7 +90,7 @@
     "vaga_desde": "2026-10-19",
     "ex_titular": "Alex Braga Muniz",
     "fim_proximo_mandato": "2031-10-19",
-    "substituto": "Patrícia Barcelos (interina)",
+    "substituto": "Patrícia Barcelos (presidência interina); Fernanda Nunes Galantine (diretora substituta, Portaria 181-E, DOU 04/11/2026)",
     "tipo": "vaga"
    },
    {
@@ -158,18 +158,22 @@
   ],
   "ANM": [
    {
-    "nome": "Mauro Henrique Moreira Sousa",
+    "nome": null,
     "cargo": "Diretor-Geral",
-    "inicio": "2022-12-05",
-    "fim": "2026-12-04",
-    "tipo": "titular"
+    "vaga_desde": "2026-12-04",
+    "ex_titular": "Mauro Henrique Moreira Sousa",
+    "fim_proximo_mandato": null,
+    "substituto": "sem substituto na cadeira; José Fernando de Mendonça Gomes Júnior responde como Diretor-Geral substituto",
+    "tipo": "vaga"
    },
    {
-    "nome": "Caio Mário Trivellato Seabra Filho",
-    "cargo": "Diretor (afastado judicialmente desde set/2025)",
-    "inicio": "2023-12-27",
-    "fim": "2026-12-04",
-    "tipo": "titular"
+    "nome": null,
+    "cargo": "Diretor",
+    "vaga_desde": "2026-12-04",
+    "ex_titular": "Caio Mário Trivellato Seabra Filho",
+    "fim_proximo_mandato": null,
+    "substituto": "sem substituto designado",
+    "tipo": "vaga"
    },
    {
     "nome": "José Fernando de Mendonça Gomes Júnior",
@@ -184,7 +188,7 @@
     "vaga_desde": "2025-12-04",
     "ex_titular": "Roger Romão Cabral",
     "fim_proximo_mandato": "2029-12-04",
-    "substituto": "Luiz Paniago Neves",
+    "substituto": "Fábio Fernando Borges (Portaria ANM 682, DOU 02/12/2026, até 180 dias)",
     "tipo": "vaga"
    },
    {
@@ -193,7 +197,7 @@
     "vaga_desde": "2025-12-04",
     "ex_titular": "Tasso Mendonça Junior",
     "fim_proximo_mandato": "2029-12-04",
-    "substituto": "Fábio Fernando Borges",
+    "substituto": "Luiz Paniago Neves (Portaria ANM 682, DOU 02/12/2026, até 180 dias)",
     "tipo": "vaga"
    }
   ],
@@ -339,7 +343,7 @@
     "vaga_desde": "2025-09-07",
     "ex_titular": "Mauricio Nunes da Silva",
     "fim_proximo_mandato": "2030-09-07",
-    "substituto": "a confirmar (o ato do DOU conferido designa Carla de Figueiredo Soares para a DIOPE, não para a DIGES)",
+    "substituto": "Carla de Figueiredo Soares (convocada em 03/09/2026, DOU 04/09/2026; responsável pela DIOPE)",
     "tipo": "vaga",
     "fonte_dou": "auditoria 17/11/2026, documentos/agencias/auditoria_mandatos.md"
    },
@@ -349,7 +353,7 @@
     "vaga_desde": "2026-08-26",
     "ex_titular": "Jorge Aquino Lopes",
     "fim_proximo_mandato": "2031-08-26",
-    "substituto": "Carla de Figueiredo Soares (interina)",
+    "substituto": "Francisco José D'Ângelo Pinto (Portaria de Pessoal ANS 250, DOU 04/09/2026; responsável pela DIGES)",
     "tipo": "vaga"
    },
    {
@@ -385,11 +389,13 @@
     "tipo": "titular"
    },
    {
-    "nome": "Alber Furtado de Vasconcelos Neto",
-    "cargo": "Diretor (cadeira nova)",
-    "inicio": "2022-12-14",
-    "fim": "2026-12-13",
-    "tipo": "titular"
+    "nome": null,
+    "cargo": "Diretor",
+    "vaga_desde": "2026-12-13",
+    "ex_titular": "Alber Furtado de Vasconcelos Neto",
+    "fim_proximo_mandato": null,
+    "substituto": "Cristina Castro Lucas de Souza (Portaria de Pessoal 33/DG, DOU 15/12/2026)",
+    "tipo": "vaga"
    },
    {
     "nome": null,
@@ -451,11 +457,13 @@
     "tipo": "vaga"
    },
    {
-    "nome": "Miriam Wimmer",
-    "cargo": "Diretora (recondução)",
-    "inicio": "2022-12-16",
-    "fim": "2026-12-15",
-    "tipo": "titular"
+    "nome": null,
+    "cargo": "Diretora",
+    "vaga_desde": "2026-12-15",
+    "ex_titular": "Miriam Wimmer",
+    "fim_proximo_mandato": null,
+    "substituto": "sem substituto designado",
+    "tipo": "vaga"
    },
    {
     "nome": "Iagê Zendron Miola",

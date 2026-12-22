@@ -262,9 +262,9 @@
   "inicio_tipo": "Portaria DG nº 190 de 20/08/2026, publicada em 24/08/2026 (gov.br via busca)",
   "fim_tipo": "até 20/02/2027 ou até nomeação de novo titular",
   "fonte": "votos; Agência iNFRA",
-  "confianca": "media",
-  "verificar": "DOU",
-  "confirmado": "parcial",
+  "confianca": "alta",
+  "verificar": "",
+  "confirmado": "sim",
   "fonte_url": "https://agenciainfra.com/blog/marcelo-fonseca-e-convocado-para-substituir-diretor-na-antt/",
   "nome_completo": "Marcelo Cardoso Fonseca",
   "fim_legal": null,
@@ -272,7 +272,10 @@
   "fontes_pesquisa_2026_11": [
    "https://agenciainfra.com/blog/marcelo-fonseca-e-convocado-para-substituir-diretor-na-antt/"
   ],
-  "obs_pesquisa": "Convocação noticiada em 24/08/2026."
+  "obs_pesquisa": "Convocação noticiada em 24/08/2026.",
+  "ato_dou": "Portaria DG nº 190, de 20/08/2026 (DOU 24/08/2026, Seção 2)",
+  "fonte_ato_local": "cópia local do DOU: data/fontes_dou/antt/2026-08-24_fonseca_529_20260824_24270259.txt",
+  "dou_conferido": "2026-12-22"
  },
  {
   "diretor": "Marcelo Vinaud",

@@ -238,7 +238,8 @@
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
   "ato_dou": "Nomeação: decreto de 28 de agosto de 2025 (DOU)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decreto-de-28-de-agosto-de-2025-651712105",
-  "dou_conferido": "2026-11-29"
+  "dou_conferido": "2026-11-29",
+  "nota_cargo": "substituto eventual do Diretor-Geral (Portaria SGP/ANM nº 684, de 01/12/2026, DOU 07/12/2026); assina atos «em exercício» desde a vacância do DG (05/12/2026)"
  },
  {
   "diretor": "Cláudio Freire",
@@ -278,7 +279,7 @@
   "diretor": "Fábio Borges",
   "nome_completo": "Fábio Fernando Borges",
   "cargo": "Diretor substituto",
-  "situacao": "substituto na vaga de Tasso Mendonça Junior",
+  "situacao": "substituto na vaga de Roger Romão Cabral",
   "senado": null,
   "nomeacao_dou": null,
   "posse": null,
@@ -292,13 +293,15 @@
   ],
   "obs_pesquisa": "previsto para vaga de Tasso/Roger",
   "fonte": "pesquisa web 07/11/2026 (Senado, Agência iNFRA, imprensa)",
-  "verificar": "portaria de convocação para a vaga de Tasso Mendonça (dez/2025) e fim do exercício não localizados; decreto de designação para a lista de substituição conferido no DOU",
+  "verificar": "convocação de dez/2025 (vaga de Tasso Mendonça) não localizada",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
   "inicio_tipo": "aproximado (só o mês; substituto na vaga aberta em 05/12/2025; primeiro voto na base: 2025-12-17; portaria de convocação não localizada)",
   "ato_dou": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, terceiro substituto)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-30-de-janeiro-de-2025-610203719",
   "ato_dou_detalhe": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2): DESIGNAR FÁBIO FERNANDO BORGES, servidor da ANM, para compor a lista de substituição da Diretoria Colegiada, como terceiro substituto (texto lido em data/auditoria_mandatos/dou/decretos-de-30-de-janeiro-de-2025-610203719.txt). A convocação para exercer a vaga de Tasso Mendonça (dez/2025) não foi localizada.",
-  "dou_conferido": "2026-11-16"
+  "dou_conferido": "2026-11-16",
+  "ato_convocacao": "Portaria ANM nº 682, de 01/12/2026 (DOU 02/12/2026): até 180 dias a contar de 30/11/2026",
+  "fonte_ato_local": "cópia local do DOU: data/fontes_dou/anm/2026-12-02_do2_24691414.txt"
  },
  {
   "diretor": "Luís Paniago",
@@ -307,14 +310,14 @@
   "nomeacao_dou": null,
   "posse": null,
   "cargo": "Diretor substituto",
-  "situacao": "substituto na vaga de Roger Romão Cabral (encerrada 04/12/2025)",
+  "situacao": "substituto na vaga de Tasso Mendonça Júnior",
   "inicio": null,
   "fim": null,
   "fim_legal": null,
   "confianca": "media",
   "confirmado": "parcial",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
-  "verificar": "portarias de convocação (2025-2026) não lidas no DOU; cadeira ocupada em dez/2025 e início da substituição atual não sustentados por ato (decreto de designação para a lista, 30/01/2025, conferido)",
+  "verificar": "convocação anterior a 30/11/2026 não localizada",
   "fonte": "PRIMÁRIAS: cópia local do DOU de 31/01/2025 (data/auditoria_mandatos/dou/decretos-de-30-de-janeiro-de-2025-610203719.txt); Ata da 80ª ROP (17/12/2025) com «Diretor Substituto Luiz Paniago Neves» e «Diretor Substituto Fábio Fernando Borges»; página oficial gov.br/ANM do Diretor substituto Luiz Paniago Neves (campo Mandato «03/06/2025 - 30/11/2026»; formação e trajetória). SECUNDÁRIAS: Agência iNFRA 05/08/2025 (Portaria 331/2025 de Cláudio Freire; prazo de Paniago terminou em 29/07/2025), Agência iNFRA 02/12/2026 (convocação de Borges e Paniago, DOU 02/12/2026), Portaria ANM 379/2026 (ANMlegis/Clickpetróleo via busca), análises locais das ROPs 71 e 75.",
   "fonte_url": "https://www.gov.br/anm/pt-br/composicao/diretoria-colegiada/luiz-paniago-neves",
   "ato_dou": "Decretos de 30/01/2025 (DOU 31/01/2025, Seção 2, designação para a lista de substituição, primeiro substituto)",
@@ -326,7 +329,9 @@
    "obs": "1ª substituição: convocação a partir de ≈ 30/01/2025 (data estimada) até 29/07/2025 (seis meses, segundo a Agência iNFRA de 05/08/2025), na cadeira vaga desde 04/12/2024 (Guilherme Gomes); primeira reunião 2025-02-25 (71ª ROP); ausente da 75ª ROP (31/07/2025). Cláudio Freire foi convocado a partir de 04/08/2025 (Portaria 331/2025). 2ª substituição: na 80ª ROP (17/12/2025) a ata o lista como «Diretor Substituto Luiz Paniago Neves»; convocação de dez/2025 não achada. 3ª: Portaria 379/2026, de 03/06/2026 a 30/11/2026. 4ª: convocação publicada em 02/12/2026."
   },
   "obs_pesquisa": "Servidor da ANM (ex-Superintendente de Segurança de Barragens de Mineração). Pendências: (1) a página oficial diz «Mandato 03/06/2025 - 30/11/2026», mas a Portaria 379 é de 01/06/2026 e 180 dias a partir de 03/06/2026 terminam em 30/11/2026; o «2025» parece erro de digitação, não confirmado. (2) Início da substituição atual (≈ 2025-12-05, após o fim dos mandatos de Roger e Tasso em 04/12/2025) não sustentado por ato: portaria de dez/2025 não achada. (3) Qual cadeira ocupa: Portaria 379/2026 e IRIS dizem vaga de Roger Cabral (Fábio Borges na de Tasso); a análise da 80ª ROP registra que ele ficou com o gabinete antes ocupado por Tasso (legenda automática); divergência não resolvida. (4) Textos das portarias não lidos no DOU. (5) Convocação de 02/12/2026: número da portaria e data de início não confirmados. A chave é «Luís Paniago» (a mesma dos votos, do config e das fichas); a grafia oficial (gov.br e DOU) é «Luiz Paniago Neves».",
-  "nome_alternativo": "Luiz Paniago"
+  "nome_alternativo": "Luiz Paniago",
+  "ato_convocacao": "Portaria ANM nº 682, de 01/12/2026 (DOU 02/12/2026): até 180 dias a contar de 30/11/2026",
+  "fonte_ato_local": "cópia local do DOU: data/fontes_dou/anm/2026-12-02_do2_24691414.txt"
  },
  {
   "diretor": "Guilherme Gomes",

@@ -1,4 +1,4 @@
-# Conferência de mandatos (gerada em 13/12/2026)
+# Conferência de mandatos (gerada em 22/12/2026)
 
 Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatinas.json`). A INLABS só cobre a janela baixada; períodos antigos = Senado/agência.
 
@@ -7,14 +7,14 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 | ANA | 0 | 0 | 0 | 25 | 0 | 25 |
 | ANAC | 3 | 0 | 0 | 13 | 1 | 17 |
 | ANATEL | 3 | 2 | 4 | 0 | 10 | 19 |
-| ANCINE | 0 | 0 | 0 | 0 | 5 | 5 |
+| ANCINE | 0 | 1 | 0 | 0 | 5 | 6 |
 | ANEEL | 7 | 1 | 4 | 0 | 0 | 12 |
 | ANM | 5 | 4 | 4 | 4 | 1 | 18 |
-| ANP | 0 | 0 | 0 | 22 | 0 | 22 |
+| ANP | 0 | 1 | 0 | 21 | 0 | 22 |
 | ANPD | 7 | 0 | 0 | 0 | 0 | 7 |
-| ANS | 0 | 0 | 6 | 4 | 7 | 17 |
-| ANTAQ | 4 | 0 | 4 | 0 | 9 | 17 |
-| ANTT | 3 | 1 | 7 | 0 | 9 | 20 |
+| ANS | 0 | 1 | 6 | 4 | 7 | 18 |
+| ANTAQ | 4 | 2 | 4 | 0 | 8 | 18 |
+| ANTT | 3 | 2 | 7 | 0 | 8 | 20 |
 | ANVISA | 0 | 0 | 6 | 5 | 9 | 20 |
 | ARTESP | 0 | 0 | 0 | 0 | 7 | 7 |
 
@@ -35,7 +35,7 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 
 ## Em exercício sem prova do DOU (a confirmar / só agência)
 
-- ANA · Larissa Oliveira Rêgo (Diretora, início 01/09/2025): so agencia
+- ANA · Larissa Oliveira Rêgo (Diretora; Diretora-Presidente interina, início 01/09/2025): so agencia
 - ANA · Cristiane Collet Battiston (Diretora, início 02/09/2025): so agencia
 - ANA · Leonardo Góes Silva (Diretor, início 09/09/2025): so agencia
 - ANA · Joaquim Guedes Corrêa Gondim Filho (Diretor interino, início 07/07/2021): so agencia
@@ -50,13 +50,10 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 - ANP · Symone Christine de Santana Araújo (Diretora, início 10/11/2020): so agencia
 - ANP · Pietro Adamo Sampaio Mendes (Diretor, início 29/08/2025): so agencia
 - ANP · Julio Cesar Candia Nishida (Diretor substituto (Diretoria 2), início 13/10/2026): so agencia
-- ANP · Amanda Duarte Gondim (Diretora substituta (Diretoria 3), início 10/11/2026): so agencia
 - ANS · Carla de Figueiredo Soares (Diretora Interina (Diretor-Presidente Interino de 31/01/2025 a 28/08/2025; responsável pela DIOPE desde 09/2026); 1ª substituta da lista de substituição, início 31/01/2025): a confirmar
 - ANS · Wadih Nemer Damous Filho (Diretor-Presidente, início 02/09/2025): so agencia
 - ANS · Lenise Barcellos de Mello Secchin (Diretora (DIPRO), início 02/09/2025): so agencia
 - ANS · Celina Maria Ferro de Oliveira (Diretora Interina (DIFIS), início 25/09/2026): so agencia
-- ANTAQ · Alexandre Palmieri Florambel (Diretor substituto, início 18/08/2026): a confirmar
-- ANTT · Marcelo Cardoso Fonseca (Diretor substituto, Diretoria 4 (Marcelo Cardoso Fonseca), início 24/08/2026): a confirmar
 - ANVISA · Danitza Passamai Rojas Buvinich (Diretora Substituta (5ª, depois 3ª Diretoria), início 30/11/2023): a confirmar
 - ANVISA · Frederico Augusto de Abreu Fernandes (Diretor Substituto (5ª Diretoria; depois 3ª Diretoria em 2025), início 28/05/2024): a confirmar
 - ANVISA · Marcelo Mario Matos Moreira (Diretor Interino (2023) e Diretor Substituto (4ª Diretoria desde dez/2025), início 20/12/2025): a confirmar
