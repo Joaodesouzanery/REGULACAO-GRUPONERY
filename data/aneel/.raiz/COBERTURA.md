@@ -6,7 +6,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 13 | 0 | 0 |
 | 2026 | workshop | 9 | 9 | 9 |
-| 2026 | diretoria | 51 | 48 | 48 |
+| 2026 | diretoria | 51 | 49 | 48 |
 | 2026 | audiencia | 5 | 5 | 5 |
 | 2025 | workshop | 8 | 7 | 7 |
 | 2025 | diretoria | 84 | 82 | 82 |
@@ -43,5 +43,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-11 · 6ª Reunião Pública Extraordinária ANEEL – 11/12/2026 · `AL3kFCj4_2c`
 
 Vídeos sem legenda registrados: 54 (ver `data/sem_legenda.jsonl`).
