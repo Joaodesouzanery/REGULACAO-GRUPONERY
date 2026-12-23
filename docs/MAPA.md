@@ -38,7 +38,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `checar_logo.py` | Confere logos PNG (sem fundo) antes de entrar em documento e grava a FOLHA DE CONTATO para olhar. Uso: python3 pipeline/checar_logo.py logo_semfundo.png [logo_claro.png ...] GRAVE (código 1): sem… |
 | `cobertura.py` | Gera COBERTURA.md: vídeos publicados x transcritos x analisados, por ano e tipo. Uso: python3 pipeline/cobertura.py |
 | `cobertura_resposta.py` | Bloco «Cobertura desta resposta» — rodar antes de TODA resposta sobre diretor/assunto. Uso: python3 pipeline/cobertura_resposta.py <agencia> [diretor] [tema] [AAAA-AAAA] Diz: o que existe no canal ×… |
-| `colar_transcricao.py` | MAC: traz o texto de vídeos bloqueados copiando pelo navegador, sem espera. Para cada vídeo: abre a página, você clica em «...mais» → «Mostrar transcrição», seleciona o texto do painel, copia (Cmd+C)… |
+| `colar_transcricao.py` | MAC: baixa sozinho o texto das reuniões de diretoria (2023 em diante) que faltam, sem login e sem espera, e as fotos oficiais. Para no bloqueio do YouTube e, colado de novo, continua do que falta.… |
 | `coletar_todas.sh` | COMANDO ÚNICO DO MAC: coleta ANTT, ANM e ANTAQ em sequência (só baixa o que falta) e mede o tempo de cada uma. Uso: cd ~/REGULACAO-GRUPONERY && git pull && caffeinate -i bash… |
 | `coletar_tudo_e_enviar.sh` | COLETA TOTAL (rodar no Mac): inventaria TODO o canal (sem corte de ano; videos, streams, shorts e playlists), baixa todas as transcrições que faltam e envia tudo ao GitHub a cada lote. Pode ser… |
 | `completude.py` | Painel de COMPLETUDE de todas as agências (2018+): vídeos, diretoria, mandatos, agenda, prazos, comparativa, processos de clientes e qualidade. Gera COMPLETUDE.md e imprime a tabela. Uso: python3… |
@@ -110,6 +110,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `pdf_leve.py` | Deixa os PDFs leves para folhear: sem transparência/blur (camadas que o leitor recompõe a cada página), fontes locais (Inter instalada), véus embutidos nas próprias fotos (preparar_fotos.py) e PDF… |
 | `pdf_mandatos.py` | PDF «Diretorias e mandatos» das 12 agências federais, no padrão design.py (16:9), no desenho do PDF IRIS de 10/11/2026. Uso: python3 pipeline/pdf_mandatos.py [--marca iris/circle/nery/iris+circle]… |
 | `pendencias.py` | O que está pendente hoje na operação (usado pelos lembretes). Uso: python3 pipeline/pendencias.py |
+| `pendentes.py` | Processos sem decisão desde 2023: o que aconteceu depois (decidido ou pendente) e ligação com falta de diretor. Uso: python3 pipeline/pendentes.py preparar <pasta> [n_lotes] (monta os lotes de… |
 | `planilha_cliente.py` | Planilha do cliente (xlsx): todas as decisões que citam a empresa (2018+) com voto de cada diretor, relator, desfecho e link. Uso: python3 pipeline/planilha_cliente.py clientes/<x>/<pasta>… |
 | `planilha_votos.py` | Planilha Excel de votos por diretor (ANTT), a partir de data/regulacao.db (rode 05_indexar.py antes). Uso: python3 pipeline/planilha_votos.py [saida.xlsx] (padrão:… |
 | `post_story.py` | Stories/posts 1080×1920 (Instagram/LinkedIn) do Grupo Nery no formato «palavra gigante com foto dentro das letras». Só número agregado e público; sem cliente, sem método de coleta. Marca: só Grupo… |
@@ -137,7 +138,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `relatorio_escritorio.py` | Relatório para ESCRITÓRIO DE ADVOCACIA (linha atacado / parceria IRIS), só dado público: 1) próximas agendas, 2) como a diretoria votou em pautas parecidas com a atuação do escritório, 3) prospecção… |
 | `relatorio_nery.py` | Relatório da EMPRESA no padrão Grupo Nery (azul + lilás; brochura com divisores de seção e páginas técnicas brancas). Mesmo conteúdo do relatorio_painel.py, mais as narrativas analíticas… |
 | `relatorio_painel.py` | Relatório da EMPRESA em formato PAINEL (produto B, design 2026-11): capa com a foto do cliente (sem corte do assunto), painel-resumo (processos · calendário · desfechos · risco por diretor),… |
-| `relatorio_processos_parados.py` | «Processos parados por falta de diretor» (IRIS + Grupo Nery): resposta direta, por agência, na data de corte. Reaproveita números e componentes de relatorio_quorum.py. Uso: python3… |
+| `relatorio_processos_parados.py` | «Processos parados por falta de diretor» (IRIS + Grupo Nery): janeiro de 2023 a 22/12/2026, 11 agências. Pendentes hoje vêm de pipeline/pendentes.py consolidar (planilhas/itens_sem_decisao.json).… |
 | `relatorio_quorum.py` | Relatório «Diretorias incompletas» (IRIS + Grupo Nery): processos travados por falta de diretor e quem pode votar hoje nas 12 agências. Todo número é lido dos dados: data/quorum_casos.json,… |
 | `relatorio_v2.py` | Relatório «Circle» (v2): apresentação 16:9, uma ideia por página. Uso: python3 pipeline/relatorio_v2.py <pasta> --titulo "..." [--subtitulo "..."] [--agencia antt] [--sem-marca] [--anexo] v3: capa +… |
 | `restaurar_datas.py` | Recoloca em videos.jsonl datas, duração e marca de duplicata que uma coleta apagou, usando um commit de referência. Uso: restaurar_datas.py [commit] (padrão 67f58084, última versão íntegra de… |
@@ -159,6 +160,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `validar_evento.py` | Valida data/analise_eventos/*.evento.json. Uso: python3 pipeline/validar_evento.py |
 | `validar_mandatos.py` | Valida data/<ag>/mandatos.json e data/<ag>/vacancias.json (a ANTT fica na raiz: data/mandatos.json, data/vacancias.json). Regras: JSON válido; raiz é lista de objetos; mandatos têm `diretor` ou… |
 | `valor_analises.py` | Quanto das análises tem informação útil? Por agência: itens, % com relator, % com voto por diretor (≥2), % com justificativa, % com trecho literal, % procedimentais (informe/retirada/homologação sem… |
+| `varrer_sem_decisao.py` | Separa, por agência, os itens sem decisão final desde 2023 e marca os que têm indício de falta de diretor (no resumo ou no trecho falado do item). Uso: python3 pipeline/varrer_sem_decisao.py <ag>… |
 | `whisper_mac.sh` | TRANSCRIÇÃO POR ÁUDIO (Whisper) das reuniões SEM legenda utilizável — rodar NO MAC (o YouTube bloqueia download na nuvem). Só rode com aprovação do responsável. Baixa apenas o áudio, transcreve… |
 
 ## Skills (`.claude/skills/`)

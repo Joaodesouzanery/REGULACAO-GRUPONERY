@@ -1,25 +1,26 @@
-# Diretorias incompletas: processos parados por falta de diretor
+# Processos parados por falta de diretor
 
-Situação em **22/12/2026**. Documentos informativos, sem valor de parecer jurídico.
+Levantamento de janeiro de 2023 a 22/12/2026, em 11 agências reguladoras federais (a ANCINE não entra).
 
-## Comece por aqui
-| O que | Arquivo |
+| Arquivo | O que é |
 |---|---|
-| **Resposta direta: parados hoje e prejudicados desde 2023, por agência** | [processos_parados.pdf](processos_parados.pdf) |
-| Planilha, um processo por linha, com link da sessão no minuto | [processos.csv](processos.csv) |
-| Versão longa: composição das 12 agências, regras de desempate, prazos | [diretorias_incompletas.pdf](diretorias_incompletas.pdf) |
-| O que foi lido em cada agência e o que falta | [cobertura.md](cobertura.md) |
+| `processos_parados.pdf` | Documento principal: o que segue sem decisão em 22/12/2026 e o que já parou por falta de voto. |
+| `planilhas/pendentes.csv` | Um processo por linha: sem decisão localizada em 22/12/2026, com a ligação com falta de diretor, dias de espera e endereço da sessão. |
+| `planilhas/itens_sem_decisao.csv` | Todos os processos que saíram de uma sessão sem decisão no período, com o que aconteceu depois. |
+| `planilhas/parados_por_falta_de_voto.csv` | Processos que pararam por cadeira vaga, ausência ou impedimento de diretor, com placar e desfecho. |
+| `planilhas/sessoes.csv` | Sessão por sessão: lida ou não, número de itens e endereço. |
+| `atas/` | Atas e pautas oficiais das sessões sem texto (ou o endereço oficial, quando o documento não pôde ser baixado). |
+| `cobertura.md` | O que a leitura alcança em cada agência. |
+| `diretorias_incompletas.pdf` | Versão longa anterior, ainda não alinhada a este levantamento. |
 
-## Fontes e conferência
-| Tema | Arquivo |
-|---|---|
-| Casos, um a um (fonte dos números) | [data/quorum_casos.json](../../../data/quorum_casos.json) |
-| Composição de cada diretoria | [data/quorum_composicao.json](../../../data/quorum_composicao.json) · [quorum_hoje.md](../../agencias/quorum_hoje.md) |
-| Regras de quórum e desempate | [docs/leis/quorum_agencias.md](../../../docs/leis/quorum_agencias.md) |
-| Auditorias dos números | [auditoria_quorum.md](../../agencias/auditoria_quorum.md) |
-| Atos do Diário Oficial | [data/fontes_dou](../../../data/fontes_dou) |
-| Cancelamento da reunião da ANM de 16/12 | [notícia oficial](https://www.gov.br/anm/pt-br/assuntos/noticias/diretoria-colegiada-marca-reuniao-extraordinaria-publica-para-16-de-dezembro) |
-| Gravações já em texto | `data/transcricoes` (ANTT) e `data/<agência>/transcricoes` |
+## Como ler a coluna «ligação com falta de diretor»
 
-## Gerar de novo
-`python3 pipeline/relatorio_processos_parados.py` e `python3 pipeline/relatorio_quorum.py`
+1. **Dito na sessão**: a sessão registrou empate, falta do terceiro voto ou espera por diretor.
+2. **Ausência pontual**: faltava um diretor naquele dia.
+3. **Relator ou vista de quem saiu**: inferência; quem conduzia o processo não está mais na diretoria.
+4. **Agência com cadeira vaga hoje**: inferência; nenhum dos sinais acima.
+5. **Sem ligação**.
+
+«Sem decisão localizada» quer dizer que o processo não voltou com decisão nas sessões e atas lidas até 22/12/2026. Decisão tomada fora de sessão pública não aparece.
+
+Para refazer: `python3 pipeline/pendentes.py consolidar data/pendentes_leitura documentos/projetos/diretorias_incompletas/planilhas` e `MARCA_PARCEIRO=iris python3 pipeline/relatorio_processos_parados.py`.
