@@ -7,7 +7,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 | sem data | diretoria | 1 | 1 | 1 |
 | sem data | audiencia | 1 | 0 | 0 |
 | 2026 | workshop | 3 | 3 | 3 |
-| 2026 | diretoria | 14 | 12 | 12 |
+| 2026 | diretoria | 14 | 13 | 12 |
 | 2026 | audiencia | 10 | 10 | 10 |
 | 2025 | diretoria | 29 | 29 | 29 |
 | 2025 | audiencia | 13 | 13 | 13 |
@@ -34,5 +34,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-14 · 647ª Reunião da Diretoria Colegiada · `4TzplUUkEmU`
 
-Vídeos sem legenda registrados: 5 (ver `data/sem_legenda.jsonl`).
+Vídeos sem legenda registrados: 6 (ver `data/sem_legenda.jsonl`).
