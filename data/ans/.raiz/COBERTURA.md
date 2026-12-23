@@ -1,13 +1,13 @@
-# Cobertura da base (atualizado em 2026-12-22)
+# Cobertura da base (atualizado em 2026-12-23)
 
 Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de diretoria com votos estruturados ou evento com resumo/falas estruturados.
 
 | Ano | Tipo | Publicados | Transcritos | Analisados |
 |---|---|---|---|---|
-| sem data | diretoria | 3 | 1 | 1 |
+| sem data | diretoria | 1 | 1 | 1 |
 | sem data | audiencia | 1 | 0 | 0 |
 | 2026 | workshop | 3 | 3 | 3 |
-| 2026 | diretoria | 12 | 12 | 12 |
+| 2026 | diretoria | 14 | 12 | 12 |
 | 2026 | audiencia | 10 | 10 | 10 |
 | 2025 | diretoria | 29 | 29 | 29 |
 | 2025 | audiencia | 13 | 13 | 13 |
