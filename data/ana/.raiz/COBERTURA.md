@@ -6,7 +6,7 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 |---|---|---|---|---|
 | sem data | diretoria | 1 | 0 | 0 |
 | 2026 | workshop | 1 | 1 | 1 |
-| 2026 | diretoria | 8 | 7 | 7 |
+| 2026 | diretoria | 8 | 8 | 7 |
 | 2025 | diretoria | 24 | 24 | 24 |
 | 2025 | audiencia | 4 | 4 | 4 |
 | 2024 | workshop | 6 | 6 | 6 |
@@ -23,5 +23,6 @@ Coleta: canal inteiro (todas as abas e playlists). «Analisados» = reunião de 
 
 ## Reuniões de diretoria transcritas e ainda sem análise
 
+- 2026-12-16 · 964ª Reunião Deliberativa Ordinária da Diretoria Colegiada - 15 de dez · `o801H9GPIuM`
 
 Vídeos sem legenda registrados: 8 (ver `data/sem_legenda.jsonl`).
