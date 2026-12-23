@@ -4939,7 +4939,7 @@
   "tipo": "documento",
   "status": "erro",
   "erro": "tipo desconhecido (application/pdf)",
-  "data": "2026-12-22"
+  "data": "2026-12-23"
  },
  "https://portal.antt.gov.br/documents/498202/0/Voto+DFQ+94-2026.pdf/fb25b32a-a08c-26d1-7a5b-564b810e922d?t=1797450812697": {
   "titulo": "1048ª Reunião de Diretoria - Voto DFQ 94-2026.pdf",
@@ -5108,5 +5108,29 @@
   "bytes": 18202030,
   "status": "ok",
   "data": "2026-12-22"
+ },
+ "https://portal.antt.gov.br/documents/498202/0/SEI_48297975_Ata_da_Reuniao_de_Diretoria.pdf/12d28254-1b80-e7c1-692b-e9c3106b8a5b?t=1797970289373": {
+  "titulo": "214ª Reunião de Diretoria Administrativa - Ata da 214ª Reunião de Diretoria Administrativa",
+  "reuniao": "214ª Reunião de Diretoria Administrativa",
+  "numero": "214",
+  "data_reuniao": "2026-12-14",
+  "tipo": "documento",
+  "arquivo": "ni_o_de_Diretoria_Administrativa_Ata_da_214_Reuni_o_de_Diretoria_Administrativa_12d28254_1b80_e7c1_692b_e9c3106b8a5b.pdf",
+  "content_type": "application/pdf",
+  "bytes": 72209,
+  "status": "ok",
+  "data": "2026-12-23"
+ },
+ "https://portal.antt.gov.br/documents/498202/0/SEI_48334493_Ata_da_Reuniao_Deliberativa_Eletronica_N__310_.pdf/8a24f321-f4b7-899f-fd19-1cb56cc59ff1?t=1797970473797": {
+  "titulo": "310ª Reunião Deliberativa Eletrônica - Ata da 310ª Reunião Deliberativa Eletrônica",
+  "reuniao": "310ª Reunião Deliberativa Eletrônica",
+  "numero": "310",
+  "data_reuniao": "2026-12-07",
+  "tipo": "documento",
+  "arquivo": "310_Reuni_o_Deliberativa_Eletr_nica_Ata_da_310_Reuni_o_Deliberativa_Eletr_nica_8a24f321_f4b7_899f_fd19_1cb56cc59ff1.pdf",
+  "content_type": "application/pdf",
+  "bytes": 62541,
+  "status": "ok",
+  "data": "2026-12-23"
  }
 }
