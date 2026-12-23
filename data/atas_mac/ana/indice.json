@@ -154,5 +154,17 @@
   "bytes": 2997195,
   "status": "ok",
   "data": "2026-12-14"
+ },
+ "https://www.gov.br/ana/pt-br/acesso-a-informacao/institucional/reuniao-deliberativa/atas-das-reunioes-deliberativas": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.ana.gov.br/todos-os-documentos-do-portal/documentos-sre/reunioes-deliberativas": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
  }
 }

@@ -1,4 +1,4 @@
-# Conferência de mandatos (gerada em 22/12/2026)
+# Conferência de mandatos (gerada em 23/12/2026)
 
 Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatinas.json`). A INLABS só cobre a janela baixada; períodos antigos = Senado/agência.
 

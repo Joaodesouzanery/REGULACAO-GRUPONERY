@@ -316,5 +316,107 @@
   "bytes": 237196,
   "status": "ok",
   "data": "2026-12-22"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=pauta+dicol+2026&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=0": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=pauta+dicol+2026&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=20": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=pauta+dicol+2026&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=40": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=pauta+dicol+2026&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=60": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=pauta+dicol+2026&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=80": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/reunioes-da-diretoria-da-ans": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/reunioes-da-diretoria-da-ans/reunioes-da-diretoria-da-ans-1": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=delibera%C3%A7%C3%B5es+reuni%C3%A3o+diretoria+colegiada&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=0": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=delibera%C3%A7%C3%B5es+reuni%C3%A3o+diretoria+colegiada&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=20": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=delibera%C3%A7%C3%B5es+reuni%C3%A3o+diretoria+colegiada&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=40": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=delibera%C3%A7%C3%B5es+reuni%C3%A3o+diretoria+colegiada&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=60": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=delibera%C3%A7%C3%B5es+reuni%C3%A3o+diretoria+colegiada&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=80": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=extrato+ata+reuni%C3%A3o+dicol&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=0": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=extrato+ata+reuni%C3%A3o+dicol&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=20": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=extrato+ata+reuni%C3%A3o+dicol&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=40": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=extrato+ata+reuni%C3%A3o+dicol&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=60": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
+ },
+ "https://www.gov.br/ans/pt-br/search_rss?SearchableText=extrato+ata+reuni%C3%A3o+dicol&sort_on=effective&sort_order=reverse&b_size=20&b_start:int=80": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
  }
 }

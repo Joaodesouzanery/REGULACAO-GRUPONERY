@@ -4,7 +4,7 @@ Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entr
 
 Total: **268** · sem /diretoria: 6; 2026/diretoria: 2; 2025/diretoria: 1; 2022/diretoria: 1; 2021/diretoria: 1; 2020/diretoria: 1; 2019/diretoria: 2; 2018/workshop: 1; 2018/diretoria: 2; 2017/diretoria: 24; 2017/audiencia: 4; 2016/diretoria: 25; 2016/audiencia: 6; 2015/diretoria: 25; 2015/audiencia: 4; 2014/workshop: 3; 2014/diretoria: 40; 2014/audiencia: 8; 2013/diretoria: 45; 2013/audiencia: 13; 2012/diretoria: 53; 2012/audiencia: 1
 
-- 2026-11-04 · diretoria · Reunião do Conselho Diretor, Prêmio Mérito Concorrencial e Exposição Conexões do · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
+- 2026-11-04 · diretoria · Board of Directors Meeting, Competitive Merit Award, and Connections of Time Exh · https://www.youtube.com/watch?v=cT14WEpEG_o · **transcrição sem fala útil (1116 caracteres; só música/ruído)**
 - 2026-05-07 · diretoria · Inside the Anatel Board of Directors Meeting · https://www.youtube.com/watch?v=lnrU9wTDLN0 · **transcrição sem fala útil (1477 caracteres; só música/ruído)**
 - 2025-08-22 · diretoria · 30ª Reunião Extraordinária do Conselho Diretor, de 22/08/2025 · https://www.youtube.com/watch?v=hTxa7RPjcN8 · **legenda desativada/inexistente no YouTube**
 - 2022-04-14 · diretoria · 20ª Reunião Extraordinária do Conselho Diretor, de 14/04/2022 · https://www.youtube.com/watch?v=j_PsitHVlh0 · **legenda desativada/inexistente no YouTube**

@@ -2,8 +2,8 @@
  "https://sophia.antaq.gov.br/": {
   "tipo": "pagina",
   "status": "erro",
-  "erro": "HTTP Error 403: Forbidden",
-  "data": "2026-12-14"
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
  },
  "https://sophia.antaq.gov.br/Terminal/acervo/detalhe/43395?guid=1796664882264&returnUrl=%2fTerminal%2fresultado%2flistarlegislacao%3fguid%3d1796664882264%26quantidadePaginas%3d1%26codigoRegistro%3d43395%2343395&i=1": {
   "tipo": "pagina",
@@ -236,5 +236,11 @@
   "status": "ok",
   "data": "2026-12-14",
   "nota_pdf": "Mac salvou a página HTML do visualizador; PDF real rebaixado de @@download/file em 2026-12-15"
+ },
+ "https://www.gov.br/antaq/pt-br/acesso-a-informacao/institucional/reunioes-deliberativas": {
+  "tipo": "pagina",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "data": "2026-12-23"
  }
 }
