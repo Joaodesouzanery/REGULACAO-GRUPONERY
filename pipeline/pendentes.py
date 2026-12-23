@@ -97,7 +97,9 @@ def consolidar(pasta, saida):
         for x in (d if isinstance(d, list) else d.get("itens", [])):
             if isinstance(x, dict) and "id" in x: R[(x.get("ag"), x["id"])] = x
     for k, v in json.load(open("data/pendentes_ajustes.json")).items():
-        if not k.startswith("_"): R[(k.split(":")[0], int(k.split(":")[1]))].update(v)
+        if not k.startswith("_"):
+            kk = (k.split(":")[0], int(k.split(":")[1])); R[kk].update(v)
+            if "data" in v: T[kk]["data"] = v["data"]      # data da sessão, quando o banco guarda a de publicação
     comp = json.load(open("data/quorum_composicao.json")); HOJE = datetime.date.fromisoformat(comp["data"])
     def mesmo(a, b):
         ta, tb = toks_lista(a), toks_lista(b)
@@ -145,8 +147,8 @@ def consolidar(pasta, saida):
             fica["parou_em"], fica["ano"] = G[0]["parou_em"], G[0]["parou_em"][:4]
             fica["ultima_ocorrencia"] = ult["parou_em"] if len(G) > 1 else fica["ultima_ocorrencia"]
             fica["dias_sem_decisao"] = (HOJE - datetime.date.fromisoformat(G[0]["parou_em"])).days
-            g1 = sorted(L["ligacao_com_falta_de_diretor"] for L in G if L["ligacao_com_falta_de_diretor"])
-            if g1: fica["ligacao_com_falta_de_diretor"] = g1[0]
+            g1 = sorted(L["ligacao_com_falta_de_diretor"] for L in G if L["ligacao_com_falta_de_diretor"][:1] in ("1", "2"))
+            if g1: fica["ligacao_com_falta_de_diretor"] = g1[0]          # o dito em sessão vale em qualquer ocorrência; relator e vista, só os da última
             fr = [L for L in G if L["frase"]]
             if fr and not fica["frase"]: fica["frase"], fica["link"], fica["dito_em"] = fr[0]["frase"], fr[0]["link"], fr[0]["parou_em"]
         fica["ocorrencias"] = len(G); unicos.append(fica)
