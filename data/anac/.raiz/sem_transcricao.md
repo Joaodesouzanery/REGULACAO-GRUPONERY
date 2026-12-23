@@ -2,8 +2,9 @@
 
 Estes vídeos existem no canal, mas não há texto para analisar. Nada aqui entra nos perfis. Opção futura: transcrever o áudio localmente (Whisper), se aprovado.
 
-Total: **669** · sem /diretoria: 11; 2020/diretoria: 1; 2017/diretoria: 289; 2016/diretoria: 232; 2015/diretoria: 136
+Total: **670** · sem /diretoria: 11; 2026/diretoria: 1; 2020/diretoria: 1; 2017/diretoria: 289; 2016/diretoria: 232; 2015/diretoria: 136
 
+- 2026-04-02 · diretoria · 3ª Reunião Deliberativa da Diretoria Colegiada (02/04/2026) · https://www.youtube.com/watch?v=u_fBr0YuZDA · **ainda não baixado (rodar a coleta no Mac)**
 - 2020-01-22 · diretoria · 1º Reunião Deliberativa da Diretoria (2020) · https://www.youtube.com/watch?v=GlAm0s6DKv4 · **legenda desativada/inexistente no YouTube**
 - 2017-12-19 · diretoria · 1ª Reunião Extraordinário Deliberativa da Diretoria · https://www.youtube.com/watch?v=JiGCVCCYdaQ · **ainda não baixado (rodar a coleta no Mac)**
 - 2017-12-12 · diretoria · 24ª Reunião Deliberativa da Diretoria - 2017 · https://www.youtube.com/watch?v=75ov0DAIr2g · **ainda não baixado (rodar a coleta no Mac)**
