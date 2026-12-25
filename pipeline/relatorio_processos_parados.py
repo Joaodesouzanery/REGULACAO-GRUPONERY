@@ -38,13 +38,7 @@ for a in [a for a in AGS if a != "anpd"]:
 NLIDOS = len(json.load(open("data/pendentes_leitura/todos.json")))
 NATAS = len([f for f in os.listdir("data/anpd/analise") if f[7:11] >= "2023"]) if os.path.isdir("data/anpd/analise") else 0
 
-def capa3(saida, W=2024, H=1476, vao=12):
-    """Três fotos verticais de setor: porto (ANTAQ), mineração (ANM), rodovia (ANTT)."""
-    im = Image.new("RGB", (W, H), "#003B4C"); cw = (W - 2 * vao) // 3
-    for k, (s, fx) in enumerate([("portos", .5), ("mineracao", .6), ("rodovias", .5)]):
-        t = Image.open(f"docs/marca/setores/{s}.jpg").convert("RGB"); r = max(cw / t.width, H / t.height); t = t.resize((round(t.width * r) + 1, round(t.height * r) + 1), Image.LANCZOS)
-        x = int((t.width - cw) * fx); y = (t.height - H) // 2; im.paste(t.crop((x, y, x + cw, y + H)), (k * (cw + vao), 0))
-    im.save(saida, "JPEG", quality=88); return saida
+capa3 = g["capa3"]
 CRED = "Imagens da capa, recortadas: porto, Usien (CC BY-SA 3.0); mineração, Diego Delso (CC BY-SA 4.0); rodovia, Neuwieser (CC BY-SA 2.0)."
 a_ = lambda u, t: f'<a href="{u}">{t}</a>' if u else t
 mil = lambda n: f"{n:,}".replace(",", ".")

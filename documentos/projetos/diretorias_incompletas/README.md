@@ -11,7 +11,7 @@ Levantamento de janeiro de 2023 a 22/12/2026, em 11 agências reguladoras federa
 | `planilhas/sessoes.csv` | Sessão por sessão: lida ou não, número de itens e endereço. |
 | `atas/` | Atas e pautas oficiais das sessões sem texto (ou o endereço oficial, quando o documento não pôde ser baixado). |
 | `cobertura.md` | O que a leitura alcança em cada agência. |
-| `diretorias_incompletas.pdf` | Versão longa anterior, ainda não alinhada a este levantamento. |
+| `diretorias_incompletas.pdf` | Versão longa: os mesmos números, mais quem vota em cada agência, regras de desempate, retratos das diretorias e próximos prazos. |
 
 ## Como ler a coluna «ligação com falta de diretor»
 
