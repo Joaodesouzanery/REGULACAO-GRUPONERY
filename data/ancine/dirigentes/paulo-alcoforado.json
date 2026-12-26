@@ -11,14 +11,23 @@
  "fim": "2027-06-24",
  "status": "ativo",
  "data_saida": null,
- "foto": null,
- "foto_nota": "sem retrato na página oficial da ANCINE (campo de imagem vazio em 22/12/2026); Agência Senado só tem foto de mesa de 860x570 px, rosto pequeno: não salvo",
- "foto_verificado_em": "2026-12-22",
+ "foto": "data/ancine/dirigentes/paulo-alcoforado.jpg",
+ "foto_nota": "Sem retrato gravado em 26/12/2026. A página oficial da ANCINE não tem imagem (campo vazio; notícias só com arte gráfica). O melhor retrato oficial é o do Flickr da Agência Senado (foto_alta_resolucao, 683x1024, vertical, só ele; legenda: «Em pronunciamento, à mesa, indicado para o cargo de diretor da Agência Nacional do Cinema (Ancine), Paulo Xavier Alcoforado», sabatina na CE em 22/08/2023), mas o servidor de imagens do Flickr (live.staticflickr.com) devolveu 403: baixar pelo navegador. Alternativa mais recente no site do Senado (860x570, mesa do CCS em 10/02/2025, Geraldo Magela/Agência Senado): https://www12.senado.leg.br/noticias/materias/2025/02/10/debatedores-pedem-regulacao-dos-videos-sob-demanda-no-brasil/20250210_00091g.jpg ; o recorte só dele tem 264 px (abaixo do mínimo de 300) e por isso não foi gravado.",
+ "foto_verificado_em": "2026-12-26",
  "fontes": [
   "https://www.gov.br/ancine/pt-br/composicao/diretoria-colegiada/paulo-xavier-alcoforado",
   "https://www.gov.br/ancine/pt-br/composicao/diretoria-colegiada/paulo-xavier-alcoforado/@@display-file/file",
-  "https://www12.senado.leg.br/noticias/materias/2023/08/22/vai-a-plenario-nome-de-paulo-alcoforado-para-diretoria-da-ancine"
+  "https://www12.senado.leg.br/noticias/materias/2023/08/22/vai-a-plenario-nome-de-paulo-alcoforado-para-diretoria-da-ancine",
+  "https://www.flickr.com/photos/agenciasenado/53134784815",
+  "https://www12.senado.leg.br/noticias/materias/2025/02/10/debatedores-pedem-regulacao-dos-videos-sob-demanda-no-brasil"
  ],
  "verificado_em": "2026-12-22",
- "confianca": "alta"
+ "confianca": "alta",
+ "foto_alta_resolucao": "https://www.flickr.com/photos/agenciasenado/53134784815",
+ "foto_alta_resolucao_arquivo": "https://live.staticflickr.com/65535/53134784815_6c6d6482ab_b.jpg",
+ "foto_credito_sugerido": "Edilson Rodrigues/Agência Senado",
+ "foto_licenca_sugerida": "CC BY 2.0 (Flickr da Agência Senado); crédito obrigatório",
+ "foto_provisoria": true,
+ "foto_fonte": "https://www12.senado.leg.br/noticias/materias/2025/02/10/debatedores-pedem-regulacao-dos-videos-sob-demanda-no-brasil",
+ "foto_credito": "Geraldo Magela/Agência Senado (recorte)"
 }

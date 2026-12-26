@@ -12,7 +12,7 @@ d.formato("retrato")
 _pg0 = pg
 _EP = ('<style>.tec .tb p,.tec .tb li{font-size:11.6pt;line-height:1.55}.tec .lead{font-size:13pt;line-height:1.5;max-width:none;margin-bottom:.2in}.tec .mini td{font-size:9.4pt!important;padding:5px 6px!important;line-height:1.3!important}'
        '.tec .mini th{font-size:8pt!important}.tec table.tt{font-size:10.8pt}.tec .tt td{padding:8px 7px}.tec .duas>div{padding:.16in 0 .14in}.tec .duas h3,.tec .tb h3{font-size:14pt;font-weight:400;text-transform:none;letter-spacing:0;border:none;padding:0;margin:.1in 0 .1in;color:#0B1A20;background:none}</style>')
-def pg(sec, tit, corpo, rod="", **k): return _pg0(sec, tit, _EP + corpo, rod, **k)   # página em pé: mesmo conteúdo, corpo maior
+def pg(sec, tit, corpo, rod="", **k): return (sec, tit, corpo, rod)   # montadas no fim (algumas páginas se juntam na folha em pé)   # página em pé: mesmo conteúdo, corpo maior
 AF = VAGA + MAIS + ANV
 AMB = sum(x["n_processos"] for x in VAGA if "Âmbar" in x["interessado"])
 ELD = sum(x["n_processos"] for x in VAGA if "suspei" in x["causa"] and "Âmbar" not in x["interessado"])
@@ -48,7 +48,7 @@ CRED = "Imagens da capa, recortadas: porto, Usien (CC BY-SA 3.0); mineração, D
 a_ = lambda u, t: f'<a href="{u}">{t}</a>' if u else t
 mil = lambda n: f"{n:,}".replace(",", ".")
 limpa = lambda s: re.sub(r"\s*\([^)]*(incert|provável|legenda|grafia)[^)]*\)", "", s or "").replace("Consumidores Augusto dos Santos Neto e outros", "Consumidores de Apiacás-MT").replace("não informado na sessão", "não dito na sessão").replace("não identificado", "não dito na sessão").replace("não informado", "não dito na sessão")
-cur = lambda s, n: E(s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0] + "…")
+cur = lambda s, n: E(s if len(s) <= int(n * 1.3) else s[:int(n * 1.3) - 1].rsplit(" ", 1)[0] + "…")
 ULT = {}
 for a in AG:
     p = ("data/" if a == "antt" else f"data/{a}/") + "regulacao.db"
@@ -57,10 +57,10 @@ ult = lambda a: br(ULT[a]) if a in ULT else ("atas de votações" if a == "anpd"
 pre = {a: soma([x for x in AF if x["ag"] == a]) for a in AG}
 P = []
 P.append(d.capa(capa3("docs/marca/setores/capa_processos_parados.jpg"), "50% 50%", "Agências reguladoras federais", "Processos parados por falta de diretor", "O que segue sem decisão e o que já parou por falta de voto",
-    PER, [(cg("12"), f"processos parados em {HOJE:%d/%m/%Y} com falta de voto ou de diretor registrada na sessão"), (cg("3"), "outros sem decisão cujo relator ou autor do pedido de vista já deixou a diretoria"), (N, "processos que pararam por cadeira vaga no período"), (NA, "outros que pararam por ausência ou impedimento de diretor")]))
+    PER, [(cg("12"), f"processos parados em {HOJE:%d/%m/%Y} com falta de voto ou de diretor registrada na sessão"), (NP, "processos sem decisão localizada em 11 agências, no total (número aproximado)"), (N, "processos que pararam por cadeira vaga no período"), (NA, "outros que pararam por ausência ou impedimento de diretor")]))
 P.append(pg("Resposta direta", f"O que está parado, de janeiro de 2023 a {HOJE:%d/%m/%Y}",
     f'<p class="lead">Em {HOJE:%d/%m/%Y}, <b>{cg("12")} processos</b> seguem parados com falta de voto ou de diretor registrada na sessão: em {cg("1")} faltou o terceiro voto e em {cg("2")} faltava um diretor naquele dia. Eles saem de um universo de {NP} processos sem decisão localizada no período; em outros <b>{cg("3")}</b>, o relator ou quem pediu vista já deixou o cargo.</p>'
-    f'<div class="duas"><div><h3>Parados hoje</h3><ul><li><b>{cg("1")}</b> com empate ou falta do terceiro voto declarados na sessão, todos na ANEEL.</li><li><b>{cg("2")}</b> à espera de diretor ausente no dia (ANTAQ, ANEEL e ANS).</li><li><b>{cg("3")}</b> com relator ou pedido de vista de quem não está mais na diretoria. É uma coincidência medida, não um motivo declarado.</li><li><b>{cg("4")}</b> sem nenhum desses sinais, em agência com cadeira vaga hoje (ANM e ANA).</li><li><b>{cg("5")}</b> sem ligação com falta de diretor: vista, retirada ou diligência com a diretoria completa.</li></ul></div>'
+    f'<div class="duas"><div><h3>Parados hoje</h3><ul><li><b>{cg("1")}</b> com empate ou falta do terceiro voto declarados na sessão, todos na ANEEL.</li><li><b>{cg("2")}</b> à espera de diretor ausente no dia (ANTAQ, ANEEL e ANS).</li><li><b>{cg("3")}</b> com relator ou pedido de vista de quem não está mais na diretoria. É uma coincidência medida, não um motivo declarado.</li><li><b>{cg("4")}</b> sem nenhum desses sinais, em agência com cadeira vaga hoje (ANM e ANA).</li><li><b>{cg("5")}</b> sem ligação com falta de diretor: vista de diretor em exercício, diligência ou retirada pelo relator.</li></ul></div>'
     f'<div><h3>O que já parou por falta de voto</h3><p><b>{N} processos</b> ficaram sem decisão por cadeira vaga: {N_AN} na ANEEL, todos entre julho e dezembro de 2024, com quatro diretores, e {soma(ANV)} na ANVISA. Desses, {DEC} foram decididos depois, {EXT} acabaram extintos sem o desempate e em {NL} não localizamos o desfecho.</p><p>Outros <b>{NA}</b> esperaram por diretor ausente ou impedido, com a cadeira ocupada.</p>'
     f'<h3>Onde o risco é maior agora</h3><p>ANPD vota com {vot("anpd")} de 5; ANM com {vot("anm")}, sem diretor-geral; ANA com {vot("ana")}. Na ANEEL, a portaria fixa a substituição até 08/01/2027; sem novo ato, voltam a ser quatro votantes.</p></div></div>',
     "«Sem decisão localizada»: o processo não voltou com decisão nas sessões e atas lidas até a data; decisão fora de sessão pública não aparece. Na conferência por amostra, cerca de 9% desses processos tinham decisão: trate o total como aproximado. À parte: quatro votações eletrônicas da ANPD, abertas ou encerradas sem ata publicada, com dois diretores, e um item da ANS retirado em agosto de 2025 à espera da nomeação de diretor, cujo tema não foi dito."))
@@ -77,15 +77,15 @@ P.append(pg("Por agência e ano", f"Sem decisão em {HOJE:%d/%m/%Y}, pelo ano em
     "Entre parênteses: quantos têm ligação com falta de diretor (dita na sessão, ausência, ou relator e vista de quem saiu). O ano é o da primeira sessão em que o processo ficou sem decisão."))
 dit = sorted([x for x in PEN if G(x) in "12"], key=lambda x: x["parou_em"], reverse=True)
 P.append(pg("Dito na sessão", f"Os {len(dit)} processos parados em que a sessão registrou a falta de voto ou de diretor",
-    f'<div class="mini">{d.tabela(["Parou em", "Dito em", "Agência", "Processo e interessado", "Assunto", "O que foi dito", "Dias"], [[br(x["parou_em"]), a_(x["link"], br(x.get("dito_em") or x["parou_em"])), x["agencia"], cur((x["processo"].split(" (")[0] + " · " if x["processo"] and x["processo"][0].isdigit() and "?" not in x["processo"] else "") + limpa(x["interessado"]), 70), cur(x["assunto"], 105), ("«" + cur(x["frase"], 120) + "»") if x["frase"] else ("faltou o terceiro voto" if G(x) == "1" else "diretor ausente"), str(x["dias_sem_decisao"])] for x in dit], ["8%", "8%", "7%", "19%", "25%", "28%", "5%"])}</div>',
-    "Mais recentes primeiro; a data em «Dito em» leva ao trecho da sessão. Nomes e números ditos em sessão podem ter erro de registro. «Dias»: da primeira sessão sem decisão até a data de corte. Energisa Mato Grosso, o processo da ANS e as tarifas de transmissão de 2023-2024 (parou em 22/10/2024 e empatou na semana seguinte) também estão no histórico."))
+    f'<div class="mini">{d.tabela(["Parou em", "Agência, processo e interessado", "Assunto", "O que foi dito", "Dias"], [[a_(x["link"], br(x["parou_em"])) + (f'<br><span style="color:#6B7780">dito em {br(x["dito_em"])}</span>' if x.get("dito_em") and x["dito_em"] != x["parou_em"] else ""), "<b>" + x["agencia"] + "</b> · " + cur((x["processo"].split(" (")[0] + " · " if x["processo"] and x["processo"][0].isdigit() and "?" not in x["processo"] else "") + limpa(x["interessado"]), 70), cur(x["assunto"], 105), ("«" + cur(x["frase"], 120) + "» " + a_(x["link"], "trecho →")) if x["frase"] else ("faltou o terceiro voto" if G(x) == "1" else "diretor ausente"), str(x["dias_sem_decisao"])] for x in dit], ["11%", "24%", "27%", "32%", "6%"])}</div>',
+    "Mais recentes primeiro; a data em «Dito em» leva ao trecho da sessão. Nomes e números ditos em sessão podem ter erro de registro. «Dias»: da primeira sessão sem decisão até a data de corte. Energisa Mato Grosso e o processo da ANS também estão no histórico. Na ANTAQ, cerca de metade das reuniões não é transmitida: a decisão dos dois processos pode ter saído numa delas. O processo das tarifas de transmissão de 2023-2024 (Casa dos Ventos), em que a sessão de 22/10/2024 registrou falta de três votos, hoje está parado por pedido de vista de diretor que saiu e conta entre os 97."))
 sai = collections.Counter()
 for x in PEN:
     if G(x) == "3": sai[(x["agencia"], x["vista_de"] if x["vista_hoje"] == "saiu" else x["relator"], "vista" if x["vista_hoje"] == "saiu" else "relatoria")] += 1
-top3 = sorted([x for x in PEN if G(x) == "3"], key=lambda x: x["parou_em"])[:4]
+top3 = sorted([x for x in PEN if G(x) == "3"], key=lambda x: x["parou_em"])[:3]
 P.append(pg("Inferência", f"Os {cg('3')} processos sem decisão cujo relator ou autor do pedido de vista já saiu",
     '<div class="duas"><div>' + d.tabela(["Agência", "Quem saiu", "Papel", "Processos"], [[k[0], E(k[1]), k[2], str(n)] for k, n in sai.most_common(10)], ["18%", "44%", "20%", "18%"]) + '</div>'
-    f'<div><h3>Como ler</h3><p>O processo parou por vista, retirada ou diligência, e quem o conduzia não está mais na diretoria. A sessão não disse que a saída é o motivo: é uma coincidência que medimos, e o processo pode ter sido redistribuído.</p><p>Cada processo conta uma vez: quando há pedido de vista, por quem pediu a vista; senão, pelo relator.</p><h3>Os mais antigos entre eles</h3><div class="mini">{d.tabela(["Parou em", "Agência", "Interessado", "Dias"], [[a_(x["link"], br(x["parou_em"])), x["agencia"], cur(limpa(x["interessado"]) or x["assunto"], 48), str(x["dias_sem_decisao"])] for x in top3], ["20%", "16%", "52%", "12%"])}</div></div></div>',
+    f'<div><h3>Como ler</h3><p>O processo parou por vista, retirada ou diligência, e quem o conduzia não está mais na diretoria. A sessão não disse que a saída é o motivo: é uma coincidência que medimos, e o processo pode ter sido redistribuído. Em cerca de 25 deles, quem conduzia o processo saiu há menos de dois meses, alguns depois da última sessão lida da agência: a ligação aí é a mais fraca.</p><p>Cada processo conta uma vez: quando há pedido de vista, por quem pediu a vista; senão, pelo relator.</p><h3>Os mais antigos entre eles</h3><div class="mini">{d.tabela(["Parou em", "Agência", "Interessado", "Dias"], [[a_(x["link"], br(x["parou_em"])), x["agencia"], cur(limpa(x["interessado"]) or x["assunto"], 48), str(x["dias_sem_decisao"])] for x in top3], ["20%", "16%", "52%", "12%"])}</div></div></div>',
     "A primeira tabela mostra os 10 maiores grupos; a lista completa está na planilha de pendentes."))
 TAB = []
 for a in sorted(AGS, key=lambda a: (-soma([x for x in AF + AUS if x["ag"] == a]), a)):
@@ -120,6 +120,19 @@ P.append(pg("Método", "Como foi feito e o que fica de fora", f'<div class="duas
     '<div><h3>Limites</h3><ul><li>«Sem decisão localizada» não é certidão: decisão fora de sessão pública, por ato ou despacho, não aparece.</li><li>Números de processo ditos em sessão podem ter erro de registro; parte dos processos foi seguida pelo nome do interessado.</li><li>A ligação com relator ou vista de quem saiu é inferência.</li><li>Na ANTAQ, as reuniões virtuais, cerca de metade das ordinárias, não são transmitidas; decisão tomada nelas não aparece.</li><li>Extinção dos processos da Amazonas Energia e da Eletronorte: informação de imprensa.</li></ul>'
     f'<p style="font-size:9.4pt;line-height:1.35">Fora da leitura, sem registro em texto nem ata disponível: 11 sessões (7 da ANEEL, 2 da ANTT, 1 da ANA e 1 da ANATEL).</p></div></div>', "Documento informativo, sem valor de parecer jurídico."))
 print("pendentes", NP, {g_: cg(g_) for g_ in "12345"}, "travados", N, "aneel", N_AN, "decididos", DEC, "extintos", EXT, "n.l.", NL, "ausencia", NA)
+JUNTA = {}     # página → página que entra logo abaixo dela
+some = set(JUNTA.values()); PP = []
+for i, x in enumerate(P):
+    if i in some: continue
+    if isinstance(x, tuple):
+        sec, tit, corpo, rod = x
+        if i in JUNTA:
+            s2, t2, c2, r2 = P[JUNTA[i]]
+            corpo += (f'<h3 style="margin-top:.28in">{E(t2)}</h3>' if i != 7 else '<div style="height:.12in"></div>') + c2; rod = (rod.split(" ANPD:")[0] + " " + r2).replace("Mais recentes primeiro. Continua na página seguinte. ", "Mais recentes primeiro. ")
+            if i == 7: tit = tit.replace(" (1 de 2)", "")
+        x = _pg0(sec, tit, _EP + ('<style>.tec .tt td{padding:5.5px 7px}</style>' if i in JUNTA else '') + corpo, rod)
+    PP.append(x)
+P = PP
 print(d.documento(P, "Processos parados por falta de diretor", SAIDA + "/processos_parados"))
 os.makedirs(SAIDA + "/planilhas", exist_ok=True)
 with open(SAIDA + "/planilhas/parados_por_falta_de_voto.csv", "w", newline="", encoding="utf-8-sig") as f:

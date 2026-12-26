@@ -12,12 +12,12 @@ Cada post responde a uma pergunta que o setor regulado já se faz e termina most
 
 | Série | Pergunta que abre | O que mostra | Benefício | De onde vem |
 |---|---|---|---|---|
-| **Diretorias incompletas** | «Quem decide o seu processo hoje?» | cadeiras sem titular, onde o empate trava, próximos prazos | antecipar risco de pauta parada | `documentos/projetos/diretorias_incompletas/` |
-| **Monitoramento** | «Seu processo entrou na pauta e você soube por quem?» | alerta antes da reunião, resultado no mesmo dia, radar semanal | não perder prazo nem sessão | skills monitoramento-continuo e fato-urgente |
+| **Diretorias incompletas** | «Quem decide o seu processo hoje?» | cadeiras sem titular, onde o empate trava, próximos prazos | antecipar risco de adiamento | `documentos/projetos/diretorias_incompletas/` |
+| **Monitoramento** | «Seu processo entrou na pauta e você soube por quem?» | alerta antes da reunião, resultado no mesmo dia, radar semanal | saber da sessão a tempo | skills monitoramento-continuo e fato-urgente |
 | **Levantamentos** | «Quanto tempo a agência leva para decidir isso?» | prazos medianos, retiradas de pauta, vistas | planejar com número, não com impressão | `prazos.py`, `retiradas.py` |
-| **Como a diretoria vota** | «Quem costuma relatar o seu tema?» | relatorias por tema, onde surge divergência | preparar a conversa certa com a pessoa certa | `mapa_tema.py`, `consulta.py temas` |
+| **Como a diretoria vota** | «Quem costuma relatar o seu tema?» | relatorias por tema, onde surge divergência | preparar-se para a reunião | `mapa_tema.py`, `consulta.py temas` |
 | **Setor em foco** | uma por setor (portos, rodovias, energia, mineração, saúde, telecomunicações, aviação, águas) | o que mais se decidiu no mês e o que vem | visão do setor em um minuto | boletim mensal |
-| **Bastidor do trabalho** | «O que uma empresa passa a enxergar?» | o caso do setor portuário, sem citar a empresa | mostrar a entrega concreta | versão B de `carrossel_cs_portos.md` |
+| **Bastidor do trabalho** | «O que uma empresa passa a enxergar?» | exemplo de um terminal portuário, sem citar empresa | mostrar a entrega concreta | briefing B, carrossel B5 |
 
 ## Estrutura fixa do carrossel (até 8 cards)
 1. Capa: a pergunta, em poucas palavras.
@@ -34,9 +34,9 @@ Cada post responde a uma pergunta que o setor regulado já se faz e termina most
 2. Em 22/12/2026, 25 das 59 cadeiras de diretoria de 12 agências federais não tinham titular.
 3. 6 cadeiras não tinham nem substituto.
 4. Quando quatro votam e a regra pede três votos, um 2 a 2 significa não decidir.
-5. Em 2024, 30 processos de energia pararam assim; a espera mediana foi de 70 dias.
-6. Nem todo processo parado para por isso: vista, diligência e retirada pesam junto. Separar uma coisa da outra é o trabalho.
-7. Acompanhamos composição, prazos de substitutos e pauta de cada agência, toda semana.
+5. Em 2024, 30 processos de energia ficaram sem decisão com uma cadeira vaga; 15 deles em 2 a 2. Em 20 com decisão localizada, a espera mediana foi de 70 dias.
+6. Nem todo processo fica parado por isso: vista, diligência e retirada pesam junto. Separar uma coisa da outra é o trabalho.
+7. Acompanhamos composição, prazos de substitutos e pauta das agências que você acompanha, toda semana.
 8. Peça o quadro da sua agência.
 
 ### B. Setor portuário (sem citar empresa)
@@ -60,4 +60,4 @@ Cada post responde a uma pergunta que o setor regulado já se faz e termina most
 ## Antes de publicar
 - Números conferidos pelo agente `auditor-respostas`; texto pelo `revisor-comercial`; `guardiao-dados-cliente`.
 - Marca: perguntar qual par vai no post (IRIS + Grupo Nery, Circle + Grupo Nery ou só Grupo Nery).
-- Versão que cita cliente só com autorização escrita.
+- Nenhum post cita cliente.
