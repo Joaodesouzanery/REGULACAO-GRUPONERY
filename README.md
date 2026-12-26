@@ -5,6 +5,7 @@ Base de reuniões públicas de diretoria (vídeo, legenda, análise item a item 
 ## Comece por aqui
 | Para | Abra |
 |---|---|
+| **Primeira vez aqui, outra conta ou outro chat** | `COMECE_AQUI.md` · `docs/NO_GITHUB.md` |
 | **Projeto: diretorias incompletas e processos parados** | `documentos/projetos/diretorias_incompletas/README.md` |
 | **Comandos para colar no Terminal do Mac (coleta rápida e DOU)** | `MAC/COLAR_NO_TERMINAL.md` |
 | **Todos os documentos (comercial, agências, dashboard, contratos)** | `documentos/README.md` |

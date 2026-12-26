@@ -4,7 +4,7 @@ Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (
 
 **Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANCINE: Paulo Xavier Alcoforado termina em 24/06/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027.
 
-**Atos:** 47 de 58 em exercício com `ato_dou` (25 com link lido, 8 com link não lido); 11 com **ato a confirmar**.
+**Atos:** 47 de 58 em exercício com `ato_dou` (26 com link lido, 8 com link não lido); 11 com **ato a confirmar**.
 
 ## ANA
 
@@ -37,14 +37,14 @@ Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou
 
 ## ANCINE
 
-Fonte: `data/ancine/mandatos.json`; vagas: tabela IRIS. Atos: 1 de 4 em exercício com `ato_dou` (0 com link lido); 3 a confirmar.
+Fonte: `data/ancine/mandatos.json`; vagas: tabela IRIS. Atos: 1 de 4 em exercício com `ato_dou` (1 com link lido); 3 a confirmar.
 
 | Nome | Cargo | Situação | Início | Fim | Ato |
 |---|---|---|---|---|---|
 | *vaga* (ex-Alex Braga Muniz) | Diretor-Presidente | vaga desde 19/10/2026 | — | — | substituto: Patrícia Barcelos (presidência interina); Fernanda Nunes Galantine (diretora substituta, Portaria 181-E, DOU 04/11/2026) |
-| Patrícia Barcelos | Diretora; Diretora-Presidente interina desde 20/10/2026 | titular | 05/09/2025 | 30/09/2029 | **ato a confirmar** (o cadastro cita nomeação de 01/09/2025 (DOU); ato ainda não registrado em `ato_dou`) |
+| Patrícia Barcelos | Diretora; Diretora-Presidente interina (ato da interinidade a confirmar) | titular | 02/09/2025 | 30/09/2029 | **ato a confirmar** (o cadastro cita nomeação de 02/09/2025 (DOU); ato ainda não registrado em `ato_dou`) |
 | Paulo Xavier Alcoforado | Diretor (mandato-tampão, vaga de Mariana Ribas) | titular | 31/10/2023 | 24/06/2027 | **ato a confirmar** (o cadastro cita nomeação de 30/10/2023 (DOU); ato ainda não registrado em `ato_dou`) |
-| Fernanda Nunes Galantine | Diretora substituta (vaga de Alex Braga Muniz) | substituto | 04/11/2026 | — | Portaria ANCINE nº 181-E, de 20/10/2026 (DOU 04/11/2026, Seção 2) (sem link) · texto lido em 22/12/2026 |
+| Fernanda Nunes Galantine | Diretora substituta (vaga de Alex Braga Muniz) | substituto | 04/11/2026 | — | Portaria ANCINE nº 181-E, de 20/10/2026 (DOU 04/11/2026, Seção 2, pág. 9) [link DOU](http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/11/2026&jornal=529&pagina=9) · texto lido em 22/12/2026 |
 | Leandro de Sousa Mendes | Diretor substituto (4ª Diretoria, vaga de Vinicius Clay) | substituto | início não localizado | — | **ato a confirmar** (ato ainda não registrado em `ato_dou`) |
 | *vaga* (ex-Vinicius Clay) | 4ª Diretoria | vaga desde 14/05/2026 | — | — | substituto: Leandro de Sousa Mendes |
 
@@ -58,7 +58,7 @@ Fonte: `data/aneel/mandatos.json`; vagas: `data/aneel/vacancias.json`. Atos: 5 d
 | Agnes Maria de Aragão da Costa | Diretora | titular | 03/12/2022 | 02/12/2028 | Decreto de 18/04/2022 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) · texto lido em 29/11/2026 |
 | Gentil Nogueira de Sá Júnior | Diretor | titular | 29/08/2025 | 24/05/2030 | Decretos de 29/08/2025 (DOU nº 164-A, Seção 2, Edição Extra A, 29/08/2025): nomeado na vaga de Ricardo Lavorato Tili; o ato não traz a data de fim [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) · texto lido em 29/11/2026 |
 | Willamy Moreira Frota | Diretor | titular | 29/08/2025 | 24/05/2029 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) · texto lido em 29/11/2026 |
-| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituta | 14/08/2026 | 08/01/2027 | Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026) [link DOU](https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096) · texto lido em 22/12/2026 |
+| Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituta | 14/08/2026 | 08/01/2027 | Portaria ANEEL nº 249, de 13/08/2026 (DOU 14/08/2026, Seção 2, pág. 58) [link DOU](https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096) · texto lido em 22/12/2026 |
 | *vaga* (ex-Fernando Mosna) | Diretoria | vaga desde 14/08/2026 | — | — | substituto(s): Ludimila Lima da Silva (substituta desde 14/08/2026) |
 
 ## ANM

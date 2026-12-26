@@ -13,3 +13,5 @@ Catálogo dos erros que isto previne: `docs/erros_documentos.md`.
 5. **revisor-visual**: capa (foto coerente com a entidade), sumário = seções, nada passando do pé, selo sem cobrir texto, sem quadrado vazio.
 6. Qualquer GRAVE → corrigir no gerador (não no PDF), regerar e voltar ao passo 1.
 7. Só depois: enviar. Se algo foi enviado antes de passar, avisar o usuário com a lista do que falta e reenviar a versão corrigida.
+
+**Foto de diretor é obrigatória (26/12/2026)**: nenhum diretor, titular ou substituto, sai em documento sem retrato. Conselheiro (ANATEL) pode ficar com as iniciais. O gerador avisa «DIRETOR SEM FOTO» e devolve erro; se a página oficial recusar acesso automático, não contornar: passar o endereço ao usuário para salvar pelo navegador (skill fotos-oficiais).

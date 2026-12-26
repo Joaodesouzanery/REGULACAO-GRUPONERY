@@ -8,6 +8,11 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
 g = runpy.run_path("pipeline/relatorio_quorum.py")
 d, E, pg, br, link, lc, dias, soma, AG, T, NM = (g[k] for k in ("d", "E", "pg", "br", "link", "lc", "dias", "soma", "AG", "T", "NM"))
 VAGA, MAIS, ANV, CASOS, HOJE, SAIDA, vot, bloco, SES = (g[k] for k in ("VAGA", "MAIS", "ANV", "CASOS", "HOJE", "SAIDA", "vot", "bloco", "SES"))
+d.formato("retrato")
+_pg0 = pg
+_EP = ('<style>.tec .tb p,.tec .tb li{font-size:11.6pt;line-height:1.55}.tec .lead{font-size:13pt;line-height:1.5;max-width:none;margin-bottom:.2in}.tec .mini td{font-size:9.4pt!important;padding:5px 6px!important;line-height:1.3!important}'
+       '.tec .mini th{font-size:8pt!important}.tec table.tt{font-size:10.8pt}.tec .tt td{padding:8px 7px}.tec .duas>div{padding:.16in 0 .14in}.tec .duas h3,.tec .tb h3{font-size:14pt;font-weight:400;text-transform:none;letter-spacing:0;border:none;padding:0;margin:.1in 0 .1in;color:#0B1A20;background:none}</style>')
+def pg(sec, tit, corpo, rod="", **k): return _pg0(sec, tit, _EP + corpo, rod, **k)   # página em pé: mesmo conteúdo, corpo maior
 AF = VAGA + MAIS + ANV
 AMB = sum(x["n_processos"] for x in VAGA if "Âmbar" in x["interessado"])
 ELD = sum(x["n_processos"] for x in VAGA if "suspei" in x["causa"] and "Âmbar" not in x["interessado"])
@@ -21,7 +26,7 @@ assert DEC + EXT + NL == N
 
 import sqlite3, statistics, collections, re
 from PIL import Image
-AGS = [a for a in AG if a != "ancine"]                      # a ANCINE fica fora deste levantamento
+AG = {a: v for a, v in AG.items() if a != "ancine"}; AGS = list(AG)                      # a ANCINE fica fora deste levantamento
 PER = f"Janeiro de 2023 a {HOJE:%d/%m/%Y}"
 IT = json.load(open(SAIDA + "/planilhas/itens_sem_decisao.json"))
 PEN = [x for x in IT if x["situacao"] == "pendente"]
@@ -57,7 +62,7 @@ P.append(pg("Resposta direta", f"O que está parado, de janeiro de 2023 a {HOJE:
     f'<p class="lead">Em {HOJE:%d/%m/%Y}, <b>{cg("12")} processos</b> seguem parados com falta de voto ou de diretor registrada na sessão: em {cg("1")} faltou o terceiro voto e em {cg("2")} faltava um diretor naquele dia. Eles saem de um universo de {NP} processos sem decisão localizada no período; em outros <b>{cg("3")}</b>, o relator ou quem pediu vista já deixou o cargo.</p>'
     f'<div class="duas"><div><h3>Parados hoje</h3><ul><li><b>{cg("1")}</b> com empate ou falta do terceiro voto declarados na sessão, todos na ANEEL.</li><li><b>{cg("2")}</b> à espera de diretor ausente no dia (ANTAQ, ANEEL e ANS).</li><li><b>{cg("3")}</b> com relator ou pedido de vista de quem não está mais na diretoria. É uma coincidência medida, não um motivo declarado.</li><li><b>{cg("4")}</b> sem nenhum desses sinais, em agência com cadeira vaga hoje (ANM e ANA).</li><li><b>{cg("5")}</b> sem ligação com falta de diretor: vista, retirada ou diligência com a diretoria completa.</li></ul></div>'
     f'<div><h3>O que já parou por falta de voto</h3><p><b>{N} processos</b> ficaram sem decisão por cadeira vaga: {N_AN} na ANEEL, todos entre julho e dezembro de 2024, com quatro diretores, e {soma(ANV)} na ANVISA. Desses, {DEC} foram decididos depois, {EXT} acabaram extintos sem o desempate e em {NL} não localizamos o desfecho.</p><p>Outros <b>{NA}</b> esperaram por diretor ausente ou impedido, com a cadeira ocupada.</p>'
-    f'<h3>Onde o risco é maior agora</h3><p>ANPD vota com {vot("anpd")} de 5; ANM com {vot("anm")}, sem diretor-geral; ANA com {vot("ana")}. A ANEEL volta a quatro diretores em 08/01/2027 se não houver nova convocação.</p></div></div>',
+    f'<h3>Onde o risco é maior agora</h3><p>ANPD vota com {vot("anpd")} de 5; ANM com {vot("anm")}, sem diretor-geral; ANA com {vot("ana")}. Na ANEEL, a portaria fixa a substituição até 08/01/2027; sem novo ato, voltam a ser quatro votantes.</p></div></div>',
     "«Sem decisão localizada»: o processo não voltou com decisão nas sessões e atas lidas até a data; decisão fora de sessão pública não aparece. Na conferência por amostra, cerca de 9% desses processos tinham decisão: trate o total como aproximado. À parte: quatro votações eletrônicas da ANPD, abertas ou encerradas sem ata publicada, com dois diretores, e um item da ANS retirado em agosto de 2025 à espera da nomeação de diretor, cujo tema não foi dito."))
 ordem = sorted([a for a in AGS if a != "anpd"], key=lambda a: (-len(pa(a)), a))
 def lin_ag(a):
@@ -77,11 +82,11 @@ P.append(pg("Dito na sessão", f"Os {len(dit)} processos parados em que a sessã
 sai = collections.Counter()
 for x in PEN:
     if G(x) == "3": sai[(x["agencia"], x["vista_de"] if x["vista_hoje"] == "saiu" else x["relator"], "vista" if x["vista_hoje"] == "saiu" else "relatoria")] += 1
-top3 = sorted([x for x in PEN if G(x) == "3"], key=lambda x: x["parou_em"])[:9]
+top3 = sorted([x for x in PEN if G(x) == "3"], key=lambda x: x["parou_em"])[:4]
 P.append(pg("Inferência", f"Os {cg('3')} processos sem decisão cujo relator ou autor do pedido de vista já saiu",
-    '<div class="duas"><div>' + d.tabela(["Agência", "Quem saiu", "Papel", "Processos"], [[k[0], E(k[1]), k[2], str(n)] for k, n in sai.most_common(15)], ["18%", "44%", "20%", "18%"]) + '</div>'
+    '<div class="duas"><div>' + d.tabela(["Agência", "Quem saiu", "Papel", "Processos"], [[k[0], E(k[1]), k[2], str(n)] for k, n in sai.most_common(10)], ["18%", "44%", "20%", "18%"]) + '</div>'
     f'<div><h3>Como ler</h3><p>O processo parou por vista, retirada ou diligência, e quem o conduzia não está mais na diretoria. A sessão não disse que a saída é o motivo: é uma coincidência que medimos, e o processo pode ter sido redistribuído.</p><p>Cada processo conta uma vez: quando há pedido de vista, por quem pediu a vista; senão, pelo relator.</p><h3>Os mais antigos entre eles</h3><div class="mini">{d.tabela(["Parou em", "Agência", "Interessado", "Dias"], [[a_(x["link"], br(x["parou_em"])), x["agencia"], cur(limpa(x["interessado"]) or x["assunto"], 48), str(x["dias_sem_decisao"])] for x in top3], ["20%", "16%", "52%", "12%"])}</div></div></div>',
-    "A tabela da esquerda mostra os 15 maiores grupos; a lista completa está na planilha de pendentes."))
+    "A primeira tabela mostra os 10 maiores grupos; a lista completa está na planilha de pendentes."))
 TAB = []
 for a in sorted(AGS, key=lambda a: (-soma([x for x in AF + AUS if x["ag"] == a]), a)):
     if not soma([x for x in AF + AUS if x["ag"] == a]): continue

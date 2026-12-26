@@ -11,21 +11,23 @@
   "confianca": "media",
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
-  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)"
+  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)",
+  "senado": "2023-09-13"
  },
  {
   "diretor": "Patrícia Barcelos",
   "nome_completo": "Patrícia Barcelos",
-  "cargo": "Diretora; Diretora-Presidente interina desde 20/10/2026",
+  "cargo": "Diretora; Diretora-Presidente interina (ato da interinidade a confirmar)",
   "situacao": "titular",
-  "inicio": "2025-09-05",
+  "inicio": "2025-09-02",
   "fim": null,
   "fim_legal": "2029-09-30",
-  "nomeacao_dou": "2025-09-01",
+  "nomeacao_dou": "2025-09-02",
   "confianca": "media",
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
-  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)"
+  "verificar": "Decreto de 01/09/2025 não lido; fim 30/09/2029 pela página da agência; ato que designa a presidência interina não localizado (assina como interina desde 23/10/2026)",
+  "senado": "2025-08-13"
  },
  {
   "diretor": "Leandro de Sousa Mendes",
@@ -39,25 +41,27 @@
   "confianca": "media",
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
-  "verificar": "portaria de convocação não lida no DOU; período 03/07 a 30/12/2026 vem de pesquisa"
+  "verificar": "portaria de convocação não localizada; consta da página oficial como diretor substituto, sem datas"
  },
  {
   "diretor": "Alex Braga Muniz",
   "nome_completo": "Alex Braga Muniz",
   "cargo": "Diretor-Presidente",
   "situacao": "ex-titular",
-  "inicio": null,
+  "inicio": "2021-10-20",
   "fim": "2026-10-19",
   "fim_legal": "2026-10-19",
   "nomeacao_dou": null,
   "confianca": "media",
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
-  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)"
+  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)",
+  "ato_dou": "Decretos de 21/07/2021 (DOU 22/07/2021, nº 137, Seção 2)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-21-de-julho-de-2021-333497812"
  },
  {
   "diretor": "Vinicius Clay",
-  "nome_completo": "Vinicius Clay",
+  "nome_completo": "Vinicius Clay Araujo Gomes",
   "cargo": "Diretor (4ª Diretoria)",
   "situacao": "ex-titular",
   "inicio": null,
@@ -67,7 +71,9 @@
   "confianca": "media",
   "confirmado": "parcial",
   "fonte": "IRIS «Diretorias e mandatos» (PDF, posição 10/11/2026; linha com link do DOU ainda a conferir no Mac)",
-  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)"
+  "verificar": "ato do DOU a conferir (link candidato em data/fontes_dou/iris_2026-11-10.json)",
+  "ato_dou": "Decretos de 21/07/2021 (DOU 22/07/2021, nº 137, Seção 2)",
+  "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-21-de-julho-de-2021-333497812"
  },
  {
   "diretor": "Fernanda Galantine",
@@ -77,11 +83,12 @@
   "inicio": "2026-11-04",
   "fim": null,
   "fim_legal": null,
-  "ato_dou": "Portaria ANCINE nº 181-E, de 20/10/2026 (DOU 04/11/2026, Seção 2)",
+  "ato_dou": "Portaria ANCINE nº 181-E, de 20/10/2026 (DOU 04/11/2026, Seção 2, pág. 9)",
   "fonte": "cópia local do DOU: data/fontes_dou/ancine/2026-11-04_do2_24574033.txt",
   "confianca": "alta",
   "confirmado": "sim",
   "verificar": "o texto não traz data de fim",
-  "dou_conferido": "2026-12-22"
+  "dou_conferido": "2026-12-22",
+  "ato_dou_url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/11/2026&jornal=529&pagina=9"
  }
 ]

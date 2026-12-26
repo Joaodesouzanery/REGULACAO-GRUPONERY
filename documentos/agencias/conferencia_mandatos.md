@@ -1,4 +1,4 @@
-# Conferência de mandatos (gerada em 23/12/2026)
+# Conferência de mandatos (gerada em 26/12/2026)
 
 Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatinas.json`). A INLABS só cobre a janela baixada; períodos antigos = Senado/agência.
 
@@ -7,7 +7,7 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 | ANA | 0 | 0 | 0 | 25 | 0 | 25 |
 | ANAC | 3 | 0 | 0 | 13 | 1 | 17 |
 | ANATEL | 3 | 2 | 4 | 0 | 10 | 19 |
-| ANCINE | 0 | 1 | 0 | 0 | 5 | 6 |
+| ANCINE | 0 | 1 | 0 | 2 | 3 | 6 |
 | ANEEL | 7 | 1 | 4 | 0 | 0 | 12 |
 | ANM | 5 | 4 | 4 | 4 | 1 | 18 |
 | ANP | 0 | 1 | 0 | 21 | 0 | 22 |
@@ -18,13 +18,12 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 | ANVISA | 0 | 0 | 6 | 5 | 9 | 20 |
 | ARTESP | 0 | 0 | 0 | 0 | 7 | 7 |
 
-## Divergências a resolver (12)
+## Divergências a resolver (11)
 
 - ANA · Christianne Dias Ferreira (Diretora-Presidente): fim (2022-01-16) difere do fim legal (2022-01-15) sem fim_tipo
 - ANA · Marcelo Cruz (Diretor): fim (2022-01-16) difere do fim legal (2022-01-15) sem fim_tipo
 - ANA · Oscar de Moraes Cordeiro Netto (Diretor): fim (2022-01-16) difere do fim legal (2022-01-15) sem fim_tipo
 - ANA · Vitor Eduardo de Almeida Saback (Diretor): fim (2023-04-05) difere do fim legal (2024-07-16) sem fim_tipo
-- ANAC · Tiago Sousa Pereira (Diretor; presidente interino da agência de 2023 a 31/12/2024): fim (2026-02-11) difere do fim legal (2026-03-19) sem fim_tipo
 - ANEEL · Agnes Maria de Aragão da Costa (Diretora): início 03/12/2022 é 240 dias depois da aprovação no Senado (07/04/2022)
 - ANP · Décio Fabricio Oddone da Costa (Diretor-Geral): fim (2020-03-17) difere do fim legal (2020-12-22) sem fim_tipo
 - ANP · José Cesário Cecchi (Diretor): fim (2021-10-11) difere do fim legal (2021-10-10) sem fim_tipo
@@ -45,7 +44,7 @@ Fonte 1: DOU (campo `dou_conferido`, ato citado). Fonte 2: Senado (`data/sabatin
 - ANATEL · Raphael Garcia de Souza (Conselheiro substituto (superintendente de Gestão Interna da Informação), início 05/11/2021): a confirmar
 - ANATEL · Wilson Diniz Wellisch (Presidente substituto (interino), início 31/01/2022): a confirmar
 - ANCINE · Paulo Xavier Alcoforado (Diretor (mandato-tampão, vaga de Mariana Ribas), início 31/10/2023): a confirmar
-- ANCINE · Patrícia Barcelos (Diretora; Diretora-Presidente interina desde 20/10/2026, início 05/09/2025): a confirmar
+- ANCINE · Patrícia Barcelos (Diretora; Diretora-Presidente interina (ato da interinidade a confirmar), início 02/09/2025): a confirmar
 - ANP · Artur Watt Neto (Diretor-Geral, início 29/08/2025): so agencia
 - ANP · Symone Christine de Santana Araújo (Diretora, início 10/11/2020): so agencia
 - ANP · Pietro Adamo Sampaio Mendes (Diretor, início 29/08/2025): so agencia

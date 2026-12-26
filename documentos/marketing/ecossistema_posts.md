@@ -2,6 +2,9 @@
 
 Roteiro das séries. **O desenho dos carrosséis aguarda o modelo de post** (as imagens de referência ainda não chegaram). Regras da skill **post-setor**: só número agregado e conferido; nada de nome de cliente, processo ou CNPJ; nada sobre como os dados são levantados. O post fala do que a pessoa recebe.
 
+## Briefings prontos para o desenho
+`documentos/marketing/briefings/`: `_comum.md` (marca, formato, elementos, o que não fazer), `diretorias_incompletas.md` (série A, três carrosséis) e `produtos_grupo_nery.md` (série B, visão geral, um carrossel por entrega, jornada e calendário de quatro semanas).
+
 ## Ideia central
 Cada post responde a uma pergunta que o setor regulado já se faz e termina mostrando o benefício: saber antes, decidir com evidência, não ser pego de surpresa.
 
@@ -28,7 +31,7 @@ Cada post responde a uma pergunta que o setor regulado já se faz e termina most
 
 ### A. Diretorias incompletas
 1. Quem decide o seu processo hoje?
-2. Em 22/12/2026, 23 das 55 cadeiras de diretoria de 11 agências federais não tinham titular.
+2. Em 22/12/2026, 25 das 59 cadeiras de diretoria de 12 agências federais não tinham titular.
 3. 6 cadeiras não tinham nem substituto.
 4. Quando quatro votam e a regra pede três votos, um 2 a 2 significa não decidir.
 5. Em 2024, 30 processos de energia pararam assim; a espera mediana foi de 70 dias.

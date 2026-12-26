@@ -13,16 +13,27 @@ L, K = d.lateral, d.kpi
 
 
 def ilu(a):  # ilustração do setor, pequena (reduzida para não pesar)
-    p = f"docs/marca/ilustracoes/{a}_escuro.png"
+    p = f"docs/marca/ilustracoes/{a}_claro.png"
     if not os.path.exists(p): return ""
-    im = Image.open(p); im.thumbnail((420, 420), Image.LANCZOS); b = io.BytesIO(); im.save(b, "PNG", optimize=True)
+    im = Image.open(p); im.thumbnail((640, 640), Image.LANCZOS); b = io.BytesIO(); im.save(b, "PNG", optimize=True)
     return f'<img class="ilu" src="data:image/png;base64,{base64.b64encode(b.getvalue()).decode()}">'
+
+
+_LG = {}
+def lg(a, cls="lgt"):  # logo da agência, pequena, ao lado do nome
+    if a not in _LG:
+        p = next((q for q in (f"docs/marca/agencias/{a}_semfundo.png", f"docs/marca/agencias/{a}.png") if os.path.exists(q)), None)
+        if p:
+            im = Image.open(p).convert("RGBA"); im = im.crop(im.getbbox()); im.thumbnail((260, 120), Image.LANCZOS); b = io.BytesIO(); im.save(b, "PNG", optimize=True)
+            _LG[a] = "data:image/png;base64," + base64.b64encode(b.getvalue()).decode()
+        else: _LG[a] = ""
+    return f'<img class="{cls}" src="{_LG[a]}">' if _LG[a] else ""
 
 
 CSS = g["CSS"] + f"""<style>.lead{{font-size:12.6pt;line-height:1.45;margin:0 0 .18in;max-width:none}}.mini td{{font-size:8.2pt!important;padding:2.4px 5px!important;line-height:1.22!important}}.mini th{{font-size:7.4pt!important}}
 .cds{{grid-template-columns:repeat(3,1fr);gap:.12in .1in;padding:0}}.rt{{width:.62in;height:.62in}}.rt.ini{{font-size:14pt}}.rt.vz{{font-size:8pt}}.cd b{{font-size:10.4pt}}.cd span{{font-size:8.7pt;line-height:1.3}}.cd{{gap:.08in}}.cds{{gap:.2in .12in!important}}
-.ap .lat{{padding:.1in 0 .1in}}.lat.dir{{padding:.1in 0 .1in}}.dl{{display:grid;grid-template-columns:.5in 1.75in 1fr;gap:.12in;align-items:center;padding:.028in 0;border-bottom:1px solid {d.FIO}}}.dl:last-child{{border-bottom:none}}.dl b{{display:block;font-size:10.6pt;font-weight:600;line-height:1.2}}.dl span{{display:block;font-size:9pt;color:{d.CINZA};line-height:1.3}}.dl .sb{{color:#A9650B}}.dl .rt{{width:.43in;height:.43in}}.dl .rt.vz{{font-size:7pt}}.dl .rt.ini{{font-size:11pt}}.lat .vt{{font-size:9.4pt;color:{d.AZUL};font-weight:600;margin-top:.04in}}.lt .p{{font-size:8.4pt;width:1.6in}}.lt .p.u{{transform:translateX(-100%);text-align:right;width:1in}}.lt .p.d{{width:.9in}}.lt .p.u i{{margin-left:auto;margin-right:0}}.lat .ilu{{width:1.7in}}.lt{{margin-bottom:.2in}}
-.lgb .br{{grid-template-columns:1.55in 1fr .32in .72in!important;margin:3px 0!important;font-size:9.2pt!important}}.risco{{border:none;padding:0}}.sim{{color:#A9650B;font-weight:600}}</style>"""
+.ap .lat{{padding:.1in 0 .1in}}.lat.dir{{padding:.1in 0 .1in}}.dl{{display:grid;grid-template-columns:.5in 1.75in 1fr;gap:.12in;align-items:center;padding:.028in 0;border-bottom:1px solid {d.FIO}}}.dl:last-child{{border-bottom:none}}.dl b{{display:block;font-size:10.6pt;font-weight:600;line-height:1.2}}.dl span{{display:block;font-size:9pt;color:{d.CINZA};line-height:1.3}}.dl .sb{{color:#A9650B}}.dl .rt{{width:.43in;height:.43in}}.dl .rt.vz{{font-size:7pt}}.dl .rt.ini{{font-size:11pt}}.lat .vt{{font-size:9.4pt;color:{d.AZUL};font-weight:600;margin-top:.04in}}.lt .p{{font-size:8.4pt;width:1.6in}}.lt .p.u{{transform:translateX(-100%);text-align:right;width:1in}}.lt .p.d{{width:.9in}}.lt .p.u i{{margin-left:auto;margin-right:0}}.lt{{margin-bottom:.2in}}
+.lgb .br{{grid-template-columns:1.55in 1fr .32in .72in!important;margin:3px 0!important;font-size:9.2pt!important}}.risco{{border:none;padding:0}}.nw{{white-space:nowrap}}.sim{{color:#A9650B;font-weight:600}}</style>"""
 def pg(sec, tit, corpo, rod="", gr=False):
     if gr: corpo = f'<div class="{gr if isinstance(gr, str) else "gr"}">{corpo}</div>'
     return d.tecnica(sec, tit, CSS + corpo.replace("vídeo no minuto →", "trecho da sessão →"), "Agências reguladoras", rod)
@@ -33,12 +44,12 @@ CX180 = ('<div class="cx"><b>Como ler o prazo dos substitutos.</b> A lei limita 
 CX180C = '<div class="cx"><b>Prazo dos substitutos.</b> A substituição é limitada a 180 dias seguidos (Lei 9.986/2000, art. 10), contados da <b>convocação</b> do substituto, não do dia em que a cadeira ficou vaga.</div>'
 P = []
 P.append(d.capa(MOS, "50% 50%", "Agências reguladoras federais", "Diretorias incompletas", "Processos parados por falta de diretor e quem vota hoje", PER,
-    [(f"{SEM} de {NC}", f"cadeiras sem titular em 11 agências, em {HOJE:%d/%m/%Y}"), (gp("12"), "processos parados hoje com falta de voto ou ausência de diretor registrada na sessão, nem sempre por cadeira vaga"),
+    [(f"{SEM} de {NC}", f"cadeiras sem titular em 12 agências, em {HOJE:%d/%m/%Y}"), (gp("12"), "processos parados hoje com falta de voto ou ausência de diretor registrada na sessão, nem sempre por cadeira vaga"),
      (N_VAGA, "processos que pararam por cadeira vaga no período"), (f"{MED} dias", f"espera mediana na ANEEL, em {N_D} processos com decisão localizada")]))
 
 # ---- resumo ----
 P.append(pg("Resumo", "Falta de diretor já parou processos, e pode voltar a parar",
-    f'<p class="lead">O caso claro é o da <b>ANEEL em 2024</b>: com uma cadeira vaga, a votação terminava em 2 a 2 e ninguém tinha o voto de desempate. Hoje, <b>{SEM} das {NC} cadeiras</b> de 11 agências não têm titular, e <b>{S["V"]}</b> não têm nem substituto.</p>'
+    f'<p class="lead">O caso claro é o da <b>ANEEL em 2024</b>: com uma cadeira vaga, a votação terminava em 2 a 2 e ninguém tinha o voto de desempate. Hoje, <b>{SEM} das {NC} cadeiras</b> de 12 agências não têm titular, e <b>{S["V"]}</b> não têm nem substituto.</p>'
     + L("O que os dados mostram", f'<ul><li>Na ANEEL, <b>{N_V} processos</b> ficaram sem decisão com a cadeira vaga; em 8 (7 do grupo Âmbar e Eldorado), houve também uma suspeição. Em outros <b>{N_M}</b>, a vaga se somou à ausência de um diretor.</li>'
         f'<li>Localizamos a decisão de {N_D} dos {N_V}. A espera foi de {MIN} a {MAX} dias, com mediana de {MED}; sem os 7 do grupo Âmbar, que saíram juntos, a mediana é de {MED_SA}.</li>'
         f'<li>A própria agência contou {L19} processos empatados por falta de quórum, o mesmo número de uma lista publicada na imprensa. Todos estão aqui; a nossa conta é maior porque inclui casos posteriores e conta um a um os sete do grupo Âmbar.</li>'
@@ -51,24 +62,23 @@ P.append(pg("Resumo", "Falta de diretor já parou processos, e pode voltar a par
 # ---- quem vota hoje ----
 pior = sorted(AG, key=lambda a: vot(a))
 def linha(a):
-    t = T[a]; return [f'<b>{NM(a)}</b>', "".join(bol(x[0]) for x in sorted(AG[a]["cadeiras"], key=lambda x: "TSV".index(x[0]))), t["T"], t["S"], t["V"], f'<b>{vot(a)}</b> de {sum(t.values())}', E(AG[a]["desempate"]) + {"anm": " (cargo vago)", "anpd": " (interino)", "ana": " (interina)"}.get(a, "")]
-P.append(pg("Hoje", f"Quem pode votar nas 11 agências em {HOJE:%d/%m/%Y}", g["LEG"]
-    + tab(["Agência", "Cadeiras", "Titulares", "Substitutos", "Sem ninguém", "Podem votar", "Quem desempata"], [linha(a) for a in pior], ["12%", "17%", "12%", "13%", "13%", "13%", "20%"])
+    t = T[a]; return [f'<span class="nw">{lg(a)}<b>{NM(a)}</b></span>', "".join(bol(x[0]) for x in sorted(AG[a]["cadeiras"], key=lambda x: "TSV".index(x[0]))), t["T"], t["S"], t["V"], f'<b>{vot(a)}</b> de {sum(t.values())}', E(AG[a]["desempate"]) + {"anm": " (cargo vago)", "anpd": " (interino)", "ana": " (interina)"}.get(a, "")]
+P.append(pg("Hoje", f"Quem pode votar nas 12 agências em {HOJE:%d/%m/%Y}", g["LEG"]
+    + tab(["Agência", "Cadeiras", "Titulares", "Substitutos", "Sem ninguém", "Podem votar", "Quem desempata"], [linha(a) for a in pior], ["18%", "15%", "10%", "11%", "11%", "12%", "23%"])
     + L("O total", f'<p><b>{S["T"]}</b> titulares, <b>{S["S"]}</b> substitutos ou interinos e <b>{S["V"]}</b> cadeiras sem ninguém, em {NC} cadeiras. São <b>{SEM}</b> cadeiras sem titular.</p>', K(f"{SEM} de {NC}", "cadeiras sem titular"))
-    + L("O substituto vota", '<p>O substituto conta como votante: a lei diz que ele «exercerá o cargo vago» e, na prática, ele vota. Na ANPD, na ANM e na ANA, o cargo de quem desempata está vago ou ocupado interinamente; na ANATEL, a presidência é exercida por substituto.</p>' + CX180C
-),
+    + L("O substituto vota", '<p>O substituto conta como votante: a lei diz que ele «exercerá o cargo vago» e, na prática, ele vota. Na ANPD, na ANM e na ANA, o cargo de quem desempata está vago ou ocupado interinamente; na ANATEL, a presidência é exercida por substituto. O prazo de cada substituto (até 180 dias, contados da convocação) está nas páginas de diretorias.</p>'),
     "Ordem: da agência com menos votantes para a com mais. Na ANAC e na ANVISA, pelas datas de que dispomos (sem o ato lido), os 180 dias de substitutos já teriam passado, sem prorrogação encontrada."))
 
 # ---- pendentes por agência ----
-_o = sorted([a for a in AG if a != "anpd"], key=lambda a: (-len(pen_ag(a)), a))
+_o = sorted([a for a in AG if a not in ("anpd", "ancine")], key=lambda a: (-len(pen_ag(a)), a))
 def _lp(a):
-    X = pen_ag(a); return [f"<b>{NM(a)}</b>", f"<b>{len(X)}</b>", *[str(gp(q, X)) for q in "12345"], f'{vot(a)} de {len(AG[a]["cadeiras"])}']
+    X = pen_ag(a); return [f'<span class="nw">{lg(a)}<b>{NM(a)}</b></span>', f"<b>{len(X)}</b>", *[str(gp(q, X)) for q in "12345"], f'{vot(a)} de {len(AG[a]["cadeiras"])}']
 P.append(pg("Hoje", f"Processos sem decisão localizada em {HOJE:%d/%m/%Y}, por agência",
     tab(["Agência", "Sem decisão", "Faltou voto (dito)", "Diretor ausente (dito)", "Relator ou vista de quem saiu", "Só cadeira vaga hoje", "Sem ligação", "Votam hoje"], [_lp(a) for a in _o] + [["<b>Total</b>", f"<b>{len(PEN)}</b>", *[f"<b>{gp(q)}</b>" for q in "12345"], ""]], ["13%", "11%", "12%", "12%", "17%", "13%", "11%", "11%"])
     + L("Dito na sessão", f'<p>Em <b>{gp("1")}</b> processos, a sessão registrou empate ou falta de votos; em <b>{gp("2")}</b>, a espera por um diretor ausente. São os únicos em que a ligação com a falta de diretor foi declarada.</p>', K(gp("12"), "com registro na sessão"))
     + L("Inferência", f'<p>Em <b>{gp("3")}</b>, o relator ou quem pediu vista já deixou a diretoria. Em <b>{gp("4")}</b>, a agência tem cadeira vaga hoje e nada mais liga o processo à vaga. Nos dois grupos, medimos uma coincidência; ninguém disse na sessão que esse era o motivo. Os outros <b>{gp("5")}</b> seguem sem decisão por outros caminhos: vista de diretor em exercício, diligência, retirada pelo relator.</p>')
     + L("Um diretor a mais resolveria?", f'<p>Dos <b>{len(PEN)}</b> sem decisão localizada, só em <b>{gp("1")}</b> a sessão registrou falta de votos. Nos demais, não é possível afirmar que um diretor a mais mudaria o resultado: o que se mede é que o relator ou o autor da vista saiu ({gp("3")}) ou que há cadeira vaga ({gp("4")}).</p>'),
-    "Situação até a última sessão lida de cada agência (ver Método). Dos 4 com falta de voto dita, 3 também estão hoje sob pedido de vista. Na conferência por amostra, cerca de 9% dos «sem decisão» já tinham decisão: o total é aproximado. ANPD: quatro votações eletrônicas abertas ou sem ata, fora da conta.", gr="ap"))
+    "Situação até a última sessão lida de cada agência (ver Método). Dos 3 com falta de voto dita, 2 também estão hoje sob pedido de vista. Na conferência por amostra, cerca de 9% dos «sem decisão» já tinham decisão: o total é aproximado. ANPD: quatro votações eletrônicas abertas ou sem ata, fora da conta. A ANCINE entra só na composição: as sessões dela não foram lidas.", gr="ap"))
 
 # ---- um diretor a mais mudaria? ----
 emp, amb, resto, CF = g["emp"], g["amb"], g["resto"], g["CF"]
@@ -115,7 +125,7 @@ P.append(pg("Regras", "O que acontece quando a votação empata",
     tab(["Agência", "Quem desempata", "Onde está"], [[f"<b>{a}</b>", E(b), E(c)] for a, b, c in REG], ["22%", "26%", "52%"])
     + L("Por que o empate importa", '<p>A lei geral das agências manda decidir por <b>maioria absoluta dos votos dos membros</b> (Lei 13.848/2019, art. 7º, § 1º). Com cinco cadeiras, isso costuma significar três votos.</p><p>Com cinco votantes, um 2 a 2 acaba no quinto voto. Com quatro, 3 a 1 decide, mas um 2 a 2 só se resolve se alguém puder desempatar. Com três, a unanimidade vira obrigatória quando a norma exige três votos.</p>')
     + L("O ponto sem resposta", '<p>A lei não diz se a maioria se conta sobre as cadeiras existentes ou sobre os membros em exercício. Isso pesa na ANPD, onde só dois votam.</p>'),
-    "Quadro para leitura geral, sem valor de parecer jurídico. «Não localizado» quer dizer que não encontramos a regra nos textos consultados. Na ANPD, não localizamos norma que diga se o presidente interino tem o voto de desempate.", gr=True))
+    "Quadro para leitura geral, sem valor de parecer jurídico. «Não localizado» quer dizer que não encontramos a regra nos textos consultados. Na ANPD, não localizamos norma que diga se o presidente interino tem o voto de desempate. Na ANEEL, em 17/11/2026, um recurso foi proclamado decidido por maioria quando, pelos votos registrados, o placar seria 2 a 2 com o Diretor-Geral de um dos lados; a sessão não citou norma (inferência).", gr=True))
 
 # ---- diretorias ----
 def cartao(a, x):
@@ -127,13 +137,13 @@ def cartao(a, x):
         ex = f'<span class="sb">na vaga de {E(x[3])}, aberta em {br(x[4])}' + (f'; convocado(a) em {br(i)}' if len(i) == 10 and i >= x[4] else "") + '</span>'
     return f'<div class="dl"><div>{retrato(a, n)}</div><div><b>{E(n)}</b><span>{E(cargo)}</span></div><div><span>{fimtxt(a, n, t)}</span>{ex}</div></div>'
 def bloco(a):
-    return L(NM(a), "".join(cartao(a, x) for x in AG[a]["cadeiras"]), f'<div class="vt">{vot(a)} de {len(AG[a]["cadeiras"])} podem votar</div>' + ilu(a), E(AG[a]["nome"])).replace('class="lat"', 'class="lat dir"')
-GR = [("Diretorias: energia, petróleo e mineração", ["aneel", "anp", "anm"]), ("Diretorias: águas e transportes", ["ana", "antt", "antaq"]), ("Diretorias: aviação, telecomunicações e saúde", ["anac", "anatel", "anvisa"]), ("Diretorias: saúde suplementar e dados", ["ans", "anpd"])]
+    return L(lg(a, "lgag") + NM(a), "".join(cartao(a, x) for x in AG[a]["cadeiras"]), f'<div class="vt">{vot(a)} de {len(AG[a]["cadeiras"])} podem votar</div>' + ilu(a), E(AG[a]["nome"])).replace('class="lat"', 'class="lat dir"')
+GR = [("Diretorias: energia, petróleo e mineração", ["aneel", "anp", "anm"]), ("Diretorias: águas e transportes", ["ana", "antt", "antaq"]), ("Diretorias: aviação, telecomunicações e saúde", ["anac", "anatel", "anvisa"]), ("Diretorias: saúde suplementar, dados e audiovisual", ["ans", "anpd", "ancine"])]
 for t, X in GR:
-    P.append(pg("Diretorias", t, "".join(bloco(a) for a in X) + (CX180 if len(X) < 3 else ""), "Primeiro, quem exerce a direção-geral ou a presidência. «Prazo a confirmar»: o ato não traz a data de término. «Ato não lido»: convocação conhecida por outra fonte. «Calculado» ou «estimado»: o ato não traz o término; a data vem do mandato de cinco anos da cadeira. Sem «convocado(a) em»: data da convocação atual não confirmada."))
+    P.append(pg("Diretorias", t, "".join(bloco(a) for a in X) + (CX180C if t.endswith("audiovisual") else ""), "Primeiro, quem exerce a direção-geral ou a presidência. «Prazo a confirmar»: o ato não traz a data de término. «Ato não lido»: convocação conhecida por outra fonte. «Calculado» ou «estimado»: o ato não traz o término; a data vem do mandato de cinco anos da cadeira. Sem «convocado(a) em»: data da convocação atual não confirmada."))
 
 # ---- prazos ----
-RIS = [("ANA: 01/01/2027", "Sem substituto, ficam três votantes, o mínimo para abrir a sessão. A agência noticiou a despedida da diretora interina em 15/12/2026."), ("ANEEL: 08/01/2027", "Sem nova convocação, a agência volta a ter quatro votantes, como em 2024, e sem voto de desempate localizado."),
+RIS = [("ANA: 01/01/2027", "Sem substituto, ficam três votantes, o mínimo para abrir a sessão. A agência noticiou a despedida da diretora interina em 15/12/2026."), ("ANEEL: 08/01/2027", "A portaria fixa a substituição até 08/01/2027 ou até a nomeação de titular. Sem novo ato, voltam a ser quatro votantes, como em 2024."),
        ("ANM: 28/05/2027", "Três votantes hoje, dois deles convocados por até 180 dias. Sem nomeação até lá, sobra um diretor."), ("ANPD: sem data", "Dois votantes. O decreto pede maioria absoluta dos membros; se a base forem as cinco cadeiras, são três votos. Não achamos decisão tomada por só dois diretores.")]
 P.append(pg("Próximos prazos", "Mandatos e substituições que terminam em doze meses",
     tab(["Término", "Nome", "Agência", "Situação", "Votantes depois"], [[f"<b>{br(f)}</b>", E(n), NM(a), "mandato" if t == "T" else "substituição", f"{depois(a, f)} de {len(AG[a]['cadeiras'])}"] for f, n, a, t in PZL], ["17%", "33%", "14%", "18%", "18%"])
@@ -147,5 +157,7 @@ P.append(pg("Método", "Como foi feito e limites",
     + L("Limites", f'<ul><li>Contagem mínima: pode haver casos não localizados. «Sem decisão localizada» não é certidão: decisão fora de sessão pública não aparece.</li><li>Não tivemos acesso às atas da ANEEL. Em 3 dos {emp} empates, o placar foi deduzido das manifestações na sessão.</li><li>Na ANTAQ, as reuniões virtuais, cerca de metade das ordinárias, não são transmitidas.</li><li>Ficaram fora, sem registro em texto nem ata disponível, 11 sessões: 7 da ANEEL, 2 da ANTT, 1 da ANA e 1 da ANATEL.</li><li>Na ANM, muitos itens não têm número dito na sessão, e a margem de erro é maior.</li><li>Parte dos atos de convocação de substitutos não traz a data de término.</li></ul>')
     + L("Última sessão lida", '<p>ANEEL 11/12, ANTAQ 10/12, ANP 04/12, ANTT e ANATEL 03/12, ANM e ANVISA 25/11, ANS 04/11, ANA 03/11 e ANAC 06/10/2026. ANPD: atas até 17/12/2026.</p>'),
     "Documento informativo, sem valor de parecer jurídico."))
+_SF = [x for x in dict.fromkeys(g["SEM_FOTO"]) if "(ANATEL)" not in x]   # conselheiro pode ficar com as iniciais; diretor não
 print("sem foto:", list(dict.fromkeys(g["SEM_FOTO"])))
 print(d.documento(P, "Diretorias incompletas: processos parados e quem pode votar hoje", SAIDA + "/diretorias_incompletas"))
+if _SF: print("DIRETOR SEM FOTO (não enviar o documento assim):", _SF); sys.exit(2)

@@ -84,6 +84,7 @@ Gerado por `python3 pipeline/mapa.py` a partir das descrições de cada arquivo 
 | `iniciar_agencia.py` | Começa uma agência nova em 1 sessão: pasta, raiz virtual, config a partir do modelo, prompts de análise/evento. Uso: python3 pipeline/iniciar_agencia.py <sigla> @Canal "Nome da agência" [--simular]… |
 | `instalar_agendamento_mac.sh` | Instala um agendamento semanal (sábado 08:00) no Mac usando launchd. Desinstalar: launchctl unload ~/Library/LaunchAgents/br.antt.monitor.plist |
 | `inventario_documentos.py` | Gera docs/DOCUMENTOS.md: TODOS os documentos que o projeto tem (arquivos no repositório), os que sabe GERAR (script + skill) e as POSSIBILIDADES de documentos novos. Arquivos de clientes/ não entram… |
+| `inventario_github.py` | O que está versionado no GitHub, por agência, e o que fica fora de propósito. Gera docs/NO_GITHUB.md. Uso: python3 pipeline/inventario_github.py |
 | `ligar_atas_mac.py` | Liga os PDFs baixados no Mac (data/atas_mac/<ag>/ + indice.json, de pipeline/atas_mac.py) às reuniões de diretoria do ano na base (data/<ag>/regulacao.db) e grava em data/<ag>/documentos_<ano>.json,… |
 | `mac_tudo.sh` | COMANDO ÚNICO DO MAC: traz tudo o que falta das agências e envia ao GitHub. Bloco pronto: MAC/COLAR_NO_TERMINAL.md, bloco ÚNICO. Etapas: 1 Diário Oficial (única que pede e-mail e senha, logo no… |
 | `mandatos_docs.py` | Todos os diretores das 12 agências: início/fim legal, entrada e saída efetivas. Leitura de data/<ag>/mandatos.json (ANTT: data/mandatos.json). Zero token. Saída:… |

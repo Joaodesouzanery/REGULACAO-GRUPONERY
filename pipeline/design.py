@@ -134,7 +134,8 @@ PAG = {"w": 13.333, "h": 7.5, "retrato": False}
 def formato(modo="paisagem"):
     """«retrato» = página em pé (A4), coluna estreita à esquerda e conteúdo à direita (ver lateral()); «paisagem» = 16:9 de sempre."""
     PAG.update({"w": 8.27, "h": 11.69, "retrato": True} if modo == "retrato" else {"w": 13.333, "h": 7.5, "retrato": False})
-def ilustra(ag, var="escuro"):
+if os.environ.get("FORMATO") == "retrato": formato("retrato")   # página em pé por variável de ambiente (geradores antigos)
+def ilustra(ag, var="claro"):
     p = f"docs/marca/ilustracoes/{ag}_{var}.png"
     return f'<img class="ilu" src="{b64(p)}">' if os.path.exists(p) else ""
 def lateral(rotulo, corpo, extra="", sub=""):
@@ -181,7 +182,7 @@ def onda_pontos(w=520, h=230, cor="#BCCFFF", fundo="#FFFFFF"):
 def conteudo(blocos, foto, foco="50% 50%", titulo="Conteúdo"):
     """página de conteúdo estilo folder: faixa de foto no topo, blocos numerados (título, subtítulo) e onda de pontos"""
     bl = "".join(f'<div class="sb"><div class="sn">{k:02d}</div><b>{E(t)}</b><span>{E(s)}</span></div>' for k, (t, s) in enumerate(blocos, 1))
-    return f'''<section class="pg sum"><div class="sf" style="background-image:url({assada(foto, 13.333, 2.6, foco, grad_in=0.6)})"><h1>{E(titulo)}</h1></div>
+    return f'''<section class="pg sum"><div class="sf" style="background-image:url({assada(foto, PAG["w"], 4.2 if PAG["retrato"] else 2.6, foco, grad_in=0.6)})"><h1>{E(titulo)}</h1></div>
 <div class="sg">{bl}</div>{onda_pontos(cor="#93B3BE")}</section>'''
 
 
@@ -389,13 +390,13 @@ blockquote.q{{margin:.08in 0;padding:.04in 0 .04in .16in;border-left:2px solid {
 
 CSS_RETRATO = f"""@page{{size:8.27in 11.69in;margin:0}}.pg{{width:8.27in;height:11.69in}}
 .capa .ctop{{left:.6in;top:.55in}}.capa .cbody{{left:.6in;top:1.5in;width:6.6in}}.capa h1{{font-size:44pt;font-weight:300;line-height:1.02}}.capa .cs{{font-size:14pt;margin-top:.16in;max-width:5.6in}}.capa .cl{{font-size:10pt;margin-top:.2in}}
-.capa .cf{{inset:auto 0 2.35in 0;height:5in}}.capa .cbar{{height:2.35in;grid-template-columns:1fr 1fr;gap:.18in .5in;padding:.3in .6in}}.capa .cn b{{font-size:24pt}}.capa .cn span{{font-size:9.6pt;line-height:1.3}}
+.capa .cf{{inset:auto 0 2.9in 0;height:4.45in}}.capa .cbar{{height:2.9in;grid-template-columns:1fr 1fr;gap:.24in .5in;padding:.32in .6in .55in;align-content:start}}.capa .cn b{{font-size:24pt}}.capa .cn span{{font-size:9.6pt;line-height:1.3}}
 .tec{{padding:.5in .6in .45in}}.th{{font-size:24pt;font-weight:300;line-height:1.12;margin:.22in 0 .2in;border-bottom:none;padding-bottom:0;max-width:6.4in}}.trod{{left:.6in;right:.6in;bottom:.3in;font-size:8.6pt;line-height:1.4}}.tec .tb{{padding-bottom:.75in;font-size:10.6pt;line-height:1.5}}
-.lat{{display:grid;grid-template-columns:1.75in 1fr;gap:.32in;border-top:1px solid {TINTA};padding:.16in 0 .26in}}.lat .lr{{font-size:13.5pt;font-weight:400;color:{TINTA};line-height:1.2}}.lat .lsub{{font-size:9pt;color:{CINZA};margin-top:.05in;line-height:1.35}}.lat .ilu{{width:1.45in;margin-top:.14in;display:block}}
+.lat{{display:grid;grid-template-columns:1.75in 1fr;gap:.32in;border-top:1px solid {TINTA};padding:.16in 0 .26in}}.lat .lr{{font-size:13.5pt;font-weight:400;color:{TINTA};line-height:1.2}}.lat .lsub{{font-size:9pt;color:{CINZA};margin-top:.05in;line-height:1.35}}.lat .ilu{{width:1.75in;margin-top:.14in;display:block}}.lgag{{height:.24in;max-width:.9in;object-fit:contain;display:block;margin-bottom:.07in}}.lgt{{height:.14in;max-width:.36in;object-fit:contain;vertical-align:-.03in;margin-right:.06in}}
 .lat .lc p{{margin:0 0 .1in;font-size:10.8pt;line-height:1.5}}.lat .lc ul{{margin:0 0 .08in;padding-left:.18in}}.lat .lc li{{font-size:10.8pt;line-height:1.45;margin-bottom:.06in}}.lat .lc h3{{display:none}}
 .lk{{margin-top:.14in;border-top:2px solid {LILAS};padding-top:.06in}}.lk b{{display:block;font-size:26pt;font-weight:300;color:{AZUL};line-height:1}}.lk span{{display:block;font-size:8.8pt;color:{CINZA};line-height:1.3;margin-top:.04in}}
 .nums{{grid-template-columns:repeat(4,1fr);gap:.2in}}.nums b{{font-size:24pt}}.nums span{{font-size:9pt;line-height:1.3;display:block}}table.tt{{font-size:9.8pt}}.tt th{{font-size:8pt;padding:5px 6px}}.tt td{{padding:6px 6px;line-height:1.32}}.cx{{background:{NEVOA};border-left:3px solid {LILAS};padding:.1in .14in;font-size:10pt;line-height:1.45;margin:.04in 0 .12in}}
-blockquote.q{{font-size:10.4pt;margin:.03in 0 .1in}}.gr .lat .lc p,.gr .lat .lc li{{font-size:12.4pt;line-height:1.55}}.gr table.tt{{font-size:10.8pt}}.gr .tt td{{padding:8px 7px}}.gr .lat{{padding:.22in 0 .36in}}.gr .lat .lr{{font-size:15pt}}.gr blockquote.q{{font-size:12pt}}"""
+blockquote.q{{font-size:10.4pt;margin:.03in 0 .1in}}.sum .sf{{height:4.2in}}.sum .sg{{top:4.7in;grid-template-columns:1fr 1fr;gap:.5in .5in}}.sum .sn{{font-size:34pt}}.sum .sb b{{font-size:15pt}}.sum .sb span{{font-size:11.5pt}}.tec .tb .grade{{grid-template-columns:1fr!important}}.tec .duas{{display:block}}.tec .duas>div{{border-top:1px solid {TINTA};padding:.12in 0 .1in;margin-top:.1in}}.tec .duas h3{{font-size:13pt;font-weight:400;margin:0 0 .08in}}.gr .lat .lc p,.gr .lat .lc li{{font-size:12.4pt;line-height:1.55}}.gr table.tt{{font-size:10.8pt}}.gr .tt td{{padding:8px 7px}}.gr .lat{{padding:.22in 0 .36in}}.gr .lat .lr{{font-size:15pt}}.gr blockquote.q{{font-size:12pt}}"""
 LIMITE_VAZIO = 1.4  # polegadas livres no pé de uma página técnica (skill pagina-cheia)
 
 

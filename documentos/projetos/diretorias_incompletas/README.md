@@ -1,14 +1,15 @@
 # Processos parados por falta de diretor
 
-Levantamento de janeiro de 2023 a 22/12/2026, em 11 agências reguladoras federais (a ANCINE não entra).
+Levantamento de janeiro de 2023 a 22/12/2026. Processos: 11 agências (as sessões da ANCINE não foram lidas). Composição das diretorias: as 12 agências.
 
 | Arquivo | O que é |
 |---|---|
-| `processos_parados.pdf` | Documento principal: o que segue sem decisão em 22/12/2026 e o que já parou por falta de voto. |
+| `processos_parados.pdf` | Documento principal, em página em pé: o que segue sem decisão em 22/12/2026 e o que já parou por falta de voto. |
 | `planilhas/pendentes.csv` | Um processo por linha: sem decisão localizada em 22/12/2026, com a ligação com falta de diretor, dias de espera e endereço da sessão. |
 | `planilhas/itens_sem_decisao.csv` | Todos os processos que saíram de uma sessão sem decisão no período, com o que aconteceu depois. |
 | `planilhas/parados_por_falta_de_voto.csv` | Processos que pararam por cadeira vaga, ausência ou impedimento de diretor, com placar e desfecho. |
 | `planilhas/sessoes.csv` | Sessão por sessão: lida ou não, número de itens e endereço. |
+| `planilhas/imprensa/` | As mesmas planilhas sem o endereço das sessões, para enviar a jornalistas. |
 | `atas/` | Atas e pautas oficiais das sessões sem texto (ou o endereço oficial, quando o documento não pôde ser baixado). |
 | `cobertura.md` | O que a leitura alcança em cada agência. |
 | `diretorias_incompletas.pdf` | Versão longa, em página em pé (piloto do formato novo): os mesmos números, mais «quando um diretor a mais mudaria o resultado», quem vota em cada agência, regras de desempate, diretorias com retrato e próximos prazos. Gerador: `python3 pipeline/relatorio_diretorias_retrato.py`. |
