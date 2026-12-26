@@ -1,6 +1,6 @@
 # Quórum medido na base de votos (desde 2023-01-01)
 
-Gerado por `python3 pipeline/quorum_agencias.py` em 25/12/2026 e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; a ANPD fica fora desta tabela de sessões, porque decide por circuito eletrônico (176 circuitos de 2021 a 2026 lidos nas atas, todos sem voto contrário); ARTESP não tem base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.
+Gerado por `python3 pipeline/quorum_agencias.py` em 26/12/2026 e conferido pelas auditorias de 20 e 22/12/2026 (`documentos/agencias/auditoria_quorum.md`). Só reuniões analisadas e transmitidas; a ANPD fica fora desta tabela de sessões, porque decide por circuito eletrônico (176 circuitos de 2021 a 2026 lidos nas atas, todos sem voto contrário); ARTESP não tem base de votos. «Presentes» inclui substitutos (que votam, leitura da Lei 9.986 art. 10: não há regra expressa). Legenda automática: placar e nomes podem errar.
 
 ## 1. Sessões por número de diretores presentes
 

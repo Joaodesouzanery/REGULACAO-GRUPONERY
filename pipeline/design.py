@@ -130,7 +130,22 @@ def logo_par(p):
     return ach("_claro.png", "_branco.png"), (ach("_cor.png", "_semfundo.png") or p)
 
 
+PAG = {"w": 13.333, "h": 7.5, "retrato": False}
+def formato(modo="paisagem"):
+    """«retrato» = página em pé (A4), coluna estreita à esquerda e conteúdo à direita (ver lateral()); «paisagem» = 16:9 de sempre."""
+    PAG.update({"w": 8.27, "h": 11.69, "retrato": True} if modo == "retrato" else {"w": 13.333, "h": 7.5, "retrato": False})
+def ilustra(ag, var="escuro"):
+    p = f"docs/marca/ilustracoes/{ag}_{var}.png"
+    return f'<img class="ilu" src="{b64(p)}">' if os.path.exists(p) else ""
+def lateral(rotulo, corpo, extra="", sub=""):
+    """linha no padrão em pé: rótulo (e ilustração ou número) na coluna esquerda, conteúdo à direita."""
+    return f'<div class="lat"><div class="ll"><div class="lr">{rotulo}</div>{f"<div class=lsub>{sub}</div>" if sub else ""}{extra}</div><div class="lc">{corpo}</div></div>'
+def kpi(n, t): return f'<div class="lk"><b>{E(str(n))}</b><span>{E(t)}</span></div>'
 def capa(foto, foco, eyebrow, titulo, subtitulo, linha_fina, numeros, logo_cliente=None):
+    if PAG["retrato"]:
+        nums = "".join(f'<div class="cn"><b>{E(str(a))}</b><span>{E(t)}</span></div>' for a, t in numeros)
+        return f'''<section class="pg capa"><div class="ctop">{_topo()}</div><div class="cbody"><div class="eb">{E(eyebrow)}</div><h1>{E(titulo)}</h1><div class="cs">{E(subtitulo)}</div><div class="cl">{E(linha_fina)}</div></div>
+<div class="cf" style="background-image:url({assada(foto, 8.27, 5.0, foco)})"></div><div class="cbar">{nums}</div></section>'''
     def _conc(a, t):  # concordância do rótulo com o número do KPI: «1 item no mês», «1 tema monitorado», «1 próxima reunião»
         if str(a).strip() != "1": return t
         for pl, sg in (("itens", "item"), ("temas", "tema"), ("reuniões", "reunião"), ("próximas", "próxima"), ("monitorados", "monitorado"), ("decisões", "decisão"), ("relatorias", "relatoria"), ("divergentes", "divergente"), ("dias", "dia"), ("oficiais", "oficial")):
@@ -372,6 +387,15 @@ blockquote.q{{margin:.08in 0;padding:.04in 0 .04in .16in;border-left:2px solid {
 .qh{{font-size:8pt;color:{CINZA};margin-top:3px;line-height:1.35}}.qlt{{font-size:8pt;color:{AZUL2};margin-top:2px}}.qleg{{margin-top:.08in;font-size:8pt;color:{CINZA};display:flex;gap:.08in;align-items:center}}.qleg i{{width:14px;height:8px;display:inline-block;margin-left:.1in}}.qv0{{background:repeating-linear-gradient(45deg,{NEVOA} 0 3px,#fff 3px 6px);border:1px solid {FIO}}}"""
 
 
+CSS_RETRATO = f"""@page{{size:8.27in 11.69in;margin:0}}.pg{{width:8.27in;height:11.69in}}
+.capa .ctop{{left:.6in;top:.55in}}.capa .cbody{{left:.6in;top:1.5in;width:6.6in}}.capa h1{{font-size:44pt;font-weight:300;line-height:1.02}}.capa .cs{{font-size:14pt;margin-top:.16in;max-width:5.6in}}.capa .cl{{font-size:10pt;margin-top:.2in}}
+.capa .cf{{inset:auto 0 2.35in 0;height:5in}}.capa .cbar{{height:2.35in;grid-template-columns:1fr 1fr;gap:.18in .5in;padding:.3in .6in}}.capa .cn b{{font-size:24pt}}.capa .cn span{{font-size:9.6pt;line-height:1.3}}
+.tec{{padding:.5in .6in .45in}}.th{{font-size:24pt;font-weight:300;line-height:1.12;margin:.22in 0 .2in;border-bottom:none;padding-bottom:0;max-width:6.4in}}.trod{{left:.6in;right:.6in;bottom:.3in;font-size:8.6pt;line-height:1.4}}.tec .tb{{padding-bottom:.75in;font-size:10.6pt;line-height:1.5}}
+.lat{{display:grid;grid-template-columns:1.75in 1fr;gap:.32in;border-top:1px solid {TINTA};padding:.16in 0 .26in}}.lat .lr{{font-size:13.5pt;font-weight:400;color:{TINTA};line-height:1.2}}.lat .lsub{{font-size:9pt;color:{CINZA};margin-top:.05in;line-height:1.35}}.lat .ilu{{width:1.45in;margin-top:.14in;display:block}}
+.lat .lc p{{margin:0 0 .1in;font-size:10.8pt;line-height:1.5}}.lat .lc ul{{margin:0 0 .08in;padding-left:.18in}}.lat .lc li{{font-size:10.8pt;line-height:1.45;margin-bottom:.06in}}.lat .lc h3{{display:none}}
+.lk{{margin-top:.14in;border-top:2px solid {LILAS};padding-top:.06in}}.lk b{{display:block;font-size:26pt;font-weight:300;color:{AZUL};line-height:1}}.lk span{{display:block;font-size:8.8pt;color:{CINZA};line-height:1.3;margin-top:.04in}}
+.nums{{grid-template-columns:repeat(4,1fr);gap:.2in}}.nums b{{font-size:24pt}}.nums span{{font-size:9pt;line-height:1.3;display:block}}table.tt{{font-size:9.8pt}}.tt th{{font-size:8pt;padding:5px 6px}}.tt td{{padding:6px 6px;line-height:1.32}}.cx{{background:{NEVOA};border-left:3px solid {LILAS};padding:.1in .14in;font-size:10pt;line-height:1.45;margin:.04in 0 .12in}}
+blockquote.q{{font-size:10.4pt;margin:.03in 0 .1in}}.gr .lat .lc p,.gr .lat .lc li{{font-size:12.4pt;line-height:1.55}}.gr table.tt{{font-size:10.8pt}}.gr .tt td{{padding:8px 7px}}.gr .lat{{padding:.22in 0 .36in}}.gr .lat .lr{{font-size:15pt}}.gr blockquote.q{{font-size:12pt}}"""
 LIMITE_VAZIO = 1.4  # polegadas livres no pé de uma página técnica (skill pagina-cheia)
 
 
@@ -419,11 +443,11 @@ def sem_travessao(h):
 
 
 def documento(paginas, titulo, saida):
-    H = f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{E(titulo)}</title><style>{CSS}</style></head><body>{"".join(paginas)}</body></html>'
+    H = f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{E(titulo)}</title><style>{CSS}{CSS_RETRATO if PAG["retrato"] else ""}</style></head><body>{"".join(paginas)}</body></html>'
     H = leve_html(sem_travessao(H))
     for _a, _b in SUBST.items(): H = H.replace(_a, _b)   # ajustes finais por documento (definidos pelo gerador)
     open(saida + ".html", "w").write(H)
-    js = f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://{os.path.abspath(saida)}.html',{{waitUntil:'networkidle'}});await p.pdf({{path:'{os.path.abspath(saida)}.pdf',width:'13.333in',height:'7.5in',printBackground:true}});await b.close();}})();"
+    js = f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://{os.path.abspath(saida)}.html',{{waitUntil:'networkidle'}});await p.pdf({{path:'{os.path.abspath(saida)}.pdf',width:'{PAG['w']}in',height:'{PAG['h']}in',printBackground:true}});await b.close();}})();"
     r = subprocess.run(["node", "-e", js], capture_output=True, text=True, cwd="/tmp")
     if r.returncode: raise SystemExit(r.stderr[-400:])
     leve_pdf(saida + ".pdf")

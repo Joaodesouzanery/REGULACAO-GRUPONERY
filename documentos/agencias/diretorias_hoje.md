@@ -1,8 +1,8 @@
-# Diretorias hoje (22/12/2026)
+# Diretorias hoje (26/12/2026)
 
 Gerado por `pipeline/diretorias_hoje.py` a partir de `data/<ag>/mandatos.json` (com ato do DOU onde conferido) e, para agências sem arquivo próprio, da tabela IRIS em `data/mandatos_agencias.json`; vagas de `data/<ag>/vacancias.json` quando tem registros (início da vaga = dia seguinte ao fim do mandato), senão da tabela IRIS (que mostra o último dia do mandato; a vaga começa no dia seguinte). Diretor-Geral/Presidente primeiro (sem titular no cargo, a vaga da presidência e quem a exerce vêm primeiro). Coluna **Ato**: tipo e data como no `ato_dou`, link e se o texto foi lido; **ato a confirmar** quando `ato_dou` é null. **Regerar sempre que um mandato mudar.**
 
-**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027.
+**Termina em até 6 meses:** ANA: Ana Paula Fioreze termina em 01/01/2027; ANCINE: Paulo Xavier Alcoforado termina em 24/06/2027; ANEEL: Ludimila Lima da Silva termina em 08/01/2027; ANP: Symone Christine de Santana Araújo termina em 27/03/2027; ANTAQ: Wilson Pereira de Lima Filho termina em 18/02/2027; ANTAQ: Alexandre Palmieri Florambel termina em 18/02/2027; ANTT: Felipe Queiroz termina em 18/02/2027; ANTT: Marcelo Cardoso Fonseca termina em 20/02/2027.
 
 **Atos:** 47 de 58 em exercício com `ato_dou` (25 com link lido, 8 com link não lido); 11 com **ato a confirmar**.
 
@@ -30,7 +30,7 @@ Fonte: `data/anac/mandatos.json`; vagas: `data/anac/vacancias.json`. Atos: 4 de 
 | Rui Chagas Mesquita | Diretor | titular | 17/09/2025 | 07/08/2029 | Decretos de 28/08/2025 (DOU 29/08/2025) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-28-de-agosto-de-2025-651738086) · texto lido em 16/11/2026 |
 | Roberto José Silveira Honorato | Diretor-Presidente substituto (2025); Diretor substituto (2026) | substituto | 23/03/2026 | — | Portaria de Pessoal nº 190, de 19/03/2026 (DOU 23/03/2026) [link DOU](https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-190-de-19-de-marco-de-2026-694504360) · texto não conferido |
 | Cláudio Beschizza Ianelli | Diretor substituto | substituto | 24/04/2026 | — | **ato a confirmar** ([fonte alternativa](https://agenciainfra.com/blog/anac-convoca-substitutos-apos-lista-triplice-perder-validade/); ato não localizado)<br>+ Portaria de Pessoal nº 852, de 19/10/2026 (DOU 22/10/2026, Seção 2) [link](https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-852-de-19-de-outubro-de-2026-739760543) · texto lido em 17/11/2026 |
-| *vaga* (ex-Tiago Sousa Pereira) | Diretoria | vaga desde 11/02/2026 | — | — | substituto(s): Cláudio Ianelli (substituto desde 24/04/2026); Mariana Altoé (substituta de 12/02/2026 a 24/04/2026) |
+| *vaga* (ex-Tiago Sousa Pereira) | Diretoria | vaga desde 01/02/2026 | — | — | substituto(s): Cláudio Ianelli (substituto desde 24/04/2026); Mariana Altoé (substituta de 12/02/2026 a 24/04/2026) |
 | *vaga* (ex-Luiz Ricardo de Souza Nascimento) | Diretoria | vaga desde 20/03/2026 | — | — | substituto(s): Roberto Honorato (substituto desde 23/03/2026) |
 
 Linhas sem posse registrada (campo `posse` vazio): o início é a data do ato ou do exercício, não da posse.
@@ -56,7 +56,7 @@ Fonte: `data/aneel/mandatos.json`; vagas: `data/aneel/vacancias.json`. Atos: 5 d
 |---|---|---|---|---|---|
 | Sandoval de Araújo Feitosa Neto | Diretor-Geral | titular | 15/08/2022 | 13/08/2027 | Decreto de 18/04/2022 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) · texto lido em 29/11/2026 |
 | Agnes Maria de Aragão da Costa | Diretora | titular | 03/12/2022 | 02/12/2028 | Decreto de 18/04/2022 (DOU) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-18-de-abril-de-2022-393860187) · texto lido em 29/11/2026 |
-| Gentil Nogueira de Sá Júnior | Diretor | titular | 29/08/2025 | 24/05/2029 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) · texto lido em 29/11/2026 |
+| Gentil Nogueira de Sá Júnior | Diretor | titular | 29/08/2025 | 24/05/2030 | Decretos de 29/08/2025 (DOU nº 164-A, Seção 2, Edição Extra A, 29/08/2025): nomeado na vaga de Ricardo Lavorato Tili; o ato não traz a data de fim [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) · texto lido em 29/11/2026 |
 | Willamy Moreira Frota | Diretor | titular | 29/08/2025 | 24/05/2029 | Decreto de 29/08/2025 (DOU; o ato não traz a data de fim) [link DOU](https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387) · texto lido em 29/11/2026 |
 | Ludimila Lima da Silva | Diretora substituta (lista tríplice; superintendente SCE) | substituta | 14/08/2026 | 08/01/2027 | Portaria ANEEL 249, de 13/08/2026 (DOU 14/08/2026) [link DOU](https://www.in.gov.br/web/dou/-/portaria-n-249-de-13-de-agosto-de-2026-725519096) · texto lido em 22/12/2026 |
 | *vaga* (ex-Fernando Mosna) | Diretoria | vaga desde 14/08/2026 | — | — | substituto(s): Ludimila Lima da Silva (substituta desde 14/08/2026) |

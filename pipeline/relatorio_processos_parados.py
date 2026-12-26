@@ -90,6 +90,11 @@ TAB.append(["<b>Total</b>"] + [f'<b>{soma([x for x in AF if x["data"][:4] == y])
 cab, larg = g["cab"], g["larg"]
 _V = [lc(x) for x in sorted(VAGA, key=lambda x: x["data"], reverse=True)]
 _M = (len(_V) + 1) // 2
+_emp, _amb, _resto = g["emp"], g["amb"], g["resto"]
+P.append(pg("Vaga e empate", "Quando um diretor a mais mudaria o resultado", '<p class="lead">Não basta a agência ter quatro diretores para o processo parar. A pergunta é: com a cadeira ocupada, a votação teria terminado de outro jeito?</p>'
+    + d.tabela(["Situação", "Processos", "Votavam", "Exigido", "Um voto a mais resolveria?", "Outros fatores"], [[a, f"<b>{b}</b>", c, e, f_, h] for a, b, c, e, f_, h in g["CF"]], ["30%", "9%", "10%", "15%", "14%", "22%"])
+    + f'<p><b>Sim</b>, em {_emp} processos da ANEEL: quatro votaram, dois de cada lado, e a regra pede três votos; a própria sessão disse que esperava o quinto diretor. <b>Em parte</b>, em {_amb + _resto + soma(MAIS) + soma(ANV)}: a vaga se somou a suspeição, ausência ou divergência real, e um diretor a mais aumentaria a chance de decisão sem garanti-la. <b>Não</b>, nos demais: o empate foi desfeito na hora ou a cadeira estava ocupada.</p>',
+    "«Exigido»: votos necessários para decidir, pela norma de cada agência. A cadeira vaga quase nunca é o único fator: vista, retirada pelo relator, diligência e suspeição aparecem junto. Classificação nossa, a partir dos placares e do que foi dito em sessão; não é parecer jurídico."))
 P.append(pg("ANEEL", f"Os {soma(VAGA)} processos, em {len(VAGA)} votações, que pararam com a cadeira vaga (1 de 2)", f'<div class="mini">{d.tabela(cab, _V[:_M], larg)}</div>', "Mais recentes primeiro. Continua na página seguinte."))
 P.append(pg("ANEEL", f"Os {soma(VAGA)} processos, em {len(VAGA)} votações, que pararam com a cadeira vaga (2 de 2)", f'<div class="mini">{d.tabela(cab, _V[_M:], larg)}</div>',
     f"As datas levam ao trecho da sessão. * Placar deduzido. No placar, primeiro os votos com o relator. «Dias»: da votação travada à decisão. No grupo Âmbar ({AMB}), houve também uma suspeição, que não indica irregularidade. CP: consulta pública."))

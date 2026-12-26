@@ -120,8 +120,10 @@ for ag, db in bancos():
     if not rows: continue
     LD, LDD, IDX = links_doc(ag)
     nreun = len({x["numero"] or x["data"] for x in rows})
+    _seq, _ID = collections.Counter(), {}   # chave estável: agência + vídeo (ou data e número) + ordem do item na reunião; não muda quando o banco é reindexado
     for x in rows:
-        did = f"{ag}-{x['id']}"
+        _b = x["video_id"] or f"{x['data']}-{re.sub(r'[^0-9A-Za-z]+', '', str(x['numero'] or ''))}"; _seq[_b] += 1
+        did = _ID[x["id"]] = f"{ag}-{_b}-{_seq[_b]:03d}"
         s = seg(x["ts"])
         doc = LD.get((str(x["numero"]), x["data"])) or LDD.get(x["data"]) or ((IDX, "indice") if IDX else ("", ""))
         delib.append(dict(id=did, agencia=ag.upper(), origem="video", data=x["data"], reuniao=x["numero"] or "", item=x["item"] or "",
@@ -143,7 +145,7 @@ for ag, db in bancos():
     for v in vs:
         if v["categoria"] not in VOTO_OK or (ag, v["item_id"], v["diretor"]) in _vist: continue
         _vist.add((ag, v["item_id"], v["diretor"]))
-        votos.append(dict(deliberacao_id=f"{ag}-{v['item_id']}", agencia=ag.upper(), diretor=v["diretor"], voto=v["categoria"]))
+        votos.append(dict(deliberacao_id=_ID[v["item_id"]], agencia=ag.upper(), diretor=v["diretor"], voto=v["categoria"]))
         dirs.setdefault((ag.upper(), v["diretor"]), None)
     try:
         for m in c.execute("select diretor, cargo, inicio, fim from mandatos"):
@@ -254,6 +256,77 @@ create policy leitura_publica on deliberacoes for select using (true);
 create policy leitura_publica on votos for select using (true);
 """
 hoje = datetime.date.today().isoformat()
+# ---- atas, atualizações desde o pacote anterior e conferência (contagens de controle) ----
+ATAS = [dict(agencia=r["agencia"], data=r["data"], reuniao=r["reuniao"], tipo_documento=r["tipo_documento"], link_documento=r["link_documento"], deliberacoes=r["deliberacoes"])
+        for r in REUN if r["link_documento"] and r["tipo_documento"] not in ("", "indice")]
+_nv = collections.Counter(v["deliberacao_id"] for v in votos)
+_cf = collections.OrderedDict()
+for d_ in sorted(delib, key=lambda x: (x["agencia"], x["data"] or "")):
+    k = (d_["agencia"], (d_["data"] or "")[:7]); c_ = _cf.setdefault(k, dict(agencia=k[0], mes=k[1], reunioes=set(), deliberacoes=0, votos=0, atas=0))
+    c_["reunioes"].add((str(d_["reuniao"]), d_["data"])); c_["deliberacoes"] += 1; c_["votos"] += _nv.get(d_["id"], 0)
+for a_ in ATAS:
+    k = (a_["agencia"], (a_["data"] or "")[:7])
+    if k in _cf: _cf[k]["atas"] += 1
+CONF = [dict(c_, reunioes=len(c_["reunioes"])) for c_ in _cf.values()]
+def _anterior():
+    L = sorted(f for f in glob.glob(f"exportacoes_iris/iris_gostinho_{ANO}_*.zip") if datetime.date.today().isoformat() not in f)
+    return L[-1] if L else None
+ATU, _ant = [], _anterior()
+if _ant:
+    with zipfile.ZipFile(_ant) as z0:
+        d0 = {r["id"]: r for r in csv.DictReader(io.StringIO(z0.read("deliberacoes.csv").decode()))}
+        v0 = {(r["deliberacao_id"], r["diretor"]): r["voto"] for r in csv.DictReader(io.StringIO(z0.read("votos.csv").decode()))}
+    d1 = {d_["id"]: {k: ("" if v is None else str(v)) for k, v in d_.items()} for d_ in delib}
+    for i_, r in d1.items():
+        if i_ not in d0: ATU.append(dict(tabela="deliberacoes", chave=i_, operacao="novo", agencia=r["agencia"], data=r["data"], campos=""))
+        else:
+            dif = [k for k in r if k in d0[i_] and d0[i_][k] != r[k]]
+            if dif: ATU.append(dict(tabela="deliberacoes", chave=i_, operacao="alterado", agencia=r["agencia"], data=r["data"], campos=" ".join(dif)))
+    for i_, r in d0.items():
+        if i_ not in d1: ATU.append(dict(tabela="deliberacoes", chave=i_, operacao="removido", agencia=r["agencia"], data=r["data"], campos=""))
+    v1 = {(v["deliberacao_id"], v["diretor"]): v for v in votos}
+    for k, v in v1.items():
+        if k not in v0: ATU.append(dict(tabela="votos", chave=f"{k[0]}|{k[1]}", operacao="novo", agencia=v["agencia"], data=d1.get(k[0], {}).get("data", ""), campos=""))
+        elif v0[k] != v["voto"]: ATU.append(dict(tabela="votos", chave=f"{k[0]}|{k[1]}", operacao="alterado", agencia=v["agencia"], data=d1.get(k[0], {}).get("data", ""), campos="voto"))
+    for k in v0:
+        if k not in v1: ATU.append(dict(tabela="votos", chave=f"{k[0]}|{k[1]}", operacao="removido", agencia=k[0].split("-")[0].upper(), data="", campos=""))
+SQL_CONF = """-- Rode no SQL Editor do outro sistema e exporte o resultado em CSV; compare com conferencia_esperada.csv
+select d.agencia, to_char(d.data, 'YYYY-MM') as mes,
+       count(distinct (d.reuniao, d.data)) as reunioes, count(*) as deliberacoes,
+       coalesce(sum(v.n), 0) as votos
+from deliberacoes d left join (select deliberacao_id, count(*) n from votos group by 1) v on v.deliberacao_id = d.id
+group by 1, 2 order by 1, 2;
+"""
+SCHEMA += """create table if not exists atas (agencia text references agencias(sigla), data date, reuniao text, tipo_documento text, link_documento text, deliberacoes int,
+  primary key (agencia, data, reuniao, link_documento));
+alter table atas enable row level security; create policy leitura_publica on atas for select using (true);
+"""
+_tot = lambda k: sum(c_[k] for c_ in CONF)
+CONFMD = f"""# Conferência do pacote ({ANO}, gerado em {hoje})
+
+Totais que o outro sistema deve mostrar depois da carga:
+
+| tabela | linhas |
+|---|---:|
+| deliberacoes | {len(delib)} |
+| votos | {len(votos)} |
+| atas | {len(ATAS)} |
+| diretores | {len(dl)} |
+| agencias | {len(ags)} |
+
+## Como conferir (3 passos)
+1. No outro sistema, rode `conferencia.sql` e exporte o resultado em CSV.
+2. Compare com `conferencia_esperada.csv` (uma linha por agência e mês: reuniões, deliberações, votos, atas). Linha diferente = mês com dado faltando ou sobrando.
+3. Ou mande o CSV exportado para o Grupo Nery: `python3 pipeline/conferir_iris.py <arquivo.csv>` lista as diferenças.
+
+## Carga incremental
+`atualizacoes.csv` lista o que mudou desde o pacote anterior ({os.path.basename(_ant) if _ant else "não há pacote anterior"}): {sum(1 for x in ATU if x["operacao"] == "novo")} linhas novas, {sum(1 for x in ATU if x["operacao"] == "alterado")} alteradas, {sum(1 for x in ATU if x["operacao"] == "removido")} removidas.
+**Atenção nesta versão:** as chaves passaram a ser estáveis (agência + reunião + ordem do item) e por isso são diferentes das do pacote anterior. Faça **uma carga completa** agora (apague as tabelas e recarregue); a partir do próximo pacote, use só o `atualizacoes.csv`. Chaves: `deliberacoes.id` e (`votos.deliberacao_id`, `votos.diretor`). Carregue com «upsert» (inserir ou atualizar pela chave) e apague as linhas marcadas como `removido`.
+
+## Por agência
+| agência | reuniões | deliberações | votos | atas ou pautas |
+|---|---:|---:|---:|---:|
+""" + "\n".join(f"| {a_} | {sum(c_['reunioes'] for c_ in CONF if c_['agencia'] == a_)} | {sum(c_['deliberacoes'] for c_ in CONF if c_['agencia'] == a_)} | {sum(c_['votos'] for c_ in CONF if c_['agencia'] == a_)} | {sum(c_['atas'] for c_ in CONF if c_['agencia'] == a_)} |" for a_ in sorted({c_["agencia"] for c_ in CONF})) + f"\n| **Total** | {_tot('reunioes')} | {_tot('deliberacoes')} | {_tot('votos')} | {_tot('atas')} |\n"
 README = f"""# IRIS Regulação · pacote «gostinho» ({ANO})
 
 Gerado em {hoje} pelo Grupo Nery. Só **deliberações de diretoria de {ANO}** e **como cada diretor votou**.
@@ -268,6 +341,10 @@ Gerado em {hoje} pelo Grupo Nery. Só **deliberações de diretoria de {ANO}** e
 | deliberacoes.csv | {len(delib)} |
 | reunioes_{ANO}.csv | {len(REUN)} |
 | votos.csv | {len(votos)} |
+| atas.csv (reunião → ata ou pauta oficial) | {len(ATAS)} |
+| atualizacoes.csv (o que mudou desde o pacote anterior) | {len(ATU)} |
+
+**Conferência depois da carga:** veja `CONFERENCIA.md` (totais, `conferencia.sql` e `conferencia_esperada.csv`).
 
 ## Como carregar no Supabase
 1. SQL Editor → rode `schema.sql` (cria as 4 tabelas, índices e leitura pública com RLS).
@@ -319,6 +396,7 @@ qualquer dado de cliente. Outros anos, a série desde 2018 e as análises ficam 
 Dados levantados das sessões públicas e das atas; nomes, números de processo e o minuto podem ter pequenos erros.
 Conferência por amostra: concordância de votos por diretor de cerca de 90–95%. **Conferir sempre no documento oficial.**
 """
+
 os.makedirs("exportacoes_iris", exist_ok=True)
 saida = f"exportacoes_iris/iris_gostinho_{ANO}_{hoje}" + ("_com_pdfs" if a.com_pdfs else "") + ".zip"
 with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
@@ -328,6 +406,11 @@ with zipfile.ZipFile(saida, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("votos.csv", csvtxt(votos, ["deliberacao_id", "agencia", "diretor", "voto"]))
     z.writestr("reunioes_%s.csv" % ANO, csvtxt(REUN, CAMPOS_REUN))
     z.writestr("schema.sql", SCHEMA); z.writestr("README.md", README)
+    z.writestr("atas.csv", csvtxt(ATAS, ["agencia", "data", "reuniao", "tipo_documento", "link_documento", "deliberacoes"]))
+    z.writestr("atualizacoes.csv", csvtxt(ATU, ["tabela", "chave", "operacao", "agencia", "data", "campos"]))
+    z.writestr("conferencia_esperada.csv", csvtxt(CONF, ["agencia", "mes", "reunioes", "deliberacoes", "votos", "atas"]))
+    z.writestr("conferencia.sql", SQL_CONF); z.writestr("CONFERENCIA.md", CONFMD)
+    import json as _jj; z.writestr("conferencia.json", _jj.dumps(dict(ano=ANO, gerado_em=hoje, totais=dict(deliberacoes=len(delib), votos=len(votos), atas=len(ATAS), diretores=len(dl)), por_agencia_mes=CONF), ensure_ascii=False, indent=1))
     if a.com_pdfs:
         _por = collections.defaultdict(list)
         for ag_, f_, dest_, r_ in PDFS_ZIP:

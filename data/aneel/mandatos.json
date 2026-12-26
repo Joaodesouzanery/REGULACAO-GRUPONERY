@@ -52,16 +52,18 @@
   "senado": "2025-08-19",
   "posse": "2025-09-16",
   "inicio": "2025-08-29",
-  "fim_legal": "2029-05-24",
+  "fim_legal": "2030-05-24",
   "confianca": "media",
   "fonte": "pesquisa web 15/11/2026 (agente pesquisador-mandatos) | conferido no DOU: Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
   "fonte_url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2025/gentil-nogueira-e-willamy-frota-sao-empossados-como-diretores-da-aneel-durante-cerimonia-no-mme",
   "fonte_url_govbr": "gov.br/aneel composição (++api++), lido em 15/11/2026",
   "fonte_iris": "IRIS «Diretorias e mandatos» (posição 10/11/2026; cada linha com link do ato no DOU), recebido do usuário em 16/11/2026",
-  "ato_dou": "Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
+  "ato_dou": "Decretos de 29/08/2025 (DOU nº 164-A, Seção 2, Edição Extra A, 29/08/2025): nomeado na vaga de Ricardo Lavorato Tili; o ato não traz a data de fim",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387",
   "dou_conferido": "2026-11-29",
-  "verificar": "data de fim: o decreto não traz; 24/05/2029 conforme a página oficial da ANEEL (gab-iv), conferida em 03/12/2026, ainda não conferida no DOU"
+  "verificar": "data de fim: o decreto não traz; 24/05/2029 conforme a página oficial da ANEEL (gab-iv), conferida em 03/12/2026, ainda não conferida no DOU",
+  "fim_tipo": "calculado",
+  "obs_fim": "Fim calculado: mandato de Tili ia até 24/05/2025 (Decreto de 18/04/2022); 25/05/2025 + 5 anos = 24/05/2030. A página da ANEEL mostra 24/05/2029, igual à de Willamy Frota (provável erro da página)."
  },
  {
   "diretor": "Willamy Frota",
@@ -80,7 +82,9 @@
   "ato_dou": "Decreto de 29/08/2025 (DOU; o ato não traz a data de fim)",
   "ato_dou_url": "https://www.in.gov.br/web/dou/-/decretos-de-29-de-agosto-de-2025-652030387",
   "dou_conferido": "2026-11-29",
-  "verificar": "data de fim: decreto não traz; Lei 9.986/2000 art. 6º (5 anos) — confirmar termo de posse"
+  "verificar": "data de fim: decreto não traz; Lei 9.986/2000 art. 6º (5 anos) — confirmar termo de posse",
+  "fim_tipo": "calculado",
+  "obs_fim": "Fim calculado: vaga de Hélvio Guerra, cujo mandato ia até 24/05/2024 (Decreto de 18/04/2022); + 5 anos = 24/05/2029. Coincide com a página da ANEEL."
  },
  {
   "diretor": "Fernando Mosna",

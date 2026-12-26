@@ -88,6 +88,15 @@ gp = lambda g, L=None: sum(1 for x in (PEN if L is None else L) if x["ligacao_co
 pen_ag = lambda a: [x for x in PEN if x["agencia"] == a.upper()]
 NA_AUS = soma([x for x in CASOS if x["causa"] in ("ausência", "impedimento/suspeição")]); N_VAGA = N_V + N_M + soma(ANV)
 PER = f"Janeiro de 2023 a {HOJE:%d/%m/%Y}"
+# ---- um diretor a mais mudaria o resultado? (usado pelos dois documentos) ----
+emp = soma([x for x in VAGA if x["empate"]]); amb = soma([x for x in VAGA if "suspei" in x["causa"]]); resto = N_V - emp - amb
+SIM, CON, NAO = '<span class="sim">Sim</span>', "Em parte", "Não"
+CF = [["<b>ANEEL, 2024</b>: empate em 2 a 2", emp, "4", "3 votos", SIM, "nenhum outro registrado"],
+      ["<b>ANEEL, 2024</b>: grupo Âmbar e Eldorado", amb + resto, "3", "3 votos", CON, "um diretor se declarou suspeito"],
+      ["<b>ANEEL, 2024</b>: vaga e ausência", N_M, "3 ou menos", "3 votos", CON, "um diretor ausente na sessão"],
+      ["<b>ANVISA, 2025</b>: norma suspensa", soma(ANV), "3", "3 votos iguais", CON, "divergência entre os três diretores"],
+      ["<b>ANM, 2025 e 2026</b>: empate em 2 a 2", soma(ANM), "4", "maioria, com desempate", NAO, "diretor afastado pela Justiça; decidido na hora"],
+      ["<b>ANEEL, ANVISA e ANS</b>: diretor ausente ou impedido", NA_AUS, "varia", "3 votos", NAO, "cadeira ocupada; faltou quem a ocupava"]]
 
 CSS = f"""<style>
 .rt{{width:.66in;height:.66in;border-radius:50%;display:block;object-fit:cover}}.rt.ini{{display:flex;align-items:center;justify-content:center;background:#E6EEF5;color:{d.AZUL};font-size:16pt}}
@@ -211,5 +220,5 @@ def CREDITOS():
     return s
 P[-1] = metodo()
 print("setores sem imagem:", FALTA, "| sem foto:", SEM_FOTO); print("números:", N_V, N_M, L19, N_D, MED, MIN, MAX, TOT, S, SEM, NC, soma(OUT))
-if __name__ == "__main__":
-    print(d.documento(P, "Diretorias incompletas: processos parados e quem pode votar hoje", SAIDA + "/diretorias_incompletas"))
+if __name__ == "__main__":   # o PDF sai em página em pé, pelo gerador novo, que usa este arquivo como fonte de dados
+    runpy.run_path("pipeline/relatorio_diretorias_retrato.py", run_name="__main__")
