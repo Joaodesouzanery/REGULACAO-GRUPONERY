@@ -91,12 +91,12 @@ PER = f"Janeiro de 2023 a {HOJE:%d/%m/%Y}"
 # ---- um diretor a mais mudaria o resultado? (usado pelos dois documentos) ----
 emp = soma([x for x in VAGA if x["empate"]]); amb = soma([x for x in VAGA if "suspei" in x["causa"]]); resto = N_V - emp - amb
 SIM, CON, NAO = '<span class="sim">Sim</span>', "Em parte", "Não"
-CF = [["<b>ANEEL, 2024</b>: empate em 2 a 2", emp, "4", "3 votos", SIM, "nenhum outro registrado"],
+CF = [["<b>ANEEL, 2024</b>: empate em 2 a 2", emp, "4", "3 votos", SIM, "em 1 a decisão saiu ainda com quatro diretores; 2 foram extintos"],
       ["<b>ANEEL, 2024</b>: grupo Âmbar e Eldorado", amb + resto, "3", "3 votos", CON, "um diretor se declarou suspeito"],
       ["<b>ANEEL, 2024</b>: vaga e ausência", N_M, "3 ou menos", "3 votos", CON, "um diretor ausente na sessão"],
-      ["<b>ANVISA, 2025</b>: norma suspensa", soma(ANV), "3", "3 votos iguais", CON, "divergência entre os três diretores"],
+      ["<b>ANVISA, 2025</b>: revisão de norma adiada", soma(ANV), "3", "3 votos iguais", CON, "divergência entre os três diretores"],
       ["<b>ANM, 2025 e 2026</b>: empate em 2 a 2", soma(ANM), "4", "maioria, com desempate", NAO, "diretor afastado pela Justiça; decidido na hora"],
-      ["<b>ANEEL, ANVISA e ANS</b>: diretor ausente ou impedido", NA_AUS, "varia", "3 votos", NAO, "cadeira ocupada; faltou quem a ocupava"]]
+      ["<b>ANEEL, ANVISA e ANS</b>: diretor ausente ou impedido", NA_AUS, "varia", "3 votos", NAO, "faltou diretor em exercício, não a nomeação"]]
 
 CSS = f"""<style>
 .rt{{width:.66in;height:.66in;border-radius:50%;display:block;object-fit:cover}}.rt.ini{{display:flex;align-items:center;justify-content:center;background:#E6EEF5;color:{d.AZUL};font-size:16pt}}
@@ -143,7 +143,7 @@ P.append(pg("Hoje", f"Processos sem decisão localizada em {HOJE:%d/%m/%Y}, por 
 # ANEEL por que travou
 ini, fimv = dt.date(2024, 5, 1), dt.date(2025, 2, 28)
 xp = lambda s: 100 * (dt.date.fromisoformat(s) - ini).days / (fimv - ini).days
-LT = f'<div class="lt"><div class="l"></div><div class="f" style="left:{xp("2024-05-25"):.1f}%;width:{xp("2025-01-28") - xp("2024-05-25"):.1f}%"></div>' + "".join(f'<div class="p {c}" style="left:{xp(s):.1f}%"><b>{br(s)}</b><i></i>{t}</div>' for s, t, c in [("2024-05-25", "Fica vaga a cadeira de Hélvio Guerra", "w"), (min(x["data"] for x in VAGA), "Primeiro 2 a 2 por cadeira vaga", "s"), (max(x["data"] for x in VAGA), "Últimos empates", "d"), ("2025-01-28", "Estreia da substituta Ludimila Lima", "w")]) + "</div>"
+LT = f'<div class="lt"><div class="l"></div><div class="f" style="left:{xp("2024-05-25"):.1f}%;width:{xp("2025-01-28") - xp("2024-05-25"):.1f}%"></div>' + "".join(f'<div class="p {c}" style="left:{xp(s):.1f}%"><b>{br(s)}</b><i></i>{t}</div>' for s, t, c in [("2024-05-25", "Fica vaga a cadeira de Hélvio Guerra", "w"), (min(x["data"] for x in VAGA), "Primeiro 2 a 2 que ficou sem decisão", "s"), (max(x["data"] for x in VAGA), "Últimos empates", "d"), ("2025-01-28", "Estreia da substituta Ludimila Lima", "w")]) + "</div>"
 P.append(pg("ANEEL", "Oito meses com quatro diretores: por que a votação travava", LT
     + f'<div class="duas"><div><h3>A regra</h3><p>O decreto que organiza a ANEEL exige <b>três votos favoráveis</b> para decidir (Decreto 2.335/1997, Anexo I, art. 8º, § 3º). Não localizamos norma que dê ao Diretor-Geral um voto de desempate. Com quatro diretores, 2 a 2 significa não decidir.</p><h3>O efeito</h3><p>Foram <b>{N_V} processos</b> parados pela cadeira vaga: {soma([x for x in VAGA if x["empate"]])} empatados em 2 a 2, no todo ou em parte, um sem maioria (Eldorado, com suspeição) e 7 do grupo Âmbar em 1 a 2, porque um diretor se declarou suspeito, o que não indica irregularidade. Nesses sete, o quinto voto levou a 2 a 2, e a decisão saiu porque o Diretor-Geral mudou o voto.</p><p>Em <b>{N_M}</b> outros, um diretor também estava ausente, e faltou o terceiro voto.</p><p>Em 28/01/2025, na volta do quinto voto, a ANEEL decidiu {soma([x for x in VAGA if x["decidido_em"] == "2025-01-28"])} dos {N_V}.</p></div><div><h3>O que foi dito nas sessões</h3>'
     + d.citacao("nós não temos previsão no Regimento para voto de Minerva do diretor-geral", "ANEEL, sessão pública", "16/07/2024", link("6mu5123YTI8", 5808))
