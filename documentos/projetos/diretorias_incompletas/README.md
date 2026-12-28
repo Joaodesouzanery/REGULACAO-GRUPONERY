@@ -4,8 +4,8 @@ Levantamento de janeiro de 2023 a 22/12/2026. Processos: 11 agências (as sessõ
 
 | Arquivo | O que é |
 |---|---|
-| `processos_parados.pdf` | Documento principal, em página em pé: o que segue sem decisão em 22/12/2026 e o que já parou por falta de voto. |
-| `planilhas/pendentes.csv` | Um processo por linha: sem decisão localizada em 22/12/2026, com a ligação com falta de diretor, dias de espera e endereço da sessão. |
+| `processos_parados.pdf` | Documento principal, em página em pé: o que segue sem decisão até a última sessão lida de cada agência e o que já parou por falta de voto. |
+| `planilhas/pendentes.csv` | Um processo por linha: sem decisão localizada até a última sessão lida de cada agência, com a ligação com falta de diretor, dias de espera e endereço da sessão. |
 | `planilhas/itens_sem_decisao.csv` | Todos os processos que saíram de uma sessão sem decisão no período, com o que aconteceu depois. |
 | `planilhas/parados_por_falta_de_voto.csv` | Processos que pararam por cadeira vaga, ausência ou impedimento de diretor, com placar e desfecho. |
 | `planilhas/sessoes.csv` | Sessão por sessão: lida ou não, número de itens e endereço. |
@@ -22,6 +22,6 @@ Levantamento de janeiro de 2023 a 22/12/2026. Processos: 11 agências (as sessõ
 4. **Agência com cadeira vaga hoje**: inferência; nenhum dos sinais acima.
 5. **Sem ligação**.
 
-«Sem decisão localizada» quer dizer que o processo não voltou com decisão nas sessões e atas lidas até 22/12/2026. Decisão tomada fora de sessão pública não aparece.
+«Sem decisão localizada» quer dizer que o processo não voltou com decisão nas sessões e atas lidas até a última sessão lida de cada agência. Decisão tomada fora de sessão pública não aparece.
 
 Para refazer: `python3 pipeline/pendentes.py consolidar data/pendentes_leitura documentos/projetos/diretorias_incompletas/planilhas` e `MARCA_PARCEIRO=iris python3 pipeline/relatorio_processos_parados.py`.

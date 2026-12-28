@@ -378,9 +378,6 @@
  "anatel:783": {
   "situacao": "duplicado"
  },
- "anatel:710": {
-  "situacao": "duplicado"
- },
  "anatel:1033": {
   "situacao": "duplicado"
  },
@@ -405,16 +402,141 @@
  "anatel:785": {
   "situacao": "duplicado"
  },
- "aneel:2876": {
-  "data": "2024-04-15"
- },
  "anatel:481": {
-  "data": "2025-06-12"
+  "data": "2025-06-12",
+  "vista_de": "Edson Holanda"
  },
  "anatel:1035": {
   "vista_de": "Suzana Rodrigues"
  },
  "anatel:73": {
-  "nota": "lote de 14 recursos; inclui, por correspondência provável, os que estavam sob vista de Carlos Baigorri e os lotes apregoados em 06/08 e 04/11/2026"
+  "nota": "lote de 14 recursos de cobrança do FUST que estavam sob vista do ex-presidente; os recursos individuais anteriores contam nos lotes"
+ },
+ "antt:1597": {
+  "situacao": "duplicado",
+  "nota": "matéria de janeiro decidida em 27/02/2026 (reunião 1027); o que segue sob vista é a de 18/06/2026 (antt:386)"
+ },
+ "antaq:3119": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "antaq:4715": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:779": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anm:2696": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:575": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:242": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:243": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:247": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:248": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:250": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:251": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:252": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:253": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:234": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:236": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:25": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:26": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:382": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:383": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:570": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:571": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "anatel:574": {
+  "situacao": "duplicado",
+  "nota_ajuste": "mesmo processo de outra linha (conferência de contagens, 28/12/2026, 2ª rodada)"
+ },
+ "antaq:3099": {
+  "vista_de": "",
+  "tipo_parada": "sobrestado",
+  "nota_ajuste": "em 10/12/2026 a vista voltou e o processo foi sobrestado até restituição pelo ministério"
+ },
+ "antaq:2135": {
+  "vista_de": "",
+  "tipo_parada": "sobrestado",
+  "nota_ajuste": "em 10/12/2026 a vista voltou e o processo foi sobrestado até restituição pelo ministério"
+ },
+ "anatel:784": {
+  "situacao": "decidido_depois",
+  "decisao_data": "2026-12-03",
+  "decisao_resultado": "recurso negado, por maioria (sessão de 03/12/2026)"
+ },
+ "anm:3371": {
+  "situacao": "decidido_depois",
+  "decisao_data": "2025-12-17",
+  "decisao_resultado": "voto-vista aprovado por maioria, com voto de qualidade (sessão de 17/12/2025)"
+ },
+ "anvisa:768": {
+  "vista_de": "Leandro Safatle"
+ },
+ "anvisa:769": {
+  "vista_de": "Leandro Safatle"
+ },
+ "anvisa:770": {
+  "vista_de": "Leandro Safatle"
+ },
+ "anvisa:771": {
+  "vista_de": "Leandro Safatle"
+ },
+ "anvisa:772": {
+  "vista_de": "Leandro Safatle"
  }
 }
