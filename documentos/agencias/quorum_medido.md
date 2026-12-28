@@ -8,16 +8,16 @@ A unidade é a **sessão**: vídeos da mesma sessão (Parte 1, Parte 2 e gravaç
 
 | Agência | vídeos | sessões | 5 ou mais | 4 | 3 | 2 ou menos | com número par (4 ou 2) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| ANTT | 123 | 123 | 72 | 29 | 22 | 0 | 29 (24%) |
-| ANA | 101 | 101 | 34 | 48 | 18 | 1 | 49 (49%) |
+| ANTT | 124 | 124 | 73 | 29 | 22 | 0 | 29 (23%) |
+| ANA | 102 | 102 | 34 | 49 | 18 | 1 | 50 (49%) |
 | ANAC | 64 | 64 | 8 | 46 | 10 | 0 | 46 (72%) |
 | ANATEL | 45 | 45 | 35 | 10 | 0 | 0 | 10 (22%) |
 | ANEEL | 307 | 169 | 61 | 76 | 31 | 1 | 76 (45%) |
 | ANM | 58 | 55 | 29 | 24 | 1 | 1 | 25 (45%) |
-| ANP | 93 | 91 | 53 | 33 | 5 | 0 | 33 (36%) |
-| ANS | 93 | 93 | 60 | 25 | 7 | 1 | 26 (28%) |
+| ANP | 95 | 93 | 55 | 33 | 5 | 0 | 33 (35%) |
+| ANS | 94 | 94 | 60 | 26 | 7 | 1 | 27 (29%) |
 | ANTAQ | 45 | 45 | 34 | 9 | 2 | 0 | 9 (20%) |
-| ANVISA | 82 | 77 | 40 | 22 | 15 | 0 | 22 (29%) |
+| ANVISA | 83 | 78 | 40 | 23 | 15 | 0 | 23 (29%) |
 
 ## 2. Processos sem decisão por empate ou falta do terceiro voto, por causa
 
@@ -75,14 +75,15 @@ Até a decisão: mediana de 10.5 dias, de 7 a 126 (6 de 7 com decisão rastreada
 | ANEEL | [09/07/2024](https://www.youtube.com/watch?v=VJKFCjhb-9Q&t=29464s) | Consulta Pública 3/2024 | Regras do Minha Casa Minha Vida (retirado em 16/07/2024) | 1 x 1 x 1 | [23/07/2024](): aprovado por unanimidade | 14 | só vídeo |
 | ANEEL | [02/07/2024](https://www.youtube.com/watch?v=VK7QoNG4WJ4&t=9666s) | Dunamis | Cronograma de usinas fotovoltaicas | 2 x 1 (faltou o 3º voto) | [16/07/2024](https://www.youtube.com/watch?v=6mu5123YTI8&t=12213s): negado por maioria | 14 | só vídeo |
 
-### Ausência, impedimento, férias, missão ou vista: 19 processos
+### Ausência, impedimento, férias, missão ou vista: 20 processos
 
 A cadeira estava ocupada. Nem todos têm decisão rastreada.
 
-Até a decisão: mediana de 14 dias, de 7 a 541 (15 de 19 com decisão rastreada).
+Até a decisão: mediana de 17.5 dias, de 7 a 541 (16 de 20 com decisão rastreada).
 
 | Agência | Travou em | Interessado | Assunto | Placar | Decidido em | Dias | Prova |
 |---|---|---|---|---|---|---:|---|
+| ANVISA | [25/11/2026](https://www.youtube.com/watch?v=4-LIw6JHZwA&t=6184s) | Norma (GGFIS): insumos de agonistas de GLP-1 | Importação de insumos de agonistas de GLP-1 para manipulação; retirado de pauta em 25/11/2026 por falta de quórum, como dito na sessão de 16/12/2026 (motivo dito em 16/12/2026 por Thiago Campos; em 25/11 a retirada foi anunciada sem motivo) | sem votação | [16/12/2026](https://www.youtube.com/watch?v=4-LIw6JHZwA&t=14721s): proposta do relator rejeitada por maioria; prevaleceu o voto-vista | 21 | só vídeo |
 | ANEEL | [20/10/2026](https://www.youtube.com/watch?v=i3EJEj76hOI&t=8372s) | Energisa Mato Grosso | Recurso contra auto de infração (ICMS de consumidores com geração própria) (varredura de 22/12/2026, confirmada por segundo leitor) | 2 x 1 | não rastreada |  | só vídeo |
 | ANEEL | [20/10/2026](https://www.youtube.com/watch?v=i3EJEj76hOI&t=9703s) | Voltalia (eólicas Potiguar C11 e C12) | Recurso contra indeferimento de outorga (varredura de 22/12/2026, confirmada por segundo leitor; pelos votos registrados (relatora e Willamy Frota de um lado, Gentil Nogueira e o Diretor-Geral do outro) o placar seria 2 a 2; a sessão não falou em voto de desempate nem citou norma) | 2 x 1 | [17/11/2026](https://www.youtube.com/watch?v=QHzI-Brg1_I&t=12612s): provido em parte: o Diretor-Geral, ausente em 20/10, votou com a divergência e proclamou a decisão por maioria | 28 | só vídeo |
 | ANEEL | [30/06/2026](https://www.youtube.com/watch?v=ZTSS83pM5PA&t=16440s) | São Francisco Transmissão | Transferência de controle e cronograma | 2 x 2 | [11/08/2026](https://www.youtube.com/watch?v=34M8aLZY57k&t=13409s): aprovado por maioria | 42 | só vídeo |
@@ -137,16 +138,16 @@ Critério estrito: retirado de pauta, vista pedida ou concedida, adiado, sobrest
 
 | Agência | itens com 5 presentes | % não decididos | itens com 4 presentes | % não decididos |
 |---|---:|---:|---:|---:|
-| ANTT | 609 | 5% | 211 | 2% |
-| ANA | 206 | 5% | 223 | 6% |
+| ANTT | 632 | 6% | 211 | 2% |
+| ANA | 206 | 5% | 231 | 6% |
 | ANAC | 32 | 6% | 221 | 11% |
 | ANATEL | 316 | 28% | 59 | 29% |
 | ANEEL | 522 | 22% | 688 | 17% |
 | ANM | 1283 | 16% | 685 | 7% |
-| ANP | 469 | 17% | 285 | 11% |
-| ANS | 459 | 3% | 127 | 2% |
+| ANP | 487 | 16% | 285 | 11% |
+| ANS | 459 | 3% | 139 | 1% |
 | ANTAQ | 1079 | 10% | 230 | 11% |
-| ANVISA | 500 | 8% | 202 | 5% |
+| ANVISA | 500 | 8% | 230 | 5% |
 
 Leitura: n pequeno (< 30 itens) não permite comparar; vista e retirada têm várias causas, não só a composição do colegiado.
 

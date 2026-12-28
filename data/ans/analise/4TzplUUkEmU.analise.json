@@ -1,0 +1,612 @@
+{
+ "meta": {
+  "video_id": "4TzplUUkEmU",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa ~0:13:22); ts de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "647ª",
+  "data": "2026-12-14",
+  "formato": "presencial com transmissão (apresentações técnicas remotas)",
+  "presidente_da_sessao": "Wadih Damous (Diretor-Presidente; citado como «diretor presidente Wadir» em 2:04:46)",
+  "diretores_presentes": [
+   "Wadih Damous",
+   "Lenise Secchin",
+   "Carla Soares",
+   "Chico Dângelo",
+   "Celina Oliveira"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião ordinária de 2026; colegiado com cinco votantes, dos quais três em substituição/interinidade segundo mandatos.json (Carla Soares, Celina Oliveira e Francisco D'Ângelo Pinto).",
+   "Inversão de pauta: item 10 apreciado antes dos itens 9, 11 e 12 (rol), que foram apresentados em sequência e votados separadamente.",
+   "Nenhum item retirado de pauta, adiado, com pedido de vista ou diligência; nenhuma divergência.",
+   "No encerramento o presidente lembrou os diretores Jorge Aquino e Eliane Medeiros, que encerraram os mandatos (2:09:40)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "1",
+   "ts": "0:13:22",
+   "processo": "",
+   "interessado": "ANS",
+   "assunto": "Aprovação da minuta da ata da reunião ordinária anterior, de 24/11/2026",
+   "tema": [
+    "institucional"
+   ],
+   "relator": "Wadih Damous",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "O presidente perguntou se havia observação ou emenda; sem manifestações, proclamou «Aprovada por unanimidade».",
+   "votos": [
+    {
+     "diretor": "Wadih Damous",
+     "voto": "aprova",
+     "ts": "0:13:22",
+     "justificativa": "Submeteu a ata e proclamou a aprovação por unanimidade. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "aprova (sem manifestação individual)",
+     "ts": "0:13:22",
+     "justificativa": "Não houve fala individual; aprovação proclamada por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "aprova (sem manifestação individual)",
+     "ts": "0:13:22",
+     "justificativa": "Não houve fala individual; aprovação proclamada por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "aprova (sem manifestação individual)",
+     "ts": "0:13:22",
+     "justificativa": "Não houve fala individual; aprovação proclamada por unanimidade.",
+     "confianca": "baixa"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "aprova (sem manifestação individual)",
+     "ts": "0:13:22",
+     "justificativa": "Não houve fala individual; aprovação proclamada por unanimidade.",
+     "confianca": "baixa"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "ts": "0:13:22",
+   "processo": "33910.060457/2025-26",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Informe da DIFIS sobre a divulgação das metas de excelência e de redução do IGR trimestral (RN 623/2024), ciclo avaliativo do 3º trimestre de 2026",
+   "tema": [
+    "fiscalização e sanções",
+    "IGR / reclamações",
+    "planos de saúde",
+    "institucional"
+   ],
+   "relator": "Celina Oliveira",
+   "resultado": "informe registrado (sem deliberação)",
+   "unanime": null,
+   "resumo_voto": "Informe: resultados do 3º trimestre de 2026 (julho a setembro) da meta de redução do IGR trimestral, art. 22 da RN 623; lista a ser divulgada no site da ANS após o informe. Sem votação.",
+   "votos": []
+  },
+  {
+   "id": "3",
+   "ts": "0:15:51",
+   "processo": "33910.012312/2026-08",
+   "interessado": "Operadoras, prestadores e beneficiários",
+   "assunto": "Informe da DIPRO sobre as conclusões do estudo de viabilidade da atualização automática das regiões de saúde no site da ANS (entrega do PGA 2026)",
+   "tema": [
+    "regiões de saúde",
+    "garantia de atendimento / rede",
+    "regulação normativa",
+    "institucional"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "informe registrado (sem deliberação)",
+   "unanime": null,
+   "resumo_voto": "A área técnica concluiu que não há óbice tecnológico, mas a atualização automática não é viável operacionalmente (afeta transporte obrigatório, reembolso, substituição de prestador e rede credenciada, sem previsibilidade de datas); sugeriu atualizar a relação de regiões de saúde por instrumento normativo a cada dois anos. Diretoras Carla e Celina (inferida) e o presidente parabenizaram a equipe. Sem votação.",
+   "votos": []
+  },
+  {
+   "id": "4",
+   "ts": "0:30:32",
+   "processo": "33910.005882/2017-42",
+   "interessado": "ANS (DIGES)",
+   "assunto": "Apreciação da proposta de resolução administrativa que disciplina os procedimentos de apuração e cobrança de débitos relacionados a atos de improbidade e de processos de devolução de recursos ao erário por fatos ocorridos no âmbito da ANS (processo administrativo de apuração e cobrança, PAAC)",
+   "tema": [
+    "institucional",
+    "regulação normativa",
+    "ressarcimento ao erário"
+   ],
+   "relator": "Chico Dângelo",
+   "resultado": "aprovado (apreciação da minuta, com remessa à Procuradoria Federal junto à ANS)",
+   "unanime": true,
+   "resumo_voto": "Relator votou pela aprovação da Nota Técnica nº 2/2026 e da Exposição de Motivos nº 3/2026, pela apreciação da minuta de norma e remessa à Procuradoria para análise jurídica. Todos acompanharam; aprovado por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "relator, aprova",
+     "ts": "0:37:51",
+     "justificativa": "Aprovação da NT 2/2026 e da exposição de motivos 3/2026, apreciação da minuta e posterior remessa à Procuradoria Federal junto à ANS.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "0:38:25",
+     "justificativa": "Parabenizou o relator pelo marco normativo e acompanhou.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:38:45",
+     "justificativa": "Norma traz previsibilidade interna, economia processual e aproveitamento de provas; acompanhou integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "0:39:17",
+     "justificativa": "Agradeceu a apresentação e acompanhou o voto do relator.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "0:39:25",
+     "justificativa": "Acompanhou o relator e proclamou a aprovação por unanimidade. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5-7",
+   "ts": "0:39:25",
+   "processo": "33910.023262/2024-14 (item 5; processos dos itens 6 e 7 não lidos)",
+   "interessado": "Operadoras de planos de saúde",
+   "assunto": "Itens 5, 6 e 7 (DIDES), apreciados em conjunto: retificação da ficha do indicador 2.3 (índice de dispersão combinado de serviços de urgência e emergência 24 horas) do IDSS 2026, ano-base 2025; ementas dos itens 6 e 7 não lidas (pela apresentação: mesma retificação para o ano-base 2026 e fichas técnicas do IDSS ano-base 2027, com ajustes pontuais em oito indicadores)",
+   "tema": [
+    "IDSS",
+    "qualificação de operadoras",
+    "planos de saúde",
+    "regulação normativa"
+   ],
+   "relator": "Wadih Damous",
+   "resultado": "aprovado, com a inserção proposta pela diretora Celina (piso de 0,2 na pontuação da TIR)",
+   "unanime": true,
+   "resumo_voto": "Proposta da DIDES: voltar a calcular a dispersão do indicador 2.3 só com o CNES (a inclusão do TISS trazia laboratórios, clínicas de diagnóstico e fornecedores de medicamentos), deixando a revisão ampla para a ARR do IDSS; no reprocessamento prévio, as operadoras que perderiam a acreditação caem de 10 para 4. Para 2027, ajustes pontuais em oito indicadores. Celina pediu incluir ajuste na ficha da taxa de intermediação resolvida (TIR): pontuação 0,2 sempre que o resultado ficar abaixo disso. Aprovado por unanimidade com a inserção.",
+   "votos": [
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "aprova, com proposta de ajuste",
+     "ts": "0:47:38",
+     "justificativa": "Pediu incluir piso de 0,2 na pontuação da TIR (ficha dizia 0,2 «em vez de zero»; deve valer sempre que o resultado for inferior); ajuste já acordado com a área técnica. Não houve fala de voto separada; unanimidade proclamada.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "0:49:44",
+     "justificativa": "Enalteceu os indicadores como direcionador para a escolha da operadora; acompanhou integralmente o voto do diretor-presidente, com a inserção da diretora Celina.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "0:50:29",
+     "justificativa": "Acompanhou integralmente, com o acréscimo apontado pela diretora Celina.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "0:50:45",
+     "justificativa": "Parabenizou a equipe e votou com o diretor-presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "relator, aprova",
+     "ts": "0:50:57",
+     "justificativa": "Com a inserção apresentada pela diretora Celina, itens 5, 6 e 7 aprovados por unanimidade; não leu voto próprio (a proposta foi apresentada pela área técnica da DIDES). Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "ts": "0:51:37",
+   "processo": "33910.006650/2018-92",
+   "interessado": "Operadoras de planos de saúde; beneficiários",
+   "assunto": "Aprovação do relatório de análise de impacto regulatório (AIR) e autorização de abertura de consulta pública: proposta de alteração da RN 500/2022 e da IN ANS nº 8/2022, que regem o Sistema de Informações de Beneficiários (SIB), o «novo SIB»",
+   "tema": [
+    "SIB / informações de beneficiários",
+    "regulação normativa",
+    "consulta pública",
+    "ressarcimento ao SUS",
+    "LGPD"
+   ],
+   "relator": "Wadih Damous",
+   "resultado": "aprovado (AIR e abertura de consulta pública); sem proclamação expressa do resultado",
+   "unanime": true,
+   "resumo_voto": "Proposta da DIDES: novo SIB centrado na pessoa (beneficiário) e não no vínculo, com dados de contrato, envio por API/webservice e interface gráfica; alternativa escolhida por análise multicritério (AHP): cadastro pelas operadoras sem migração de dados pela ANS; previsão de auditoria, tipo específico de infração para base não atualizada, 90 dias para vigência e 120 dias de transição. Os quatro diretores acompanharam; o presidente parabenizou e passou ao item seguinte sem dizer «aprovado».",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "1:03:15",
+     "justificativa": "Sistema estruturante para a regulação; acompanhou integralmente o voto do presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:04:14",
+     "justificativa": "Projeto da casa e do setor, complexo desde 2018; acompanhou integralmente o voto do diretor-presidente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "1:05:33",
+     "justificativa": "Avanço e salto de qualidade para a ANS; «o meu voto é pela aprovação».",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "1:05:58",
+     "justificativa": "Mudança da visão do vínculo para a da pessoa e inclusão de dados de contrato; acompanhou integralmente o voto do relator.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "relator, aprova",
+     "ts": "1:07:15",
+     "justificativa": "Parabenizou as equipes («passo muito importante que a ANS tá dando»); não leu voto nem proclamou o resultado. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "ts": "1:07:37",
+   "processo": "33902.208313/2014-11",
+   "interessado": "ANS (DIOPE)",
+   "assunto": "Aprovação da proposta de resolução administrativa resultante da revisão e consolidação normativa da Portaria nº 7.113, de 27/04/2015, que dispõe sobre o Comitê Técnico Contábil da ANS (item antecipado por inversão de pauta)",
+   "tema": [
+    "institucional",
+    "regulação normativa",
+    "contabilidade / saúde econômico-financeira"
+   ],
+   "relator": "Carla Soares",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Norma apreciada em junho de 2026; a Procuradoria devolveu com sugestões de aprimoramento, sem óbice. Relatora votou pela dispensa de AIR e de consulta pública e pela aprovação da RA. Aprovado por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Carla Soares",
+     "voto": "relator, aprova",
+     "ts": "1:09:00",
+     "justificativa": "Ajustes feitos conforme a Procuradoria; dispensa de AIR e de consulta pública e aprovação final da proposta de RA.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "acompanha o relator",
+     "ts": "1:10:27",
+     "justificativa": "Trabalho contínuo ligado ao plano de contas e à saúde econômico-financeira das operadoras; acompanhou integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "1:10:55",
+     "justificativa": "Acompanhou o voto da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "1:11:00",
+     "justificativa": "Agradeceu a atualização e acompanhou o voto da relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "1:11:05",
+     "justificativa": "Acompanhou a relatora e proclamou a aprovação por unanimidade. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "1:11:05",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde; beneficiários; proponentes das tecnologias",
+   "assunto": "Rol de procedimentos: aprovação da nota técnica de recomendação preliminar nº 48/2026 referente às UATs 211 (nirsevimabe, profilaxia do VSR em bebês a termo), 214 (mepolizumabe, DPOC eosinofílica) e 222 (darolutamida, câncer de próstata hormônio-sensível metastático), art. 24 da RN 555/2022; consulta e audiência públicas",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologias",
+    "consulta pública",
+    "audiência pública",
+    "planos de saúde"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Recomendações preliminares: desfavorável ao nirsevimabe (incertezas metodológicas e impacto orçamentário alto mesmo com desconto de 25%), favorável ao mepolizumabe (impacto próximo de zero frente ao dupilumabe) e favorável à darolutamida (cenário de economia). Relatora votou pela apreciação da NT 48 e da minuta de RN que altera a RN 465/2021, aprovação da AIR, audiência pública em 08/01/2027 (UAT 211) e consulta pública de 20 dias, de 21/12 a 09/01/2027. Aprovado por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "1:30:40",
+     "justificativa": "A recomendação preliminar abre oportunidade para o proponente rever os pontos de incerteza; votou pela NT 48, minuta de RN, AIR, audiência pública em 08/01/2027 e consulta pública de 21/12 a 09/01/2027.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:33:05",
+     "justificativa": "O trabalho técnico da DIPRO dá conforto e segurança; acompanhou integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "1:33:24",
+     "justificativa": "Parabenizou o trabalho da DIPRO e acompanhou o voto da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "1:33:37",
+     "justificativa": "Parabenizou a equipe e acompanhou o voto da diretora Lenise.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "1:33:43",
+     "justificativa": "Acompanhou integralmente e proclamou o item 9 aprovado por unanimidade. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "1:33:43",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde; beneficiárias com câncer de mama; proponente da tecnologia",
+   "assunto": "Rol de procedimentos: deliberação sobre a proposta de atualização referente à UAT 209 (teste de 21 genes para perfil de expressão genômica do tumor de mama em estágio inicial), nota técnica de recomendação final nº 49/2026",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologias",
+    "oncologia",
+    "planos de saúde"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado (recomendação final desfavorável à incorporação); sem proclamação expressa de unanimidade",
+   "unanime": true,
+   "resumo_voto": "Área técnica: incerteza substancial de eficácia e segurança (certeza da evidência de muito baixa a baixa), modelo econômico frágil, impacto estimado de cerca de 450 milhões em cinco anos; tentativa de delimitar subpopulação com a SBOC não foi concluída. Relatora acolheu a NT 49 e votou pela recomendação final desfavorável. Todos acompanharam.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "1:40:51",
+     "justificativa": "Apesar dos esforços e da parceria com a SBOC, as incertezas não foram superadas no prazo; acolheu a NT 49 com recomendação desfavorável à incorporação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:43:14",
+     "justificativa": "Acompanhou integralmente o voto da diretora Lenise.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "1:43:20",
+     "justificativa": "Acompanhou o voto da diretora Lenise.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "1:43:24",
+     "justificativa": "Acompanhou o voto da diretora Lenise.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "1:43:27",
+     "justificativa": "Acompanhou integralmente o voto da relatora no item 11. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "ts": "1:43:27",
+   "processo": "",
+   "interessado": "Operadoras de planos de saúde; pacientes com tumores neuroendócrinos; proponente da tecnologia",
+   "assunto": "Rol de procedimentos: deliberação sobre a proposta de atualização referente à UAT 213 (levomalato de cabozantinibe para tumores neuroendócrinos bem diferenciados, irressecáveis, localmente avançados ou metastáticos, após duas ou mais terapias), nota técnica nº 47/2026, e aprovação da proposta de resolução normativa",
+   "tema": [
+    "rol de procedimentos",
+    "incorporação de tecnologias",
+    "oncologia",
+    "doença rara",
+    "planos de saúde"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado (recomendação final favorável e resolução normativa de inclusão no rol); sem proclamação expressa de unanimidade",
+   "unanime": true,
+   "resumo_voto": "Recomendação preliminar tinha sido desfavorável; após consulta pública a empresa ofereceu desconto (10% nas apresentações de 20 e 40 mg e 20% na de 60 mg), que alcança também as outras indicações já no rol. Impacto estimado entre 24 e 44 milhões por ano. Doença rara, terceira linha, sem alternativa no rol. Relatora acolheu a NT 47 e votou pela aprovação da RN. Todos acompanharam.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "1:53:19",
+     "justificativa": "Apesar das incertezas remanescentes, trata-se de doença rara sem alternativa de tratamento e houve desconto negociado; recomendação favorável e aprovação da RN que inclui o cabozantinibe no rol.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "1:55:38",
+     "justificativa": "Parabenizou a equipe e acompanhou integralmente.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "1:55:45",
+     "justificativa": "Acompanhou o voto da diretora Lenise.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "1:55:51",
+     "justificativa": "Acompanhou o voto da diretora Lenise.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "1:55:56",
+     "justificativa": "Trabalho importante para a sociedade; acompanhou integralmente o voto da relatora no item 12. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "1:55:56",
+   "processo": "33910.024526/2026-19",
+   "interessado": "ANS (DIPRO)",
+   "assunto": "Aprovação da proposta de alteração regimental no âmbito da Diretoria de Normas e Habilitação dos Produtos (altera a Resolução Regimental nº 21, de 26/01/2022: anexo I e substituição do anexo I-B)",
+   "tema": [
+    "institucional",
+    "regimento interno / estrutura de cargos"
+   ],
+   "relator": "Lenise Secchin",
+   "resultado": "aprovado",
+   "unanime": true,
+   "resumo_voto": "Reorganização de cargos e funções da DIPRO sem aumento de despesa: duas assessorias, novas divisões na gerência-geral de estrutura de produtos e na GGRAS (inclusive divisão de visita técnico-assistencial). Parecer 43/2026 da Procuradoria considerou a proposta adequada, com meros ajustes formais. Aprovado por unanimidade.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "relator, aprova",
+     "ts": "2:02:28",
+     "justificativa": "Acolheu a Nota Técnica nº 5/2026 e votou pela aprovação da alteração da Resolução Regimental nº 21/2022.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "acompanha o relator",
+     "ts": "2:03:30",
+     "justificativa": "Acompanhou integralmente o voto da relatora.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "acompanha o relator",
+     "ts": "2:03:36",
+     "justificativa": "Acompanhou o voto da diretora Lenise.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "acompanha o relator",
+     "ts": "2:03:40",
+     "justificativa": "Acompanhou o voto da relatora.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "acompanha o relator",
+     "ts": "2:03:42",
+     "justificativa": "Acompanhou integralmente e proclamou o item 13 aprovado por unanimidade. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "bloco",
+   "ts": "2:03:42",
+   "processo": "330 processos administrativos (não individualizados)",
+   "interessado": "Operadoras de planos de saúde (não nominadas)",
+   "assunto": "Julgamento em bloco («blocão»): 330 processos administrativos, sendo 279 sancionadores, 39 de ressarcimento ao SUS, 4 de doença e lesão preexistente, 4 de taxa de saúde suplementar, 3 de parcelamento de ressarcimento ao SUS e 1 de parcelamento de débito",
+   "tema": [
+    "fiscalização e sanções",
+    "ressarcimento ao SUS",
+    "recursos administrativos",
+    "planos de saúde"
+   ],
+   "relator": "",
+   "resultado": "aprovado em bloco (cada diretor ressalvou os processos em que estiver impedido)",
+   "unanime": true,
+   "resumo_voto": "Votação em bloco sem leitura de processos, interessados ou votos; todos aprovaram, com ressalva genérica de impedimento. Não foi dito quais processos têm impedimento nem de quem.",
+   "votos": [
+    {
+     "diretor": "Lenise Secchin",
+     "voto": "aprova",
+     "ts": "2:04:15",
+     "justificativa": "Aprova todos em que não tenha qualquer tipo de impedimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Carla Soares",
+     "voto": "aprova",
+     "ts": "2:04:21",
+     "justificativa": "Aprova todos os processos em que não se encontra impedida.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Chico Dângelo",
+     "voto": "aprova",
+     "ts": "2:04:27",
+     "justificativa": "Aprova todos os processos em que não tem impedimento (falante inferido pela ordem de votação).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Celina Oliveira",
+     "voto": "aprova",
+     "ts": "2:04:32",
+     "justificativa": "Aprova todos em que não tenha qualquer impedimento (falante inferido pela ordem de votação).",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Wadih Damous",
+     "voto": "aprova",
+     "ts": "2:04:36",
+     "justificativa": "Onde não tem impedimento, aprova todos os processos relacionados. Voto de quem preside, atribuído ao Diretor-Presidente (inferência).",
+     "confianca": "media"
+    }
+   ]
+  }
+ ],
+ "retirados": [],
+ "limites_da_analise": [
+  "Presidente não é chamado pelo nome ao votar; atribuído a Wadih Damous (Diretor-Presidente desde 02/09/2025 em mandatos.json; a legenda diz «diretor presidente Wadir» em 2:04:46), confiança media.",
+  "«Chico D'Angelo» / «diretor Francisco» = Francisco José D'Ângelo Pinto (diretor substituto, DIGES, em mandatos.json como «D'Ângelo Pinto»); fora da lista de diretores do config; gravado como «Chico Dângelo», mesma grafia das análises anteriores da ANS.",
+  "A legenda grafa «Selina Ferro», «Lenise Sequim/Lenir Cequim/Denise»: Celina Oliveira (Celina Maria Ferro de Oliveira) e Lenise Secchin. Os marcadores de falante {Carla Soares} e {Eliane Medeiros, Jorge Aquino} do .md são falsos positivos (a fala é do presidente).",
+  "Itens 5, 6 e 7 foram apreciados em conjunto e só a ementa e o processo do item 5 foram lidos; o conteúdo dos itens 6 e 7 foi deduzido da apresentação. A relatoria desses itens e do item 8 foi atribuída ao Diretor-Presidente porque os demais dizem acompanhar «o voto do diretor presidente», mas ele não leu voto; no item 8 não houve proclamação expressa do resultado. Voto de Celina nos itens 5-7 é implícito (propôs o ajuste; unanimidade proclamada).",
+  "Itens 9, 11 e 12: números de processo não ditos (estavam na tela). A legenda alterna «RN 355», «RN 555» e «RN 548», «Conitec» por Cosaúde, e diz audiência pública para a «UAT 212» num trecho e UAT 211 no voto; valores, percentuais e números de UAT podem estar errados. Nos itens 11 e 12 o presidente não disse «aprovado por unanimidade», mas os cinco votos convergem.",
+  "Item 1 (ata): não houve votos individuais; votos registrados com confiança baixa a partir da proclamação de unanimidade.",
+  "Bloco de 330 processos: sem identificação de processos, operadoras ou impedimentos; os dois votos intermediários (2:04:27 e 2:04:32) foram atribuídos pela ordem habitual de chamada (Chico, depois Celina).",
+  "Falas curtas de voto sem chamada nominal (ex.: 1:10:55, 1:11:00, 1:43:20, 1:55:45, 2:03:40) atribuídas pela ordem de votação e pelo contexto."
+ ]
+}

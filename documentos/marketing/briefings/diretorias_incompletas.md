@@ -23,7 +23,7 @@ Cole este arquivo inteiro e o `_comum.md` (marca, formato, elementos e «não fa
 | **16** | desses, a vaga se somou a outro fator (suspeição, ausência, divergência) | 5 |
 | **70 dias** | espera mediana na ANEEL entre a votação travada e a decisão, em 20 processos com decisão localizada (de 49 a 203 dias) | 8 |
 | **180 dias** | limite legal de cada período de substituição, contado da convocação do substituto | 3 e 14 |
-| **cerca de 212** | processos que saíram de uma sessão sem decisão desde 2023 e não voltaram com decisão; só em **7** a sessão registrou falta de voto ou de diretor | 4 |
+| **cerca de 215** | processos que saíram de uma sessão sem decisão desde 2023 e não voltaram com decisão; só em **7** a sessão registrou falta de voto ou de diretor | 4 |
 
 Cadeiras por agência (card-tabela): ANEEL 4 titulares + 1 substituto; ANP 3 + 2; ANM 1 + 2 e 2 vazias; ANA 3 + 1 e 1 vazia; ANTT 4 + 1; ANTAQ 3 + 2; ANAC 3 + 2; ANATEL 3 + 2; ANVISA 4 + 1; ANS 2 + 3; ANCINE (4 cadeiras) 2 + 2; ANPD 2 titulares e 3 vazias. Página 3.
 

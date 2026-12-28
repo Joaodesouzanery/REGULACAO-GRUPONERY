@@ -1,0 +1,936 @@
+{
+ "meta": {
+  "video_id": "d8IlUiwJx1Y",
+  "fonte": "legenda automática do YouTube; falantes inferidos pelo conteúdo (os rótulos {..} da legenda estão trocados em vários trechos); ts = tempo do vídeo; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1197",
+  "data": "2026-12-21",
+  "formato": "videoconferência (Teams); retomada da sessão iniciada em 18/12/2026",
+  "presidente_da_sessao": "Artur Neto (Diretor-Geral; na legenda «Artur Watt»)",
+  "diretores_presentes": [
+   "Artur Neto",
+   "Symone Araújo",
+   "Pietro Mendes",
+   "Julio Nishida (diretor substituto)",
+   "Amanda Gondim (diretora substituta)"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Retomada da RD 1197, iniciada na sexta-feira 18/12/2026 (primeira parte sem transcrição) e concluída em 21/12/2026; última reunião ordinária do ano. Sessão de cerca de 6h36 de vídeo, com intervalo de almoço em 1:54.",
+   "Abertura (0:00:05): o Diretor-Geral registra presentes a diretora Symone Araújo, o diretor Pietro Mendes, o diretor substituto Julio Nishida, a diretora substituta Amanda Gondim e ele próprio; também o procurador-chefe Daniel Ribeiro, a ouvidora interina Úrsula Barcelos e o superintendente de Governança e Estratégia Raphael Moura (secretaria a sessão, não vota). Cinco votantes em todos os itens; nenhuma fala sobre falta de quórum, empate ou cadeira vaga.",
+   "A sessão retoma pelo item 10 (revisão tarifária do transporte de gás), suspenso em 18/12 depois de ponderações/voto do Diretor-Geral; depois segue a pauta do item 3 ao 21, com o item 15 deslocado para o fim. Itens 1 e 2 não são mencionados nesta parte.",
+   "17 itens deliberados, todos aprovados por unanimidade; 2 itens retirados de pauta (8 e 12). No item 7 (Bacalhau) o Diretor-Geral abriu voto parcialmente divergente, houve debate longo com Pietro Mendes e Symone Araújo e a redação do item 3 do dispositivo foi reconstruída em sessão, com adesão de todos.",
+   "No item 10 a decisão foi só transitória: tarifas definitivas do ciclo 2026-2030 não foram aprovadas; a instrução volta à SIM e o relator anuncia nova deliberação em 29/01/2027.",
+   "Encerramento (6:27:19): Pietro Mendes anuncia para 29/01/2027 os recursos da segunda fase e a terceira fase da revisão tarifária; diz que o gas release (legenda: «GES le») volta à pauta depois do pedido de vista e do prazo regimental; e que a regulação de escoamento e processamento vai à RD de 22/01/2027. Julio Nishida apresenta o sistema de fiscalização Vértice (6:21:49)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "10",
+   "ts": "0:00:05",
+   "processo": "48610.209490/2025",
+   "interessado": "SIM (Superintendência de Infraestrutura e Movimentação); transportadoras TBG, TSB, GOM, NTS e TAG",
+   "assunto": "Revisão tarifária do transporte de gás natural, deliberação da terceira fase do ciclo 2026-2030 (item suspenso em 18/12): em vez das tarifas definitivas, regime transitório de produto firme trimestral de 01/01 a 31/03/2027 e complementação da instrução",
+   "tema": [
+    "gás natural",
+    "transporte de gás natural",
+    "revisão tarifária",
+    "regime transitório",
+    "diligência à área técnica"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade, nos termos da complementação de voto do relator (decisão transitória; tarifas definitivas adiadas)",
+   "resumo_voto": "O relator reviu o encaminhamento de 18/12 depois das ponderações do Diretor-Geral e dos questionamentos de Amanda Gondim. Dispositivo: (1) aprovar, em caráter excepcional e transitório, a oferta de produto firme trimestral por TBG, TSB, GOM, NTS e TAG de 01/01 a 31/03/2027, ao valor nominal da tarifa firme de referência de 2026, sem multiplicador de curto prazo, sem reajuste e sem parcela de conta regulatória (despacho 8/2026 da SIM); (2) determinar à SIM que complemente a instrução sobre as questões do Diretor-Geral e os questionamentos da Diretoria 4 e de Amanda Gondim, sem antecipar mérito; (3) determinar à SIM que acompanhe os impactos econômico-financeiros do regime transitório, inclusive contas regulatórias. A SIM havia recomendado manter a proposta original (despacho 7/2026).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova regime transitório e determina complementação da instrução",
+     "ts": "0:01:37",
+     "justificativa": "Não se considera em condições de decidir as tarifas definitivas: a SIM respondeu aplicando a Resolução 991 sem enfrentar o mérito das questões do Diretor-Geral (investimentos em construção, investimentos aprovados sob condição, reposição de ativos). Risco de tratar as cinco transportadoras de forma diferente; aumento tarifário da TBG (cita 39%) pode inviabilizar gás argentino e gerar «espiral da morte»; quer avaliar integração tarifária, suavização da receita máxima e alongamento da depreciação. Cita art. 20 da LINDB. Saldo da conta regulatória da TBG sustentaria os três meses.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:31:20",
+     "justificativa": "Estudou os pontos do Diretor-Geral e viu que o processo não respondia a todos; parte deles é melhoria da Resolução 991, a tratar depois.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator integralmente",
+     "ts": "0:34:48",
+     "justificativa": "Destaca os itens 2 e 3 (complementação da instrução e acompanhamento dos impactos); considera o regime transitório a decisão mais segura para o setor.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator em sua inteireza",
+     "ts": "0:37:00",
+     "justificativa": "Solução prudente e equilibrada, construída coletivamente; permite decisão consistente até o fim de janeiro; eventuais revisões da Resolução 991 cabem no processo de participação social da ação regulatória.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "0:43:05",
+     "justificativa": "Diz que na sexta-feira votou acompanhando a aprovação das tarifas com observações para o futuro; diante das novas preocupações (amortização, integração tarifária) adere a levar a conclusão para janeiro.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "ts": "0:46:59",
+   "processo": "48610.224514/2026",
+   "interessado": "SBQ (Superintendência de Biocombustíveis e Qualidade de Produtos)",
+   "assunto": "Consulta e audiência públicas sobre minuta de resolução que revisa as normas do uso voluntário de biodiesel (B100) e de óleo diesel BX, para adequação à Lei 14.993/2024 (Combustível do Futuro): troca da anuência prévia por comunicação à ANP e inclusão do TRR como fornecedor de BX",
+   "tema": [
+    "biocombustíveis",
+    "biodiesel",
+    "regulação normativa",
+    "consulta pública",
+    "abastecimento"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a nota técnica de regulação 2/2026 da SBQ, com dispensa de AIR (art. 4º, II, III e VII, do Decreto 10.411/2020), e a realização de consulta pública por 45 dias, seguida de audiência pública, sobre minuta que altera as Resoluções ANP 909/2022, 910/2022, 938/2023, 950/2023, 959/2023 e 987/2025. A inclusão do TRR resolve a lacuna de comercialização para consumidores que não são grandes consumidores, sem novo regime transitório.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova consulta e audiência públicas",
+     "ts": "0:47:20",
+     "justificativa": "Adequação necessária à lei; solução construída entre SBQ e SDL aproveita a estrutura de abastecimento existente e mantém responsabilidade do distribuidor pela mistura, qualidade e rastreabilidade.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "1:04:46",
+     "justificativa": "Simplificação regulatória e incentivo à descarbonização, em especial no transporte marítimo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "1:07:10",
+     "justificativa": "Tratamento isonômico aos usuários e rastreabilidade mantida (nota fiscal, SIMP e dados fiscais da Lei Complementar 241/2026).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "1:09:30",
+     "justificativa": "Medida importante para usuários de diesel, em especial mineradoras com metas de redução de emissões.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "1:10:15",
+     "justificativa": "Pleito do setor e dos consumidores.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "ts": "1:12:12",
+   "processo": "48610.210010/2025",
+   "interessado": "SBQ",
+   "assunto": "Segunda consulta e audiência públicas, restritas à especificação do etanol combustível de uso aquaviário (revisão da Resolução ANP 903/2022, ação 4.2 da agenda regulatória)",
+   "tema": [
+    "biocombustíveis",
+    "etanol",
+    "combustíveis aquaviários",
+    "regulação normativa",
+    "consulta pública"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a nota técnica de regulação 3/2026 da SBQ, dispensar AIR (art. 4º, III, do Decreto 10.411/2020) e aprovar consulta pública por 30 dias, seguida de audiência pública, sobre minuta que dá especificação própria ao etanol de uso aquaviário (sai do regime experimental do art. 27) e altera a minuta revisora da Resolução 903/2022 e as Resoluções 907/2022, 828/2020, 944/2023 e 950/2023.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova consulta e audiência públicas",
+     "ts": "1:12:47",
+     "justificativa": "Brasil deve liderar a introdução do etanol como combustível marítimo; fabricantes de motores, armadores e produtores pediram formalmente a especificação; prazo de 30 dias porque é segunda rodada, restrita ao etanol.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:19:47",
+     "justificativa": "Avanço na descarbonização do setor marítimo, sem criar barreiras à inovação.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:21:32",
+     "justificativa": "Especificação baseada em dados pode servir de padrão internacional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:22:45",
+     "justificativa": "Importância estratégica; a ANP não precisa aguardar o fim das discussões internacionais (IMO, ISO) para agir.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:25:03",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "ts": "1:25:35",
+   "processo": "48610.215344/2026",
+   "interessado": "SIM; interessadas citadas: Bolsa Brasileira de Gás Natural e Biometano e Gas Hub Brasil",
+   "assunto": "Minuta de acordo de cooperação técnica para habilitação provisória de entidade administradora de mercado organizado de gás natural (art. 32 da Lei 14.134/2021): submissão a consulta pública",
+   "tema": [
+    "gás natural",
+    "mercado organizado de gás",
+    "consulta pública",
+    "institucional"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a submissão da minuta de acordo de cooperação técnica a consulta pública pelo prazo de 15 dias (a SIM propunha 45), por urgência e relevância, e determinar que a SIM desmembre a proposta de alteração do regimento interno e a encaminhe ao Diretor-Geral, a quem cabe pautá-la.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova consulta pública por 15 dias",
+     "ts": "1:25:59",
+     "justificativa": "Plataformas de negociação já funcionam e pedem habilitação desde 2025; a falta de regulamentação definitiva não deve travar o mercado; contratos padronizados e referência de preço nacional.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator",
+     "ts": "1:34:35",
+     "justificativa": "Segurança jurídica e transparência nas negociações e contratos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:35:37",
+     "justificativa": "Mais uma ferramenta para estruturar o mercado de gás.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "1:37:00",
+     "justificativa": "Concorda com a redução do prazo da consulta e com deixar a alteração regimental ao Diretor-Geral; o debate já dura quase dois anos.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "1:39:42",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "ts": "1:39:51",
+   "processo": "48610.223164/2025",
+   "interessado": "SPC (Superintendência de Produção de Combustíveis)",
+   "assunto": "Alteração da Resolução ANP 852/2021 quanto à atividade de formulação de gasolina e óleo diesel (ação 3.4 da agenda regulatória): aprovação de AIR, consulta e audiência públicas e repactuação do cronograma",
+   "tema": [
+    "abastecimento",
+    "formulador de combustíveis",
+    "regulação normativa",
+    "AIR",
+    "consulta pública"
+   ],
+   "relator": "Amanda Gondim",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar o relatório de AIR 2/2026 da SPC (alternativa escolhida: eliminar o formulador independente, mantida a formulação em refinarias e centrais petroquímicas autorizadas), aprovar consulta pública de 45 dias seguida de audiência pública sobre a minuta, e aprovar novo cronograma (consulta e audiência até fevereiro de 2027; aprovação e publicação até abril de 2027). A relatora menciona o PL 4257/2024, aprovado na Comissão de Minas e Energia da Câmara em 16/12.",
+   "votos": [
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "relatora, aprova AIR, consulta e audiência públicas e novo cronograma",
+     "ts": "1:40:20",
+     "justificativa": "A atividade de formulador independente não entregou os benefícios esperados e trouxe risco de fraude fiscal e de qualidade; suspensão cautelar desde 2025; ARR de julho de 2026 recomendou a descontinuidade. O relato foi interrompido por queda de internet (1:52:54) e retomado após o almoço (1:55:07).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "2:03:23",
+     "justificativa": "Como superintendente de fiscalização participou das notas técnicas da suspensão cautelar; ônus da atividade (fraude, descaminho) supera a contribuição ao abastecimento.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "2:07:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "2:08:05",
+     "justificativa": "A formulação foi desvirtuada; em refinaria deve ser atividade subsidiária, não a principal.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "2:10:50",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "ts": "2:11:07",
+   "processo": "48610.21163/2020 (número incompleto na legenda)",
+   "interessado": "Equinor Brasil Energia Ltda. (operadora da jazida compartilhada de Bacalhau; consórcio com ExxonMobil e Petrogal Brasil); SDP",
+   "assunto": "Segunda postergação do prazo para apresentação da seleção de conceito da fase 2 da jazida compartilhada de Bacalhau (campos de Bacalhau e Bacalhau Norte, Bacia de Santos), condicionante da Resolução de Diretoria 845/2024",
+   "tema": [
+    "exploração e produção",
+    "plano de desenvolvimento",
+    "gás natural",
+    "reinjeção e escoamento de gás",
+    "pré-sal"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade, com nova redação do item 3 do dispositivo construída em sessão (o Diretor-Geral retirou a divergência parcial e aderiu)",
+   "resumo_voto": "Conhecer o pedido e: (1) prorrogar até 31/12/2027 a data-limite da seleção de conceito da fase 2; (2) determinar que a seleção de conceito seja incorporada a novo plano de desenvolvimento para aproveitamento integral da jazida, a apresentar no mesmo prazo; (3) redação final lida pelo Diretor-Geral: «determinar que o novo plano de desenvolvimento contemple o escoamento do gás natural produzido pela jazida e a redução da reinjeção ao volume mínimo necessário, demonstrada a viabilidade técnico-econômica, incluindo a definição dos equipamentos e da infraestrutura para o escoamento, as atividades e o cronograma para sua instalação, bem como a data de início do escoamento do gás natural, considerando o horizonte ótimo de recuperação de hidrocarbonetos»; (4) manter relatórios e reuniões trimestrais sobre os estudos de escoamento e o acesso à infraestrutura.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, aprova a postergação com condicionantes; incorpora a redação coletiva do item 3",
+     "ts": "2:11:40",
+     "justificativa": "Dados de produção e do poço de avaliação mudaram premissas e justificam um ano a mais, mas é a segunda postergação e não pode virar adiamento indefinido do aproveitamento do gás. Recusou a palavra «cenário» proposta pelo Diretor-Geral: «não é cenário, é diretriz»; a operadora conhece a exigência desde 2021 e nunca apresentou o que precisa para aproveitar o gás. Aceitou acrescentar a viabilidade técnico-econômica (Amanda) e a redução da reinjeção ao mínimo (Pietro) e incorporou a redação ao voto em 3:52:15.",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "diverge parcialmente (item 3) e depois adere à redação construída em sessão",
+     "ts": "2:30:17",
+     "justificativa": "Acompanhou os itens 1, 2 e 4 e propôs que o item 3 exigisse «o cenário» ou «a possibilidade» de escoamento (termo do Decreto 10.712/2021, art. 5º-C), para não sinalizar que o plano só pode ser apresentado com escoamento firme, por segurança jurídica e previsibilidade. Repudiou a leitura de que não quer cumprir a lei (3:16:12). Com a inclusão de «demonstrada a viabilidade técnico-econômica» declarou-se satisfeito (3:41:19) e aderiu (3:53:02).",
+     "tom": "conciliador",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora, com a redação final do item 3",
+     "ts": "3:56:24",
+     "justificativa": "Considera que incluir «cenário» não é alteração simples: abre espaço para o operador não apresentar o escoamento; cita a vista que pediu em Gato do Mato e a dificuldade de obter números. Critica a «inércia regulatória» e diz ver no Diretor-Geral resistência ao cumprimento da política do Gás para Empregar; cita Lei 9.478/1997, Decreto 10.712/2021 e resoluções do CNPE. Sugeriu incluir a redução da reinjeção ao volume mínimo necessário.",
+     "tom": "crítico, incisivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha a relatora, com a redação final do item 3",
+     "ts": "3:52:35",
+     "justificativa": "Propôs em sessão acrescentar ao item 3 a ressalva do decreto, «demonstrada a viabilidade técnica e econômica» (3:34:48 a 3:38:42); entende que a ANP deve dizer com clareza que quer soluções para o gás.",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha a relatora, com a redação final do item 3",
+     "ts": "3:53:16",
+     "justificativa": "Voto único do colegiado, construído em tempo real; a exigência de contemplar o escoamento veio da própria área técnica e se liga à adequação da UTGCA.",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "ts": "3:58:57",
+   "processo": "48610.223724/2025",
+   "interessado": "Petrobras; SEP (Superintendência de Exploração)",
+   "assunto": "Relatório de descomissionamento de instalações (RDI) na devolução voluntária integral do bloco ES-M-596, Bacia do Espírito Santo (11ª Rodada)",
+   "tema": [
+    "exploração e produção",
+    "descomissionamento",
+    "devolução de bloco"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar o RDI apresentado pela Petrobras referente à devolução integral do bloco ES-M-596: os cinco poços constam como abandonados permanentemente, sem pendências ambientais, e a SSO considerou atendidas as notificações.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "3:59:15",
+     "justificativa": "Instrução técnica concluída (SEP e SSO) sem pendências.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator",
+     "ts": "4:02:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator integralmente",
+     "ts": "4:03:05",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:03:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:03:22",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "ts": "4:03:29",
+   "processo": "48610.231341/2025",
+   "interessado": "SDT (Superintendência de Dados Técnicos)",
+   "assunto": "Metodologia para identificar, avaliar e priorizar áreas de interesse exploratório da União (AIEU) e delimitação dessas áreas, com prazo de confidencialidade de 30 anos para dados sísmicos não exclusivos (Resolução ANP 1009/2026)",
+   "tema": [
+    "exploração e produção",
+    "dados técnicos",
+    "sísmica",
+    "margem equatorial",
+    "regulação"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a metodologia da nota técnica 38/2026 da SDT; delimitar como AIEU porções em águas profundas e ultraprofundas (além da isóbata de 400 m) das bacias da Foz do Amazonas, Pará-Maranhão, Barreirinhas e Ceará (margem equatorial), Pelotas e Pernambuco-Paraíba (margem leste) e porções terrestres das bacias de Parecis, Paraná e São Francisco; aplicar 30 anos de confidencialidade a sísmica 3D não exclusiva no mar e 2D e 3D em terra, inclusive a aquisições concluídas desde 10/10/2022; classificação vigente por 5 anos, com revisão antecipada se justificada.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova",
+     "ts": "4:03:50",
+     "justificativa": "O incentivo existe desde a Resolução 889/2022, mas as áreas nunca foram delimitadas; 30 anos de sigilo estimulam novas aquisições em fronteira exploratória.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator",
+     "ts": "4:16:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "4:16:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:17:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:17:20",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "ts": "4:17:46",
+   "processo": "48610.224103/2026",
+   "interessado": "Fênix Óleo e Gás Natural Ltda. (grafia da legenda; operadora com 100%); SEP",
+   "assunto": "Pedido de suspensão e restituição de prazo do período exploratório único do contrato de concessão do bloco POT-T-610 (1º ciclo da Oferta Permanente, Bacia Potiguar), por alegado atraso no licenciamento ambiental (IDEMA/RN)",
+   "tema": [
+    "exploração e produção",
+    "contrato de concessão",
+    "prazo exploratório",
+    "licenciamento ambiental",
+    "indeferimento"
+   ],
+   "relator": "Symone Araújo",
+   "resultado": "aprovado por unanimidade (pedido indeferido e contrato declarado encerrado)",
+   "resumo_voto": "Conhecer e indeferir o pedido de suspensão e restituição de prazo (cláusulas 31.4 e 5.16 do contrato) e declarar encerrado o contrato de concessão a contar de 28/08/2026, data prevista para o término do período exploratório único.",
+   "votos": [
+    {
+     "diretor": "Symone Araújo",
+     "voto": "relatora, indefere o pedido e declara encerrado o contrato",
+     "ts": "4:18:00",
+     "justificativa": "A documentação só foi completada no órgão ambiental cerca de 9 dias antes do fim do prazo e o pedido chegou à ANP na véspera: não há atraso imputável exclusivamente ao órgão ambiental; não houve poço em andamento; a empresa assumiu o risco. Acompanha SEP, área ambiental e Procuradoria.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "4:27:35",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha a relatora",
+     "ts": "4:27:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora",
+     "ts": "4:27:59",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "4:28:07",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "ts": "4:28:12",
+   "processo": "48610.221764/2025",
+   "interessado": "Mandacaru Energia; SBQ",
+   "assunto": "Prorrogação, até 31/12/2027, da autorização especial para análise semanal (em vez de diária) da qualidade do gás natural do poço 1-GALP-28-SE, campo de Dó-Ré-Mi (grafia da legenda: «Doremir»), Sergipe, vendido como GNC",
+   "tema": [
+    "gás natural",
+    "qualidade de produtos",
+    "autorização especial",
+    "GNC"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar nova autorização especial para análises pelo menos semanais até 31/12/2027, mantidas: análise diária nos cinco primeiros dias úteis de operação; comprovação prévia de conformidade e concordância dos consumidores industriais; demais obrigações das Resoluções 982/2025 e 828/2020 (inclusive mercúrio); suspensão imediata e comunicação à ANP em caso de resultado fora de especificação.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "4:28:25",
+     "justificativa": "Campo de pequena escala ainda sem produção comercial regular; em março de 2026 houve H2S acima do limite e a empresa suspendeu as atividades como previsto; SBQ favorável.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator integralmente",
+     "ts": "4:32:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator integralmente",
+     "ts": "4:33:01",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:33:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:33:24",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "ts": "4:34:41",
+   "processo": "48610.225443/2026",
+   "interessado": "SBQ; agentes vendedores de gás natural",
+   "assunto": "Autorização excepcional que dispensa determinados agentes vendedores de gás natural da amostragem, análise e emissão de certificado da qualidade (art. 5º da Resolução ANP 982/2025)",
+   "tema": [
+    "gás natural",
+    "qualidade de produtos",
+    "autorização excepcional",
+    "comercialização de gás",
+    "avaliação de resultado regulatório"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dispensar, em caráter excepcional e até a revisão da norma: (a) vendedores que só transferem titularidade de gás dentro do sistema de transporte, sem acesso físico; (b) distribuidores de GNC e GNL a granel de origem nacional cujas operações não alterem o produto; (c) contratantes de serviço de processamento (certificado emitido pelo processador, identificando titulares e volumes, com 120 dias para adequação). O vendedor segue responsável pela qualidade. O relator acrescentou: SBQ deve fazer avaliação de resultado regulatório (ARR) da Resolução 982/2025 e apresentá-la em 90 dias.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova",
+     "ts": "4:35:02",
+     "justificativa": "A obrigação é materialmente inexequível nesses arranjos; em pouco mais de um ano a Resolução 982/2025 já exigiu sucessivas flexibilizações, o que mostra que precisa ser revista.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator",
+     "ts": "4:47:06",
+     "justificativa": "Flexibilização necessária e revisão da resolução oportuna.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "4:48:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "4:48:28",
+     "justificativa": "Era refratária a mexer em resolução recém-publicada, mas a especificação do gás tem sido regulada mais por exceção do que pela regra; a ARR é necessária.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "4:50:10",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "ts": "4:50:18",
+   "processo": "número ilegível na legenda (ouvido: «48 610 2005 de 2026»)",
+   "interessado": "GNLink Carnaúbas Distribuidora de Gás Natural S.A. (grafia incerta); SIM",
+   "assunto": "Outorga de autorização para o exercício da atividade de distribuição de gás natural comprimido (GNC) a granel (Resolução ANP 973/2024)",
+   "tema": [
+    "gás natural",
+    "GNC",
+    "autorização de atividade",
+    "circuito deliberativo"
+   ],
+   "relator": "Amanda Gondim",
+   "resultado": "aprovado por unanimidade (o Diretor-Geral não usou a palavra «unanimidade», mas todos acompanharam)",
+   "resumo_voto": "Autorizar a empresa a exercer a distribuição de GNC e consolidar o entendimento da Diretoria Colegiada de que pedidos de autorização de acondicionamento e movimentação de GNC a granel por modais alternativos ao dutoviário, quando regularmente instruídos e sem controvérsia relevante, podem ser apreciados por circuito deliberativo.",
+   "votos": [
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "relatora, autoriza e propõe consolidação de entendimento",
+     "ts": "4:50:35",
+     "justificativa": "A SIM conferiu os requisitos item a item, sem pendências; matéria de conferência documental, sem dúvida jurídica.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "4:55:12",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "4:55:30",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "4:55:45",
+     "justificativa": "Considera oportuna a consolidação do entendimento para apreciar esses pedidos por circuito deliberativo.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "4:56:25",
+     "justificativa": "Passa a valer como precedente para inclusão em circuito deliberativo.",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "ts": "4:56:30",
+   "processo": "48610.215315/2026",
+   "interessado": "Refinaria de Petróleo de Manguinhos (Refit); SPC",
+   "assunto": "Pedido de reconsideração da Refit contra a decisão de 07/08/2026 que revogou a autorização de operação da refinaria por suspensão da inscrição no CNPJ",
+   "tema": [
+    "refino",
+    "autorização de operação",
+    "revogação de autorização",
+    "pedido de reconsideração",
+    "recursos administrativos"
+   ],
+   "relator": "Amanda Gondim",
+   "resultado": "aprovado por unanimidade (pedido de reconsideração indeferido; revogação mantida)",
+   "resumo_voto": "Conhecer o pedido por tempestivo e, no mérito, indeferi-lo, inclusive quanto à anulação da decisão, ao arquivamento, à suspensão do processo e à manutenção da autorização sem efeitos operacionais; prejudicado o efeito suspensivo; rejeitadas as nulidades por falta de acesso aos autos e por distribuição por prevenção; indeferidas a reabertura das alegações finais e nova distribuição. Pietro Mendes, relator da decisão contestada, ficou impedido de relatar o pedido; o processo foi sorteado à relatora em 19/11/2026.",
+   "votos": [
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "relatora, conhece e indefere o pedido de reconsideração",
+     "ts": "4:56:50",
+     "justificativa": "CNPJ ativo é requisito permanente da autorização (Resolução 852/2021) e a norma não distingue a causa da suspensão; a ANP não julga a decisão judicial, aplica a própria regra. Documentos preparatórios podem ter acesso adiado e não houve prejuízo à defesa; relato e voto foram refeitos por relatoria sorteada. Interdição e revogação respondem a fatos diferentes; a recuperação judicial não dispensa o requisito. Acompanha SPC e Procuradoria (parecer 319/2026).",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha a relatora",
+     "ts": "5:11:48",
+     "justificativa": "Processo robusto, com contraditório e acesso aos documentos, salvo os preparatórios pelo período que a lei admite.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha a relatora integralmente",
+     "ts": "5:13:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:20",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha a relatora",
+     "ts": "5:13:26",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "ts": "5:13:31",
+   "processo": "48610.214181/2019",
+   "interessado": "COAF (Cooperativa do Agronegócio dos Fornecedores de Cana), Timbaúba/PE; SPC",
+   "assunto": "Autorização de operação da instalação produtora de etanol com ampliação da capacidade de etanol hidratado de 330 para 790 m³/dia (anidro mantido em 190 m³/dia)",
+   "tema": [
+    "biocombustíveis",
+    "etanol",
+    "autorização de operação",
+    "segurança operacional"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Autorizar a operação com capacidade de 790 m³/dia de etanol hidratado e 190 m³/dia de anidro, revogando a autorização anterior, e excluir os tanques TQ-05 e TQ-10 do escopo autorizado para armazenamento de etanol, conforme a SSO (afastamentos entre tanques inferiores à norma; plano de ação com laudo final até 05/02/2027).",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, autoriza com restrição de uso dos tanques",
+     "ts": "5:14:00",
+     "justificativa": "SPC atestou os requisitos da ampliação; a instalação chegou a ser interditada em dezembro de 2023 e foi desinterditada; SSO aceitou a solução para os tanques.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator",
+     "ts": "5:19:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator",
+     "ts": "5:19:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:19:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "5:19:57",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "ts": "5:20:05",
+   "processo": "número ilegível na legenda (ouvido: «48 610 233 de 2025»)",
+   "interessado": "SPT (Superintendência de Pesquisa, Inovação e Transição Energética)",
+   "assunto": "Extrapauta: alteração do cronograma da ação regulatória 1.17 (resolução para reduzir emissões de metano na cadeia de petróleo e gás) e consulta prévia sobre o relatório de AIR",
+   "tema": [
+    "meio ambiente",
+    "emissões de metano",
+    "agenda regulatória",
+    "AIR",
+    "participação social",
+    "extrapauta"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Aprovar a alteração do cronograma da ação regulatória 1.17 e autorizar consulta prévia por 30 dias (prazo excepcional, abaixo dos 45 ordinários) sobre o relatório de AIR 2/2026, para colher subsídios à minuta de resolução; objetivo de compatibilizar com a ação 1.6 (revisão da Resolução 806/2020, queima e perda de gás), em consulta pública com audiência em 25/02/2027.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova",
+     "ts": "5:20:33",
+     "justificativa": "As duas ações são complementares e devem andar juntas; a campanha de medição com o Banco Mundial atrasou cerca de 5 meses; esta é a última reunião ordinária do ano e a seguinte será em mais de 30 dias.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator",
+     "ts": "5:28:55",
+     "justificativa": "Acompanhou o projeto na SPT; dados da campanha sustentam uma regulação sólida.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "5:30:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "5:30:34",
+     "justificativa": "«A melhor regulação é a que acontece no tempo certo»; faz sentido coordenar com a regulação de queima de gás.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "5:31:19",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "ts": "5:31:57",
+   "processo": "48610.234841/2026",
+   "interessado": "SIM; transportadoras TAG, NTS e TBG; usinas termelétricas do LRCAP 2026",
+   "assunto": "Prioridade excepcional de alocação de capacidade firme de saída, no processo de oferta e contratação de capacidade (POC) de 2027, às propostas que formem contratos anuais conexos de longo prazo (contratação «10+», mínimo de 120 meses)",
+   "tema": [
+    "gás natural",
+    "transporte de gás natural",
+    "contratação de capacidade",
+    "termelétricas",
+    "leilão de reserva de capacidade"
+   ],
+   "relator": "Pietro Mendes",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Instituir, em caráter excepcional e restrito ao POC 2027, prioridade de alocação para conjuntos de contratos anuais conexos de longo prazo (120 meses sequenciais, mesma quantidade e mesma zona de saída), disponível a qualquer carregador habilitado; transportadoras publicam antes a capacidade por zona e ano e as regras; conjunto tratado como unidade indivisível, com fator único de rateio pelo ano mais restritivo; descaracterização por culpa do carregador obriga a restituir os descontos tarifários (IPCA mais custo de capital regulatório); mantidas as garantias ordinárias; capacidade não nominada ofertada a terceiros como interruptível.",
+   "votos": [
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "relator, aprova",
+     "ts": "5:32:24",
+     "justificativa": "Dá efetividade ao desconto de 15% aprovado em janeiro para contratos de 10 anos ou mais; sem prioridade, a restrição em um único ano inviabiliza o compromisso de longo prazo («problema de exposição»); diferenciação baseada no compromisso assumido, não na identidade do agente; reconhece risco concorrencial e pede acompanhamento pela SIM.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator integralmente",
+     "ts": "5:55:29",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Julio Nishida",
+     "voto": "acompanha o relator integralmente",
+     "ts": "5:55:38",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator",
+     "ts": "5:55:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator",
+     "ts": "5:55:55",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "ts": "5:56:05",
+   "processo": "48610.218931/2025",
+   "interessado": "Petrobras (UTGCA, Unidade de Tratamento de Gás de Caraguatatuba); SBQ",
+   "assunto": "Adequação da UTGCA à especificação do gás natural (teor mínimo de metano, Resolução ANP 982/2025) e nova autorização excepcional para comercializar gás escoado pela Rota 1 com teor mínimo de 80% mol de metano",
+   "tema": [
+    "gás natural",
+    "qualidade de produtos",
+    "autorização excepcional",
+    "processamento de gás",
+    "pré-sal"
+   ],
+   "relator": "Julio Nishida",
+   "resultado": "aprovado por unanimidade (item deslocado para o fim da pauta a pedido do Diretor-Geral)",
+   "resumo_voto": "Outorgar à Petrobras nova autorização excepcional de 01/01 a 31/01/2027 (um mês), condicionada a: documentação até 15/01 que comprove o atendimento da decisão de diretoria 445; cronograma efetivamente otimizado que antecipe a solução definitiva; uso restrito a limitações de escoamento pelas Rotas 2 e 3, com comunicação à ANP em até dois dias úteis; gás mantido como «não conforme», por conta e risco dos proprietários. SBQ fiscaliza as condicionantes. SBQ, SPC e SDP devem submeter até 22/01 proposta de medida que condicione a autorização à execução das obras de adequação (Decreto 10.712/2021, art. 5º-C), com marcos e datas-limite.",
+   "votos": [
+    {
+     "diretor": "Julio Nishida",
+     "voto": "relator, aprova autorização por um mês com condicionantes rigorosas",
+     "ts": "5:56:34",
+     "justificativa": "A flexibilização é excepcional e dura desde 2020 sem a contrapartida do investimento; o novo cronograma da Petrobras adiou o início de operação de dezembro de 2031 para junho de 2032 em vez de antecipar; a autorização vigente vence em 31/12. «Pelo menos por uma última vez», com marcos verificáveis.",
+     "tom": "firme",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Amanda Gondim",
+     "voto": "acompanha o relator integralmente",
+     "ts": "6:15:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Pietro Mendes",
+     "voto": "acompanha o relator",
+     "ts": "6:15:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Symone Araújo",
+     "voto": "acompanha o relator integralmente",
+     "ts": "6:16:09",
+     "justificativa": "Voto construído a muitas mãos; os sucessivos adiamentos não têm justificativa razoável.",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Artur Neto",
+     "voto": "acompanha o relator, após pedir esclarecimento",
+     "ts": "6:17:28",
+     "justificativa": "Havia sinalização de vista (4:34:04) e pediu para ler o texto novo antes; perguntou se a restrição de uso valeria durante toda a obra; o relator explicou que a empresa já opera assim e que a autorização vai só até 31/01. Voto em 6:21:11.",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "8 — processo, interessado e assunto não foram ditos na sessão",
+   "relator": "Pietro Mendes",
+   "motivo": "retirado de pauta a pedido do relator; motivo não declarado",
+   "ts": "3:58:52"
+  },
+  {
+   "item": "12 — aprovação do plano de fiscalização de 2027 (número do processo não dito)",
+   "relator": "Julio Nishida",
+   "motivo": "retirado de pauta «em prol do tempo dessa reunião»; será decidido em circuito deliberativo",
+   "ts": "4:17:35"
+  }
+ ],
+ "limites_da_analise": [
+  "Esta é só a segunda parte da RD 1197 (21/12/2026). A primeira parte, de 18/12/2026, não tem transcrição: não se sabe o que foi decidido nos itens 1 e 2 nem o teor do voto do Diretor-Geral no item 10 naquele dia.",
+  "O título do vídeo traz a data 2026-12-22 (publicação); a data da sessão dita na abertura é 21/12/2026.",
+  "Os rótulos de falante da legenda estão trocados em vários trechos (por exemplo, a abertura do Diretor-Geral aparece como «Pietro Mendes, Raphael Moura»); os falantes foram atribuídos pelo conteúdo e pela ordem de chamada do presidente.",
+  "Presidente: o Diretor-Geral se apresenta como «Artur» (legenda: «Artur OT», «Artur Watt»); registrado com o nome canônico do config, Artur Neto. Os votos dele costumam vir colados à fala do diretor anterior, sem marcador próprio: ts aproximado, confiança média.",
+  "Julio Nishida e Amanda Gondim foram anunciados como diretores substitutos. Raphael Moura (superintendente de Governança e Estratégia) e Mariana Cavadinha (superintendente da SDP, apenas citada) não votam.",
+  "Números de processo reconstruídos a partir da leitura falada; incompletos ou ilegíveis nos itens 7, 17 e 20. O número do contrato do item 13 e documentos SEI citados não foram registrados por estarem truncados.",
+  "Nomes de empresas e campos com grafia incerta na legenda: Fênix (item 13), GNLink Carnaúbas (item 17), campo «Doremir» (item 14), «GOM/Gon» (transportadora, item 10), siglas SEP/CEP e SPT/STM.",
+  "Item 7: o voto de Amanda Gondim em 3:52:35 («tô de acordo com o que foi construído, voto da relatora») foi atribuído a ela pela sequência das falas; confiança média. O percentual de 39% de aumento da TBG (item 10) e demais valores vêm da legenda automática.",
+  "Item 15: o Diretor-Geral falou em «sinalização de vista» sem dizer de quem; pelo contexto era dele próprio, e não se concretizou.",
+  "Item 15: o relator disse «até o dia 22 de janeiro de 2026» e citou a decisão 445 ora como de 2025 ora como de 2026; pelo contexto são 22/01/2027 e decisão 445/2026.",
+  "A pauta oficial da RD 1197 em data/anp/pautas/1197.json está vazia («a confirmar»); a numeração dos itens segue o que foi dito na sessão."
+ ]
+}

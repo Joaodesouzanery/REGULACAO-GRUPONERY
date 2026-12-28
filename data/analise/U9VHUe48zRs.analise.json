@@ -1,0 +1,1114 @@
+{
+ "meta": {
+  "video_id": "U9VHUe48zRs",
+  "fonte": "legenda automática do YouTube; falantes inferidos; ts = tempo do vídeo (sessão começa em 0:47:12); votos curtos conferidos em data/transcricoes/U9VHUe48zRs.json; ts de votos de seguidores aproximados",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "1048",
+  "data": "2026-12-16",
+  "formato": "videoconferência",
+  "presidente_da_sessao": "Guilherme Sampaio (Diretor-Geral) até 3:35 do vídeo (13h34, intervalo); depois Felipe Queiroz",
+  "diretores_presentes": [
+   "Guilherme Sampaio",
+   "Felipe Queiroz",
+   "Lucas Asfor",
+   "Alex Azevedo",
+   "Marcelo Fonseca"
+  ],
+  "ausentes": [],
+  "observacoes": [
+   "Última reunião deliberativa pública de 2026; aberta em 0:47:12 do vídeo e encerrada às 15h19 de 16/12/2026. O relator Alex Azevedo a chama de «148ª reunião deliberativa pública»; o Diretor-Geral abriu como «sessão de diretoria colegiada número 1048».",
+   "Diretoria completa (5 diretores) até o item 1.3.1. Em 3:34:25 do vídeo o Diretor-Geral Guilherme Sampaio anuncia intervalo e pede licença por compromisso às 14h: «é preciso me ausentar, mas teremos o quórum regimental»; declara de antemão «anuência» a todos os votos restantes de Alex Azevedo e Marcelo Fonseca. Essa anuência não foi computada como voto: os itens 1.3.3, 1.3.4, extrapauta-4, 1.4.1 e 1.4.2 foram votados por 4 diretores, sob a presidência de Felipe Queiroz.",
+   "Quatro processos incluídos extrapauta por unanimidade (0:47:12 a 0:50:14): referendo Concebra (Guilherme Sampaio), 13º aditivo EPR Litoral Pioneiro (Felipe Queiroz), 15º aditivo EPR Litoral Pioneiro (Lucas Asfor) e homologação do leilão Via Brasil BR-163 (Alex Azevedo).",
+   "Inversões de pauta aprovadas (art. 52 do RI): 1.1.4 com 1.1.6 (Felipe Queiroz) e 1.3.1 com 1.3.2 (Alex Azevedo).",
+   "Item 1.1.5 (18ª revisão ordinária da Transbrasiliana) retirado de pauta pelo relator Felipe Queiroz, sem motivo declarado.",
+   "22 processos deliberados, todos por unanimidade; sem pedido de vista novo. No 1.4.1 (voto-vista) a decisão de mérito foi sobrestada por 180 dias; no 1.3.4 houve declaração de voto de Lucas Asfor com ajustes às minutas.",
+   "Falhas de conexão de Marcelo Fonseca em 1.1.6, 1.2.3 e 1.4.1/1.4.2 (voto repetido ou registrado pelo presidente). Felipe Queiroz, Lucas Asfor e Guilherme Sampaio disseram estar gripados."
+  ]
+ },
+ "itens": [
+  {
+   "id": "extrapauta-1",
+   "ts": "0:52:28",
+   "processo": "50500.067076/2026-08",
+   "interessado": "Superintendência de Infraestrutura Rodoviária (SUROD) / Concebra (Concessionária das Rodovias Centrais do Brasil S.A.)",
+   "assunto": "Referendo da Deliberação ANTT nº 350, de 14/12/2026, que autorizou a permanência excepcional da atual controladora da Concebra (Triunfo Participações e Investimentos, TPI) após 16/12/2026 e a celebração do 5º termo aditivo ao contrato do Edital nº 4/2013, para o período de transição até a troca de controle (processo competitivo nº 3/2026)",
+   "tema": [
+    "concessões rodoviárias",
+    "leilão / otimização",
+    "referendo (ad referendum)"
+   ],
+   "relator": "Guilherme Sampaio",
+   "resultado": "aprovado por unanimidade (referendo)",
+   "resumo_voto": "Termo de autocomposição aprovado pelo TCU (acórdão citado como 1873/2026) fixou 16/12/2026 como limite para saída da TPI, ressalvada permanência excepcional com aprovação da ANTT; 4º aditivo vencia em 16/12 e vedava prorrogação. Ministério dos Transportes favorável; Procuradoria reconheceu viabilidade e recomendações incorporadas (termo final e cláusula resolutiva); SUROD: alteração limitada ao necessário. Leilão de 11/12 teve proponente vencedora. Pedidos adicionais da TPI não acolhidos (referência do reajuste, compensação antecipada do passivo, flexibilização de obrigações, adiamento de parcela de R$ 20 milhões). Decisão ad referendum (art. 58 do RI), publicada no DOU de 15/12; 5º aditivo assinado em 15/12.",
+   "votos": [
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "relator, referenda a Deliberação nº 350",
+     "ts": "0:52:28",
+     "justificativa": "urgência (aditivo vencia em 16/12); hipótese já prevista no termo de autocomposição; maior segurança jurídica ao ato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "0:56:10",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "0:56:14",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "0:56:17",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue o relator",
+     "ts": "0:56:21",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1.1",
+   "ts": "0:56:30",
+   "processo": "50500.284423/2022-23",
+   "interessado": "Superintendência de Infraestrutura Rodoviária (SUROD)",
+   "assunto": "Alteração da Resolução ANTT nº 6.032/2023 (RCR 3) para adequar o termo inicial do prazo de pagamento da tarifa de pedágio eletrônico (free flow) à regulamentação vigente do Contran",
+   "tema": [
+    "pedágio free flow",
+    "regulação normativa",
+    "concessões rodoviárias"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Res. 6.079/2026 fixou 30 dias contados da passagem pelo pórtico; o Contran (Deliberação 277/2026 e Resolução 1.028/2026) passou a contar da confirmação do processamento do registro de passagem. Altera só o § 3º do art. 63-C do RCR 3 (marco inicial); prazo de 30 dias e encargos mantidos. Dispensa de AIR (art. 4º, II, Decreto 10.411/2020, citado como 10.400) e de audiência pública (art. 7º, III e IV, Res. 6.020/2023).",
+   "votos": [
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "relator, aprova a alteração e dispensa audiência pública",
+     "ts": "0:57:02",
+     "justificativa": "harmonização normativa; evita duas datas de vencimento para a mesma tarifa; favorável ao usuário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "1:04:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "1:04:46",
+     "justificativa": "parabeniza o voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:05:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:05:05",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1.2",
+   "ts": "1:05:09",
+   "processo": "50500.029695/2025-13",
+   "interessado": "Superintendência de Governança, Estratégia e Regulação",
+   "assunto": "Relatório final da Audiência Pública nº 10/2026 e aprovação da resolução que dispõe sobre o ambiente regulatório experimental (sandbox regulatório) da ANTT; projeto «Aperfeiçoamento do regulamento de sandbox regulatório», eixo temático 1 da Agenda Regulatória 2025/2026",
+   "tema": [
+    "sandbox / inovação",
+    "regulação normativa",
+    "participação social"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Origem em relatório da CGU (ago/2024) e na agenda regulatória; ARR com tomada de subsídios nº 3/2025 e consulta interna; AP nº 10/2026 (29/05 a 13/07/2026): 20 contribuições (42% do analisado) aproveitadas. Procuradoria ouvida duas vezes (parecer e ata de assessoramento jurídico) após nova rodada interna de alinhamento. Aprova o relatório final e a nova resolução.",
+   "votos": [
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "relator, aprova o relatório final da AP e a resolução",
+     "ts": "1:05:50",
+     "justificativa": "aprimoramento de instrumento muito usado (free flow, HS-WIM, corredor logístico, PSI); lacunas apontadas pela CGU e pela prática",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "1:16:00",
+     "justificativa": "revisão necessária para suprir lacunas da norma",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha na integralidade",
+     "ts": "1:16:28",
+     "justificativa": "ferramenta fundamental para experimentos; vem em boa hora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue integralmente o relator",
+     "ts": "1:17:20",
+     "justificativa": "instrumento responsável pela inovação regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:17:57",
+     "justificativa": "mais um item da agenda regulatória cumprido",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1.3",
+   "ts": "1:18:20",
+   "processo": "50500.018922/2026-16",
+   "interessado": "Concessionária Nova Rota do Oeste S.A.",
+   "assunto": "24º termo aditivo ao contrato do Edital nº 3/2013 para formalizar a participação da concessionária no sandbox regulatório do Programa de Sustentabilidade para Infraestrutura de rodovias federais (PSI), nível 1",
+   "tema": [
+    "sandbox / inovação",
+    "sustentabilidade",
+    "concessões rodoviárias"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Participação no nível 1 já aprovada pelo colegiado; aditivo apenas formaliza. Autorização experimental por até 24 meses, prorrogável por 12; nível 1 sem reequilíbrio nem impacto tarifário. Alterações de redação propostas pela concessionária não acolhidas (mantido o modelo padrão, já examinado pela Procuradoria).",
+   "votos": [
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "relator, aprova",
+     "ts": "1:18:58",
+     "justificativa": "uniformidade entre concessionárias; modelo padrão dispensa nova manifestação jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "de acordo inteiramente com o relator",
+     "ts": "1:22:58",
+     "justificativa": "mera formalização da adesão ao sandbox do PSI",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "1:23:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "1:23:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "1:23:18",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1.6",
+   "ts": "1:23:23",
+   "processo": "50500.069421/2026-30",
+   "interessado": "Transbrasiliana Concessionária de Rodovias S.A.",
+   "assunto": "6º termo aditivo ao contrato do Edital nº 5/2007 para implementar as cláusulas 1 e 4 do termo de consenso da Compor (câmara de autocomposição da ANTT), relativo às duplicações dos lotes 1 e 3 da BR-153/SP (item votado antes do 1.1.4 por inversão de pauta)",
+   "tema": [
+    "concessões rodoviárias",
+    "reequilíbrio contratual",
+    "solução consensual"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "4º aditivo (20/12/2024) incluiu as duplicações dos lotes 1 e 3; ficaram pendentes custos de conservação, manutenção, monitoração e operação e o preço do cimento e da cal, levados à Compor. Termo de consenso de 04/11/2026: cerca de 19,54 milhões (FCM 8, fator D específico) e 7,51 milhões pelos insumos (FCM 7); total de 27,05 milhões a preços de jul/2007, TIR de 8,47%. Não altera escopo, prazos ou metas. Diligência do relator respondida (anexos, fator D, correção de erro de digitação da TIR).",
+   "votos": [
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "relator, aprova",
+     "ts": "1:24:05",
+     "justificativa": "apenas transpõe ao contrato os acordos financeiros da Compor; instrução regular; concessionária sem objeção",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "1:31:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "1:31:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue integralmente o relator",
+     "ts": "1:31:24",
+     "justificativa": "mais uma solução de autocomposição que destrava gargalos do contrato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "segue integralmente o relator",
+     "ts": "1:31:47",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1.4",
+   "ts": "1:31:52",
+   "processo": "50500.067174/2026-37",
+   "interessado": "Transbrasiliana Concessionária de Rodovias S.A.",
+   "assunto": "20ª revisão extraordinária da tarifa básica de pedágio da BR-153/SP (divisa MG/SP a divisa SP/PR), contrato do Edital nº 5/2007",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio (tarifa)",
+    "reequilíbrio contratual",
+    "solução consensual"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Decorre integralmente do acordo da Compor: custos de conservação, manutenção e operação dos lotes 1 e 3, acréscimos de cimento e cal e parcela remanescente de 50% dos projetos executivos dos lotes 2, 4, 5 e 6 e do contorno de Marília; cerca de 50,2 milhões a preços de jul/2007. Valores definitivos e irrevogáveis. Acréscimo de 0,572488 na TBP (unidade dita como «centavos de reais»; conferir na deliberação). Concessionária peticionou em juízo a homologação e suspensão dos processos.",
+   "votos": [
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "relator, aprova a 20ª revisão extraordinária",
+     "ts": "1:32:23",
+     "justificativa": "reproduz exatamente os valores do acordo; revisão extraordinária é o instrumento para recompor o equilíbrio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "1:37:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "1:37:46",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "1:37:51",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "1:37:53",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1.5",
+   "ts": "1:37:57",
+   "processo": "50500.032427/2025-31 (dígito incerto: citado depois como -71)",
+   "interessado": "Transbrasiliana Concessionária de Rodovias S.A.",
+   "assunto": "18ª revisão ordinária e reajuste da tarifa básica de pedágio, contrato do Edital nº 5/2007 (BR-153/SP)",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio (tarifa)"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "retirado de pauta pelo relator",
+   "resumo_voto": "Retirado de pauta por Felipe Queiroz no início da sessão (0:50:43), sem motivo declarado. No item 1.2.3 o relator Lucas Asfor informa que os impactos da 19ª revisão extraordinária serão processados nesta 18ª revisão ordinária.",
+   "votos": []
+  },
+  {
+   "id": "extrapauta-2",
+   "ts": "1:38:20",
+   "processo": "50500.047244/2026-31",
+   "interessado": "EPR Litoral Pioneiro S.A.",
+   "assunto": "13º termo aditivo ao contrato do Edital nº 2/2023 para disciplinar os efeitos contratuais temporários do sandbox regulatório «Conexão Litoral» (corredor logístico sustentável Curitiba–Porto de Paranaguá, BR-277), com sobrestamento temporário de obrigações do PER",
+   "tema": [
+    "sandbox / inovação",
+    "concessões rodoviárias",
+    "sustentabilidade",
+    "multimodalidade"
+   ],
+   "relator": "Felipe Queiroz",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Termo de referência aprovado em dez/2025. Sobrestamento temporário de 26 obras do PER e três estudos (engenharia, mobilidade, indicadores), custeados pela concessionária, sem recomposição antecipada nem direito automático a reequilíbrio; conservação, operação e segurança seguem exigíveis e a ANTT pode reverter o sobrestamento. Fator D apurado ano a ano, com aplicação postergada. Estudos: resiliência climática da pista atual e traçado alternativo na serra (km 35 a 45,6, mínimo de três traçados), integração rodovia-ferrovia-porto, PPD adicional, centro de controle com agendamento de caminhões, passagens de fauna, eletropostos, 4G, pesagem em movimento. Autorização por 24 meses, prorrogável por até 12; acolhida a redação da concessionária para as cláusulas 3.2.2.1 e 10.2.1 (cronograma de retomada definido em conjunto).",
+   "votos": [
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "relator, concede a autorização temporária e aprova o 13º aditivo",
+     "ts": "1:39:03",
+     "justificativa": "relevância logística e climática do acesso a Paranaguá; evitar obras incompatíveis com as soluções dos estudos; apoio de consultoria financiada pelo BID",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "1:52:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "1:52:49",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:52:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:52:54",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.1",
+   "ts": "1:53:20",
+   "processo": "50500.068179/2026-37",
+   "interessado": "Concessionária Autopista Régis Bittencourt S.A.",
+   "assunto": "Reajuste da tarifa de pedágio e aplicação do primeiro degrau tarifário (D1), com efeitos a partir do início da vigência do termo aditivo de modernização do contrato do Edital nº 1/2007 (BR-116/SP/PR)",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio (tarifa)",
+    "leilão / otimização"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Modernização decorre do termo de autocomposição de 20/03/2026 e do processo competitivo nº 1/2026, vencido pela EPR Participações com deságio de 22,53% (homologado em 10/09/2026). Sobre a tarifa atual de R$ 4,26 aplicam-se o deságio, o degrau D1 de 16,20%, IPCA de 4,63% e a parcela do FCM 2; resultado R$ 5,14, arredondado para R$ 5,10 (categoria 1, praças P1 a P6), ante R$ 4,30 hoje cobrados. Cálculo supõe vigência do aditivo em dez/2026; se passar, SUROD refaz e submete à Diretoria.",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, aprova o reajuste e o D1 (tarifa de R$ 5,10)",
+     "ts": "1:53:47",
+     "justificativa": "proposta instruída e conforme a subcláusula 19.6.2; concordância da EPR",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "1:58:43",
+     "justificativa": "elogia o poder de síntese do voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha integralmente",
+     "ts": "1:59:04",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue integralmente o relator",
+     "ts": "1:59:14",
+     "justificativa": "voto com números esclarece a sociedade sobre o novo momento do contrato",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator",
+     "ts": "1:59:41",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.2",
+   "ts": "2:00:10",
+   "processo": "50501.500782/2026-61",
+   "interessado": "Expresso Central Transporte Ltda.",
+   "assunto": "Pedido de emissão de termo de autorização (TAR) para serviço regular de transporte rodoviário coletivo interestadual de passageiros em cinco linhas (Belo Horizonte–São Paulo, Brasília–São Paulo, Cocalzinho/GO–Rio de Janeiro, Foz do Iguaçu–Rio de Janeiro, Vitória–Rio de Janeiro) e suas seções",
+   "tema": [
+    "ônibus (transporte regular, TAR)"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade — pedido indeferido",
+   "resumo_voto": "Requerimento de 30/09/2026. A habilitação é pressuposto do pedido (art. 15 da Res. 6.033/2023); a empresa foi inabilitada por decisão da SUPAS publicada no DOU em ago/2026. GEOP e SUPAS propuseram o indeferimento (art. 21).",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, indefere o pedido",
+     "ts": "2:00:43",
+     "justificativa": "requerente sem habilitação válida ao tempo do requerimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "2:03:31",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "2:03:35",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "2:03:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "2:03:41",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.3",
+   "ts": "2:04:14",
+   "processo": "50500.046189/2026-61",
+   "interessado": "Transbrasiliana Concessionária de Rodovias S.A.",
+   "assunto": "19ª revisão extraordinária da tarifa básica de pedágio, contrato do Edital nº 5/2007 (BR-153/SP)",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio (tarifa)",
+    "reequilíbrio contratual"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Dois eventos: verba de verificação (contratação de verificador incluída pelo 5º aditivo, cerca de R$ 5,5 milhões a preços de jul/2007, do 19º ao 23º ano) e custos de postagem de notificações da fiscalização eletrônica de velocidade no 18º ano (cerca de R$ 23 mil). TBP de R$ 3,81 para R$ 3,84 (+0,83%); efeitos processados na 18ª revisão ordinária (item 1.1.5, retirado). Pleitos relativos à Entrevias ficaram de fora (análise não concluída).",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, aprova a 19ª revisão extraordinária",
+     "ts": "2:04:45",
+     "justificativa": "fundamento na Lei 10.233/2001, no contrato e no art. 150 do RCR 3; concessionária concordou",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "com o relator",
+     "ts": "2:09:16",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "2:09:19",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue o relator (voto registrado pelo presidente após falha de áudio)",
+     "ts": "2:09:34",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "2:09:37",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.4",
+   "ts": "2:09:49",
+   "processo": "50500.056034/2025-52",
+   "interessado": "EPR Participações S.A. / Autopista Régis Bittencourt S.A.",
+   "assunto": "Declaração de consumação do processo competitivo nº 1/2026 e autorização para assinatura do termo aditivo de modernização do contrato de concessão da BR-116/SP/PR",
+   "tema": [
+    "concessões rodoviárias",
+    "leilão / otimização"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Contrato de compra e venda de ações celebrado em 07/12/2026, com transferência do controle ao grupo EPR. Comissão atestou as seis condições do subitem 21.5 do edital (aporte de R$ 423,6 milhões em recursos vinculados, integralização de R$ 160,7 milhões de capital, garantia de execução de R$ 396 milhões, seguros). Minuta do aditivo já aprovada (Deliberação 102/2026). Assinatura prevista para 18/12/2026.",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, reconhece o cumprimento das condições, emite a declaração de consumação e autoriza a assinatura",
+     "ts": "2:10:15",
+     "justificativa": "todas as condições do edital atendidas; deliberação não aprova texto novo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "2:13:34",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "2:13:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "2:13:41",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "2:13:43",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.5",
+   "ts": "2:13:47",
+   "processo": "processo ilegível na legenda (dito «505 191674/2026-49»)",
+   "interessado": "Concessionária do Sistema Rodoviário Rio–São Paulo S.A. (Motiva RioSP, antiga CCR RioSP)",
+   "assunto": "Pedido de majoração (de 60% para 80%) da medida mitigadora de reequilíbrio parcial baseado em evidência, contrato do Edital nº 3/2021, pelas obras emergenciais na BR-101/RJ/SP (chuvas de 31/03 e 01/04/2022)",
+   "tema": [
+    "concessões rodoviárias",
+    "reequilíbrio contratual",
+    "eventos climáticos"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade — deferimento parcial",
+   "resumo_voto": "452 sinistros na Rio–Santos; em jun/2025 a Deliberação 206/2025 antecipou cerca de R$ 115,4 milhões (preços de out/2019), 60% do desequilíbrio então estimado. Pedido de elevação a 80% não acolhido: valor ainda não é de fácil obtenção (falta validação individual dos dispêndios e relatório do verificador). Ajusta-se a base de cálculo para o desequilíbrio total estimado em fluxo de caixa marginal (IN 33/2024, art. 30), mantidos os 60%: parcela complementar de cerca de R$ 68 milhões (out/2019), equivalente a R$ 100,2 milhões (out/2026), paga com recursos vinculados, sem impacto na tarifa. Medida parcial, precária, provisória e reversível; apuração definitiva prevista até 18/06/2027.",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, defere parcialmente (mantém 60% sobre base de cálculo ajustada)",
+     "ts": "2:14:19",
+     "justificativa": "direito ao reequilíbrio incontroverso (risco do poder concedente); manter 60% preserva a margem de segurança de 2025; concessionária concordou",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "2:23:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "vota com o relator, acompanha integralmente",
+     "ts": "2:23:28",
+     "justificativa": "prudência em manter os 60% até a validação definitiva dos dispêndios",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:23:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:23:59",
+     "justificativa": "destaca a capacidade técnica da agência e o mecanismo de contas vinculadas, ratificado pelo TCU",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.6",
+   "ts": "2:24:40",
+   "processo": "processo ilegível na legenda (dito «505 196029/2026-12»)",
+   "interessado": "Concessionária EPR Paraná S.A.",
+   "assunto": "Recebimento dos trabalhos iniciais, reajuste da tarifa básica e autorização para início da cobrança de pedágio em free flow nas praças P1 (Francisco Alves), P2, P3 (Jussara), P4 (Guairaçá) e P9, contrato do Edital nº 3/2025",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio free flow",
+    "pedágio (tarifa)"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Praças P5 a P8 já cobram desde 06/05/2026. SUROD atestou as cinco condições da subcláusula 19.2.1 (pórticos e testes, 2ª parcela do capital de R$ 311,96 milhões, relatório de monitoração, cadastro de passivo ambiental, trabalhos iniciais concluídos com três ressalvas: vias marginais, unidade da PRF em Guaíra e sistema de informações geográficas). Reajuste de 12,02% (IRT 1,12025); tarifas da categoria 1: R$ 6,70 (P1), R$ 9,20 (P2), R$ 12,50 (P3), R$ 15,30 (P4) e R$ 12,90 (P9). Cobrança em 10 dias da expedição do ato.",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, autoriza a cobrança e aprova as tarifas reajustadas",
+     "ts": "2:25:12",
+     "justificativa": "ressalvas não prejudicam operação nem segurança; recomenda à SUROD acompanhar o saneamento e esclarecer diferença de valores informados ao Ministério da Fazenda",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "2:29:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "2:29:57",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "2:30:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "2:30:05",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.2.7",
+   "ts": "2:30:10",
+   "processo": "processo ilegível na legenda (dito «505 091775/2026-11»)",
+   "interessado": "Via Campo Concessionária de Rodovias S.A. (nome incerto na legenda)",
+   "assunto": "1º termo aditivo ao contrato do Edital nº 3/2025 (lote 5 das rodovias integradas do Paraná, número de edital conforme lido) para substituir as praças de pedágio convencionais P1 (Cascavel/PR) e P2 (Terra Roxa/PR) por pórticos de livre passagem (free flow)",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio free flow"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Concessão iniciada em 16/04/2026; contrato (subcláusulas 19.6.4 e 19.6.5) faculta a opção pelo free flow, regulamentada pela Res. 6.079/2026 e pelo aditivo referencial da Deliberação 69/2025. Deslocamentos de cerca de 3,2 km (P1) e 680 m (P2), dentro do limite de 5 km. Estudo aponta redução de custos de aproximadamente R$ 42,2 milhões (valores preliminares, a confirmar com projetos executivos). Prazos originais mantidos; concessionária concordou.",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, aprova o 1º termo aditivo",
+     "ts": "2:30:43",
+     "justificativa": "viabilidade técnica e econômico-financeira atestada pelas gerências; tratamento uniforme com casos análogos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "2:38:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "vota com o relator, acompanha na integralidade",
+     "ts": "2:38:57",
+     "justificativa": "redução preliminar de 42,2 milhões mostra que a implantação do pedágio eletrônico está no caminho certo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:39:38",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator",
+     "ts": "2:39:41",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-3",
+   "ts": "2:39:50",
+   "processo": "50500.060537/2025-82 (dito «50505.060537/2025-82»)",
+   "interessado": "EPR Litoral Pioneiro S.A.",
+   "assunto": "15º termo aditivo ao contrato do Edital nº 2/2023 para substituir a obrigação de reconstrução e operação da praça de pedágio Jacarezinho 2 (km 5+750 da BR-153/PR) por pórtico de livre passagem (free flow)",
+   "tema": [
+    "concessões rodoviárias",
+    "pedágio free flow"
+   ],
+   "relator": "Lucas Asfor",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Pórtico reposicionado dentro do limite de 5 km; reposicionamento economicamente neutro e elimina rota de fuga. Poder concedente assume 90% do risco de evasão e a concessionária 10%. Estudo estima custos maiores no free flow (CAPEX R$ 28,4 milhões contra 20,3; OPEX acumulado R$ 118,1 milhões contra 45,8), não validados: o aditivo não reconhece valor a recompor. Não autoriza a cobrança (testes de 30 dias, cadastro com 90 dias de antecedência, encerramento das praças auxiliares, ato próprio). Sem nova análise jurídica (parecer referencial nº 9/2025).",
+   "votos": [
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "relator, aprova o 15º termo aditivo",
+     "ts": "2:40:34",
+     "justificativa": "matéria instruída; SUROD deve validar custos antes de qualquer recomposição",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator",
+     "ts": "2:44:18",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "acompanha o relator",
+     "ts": "2:44:22",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "vota com o relator",
+     "ts": "2:44:25",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha o relator",
+     "ts": "2:44:27",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.3.2",
+   "ts": "2:45:00",
+   "processo": "50500.040628/2026-22",
+   "interessado": "Autopista Litoral Sul S.A.",
+   "assunto": "12º termo aditivo ao contrato do Edital nº 3/2007 para desincorporação física, operacional e patrimonial do segmento da BR-101/SC entre o km 177+790 e o km 244+680 (66,89 km, Morro dos Cavalos e «Eixão»), a ser incorporado ao contrato da Via Costeira (julgado em conjunto com o 1.3.1; votado antes por inversão de pauta)",
+   "tema": [
+    "concessões rodoviárias",
+    "reequilíbrio contratual",
+    "plano de outorga"
+   ],
+   "relator": "Alex Azevedo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Segunda etapa da operação: planos de outorga revistos pelas Deliberações 339 e 340 (03/12/2026) e Portarias MT 1.091 e 1.092/2026 (DOU de 14/12/2026). Efeitos operacionais, patrimoniais e econômico-financeiros à zero hora da data de transferência, coincidente com a data de assunção da Via Costeira; praça P05 (km 243) e PPD (km 220) passam à receptora; sete intervenções geotécnicas e de drenagem seguem com a cedente; sucessão de 2.215 ocupações da faixa de domínio. Concessão remanescente com 339,05 km; reequilíbrio (receita cessante da P05, desoneração de custos de cerca de 43,20 milhões por ano) na revisão ordinária subsequente; garantias e verbas ajustadas à redução de 16,48% da malha. Pareceres da Procuradoria citados como 00094/2026 e 00292/2026.",
+   "votos": [
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "relator, aprova o 12º termo aditivo",
+     "ts": "2:45:58",
+     "justificativa": "continuidade do serviço sem vacância; aloca o túnel do Morro dos Cavalos na concessão contígua vigente até 2050; equilíbrio preservado",
+     "confianca": "enfático"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "acompanha o relator em ambos os processos (antecipou o voto antes do relato do conexo)",
+     "ts": "3:29:50",
+     "justificativa": "tema denso tratado com clareza e completude",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator nos dois processos",
+     "ts": "3:30:24",
+     "justificativa": "nada a acrescentar",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue integralmente o relator",
+     "ts": "3:30:40",
+     "justificativa": "começa a resolução do gargalo do Morro dos Cavalos; transferências espelhadas nos dois processos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator em ambos os processos",
+     "ts": "3:31:40",
+     "justificativa": "processo muito discutido com MT, Infra S.A., TCU, sociedade e bancada; anuência de ambas as concessionárias; registra que a solução consensual no TCU não obteve acordo",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.3.1",
+   "ts": "3:08:33",
+   "processo": "50500.040445/2026-00 (número incerto: dito «50500 0445/2026-00»)",
+   "interessado": "Concessionária Catarinense de Rodovias S.A. (Via Costeira)",
+   "assunto": "7º termo aditivo ao contrato do Edital nº 2/2019 para incorporação física, operacional e patrimonial do segmento da BR-101/SC entre o km 177+790 e o km 244+680 (66,89 km, Morro dos Cavalos e «Eixão»), sob regime de valores provisórios (julgado em conjunto com o 1.3.2)",
+   "tema": [
+    "concessões rodoviárias",
+    "reequilíbrio contratual",
+    "plano de outorga",
+    "sandbox / inovação"
+   ],
+   "relator": "Alex Azevedo",
+   "resultado": "aprovado por unanimidade",
+   "resumo_voto": "Sistema passa de 220,42 km para 287,31 km (incorporação de 30,35% da extensão original), concessão até 2050. Investimentos estimados em cerca de R$ 2,04 bilhões (jan/2026): cerca de R$ 1,65 bilhão no complexo do túnel do Morro dos Cavalos, R$ 136,8 milhões em terraplenos e taludes e R$ 250,4 milhões nas obras P1 e P2 do Eixão. Salvaguardas: seleção competitiva obrigatória do construtor do túnel em sandbox regulatório; conversão dos valores provisórios em definitivos por aditivo retificador após projetos executivos; reconhecimento tarifário condicionado a entregas (10% projeto, 10% licença, 80% execução física). Custos operacionais definitivos de cerca de R$ 1,09 bilhão (jul/2024) em 280 meses; 13 novos veículos (frota de 16 para 29). Tarifa da P05 estável até a 5ª revisão ordinária. Anuência da concessionária em 14/12/2026; quatro ajustes formais antes da assinatura.",
+   "votos": [
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "relator, aprova o 7º termo aditivo",
+     "ts": "3:08:33",
+     "justificativa": "sistema intercontratual simétrico e sem lacuna; obra histórica para Santa Catarina; juridicidade atestada pela Procuradoria",
+     "confianca": "enfático"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "acompanha o relator em ambos os processos",
+     "ts": "3:29:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator nos dois processos",
+     "ts": "3:30:24",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "segue integralmente o relator",
+     "ts": "3:30:40",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Guilherme Sampaio",
+     "voto": "acompanha integralmente o relator em ambos os processos",
+     "ts": "3:31:40",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.3.3",
+   "ts": "3:44:55",
+   "processo": "50500.044014/2025-39",
+   "interessado": "Via Araucária Concessionária de Rodovias S.A.",
+   "assunto": "9º termo aditivo ao contrato do Edital nº 1/2023 para ampliar o escopo de atuação do verificador e incluir verba específica de verificação",
+   "tema": [
+    "concessões rodoviárias",
+    "fiscalização",
+    "verificador independente"
+   ],
+   "relator": "Alex Azevedo",
+   "resultado": "aprovado por unanimidade (4 diretores presentes; Diretor-Geral ausente)",
+   "resumo_voto": "Substitui a medida cautelar da SUROD de jul/2025 (produtos C e D) por disciplina contratual: nova subcláusula 9.8 estende o verificador a todas as atividades do termo de referência. Verba de verificação de cerca de R$ 13,6 milhões a preços iniciais, em cinco parcelas anuais, valor provisório (art. 27-D do RCR 1), com teto, prestação de contas anual e reversão do não executado à modicidade tarifária; valor definitivo por aditivo retificador. Concessionária concordou; parecer referencial nº 9/2025.",
+   "votos": [
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "relator, aprova o 9º termo aditivo",
+     "ts": "3:45:44",
+     "justificativa": "segurança jurídica duradoura em lugar de cautelar provisória; fortalece a fiscalização; alinhado à jurisprudência do TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "3:54:42",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "3:54:47",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "acompanha o relator (preside a sessão)",
+     "ts": "3:54:48",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.3.4",
+   "ts": "3:54:55",
+   "processo": "50500.055595/2026-15",
+   "interessado": "Superintendência de Transporte Ferroviário (SUFER)",
+   "assunto": "Edital de chamamento público nº 2/2026 e anexos (inclusive minuta de contrato de autorização) para outorga de autorização ferroviária em regime privado em quatro trechos: Roncador Novo/GO–Jardim (lote 1), General Carneiro/MG–Miguel Burnier/MG (lote 2), Aguaí/SP–Bauxita/MG, ramal de Poços de Caldas (lote 3) e Campina Grande/PB–Cabedelo/PB (lote 4); envio ao TCU",
+   "tema": [
+    "ferrovias",
+    "autorização ferroviária",
+    "chamamento público"
+   ],
+   "relator": "Alex Azevedo",
+   "resultado": "aprovado por unanimidade (4 diretores presentes), com declaração de voto de Lucas Asfor pedindo ajustes nas minutas antes do envio ao TCU",
+   "resumo_voto": "575,7 km em quatro lotes (245,4 km não operacionais na FCA; 92,2 km devolvidos ao DNIT; 74,9 km com operação de bauxita da CBA; 163,2 km na FTL, com trens da CBTU em 26,6 km). Origem em ofício da SNTF/MT (ago/2026) e estudos da Infra S.A.; diretrizes do acórdão TCU citado como 2.209/2026. VPL negativo: julgamento por maior outorga em sessão pública, liberdade de preços, início de operação em até 180 dias (trechos operacionais) ou 60 meses (não operacionais). Garantia e capital mínimo de 2,5% exigidos antes da assinatura só no lote 3; diferidos nos lotes 1, 2 e 4 para depois da aprovação do projeto de recuperação. Possibilidade de aporte público mantida com quatro salvaguardas (Procuradoria reviu ressalva inicial). Prazo de propostas ampliado de 60 para 100 dias corridos. Rumo Malha Paulista e Malha Central renunciaram à preferência nos lotes 1 e 3.",
+   "votos": [
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "relator, aprova as minutas (com prazo de 100 dias) e determina o envio ao TCU; acata as contribuições de Lucas Asfor",
+     "ts": "3:56:13",
+     "justificativa": "converte malhas ociosas em infraestrutura produtiva; instrução madura e aderente ao TCU",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator, com ponderações a consignar em declaração de voto",
+     "ts": "4:22:42",
+     "justificativa": "pede ajustes da SUFER antes do envio ao TCU: contrato ainda exige a garantia do lote 1 em momento diverso do voto; fixar data limite para apresentação do projeto de recuperação (prazo de operação só corre após sua aprovação); regra própria para lotes 1, 2 e 4 sem licença de operação; corrigir referências ao corredor Minas–Rio nos anexos; deliberação com o mesmo número de parecer do voto. Diz que não são ressalvas e não impedem a decisão",
+     "confianca": "ponderado"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "vota com o relator, aderindo ao complemento de Lucas Asfor",
+     "ts": "4:31:57",
+     "justificativa": "concorda no mérito; pede última revisão da SUFER (menções ao projeto Minas–Rio, licenças ambientais, prazos máximos)",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "vota com o relator e com as sugestões de ajuste de Lucas Asfor (preside a sessão)",
+     "ts": "4:33:28",
+     "justificativa": "segundo uso do chamamento para destinar trechos ociosos; propôs registrar os ajustes como declaração de voto",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "extrapauta-4",
+   "ts": "4:34:50",
+   "processo": "50500.001471/2026-10 (dito também «50500.00147/2026-10»)",
+   "interessado": "Conasa Infraestrutura S.A. / Via Brasil BR-163 Concessionária de Rodovias S.A.",
+   "assunto": "Homologação do resultado do leilão do processo competitivo nº 2/2026 (alienação de 100% das ações da Via Brasil BR-163; readaptação e modernização da concessão da BR-163/MT/PA e BR-230/PA) e adjudicação à Conasa",
+   "tema": [
+    "concessões rodoviárias",
+    "leilão / otimização",
+    "solução consensual"
+   ],
+   "relator": "Alex Azevedo",
+   "resultado": "aprovado por unanimidade (4 diretores presentes)",
+   "resumo_voto": "Corredor de 1.009,52 km até Miritituba; repactuação aprovada pela Deliberação 435/2025 e pelo TCU; prazo de 20 anos, cerca de R$ 10,642 bilhões em obras e R$ 4,715 bilhões em operação. Sessão na B3 em 13/11/2026: vencedora a Conasa (atual controladora), com desconto sobre a tarifa de referência; patrimônio líquido de R$ 969,59 milhões (piso de R$ 336,30 milhões). Sem transferência de controle (subitem 18.2). Homologa e adjudica; prazo de 45 dias para condicionantes do capítulo 19 (fiança ao financiador de R$ 974,55 milhões, capital novo de R$ 316,39 milhões, garantias e seguros), com nova deliberação de consumação.",
+   "votos": [
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "relator, homologa o resultado e adjudica à Conasa",
+     "ts": "4:35:31",
+     "justificativa": "processo validado pelo TCU, audiência pública e B3; sem recursos; antecipa a mobilização financeira",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "4:47:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "acompanha o relator",
+     "ts": "4:47:11",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "acompanha o relator (preside a sessão)",
+     "ts": "4:47:13",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.4.1",
+   "ts": "4:49:25",
+   "processo": "50500.003097/2026-47 (número incerto na legenda)",
+   "interessado": "Concessionária Nova Rota do Oeste S.A.",
+   "assunto": "Voto-vista: requerimento de recomposição do equilíbrio econômico-financeiro pelos custos da obrigatoriedade de novos meios de pagamento (cartão de débito, crédito e Pix) nas praças de pedágio da BR-163/MT. Relator originário Alex Azevedo (RDE nº 306, 9 a 13/11/2026, voto pelo indeferimento); vista de Marcelo Fonseca",
+   "tema": [
+    "concessões rodoviárias",
+    "reequilíbrio contratual",
+    "meios de pagamento",
+    "voto-vista"
+   ],
+   "relator": "Alex Azevedo (relator originário); Marcelo Fonseca (revisor, voto-vista)",
+   "resultado": "aprovado por unanimidade o voto-vista (4 diretores presentes): deliberação de mérito suspensa/sobrestada, sem deferir nem indeferir; estudo da SUROD e SUCON em 180 dias",
+   "resumo_voto": "Pedido de cerca de R$ 195 mil (referência dez/2025, fração de ano). Área técnica e relator: indeferimento, por atualização tecnológica. Voto-vista: (a) suspender a deliberação sem resolução de mérito; (b) SUROD e SUCON, em 180 dias, estudo sobre o tratamento regulatório das atualizações tecnológicas exigidas das concessionárias, com critérios objetivos à luz da matriz de riscos de cada contrato; (c) autos à Procuradoria; (d) SUROD identifica processos semelhantes para tratamento uniforme. Depois o caso volta à Diretoria. O relator originário aderiu.",
+   "votos": [
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "voto-vista: suspende a deliberação sem resolução de mérito e determina estudo em 180 dias",
+     "ts": "4:50:49",
+     "justificativa": "tema sistêmico: obrigação imposta por portaria do MT a todas as concessões; cláusula de risco tecnológico existe na 3ª e 4ª etapas, não nos contratos recentes; Pix não existia na licitação; falta critério de materialidade (como na ANAC); divergências com a Procuradoria no processo",
+     "confianca": "ponderado"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "relator originário (voto pelo indeferimento): acata o voto-vista e sobresta o efeito do seu voto",
+     "ts": "4:59:38",
+     "justificativa": "mantém que no caso concreto é inovação tecnológica, mas por cautela aceita o estudo geral, pois a decisão pode afetar outros contratos; pede prazo para o estudo não ficar ad eternum",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "alinha-se a ambos (relator originário e revisor)",
+     "ts": "5:01:37",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "concorda com o encaminhamento de ambos (preside a sessão)",
+     "ts": "5:01:51",
+     "justificativa": "sobrestar por cautela enquanto se fazem os estudos; registrou que havia divergência residual com o voto original",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.4.2",
+   "ts": "5:03:20",
+   "processo": "50500.071878/2025-23",
+   "interessado": "Ecovias do Araguaia S.A.",
+   "assunto": "Primeira revisão quinquenal do contrato do Edital nº 1/2021 (BR-153/TO/GO, BR-080/GO e BR-414/GO): relatório final da Audiência Pública nº 9/2026 e proposta final nº 32/2026",
+   "tema": [
+    "concessões rodoviárias",
+    "revisão quinquenal",
+    "participação social",
+    "reequilíbrio contratual"
+   ],
+   "relator": "Marcelo Fonseca",
+   "resultado": "aprovado por unanimidade (4 diretores presentes)",
+   "resumo_voto": "Rito do RCR 3: reuniões participativas em Gurupi e Anápolis (87 pleitos), AP nº 9/2026 (10 contribuições escritas e 20 orais). Aprovados oito dos nove objetos: relocação do dispositivo do trevo da Vã (grafia incerta) para o Jardim Promissão (Anápolis); reprogramação de duplicações por atraso de licenciamento; vias marginais de Gurupi; passagem inferior em Aliança do Tocantins; estudo de viabilidade do trevo em 180 dias; unidades da PRF em Gurupi e Jaraguá; dois pontos de parada e descanso; novos parâmetros de pavimento (IN 34). Viaturas da PRF ficam em processo apartado. Fator D segue aplicado às obras reprogramadas; estoque de melhorias tem precedência; valores estimativos, definidos em aditivos; recomenda priorizar recursos vinculados para evitar aumento tarifário. A pedido de Alex Azevedo, o relator se comprometeu a complementar o voto com a recomendação do TCU (ministro Vital do Rêgo) sobre antecipação da duplicação da BR-153/TO do segundo ciclo.",
+   "votos": [
+    {
+     "diretor": "Marcelo Fonseca",
+     "voto": "relator, aprova o relatório da AP e a proposta final (oito objetos)",
+     "ts": "5:05:35",
+     "justificativa": "proposta da SUROD instruída; priorizar recursos vinculados em vez de repasse tarifário",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Alex Azevedo",
+     "voto": "vota com o relator; pede que a recomendação do TCU sobre antecipação de obras no Tocantins seja apensada ao voto",
+     "ts": "5:12:48",
+     "justificativa": "acórdão recomenda usar saldo de recursos vinculados para antecipar, na primeira revisão quinquenal, duplicações da BR-153/TO do segundo ciclo; pergunta se a área técnica discutiu",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Lucas Asfor",
+     "voto": "acompanha o relator",
+     "ts": "5:17:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Felipe Queiroz",
+     "voto": "acompanha o relator (preside a sessão)",
+     "ts": "5:17:51",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "item": "1.1.5 — 18ª revisão ordinária e reajuste da tarifa básica de pedágio da Transbrasiliana, BR-153/SP (proc. 50500.032427/2025-31, dígito incerto)",
+   "relator": "Felipe Queiroz",
+   "motivo": "não declarado; relator apenas comunicou a retirada",
+   "ts": "0:50:43"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: números de processo, valores e nomes podem estar errados. Processos de 1.2.5, 1.2.6 e 1.2.7 saíram truncados; 1.3.1 e 1.4.1 têm número incerto; o dígito do 1.1.5 aparece como -31 e como -71.",
+  "Nome da concessionária do 1.2.7 aparece como «Via Campo/Via Campu»; o edital foi lido como nº 3/2025, o mesmo citado para a EPR Paraná no 1.2.6 (possível erro de leitura ou de legenda).",
+  "Valores do voto de Alex Azevedo nos itens 1.3.2 e 1.3.1 estão muito distorcidos na legenda (milhões/bilhões trocados); só foram registrados os que estavam claros, como aproximados.",
+  "No 1.1.4 o acréscimo de 0,572488 na tarifa foi dito como «centavos de reais»; unidade a conferir na deliberação.",
+  "O .md preparado omite vários votos curtos («acompanho o relator»); eles foram recuperados na transcrição bruta, com atribuição pela ordem de chamada do presidente (confiança alta quando o nome foi chamado imediatamente antes).",
+  "No 1.3.2/1.3.1 a votação foi conjunta (3:29:25 a 3:33); os ts dos votos são os mesmos nos dois itens. Felipe Queiroz disse «com o relator» em 3:08:04, antes do relato do processo conexo.",
+  "Itens votados após a saída do Diretor-Geral não têm voto dele; a «anuência» antecipada consta só em observações.",
+  "No 1.4.1 o presidente declarou aprovado «o item 1.4.1 de relatoria do diretor Marcelo Fonseca»; o relator originário é Alex Azevedo e Marcelo Fonseca é o revisor (voto-vista).",
+  "Acórdãos do TCU e pareceres citados (por exemplo 1873/2026, 2209/2026, parecer 00289/2026) têm numeração conforme a legenda, não conferida."
+ ]
+}

@@ -1,0 +1,1283 @@
+{
+ "meta": {
+  "video_id": "4-LIw6JHZwA",
+  "fonte": "legenda automática do YouTube; falantes inferidos (rótulos {..} pouco confiáveis); ts = tempo do vídeo (sessão começa ~0:12:19); números de processo e nomes de recorrentes dos itens 2.x, 3.x e 4.x conferidos na pauta oficial republicada (SEI 4656073); ts de quem só acompanha é aproximado",
+  "versao_esquema": 1
+ },
+ "reuniao": {
+  "numero": "23",
+  "data": "2026-12-16",
+  "formato": "presencial (sala da Diretoria Colegiada, com transmissão ao vivo)",
+  "presidente_da_sessao": "Leandro Safatle (Diretor-Presidente)",
+  "diretores_presentes": [
+   "Leandro Safatle",
+   "Daniela Marreco",
+   "Thiago Campos",
+   "Marcelo Moreira (diretor substituto)"
+  ],
+  "ausentes": [
+   "Daniel Meirelles (não cumprimentado na abertura como presente; Marcelo Moreira diz que ele «deve estar nos assistindo» pelo canal virtual; não votou em nenhum item)"
+  ],
+  "observacoes": [
+   "23ª Reunião Ordinária Pública de 2026, última do ano; aberta às 10:10 «verificando o quórum necessário» e encerrada às 19:38 (0:12:19 a 9:50:34 do vídeo; intervalo de almoço entre ~4:05 e ~6:03).",
+   "Quatro votantes: Leandro Safatle, Daniela Marreco, Thiago Campos e Marcelo Moreira (este se declara diretor substituto e fala pela Terceira Diretoria). Daniel Meirelles (Quarta Diretoria) não participou.",
+   "Abertura: o presidente lê pronunciamento sobre «fatos recentemente noticiados»; informa que em reunião extraordinária de 6/12/2026 a Dicol atribuiu à Presidência, por 60 dias, a supervisão das áreas subordinadas à Quarta Diretoria, e que a Portaria 1.354, de 9/12/2026, criou força-tarefa para revisão técnica de procedimentos e decisões.",
+   "Item 2.1 (IFA de agonistas de GLP-1 para manipulação): Thiago Campos registra que a matéria foi retirada de pauta na sessão anterior «em razão da ausência de quórum para a deliberação» (1:43:04); a pauta oficial confirma: ROP 22/2026, item 2.2, retirado de pauta.",
+   "Sem decisão na sessão: 2.5 (vista a Marcelo Moreira), 2.8 (vista a Thiago Campos), 1.3 extrapauta (mérito remetido a circuito deliberativo), e retirados 3.5.5.1, 4.1.2.1 e 4.1.2.2.",
+   "Recursos, efeitos suspensivos e revisão de ato (itens 3.x, 4.x e 5.x) não foram julgados em sessão pública: o 3.3.1.1 foi para sessão reservada e «os demais itens serão julgados por meio de circuito deliberativo», com votação em cinco dias úteis (9:50:14). Houve manifestações orais por vídeo para 4.1.2.1, 4.4.2.2, 4.4.2.3, 4.5.2.1 e 4.5.2.3.",
+   "Inversão de pauta aprovada sem objeção: o item 2.6 (bula digital) foi antecipado para logo após o almoço porque representantes tinham voo (4:05:34 e 6:03:48).",
+   "Sorteios de relatoria: 2.11 para Marcelo Moreira (9:26:58); 2.17 e 2.18 para «diretor Daniel» (9:48:08).",
+   "A pauta oficial não traz recurso da Farmoquímica nem item de relatório de ARR da RDC 973/2025; o ARR da RDC 973 só é citado como fonte de dados no voto-vista do item 2.1 (1:52:24)."
+  ]
+ },
+ "itens": [
+  {
+   "id": "sigilo 3.3.1.1",
+   "ts": "0:40:53",
+   "processo": "25351.717381/2017-67 (pauta oficial)",
+   "interessado": "PTC Farmacêutica do Brasil Ltda. (nome pela pauta oficial; não dito na sessão)",
+   "assunto": "Requerimento de julgamento em sigilo do recurso 3.3.1.1 (cancelamento de registro de medicamento; termo de compromisso e estudos confirmatórios)",
+   "tema": [
+    "sigilo",
+    "recursos administrativos",
+    "registro de medicamentos",
+    "procedimento da reunião"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "sigilo deferido por unanimidade; recurso julgado em sessão reservada",
+   "unanime": true,
+   "resumo_voto": "A relatora entende que o exame do recurso exige dados clínicos não públicos (estudos confirmatórios, estratégia metodológica, análises estatísticas, obrigações do termo de compromisso), cuja exposição comprometeria informação estratégica, científica e comercial; fundamenta nos arts. 13, §2º e 23 da RDC 585/2021 e art. 22 da Lei 12.527/2011.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, defere o sigilo",
+     "ts": "0:40:53",
+     "justificativa": "dados de desenvolvimento clínico não disponibilizados publicamente; proteção de informação estratégica, científica e comercial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "0:42:44",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora, pelo deferimento",
+     "ts": "0:42:50",
+     "justificativa": "elogia a fundamentação da relatora",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "0:43:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 3.3.2.1",
+   "ts": "0:43:23",
+   "processo": "25351.846187/2016-23 (pauta oficial)",
+   "interessado": "Devintex Cosméticos Ltda. (nome pela pauta oficial; não dito na sessão)",
+   "assunto": "Requerimento de julgamento em sigilo do recurso 3.3.2.1 (processo administrativo sancionatório sobre produto cosmético)",
+   "tema": [
+    "sigilo",
+    "recursos administrativos",
+    "cosméticos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "sigilo deferido por unanimidade",
+   "unanime": true,
+   "resumo_voto": "A relatora registra que a dosimetria da multa por si só não ampara o sigilo, mas a controvérsia envolve a formulação do cosmético, características físico-químicas, presença de determinada substância e avaliação de segurança, informações confidenciais (segredo industrial).",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, defere o sigilo",
+     "ts": "0:43:23",
+     "justificativa": "análise depende de informações técnicas confidenciais da formulação; fornecer dados à autoridade não retira o caráter confidencial",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "0:44:36",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha a relatora, acata o sigilo",
+     "ts": "0:44:42",
+     "justificativa": "o recurso pressupõe exame da fórmula quantitativa do produto, informação industrial fora do conhecimento público",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "0:45:00",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 4.4.2.2",
+   "ts": "0:45:20",
+   "processo": "25351.942384/2025-47 (SEI) e 25351.191869/2025-61 (Datavisa) (pauta oficial)",
+   "interessado": "Hypofarma - Instituto de Hypodermia e Farmácia Ltda. (nome pela pauta oficial; não dito na sessão)",
+   "assunto": "Requerimento de julgamento em sigilo do pedido de efeito suspensivo 4.4.2.2 (medida sobre lotes de injetável, cloridrato de dobutamina)",
+   "tema": [
+    "sigilo",
+    "efeito suspensivo",
+    "medicamentos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O relator diz que o voto expõe só a tese da recorrente, a limitação técnica apontada pela área, os lotes já publicados no DOU e a avaliação de risco; fórmula, processo de fabricação e controle de qualidade ficaram de fora; a medida recai sobre injetável usado em pacientes críticos e a motivação precisa ser pública.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, indefere o sigilo",
+     "ts": "0:45:20",
+     "justificativa": "motivação da medida deve ser compreensível aos serviços de saúde; dados industriais não constam do voto",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:45:52",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:45:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:46:00",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 4.4.2.3",
+   "ts": "0:46:17",
+   "processo": "25351.925189/2026-33 (SEI) e 25351.123315/2026-12 (Datavisa) (pauta oficial)",
+   "interessado": "Althaia S.A. Indústria Farmacêutica (nome pela pauta oficial; não dito na sessão)",
+   "assunto": "Requerimento de julgamento em sigilo do pedido de efeito suspensivo 4.4.2.3 (RE 4160/2026, recolhimento e peças publicitárias)",
+   "tema": [
+    "sigilo",
+    "efeito suspensivo",
+    "medicamentos",
+    "propaganda",
+    "fiscalização e sanções"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O relator afirma que a matéria já é pública: a RE 4160/2026 foi publicada no DOU em 26/10/2026 com motivação integral e as peças publicitárias foram veiculadas pela própria empresa em sítio eletrônico e rede social; soma o dever de comunicação ao consumidor no recolhimento (RDC 655/2022).",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, indefere o sigilo",
+     "ts": "0:46:17",
+     "justificativa": "art. 22 da LAI e art. 195 da LPI protegem informação confidencial não divulgada; aqui a matéria já é pública",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "0:47:06",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:47:12",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:47:13",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 4.5.2.1",
+   "ts": "0:47:30",
+   "processo": "25351.921601/2026-46 (SEI) e 25351.104206/2026-04 (Datavisa) (pauta oficial)",
+   "interessado": "Halex Istar Indústria Farmacêutica S.A. (nome pela pauta oficial; não dito na sessão)",
+   "assunto": "Requerimento de julgamento em sigilo do pedido de efeito suspensivo 4.5.2.1 (desvio de qualidade, recolhimento de lote e suspensão de comercialização de medicamento estéril)",
+   "tema": [
+    "sigilo",
+    "efeito suspensivo",
+    "medicamentos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O relator conhece o pedido (tempestivo) mas o indefere: o objeto já é público por força de resolução de 2026; a recorrente pretende reserva sobre a fundamentação técnica de ato que restringe medicamento estéril; eventual segredo industrial comporta restrição pontual de acesso a peças, não sessão reservada.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, indefere o sigilo",
+     "ts": "0:47:30",
+     "justificativa": "princípio da publicidade e interesse coletivo à informação em saúde",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "0:48:39",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:48:45",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:48:46",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "sigilo 4.5.2.3",
+   "ts": "0:49:06",
+   "processo": "25351.937892/2026-94 (SEI) e 25351.156993/2026-61 (Datavisa) (pauta oficial)",
+   "interessado": "Hypofarma - Instituto de Hypodermia e Farmácia Ltda. (nome pela pauta oficial; não dito na sessão)",
+   "assunto": "Requerimento de julgamento em sigilo do pedido de efeito suspensivo 4.5.2.3 (precipitados, partículas e cristalização em ampolas de cloridrato de dobutamina)",
+   "tema": [
+    "sigilo",
+    "efeito suspensivo",
+    "medicamentos",
+    "fiscalização e sanções"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "sigilo rejeitado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O relator registra que o 4.5.2.3 e o 4.4.2.2 (relatoria de Thiago Campos) têm a mesma motivação técnica e a mesma recorrente, distinguindo-se pelos lotes; propõe tratamento isonômico e o não acatamento do sigilo, pois o objeto já é público por resolução e a fundamentação de ato que retira do mercado lote de medicamento de suporte à vida deve ser verificável.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, indefere o sigilo",
+     "ts": "0:49:06",
+     "justificativa": "tratamento igual a situações fáticas idênticas; publicidade da fundamentação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator na íntegra",
+     "ts": "0:50:40",
+     "justificativa": "mesmo sentido do seu voto no 4.4.2.2",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "0:50:50",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "0:50:53",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "1.1",
+   "ts": "0:51:47",
+   "processo": "",
+   "interessado": "Anvisa (ASREG/GADIP)",
+   "assunto": "Informe: atualização da Agenda Regulatória 2026-2027 (Portaria 1.351, de 9/12/2026)",
+   "tema": [
+    "regulação normativa",
+    "agenda regulatória",
+    "institucional"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "informe apresentado, sem deliberação",
+   "unanime": null,
+   "resumo_voto": "Safatle informa que a agenda passa a 174 temas (antes 162): 23 incluídos, 12 concluídos, 11 excluídos e 6 com escopo alterado; seis dos novos temas ligados ao complexo econômico-industrial da saúde; monitoramento trimestral. Thiago Campos cobra taxa de entrega efetiva da agenda; Daniela Marreco pondera que a inovação atravessa a agenda e que excluir tema não é abandoná-lo; Marcelo Moreira elogia o método e pede indicadores qualitativos.",
+   "votos": []
+  },
+  {
+   "id": "1.2",
+   "ts": "1:04:31",
+   "processo": "",
+   "interessado": "Anvisa (GGTOX)",
+   "assunto": "Informe: relatório do Programa de Análise de Resíduos de Agrotóxicos em Alimentos (PARA), ciclo 2025",
+   "tema": [
+    "agrotóxicos",
+    "alimentos",
+    "monitoramento pós-mercado",
+    "institucional"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "informe apresentado, sem deliberação",
+   "unanime": null,
+   "resumo_voto": "Apresentação técnica de Adriana Torres de Souza (gerente de monitoramento e avaliação de risco): 3.213 amostras de 13 alimentos; 81,4% satisfatórias e 18,6% não conformes (menor índice desde 2013); 0,28% com potencial risco agudo; nenhum risco crônico inaceitável. Marcelo Moreira, Thiago Campos, Daniela Marreco e Leandro Safatle elogiam o programa e as parcerias (Funed, Abras, vigilâncias sanitárias).",
+   "votos": []
+  },
+  {
+   "id": "1.3 (extrapauta)",
+   "ts": "1:29:19",
+   "processo": "",
+   "interessado": "Anvisa (GGTPS)",
+   "assunto": "Informe extrapauta: prorrogação da vigência do plano de ação da GGTPS para redução de filas de registro e pós-registro de dispositivos médicos (aprovado em 7/11/2025)",
+   "tema": [
+    "dispositivos médicos",
+    "filas de análise",
+    "institucional",
+    "extrapauta"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "inclusão extrapauta aprovada por unanimidade; mérito NÃO deliberado na sessão: relator propôs decidir por circuito deliberativo",
+   "unanime": true,
+   "resumo_voto": "Marcelo Moreira pede a inclusão extrapauta (0:40:09), acatada pelos demais (0:51:21). No informe, explica que sem prorrogação, a partir de 1º/1/2027 os fluxos de agrupamento e processamento fora da ordem cronológica ficariam sem base normativa; não é programa novo nem amplia escopo. «Considerando a extensão da pauta», propõe que a deliberação seja feita por circuito deliberativo, com voto a ser submetido nos próximos dias e resultado divulgado no portal.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, pede a inclusão extrapauta e propõe deliberação por circuito deliberativo",
+     "ts": "1:29:19",
+     "justificativa": "risco concreto e imediato de os fluxos ficarem sem base normativa em 1º/1/2027",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acata o pedido de inclusão extrapauta",
+     "ts": "0:51:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acata o pedido de inclusão extrapauta",
+     "ts": "0:51:23",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acata o pedido de inclusão extrapauta",
+     "ts": "0:51:29",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "ts": "1:32:50",
+   "processo": "25351.912958/2026-33",
+   "interessado": "Anvisa (GGFIS/DIRE4); setor magistral, importadores de IFA, indústria farmacêutica (Sindusfarma, Interfarma, Eli Lilly, Abrifar, CFF, SBEM, SBD, Abeso citados)",
+   "assunto": "Retorno de vista do diretor Thiago Campos: proposta de abertura de processo regulatório e de instrução normativa com requisitos para importação, qualificação de fornecedores e controle de qualidade de IFA agonistas do receptor GLP-1 destinados à manipulação magistral",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "manipulação magistral",
+    "agonistas de GLP-1",
+    "importação de insumos farmacêuticos",
+    "medida cautelar",
+    "fiscalização e sanções",
+    "voto-vista"
+   ],
+   "relator": "Daniel Meirelles",
+   "resultado": "proposta do relator rejeitada por maioria; prevaleceu o voto-vista de Thiago Campos: revogação da Nota Técnica 200/2025 e suspensão cautelar por 270 dias da importação de IFA agonistas/coagonistas de GLP-1 para manipulação magistral; presidente avocou a revisão do Anexo IV da RDC 67/2007",
+   "unanime": false,
+   "resumo_voto": "O relator Daniel Meirelles (ausente na sessão) havia votado na ROP 7/2026 (Voto 120/2026/DIRE4) pela aprovação da IN. O voto-vista 313/2026/DIRE5 de Thiago Campos diverge: não aprova a abertura do processo nem a IN, não submete a minuta substitutiva, revoga a NT 200/2025, suspende cautelarmente por 270 dias a importação desses IFA para manipulação, preserva o uso dos estoques com liberação definitiva já autorizada, condiciona a liberação dos demais (inclusive sob termo de guarda e cargas embarcadas antes da vigência) a ensaio do INCQS e traz 13 encaminhamentos (fiscalização, farmacovigilância, revisão por pares dos atos de liberação pelo GT da Portaria 1.354/2026, priorização da revisão do Anexo IV da RDC 67/2007, relatório antes do fim do prazo). Marcelo Moreira, Daniela Marreco e Leandro Safatle acompanham o voto-vista; o presidente avoca o processo de revisão do Anexo IV da RDC 67/2007 e promete AIR e proposta de consulta pública até a 3ª ROP de 2027.",
+   "votos": [
+    {
+     "diretor": "Daniel Meirelles",
+     "voto": "relator (voto proferido na ROP 7/2026, Voto 120/2026/DIRE4): aprova a abertura do processo regulatório e a instrução normativa; vencido",
+     "ts": "1:33:28",
+     "justificativa": "voto apenas referido pela secretária-geral nesta sessão; diretor não participou",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "voto-vista: diverge do relator; não aprova a IN, revoga a NT 200/2025 e suspende cautelarmente por 270 dias a importação dos IFA para manipulação magistral",
+     "ts": "1:33:55",
+     "justificativa": "auditoria interna (relatório 2/2026) apontou falhas na parametrização dos canais, importação por empresa proibida, laudos de laboratório não habilitado e 56,6% de petições de controle de qualidade indeferidas; mais de 200 kg de IFA importados e cerca de 46,56 kg sob termo de guarda sem baixa confirmada; ensaio laboratorial não basta para atestar peptídeo; 37 medicamentos registrados afastam risco de desabastecimento; debate estrutural deve ir para a revisão do Anexo IV da RDC 67/2007",
+     "tom": "firme e extenso; frase de efeito: «inovação sem acesso é injustiça»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o voto-vista de Thiago Campos, com sugestão adicional (Voto 258/2026/DIRE3)",
+     "ts": "3:10:10",
+     "justificativa": "medida preventiva, proporcional e temporária; sugere que o presidente avoque a revisão do Anexo IV da RDC 67/2007, com AIR e minuta de CP até a 3ª ROP de 2027",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o voto de Thiago Campos (Voto 297/2026)",
+     "ts": "3:18:34",
+     "justificativa": "peptídeos sintéticos têm complexidade próxima à de biológicos (impurezas, agregação, imunogenicidade) e seus atributos não se extrapolam entre fabricantes; manipulação em escala descaracteriza a atividade magistral; cita FDA, TGA, África do Sul e Health Canada; sugere avocação da revisão do Anexo IV da RDC 67/2007",
+     "tom": "técnico; defende a restrição da manipulação de peptídeos como «melhor caminho regulatório»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "diverge do relator e acompanha a proposta de Thiago Campos (Voto 408/2026); avoca o processo de revisão do Anexo IV da RDC 67/2007",
+     "ts": "3:39:57",
+     "justificativa": "dados de perícia da Polícia Federal (354 casos; 13,6% dos manipulados avaliáveis com composição diferente da declarada); cerca de 265 novas AFE de manipulação estéril em 2025; princípio da prevenção; acesso não pode comprometer garantias sanitárias",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "ts": "6:03:57",
+   "processo": "25351.925884/2022-71",
+   "interessado": "Anvisa (GGMED/DIRE2); PróGenéricos, Interfarma, Grupo FarmaBrasil, movimento Exija a Bula, Alanac (manifestações orais)",
+   "assunto": "Relatório de ARR da RDC 885/2024 (projeto piloto da bula digital), abertura de processo regulatório e RDC para prorrogar a vigência da RDC 885/2024 até 31/12/2027 (item antecipado por inversão de pauta)",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "bula digital",
+    "avaliação de resultado regulatório (ARR)",
+    "prorrogação de norma"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto 306/2026: aprova o relatório de ARR, a abertura do processo com dispensa de AIR e CP e a RDC que prorroga a RDC 885/2024 até 31/12/2027, sem mudar escopo nem requisitos. ARR: 446 registros com bula digital (31,2% dos elegíveis), QR codes funcionando, acessibilidade em 82,4% dos ambientes, conteúdo promocional em 41,2%; 53,8% das secretarias consultadas não conseguem monitorar medicamentos sem bula impressa; só 10 de 281 hospitais da Rede Sentinela responderam. Ampliação de escopo dependerá de discussão própria e consulta pública.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova o ARR, a abertura do processo e a RDC de prorrogação",
+     "ts": "6:23:36",
+     "justificativa": "não há sinal de risco sanitário no escopo avaliado; período adicional permite reunir evidências e discutir requisitos com participação social",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "6:35:52",
+     "justificativa": "resultados promissores, mas faltam garantias de disponibilidade contínua e de correspondência com a bula aprovada; prorrogação sem antecipar decisão definitiva",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra a relatora",
+     "ts": "6:39:48",
+     "justificativa": "concorda com a prorrogação, mas critica a insuficiência do monitoramento; propõe grupo de trabalho multidisciplinar (GGMON, GGTPS, ASREG) e plano de monitoramento com indicadores definidos desde o início",
+     "tom": "crítico-construtivo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "6:49:41",
+     "justificativa": "medida prudente e equilibrada; previsibilidade à sociedade e a entidades de defesa do consumidor",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "ts": "6:51:37",
+   "processo": "25351.932080/2026-52",
+   "interessado": "Anvisa (GGALI/DIRE2); indústria de alimentos",
+   "assunto": "Proposta de instrução normativa para alterar a IN 211/2023 (funções tecnológicas, limites máximos e condições de uso de aditivos alimentares e coadjuvantes de tecnologia)",
+   "tema": [
+    "regulação normativa",
+    "alimentos",
+    "aditivos alimentares",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado (quatro votos favoráveis; o presidente não proclamou o resultado em voz alta)",
+   "unanime": true,
+   "resumo_voto": "Voto 304/2026: extensões de uso de aditivos e coadjuvantes já autorizados, com parecer favorável da área de avaliação de risco; não flexibiliza padrões sanitários.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "6:51:37",
+     "justificativa": "atualização técnica baseada em avaliação individualizada de segurança; reduz barreiras técnicas ao comércio",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha a relatora",
+     "ts": "6:54:12",
+     "justificativa": "regulamentação deve acompanhar a evolução tecnológica sem perder a segurança dos alimentos",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra a relatora",
+     "ts": "6:55:21",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora, pela aprovação",
+     "ts": "6:55:32",
+     "justificativa": "destaca articulação com o Ministério da Agricultura nos produtos de origem animal",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "ts": "6:56:17",
+   "processo": "25351.940843/2025-58",
+   "interessado": "Anvisa (GGMED e GGBIO/DIRE2); Interfarma, PróGenéricos, Alanac (manifestações orais)",
+   "assunto": "Abertura de processo regulatório e RDC sobre medidas excepcionais e temporárias para gestão otimizada da fila de registro e pós-registro de medicamentos e produtos biológicos (altera/prorroga a RDC 997/2025 até 31/12/2027)",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "produtos biológicos",
+    "filas de análise",
+    "reliance",
+    "prorrogação de norma"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto 305/2026: aprova a abertura com dispensa de AIR e CP e a RDC que altera a RDC 997/2025, mantendo as medidas até 31/12/2027. Exclui o PGA excepcional e a substituição de posição na fila; mantém 60 dias para cumprimento de exigência (rejeita por ora o pleito do setor de prorrogação até 120 dias, a ser rediscutido no 2º semestre de 2027); fila de reliance ordenada pela data da petição-mãe a partir de 1º/1/2027. Passivo da GGMED caiu de 610 para 484 petições.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova",
+     "ts": "7:05:18",
+     "justificativa": "medidas reduziram o passivo; prazo de 60 dias foi essencial e não houve indeferimento por falta de prazo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "7:15:42",
+     "justificativa": "eficiência sem perda de rigor; pede monitoramento sistemático dos resultados",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra a relatora",
+     "ts": "7:19:44",
+     "justificativa": "filas têm dimensão de saúde pública; medidas excepcionais não podem ser permanentes; fortalecer vigilância pós-mercado",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "7:23:52",
+     "justificativa": "resultados históricos; solução tecnológica de ordenamento pela petição-mãe disponível nas primeiras semanas de 2027",
+     "tom": "elogioso",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "ts": "7:26:31",
+   "processo": "25351.935242/2022-81",
+   "interessado": "Anvisa (GGMED/DIRE2); PróGenéricos, Sindusfarma, Alanac (manifestações orais)",
+   "assunto": "Abertura de processo regulatório e RDC para prorrogar por 12 meses a vigência da RDC 823/2023 (avaliação otimizada baseada em risco e inspeções de pré-qualificação, IPQ)",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "registro de medicamentos",
+    "análise baseada em risco",
+    "prorrogação de norma"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto da relatora: aprova a abertura com dispensa de AIR e CP e a RDC de prorrogação; determina incluir a RDC 823/2023 na agenda de ARR e se compromete a trazer a ARR até o fim de 2027. Dados: 54 de 280 deferimentos de registro em 2026 (19,3%) usaram a classificação de pendências de baixo risco; cinco empresas inspecionadas em IPQ, nenhuma concluiu a qualificação. O representante da PróGenéricos lembrou que o tema fora retirado de pauta na ROP anterior.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova e determina inclusão na agenda de ARR",
+     "ts": "7:34:08",
+     "justificativa": "encerrar o piloto antes da conclusão das pré-qualificações impediria avaliar o modelo",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "7:43:44",
+     "justificativa": "piloto ainda precisa amadurecer, especialmente a pré-qualificação",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha na íntegra a relatora",
+     "ts": "7:46:39",
+     "justificativa": "relembra que na sessão anterior sinalizou a necessidade da ARR prevista no voto original; compromisso assumido em Dicol deve ser cumprido",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "7:48:58",
+     "justificativa": "prorrogação prudente para avaliação robusta",
+     "confianca": "media"
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "ts": "7:50:56",
+   "processo": "25351.905510/2025-82",
+   "interessado": "Anvisa (GGMED/DIRE2); Althaia e outra detentora de semaglutida (nome ilegível na legenda)",
+   "assunto": "Proposta de instrução normativa para atualizar a Lista de Medicamentos de Referência (LMR), IN 353/2025",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "medicamentos de referência",
+    "semaglutida",
+    "pedido de vista",
+    "atualização periódica"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "SEM DECISÃO: vista concedida ao diretor Marcelo Moreira",
+   "unanime": null,
+   "resumo_voto": "Voto 301/2026 da relatora pela aprovação: inclusões e exclusões na LMR (exclusões por cancelamento a pedido, descontinuação ou caducidade; nenhuma por falha de segurança), reinclusão de xarope e substituição de referência, e inclusão de mais dois medicamentos com semaglutida, com concentrações e indicações distintas do já listado. Marcelo Moreira pede vista para aprofundar pontos da proposta; Thiago Campos e Leandro Safatle não chegaram a votar.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova a atualização da LMR",
+     "ts": "7:51:14",
+     "justificativa": "amplia opções de referência e viabiliza genéricos e similares de semaglutida",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "pede vista",
+     "ts": "7:58:20",
+     "justificativa": "«considerando a relevância da atualização da lista de medicamentos de referência, eu gostaria de aprofundar a análise de alguns pontos da proposta»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "concede a vista (não votou o mérito)",
+     "ts": "7:58:26",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "ts": "7:58:28",
+   "processo": "25351.940960/2026-01",
+   "interessado": "Anvisa (GGMED/DIRE2); Abifisa e Alanac (manifestações orais); Abifina também pleiteou",
+   "assunto": "Abertura de processo regulatório e instrução normativa para alterar a IN 411/2025 (controle de resíduos de agrotóxicos em fitoterápicos): prorroga por 12 meses o período de transição",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "fitoterápicos",
+    "agrotóxicos",
+    "prorrogação de prazo"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto 307/2026: aprova a abertura com dispensa de AIR e CP e a IN que estende a transição por mais um ano (até dezembro de 2027) e explicita que o descumprimento pode levar ao cancelamento do registro. Nenhum laboratório consultado declarava capacidade para os 245 resíduos. A relatora ressalva que o prazo original foi pedido pelo próprio setor e que o pleito chegou às vésperas do vencimento: não é precedente para pedidos tardios.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova a prorrogação por 12 meses",
+     "ts": "8:04:22",
+     "justificativa": "limitação concreta de capacidade analítica; 18 meses seria excessivo e junho/2027 insuficiente",
+     "tom": "adverte o setor sobre pedidos tardios",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "8:12:03",
+     "justificativa": "ajuste do período de transição, sem reduzir o rigor; evitar desabastecimento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha integralmente a relatora",
+     "ts": "8:14:14",
+     "justificativa": "mantém-se por mais um ano lista de resíduos desatualizada; pede monitoramento com avaliação intermediária no 1º semestre de 2027",
+     "tom": "reforça a cobrança ao setor",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha a relatora",
+     "ts": "8:16:47",
+     "justificativa": "prorrogação justificada pelo tempo de validação dos métodos; empresas devem comunicar dificuldades com antecedência",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "ts": "8:18:29",
+   "processo": "25351.938180/2020-05",
+   "interessado": "Anvisa (CAJIS/DIRE4)",
+   "assunto": "Proposta de RDC sobre diretrizes e procedimentos dos Processos Administrativos Sanitários (PAS) de caráter sancionatório na Anvisa",
+   "tema": [
+    "regulação normativa",
+    "fiscalização e sanções",
+    "processo administrativo sanitário",
+    "dosimetria de multas",
+    "pedido de vista"
+   ],
+   "relator": "Daniela Marreco",
+   "resultado": "SEM DECISÃO: vista concedida ao diretor Thiago Campos",
+   "unanime": null,
+   "resumo_voto": "Voto 270/2026 da relatora pela aprovação da RDC (processo aberto em 2020 após acórdão do TCU; AIR e CP 1.297/2024): classificação das infrações por risco, dupla visita para baixo e médio risco, rito sumaríssimo, dosimetria com tabelas de valores-base, efeito suspensivo só sobre a multa, revisão administrativa, trânsito em julgado, comunicação eletrônica; altera a RDC 266/2019. A relatora menciona que a deliberação já havia sido adiada em ROP anterior. Thiago Campos pede vista logo após o voto; Marcelo Moreira e Leandro Safatle não votaram.",
+   "votos": [
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "relatora, aprova a RDC",
+     "ts": "8:18:56",
+     "justificativa": "dar racionalidade, uniformidade e efetividade ao processo sancionador; segurança jurídica",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "pede vista",
+     "ts": "8:35:20",
+     "justificativa": "«alguns dispositivos da minuta merecem um exame mais detido antes da deliberação desse colegiado, especialmente pelas repercussões que podem ter sobre a condução e a validade dos processos administrativos sancionadores»",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "concede a vista (não votou o mérito)",
+     "ts": "8:36:01",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.9",
+   "ts": "9:01:30",
+   "processo": "25351.822962/2024-49",
+   "interessado": "Anvisa (DIRE5); empresa farmacêutica requerente e Abdan",
+   "assunto": "Abertura de processo regulatório (assunto de atualização periódica) e instrução normativa para alterar a IN 1/2014 (lista de medicamentos liberados para importação em caráter excepcional)",
+   "tema": [
+    "regulação normativa",
+    "medicamentos",
+    "importação excepcional",
+    "atualização periódica"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto 340/2026/DIRE5: exclui da lista quatro itens com comercialização nacional demonstrada (tiotepa, trientina, succímer e levetiracetam comprimidos), não inclui iodeto de sódio nem levetiracetam injetável, prossegue a avaliação dos cold kits de radiofármacos, inclui a lista entre os assuntos de atualização periódica, dispensa AIR e CP e fixa regra de transição para importações em curso.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "9:01:57",
+     "justificativa": "requisitos da RDC 8/2014 deixaram de ser atendidos para os quatro itens; exclusão não impede importação excepcional caso a caso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha integralmente o relator",
+     "ts": "9:08:15",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "9:09:02",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:09:38",
+     "justificativa": "importação excepcional deve permanecer vinculada aos critérios da norma",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.10",
+   "ts": "9:10:26",
+   "processo": "25351.930930/2026-88",
+   "interessado": "Anvisa (GPCON/DIRE5)",
+   "assunto": "Proposta de RDC para atualizar o Anexo I da Portaria SVS/MS 344/1998: inclusão nominal do MDMB-FUBINACA na lista F2",
+   "tema": [
+    "regulação normativa",
+    "substâncias controladas",
+    "Portaria 344/1998",
+    "atualização periódica"
+   ],
+   "relator": "Thiago Campos",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "Voto 339/2026/DIRE5: inclusão nominal de canabinoide sintético na lista F2, após decisão da 69ª Comissão de Entorpecentes da ONU; a substância já era controlada por enquadramento genérico.",
+   "votos": [
+    {
+     "diretor": "Thiago Campos",
+     "voto": "relator, aprova",
+     "ts": "9:10:26",
+     "justificativa": "alinhamento a compromissos internacionais e segurança jurídica para autoridades sanitárias, policiais e periciais",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "acompanha o relator",
+     "ts": "9:12:54",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "9:13:09",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:13:16",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.11",
+   "ts": "9:14:11",
+   "processo": "25351.906645/2023-01",
+   "interessado": "Anvisa (GGCOS/DIRE3); ABIHPEC",
+   "assunto": "Relatório de análise de impacto regulatório sobre cosméticos para fixar ou modelar os cabelos (pomadas capilares; revisão da RDC 814/2023)",
+   "tema": [
+    "regulação normativa",
+    "cosméticos",
+    "pomadas capilares",
+    "análise de impacto regulatório (AIR)"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade; relatoria da matéria sorteada para Marcelo Moreira",
+   "unanime": true,
+   "resumo_voto": "Voto 230/2026/DIRE3: aprova o relatório de AIR, que recomenda a alternativa 3 (via única de regularização por registro, com requisitos técnicos obrigatórios, para cerca de 3.869 produtos sem enxágue com perfil de risco similar ao das pomadas). 119 notificações de eventos adversos graves entre set/2023 e jun/2025; 64% dos produtos cancelados não usavam o termo pomada (evasão por nomenclatura). Minuta de RDC prevista para o 1º trimestre de 2027.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova o relatório de AIR",
+     "ts": "9:14:27",
+     "justificativa": "concentra exigências nos produtos de risco demonstrável, com menor impacto ao setor que a alternativa universal",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:23:18",
+     "justificativa": "pede mecanismos de confiabilidade dos ensaios de segurança e critérios contra nova evasão regulatória",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha na íntegra o relator",
+     "ts": "9:24:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:25:05",
+     "justificativa": "exigências proporcionais ao risco e compatíveis com a capacidade operacional",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.12",
+   "ts": "9:27:28",
+   "processo": "25351.928787/2026-64 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTOX/DIRE3)",
+   "assunto": "Proposta de instrução normativa para alterar a IN 103/2021 (relação de monografias de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira); itens 2.12 a 2.16 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.12 a 2.16)",
+   "unanime": true,
+   "resumo_voto": "Voto 239/2026/DIRE3, único para os cinco itens: atualização de monografias de 69 ingredientes ativos, alteração de outras duas e inclusão da monografia de um bioinsumo inseticida; consultas públicas de 60 dias com sete contribuições; minutas não passaram pela Procuradoria por serem técnicas. O presidente fala em 71 atualizações e uma inclusão.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "9:27:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:31:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:31:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:31:16",
+     "justificativa": "avaliação científica dos riscos à saúde precede as autorizações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.13",
+   "ts": "9:27:28",
+   "processo": "25351.923061/2026-35 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTOX/DIRE3)",
+   "assunto": "Proposta de instrução normativa para alterar a IN 103/2021 (relação de monografias de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira); itens 2.12 a 2.16 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.12 a 2.16)",
+   "unanime": true,
+   "resumo_voto": "Voto 239/2026/DIRE3, único para os cinco itens: atualização de monografias de 69 ingredientes ativos, alteração de outras duas e inclusão da monografia de um bioinsumo inseticida; consultas públicas de 60 dias com sete contribuições; minutas não passaram pela Procuradoria por serem técnicas. O presidente fala em 71 atualizações e uma inclusão.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "9:27:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:31:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:31:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:31:16",
+     "justificativa": "avaliação científica dos riscos à saúde precede as autorizações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.14",
+   "ts": "9:27:28",
+   "processo": "25351.916720/2026-87 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTOX/DIRE3)",
+   "assunto": "Proposta de instrução normativa para alterar a IN 103/2021 (relação de monografias de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira); itens 2.12 a 2.16 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.12 a 2.16)",
+   "unanime": true,
+   "resumo_voto": "Voto 239/2026/DIRE3, único para os cinco itens: atualização de monografias de 69 ingredientes ativos, alteração de outras duas e inclusão da monografia de um bioinsumo inseticida; consultas públicas de 60 dias com sete contribuições; minutas não passaram pela Procuradoria por serem técnicas. O presidente fala em 71 atualizações e uma inclusão.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "9:27:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:31:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:31:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:31:16",
+     "justificativa": "avaliação científica dos riscos à saúde precede as autorizações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.15",
+   "ts": "9:27:28",
+   "processo": "25351.926707/2026-36 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTOX/DIRE3)",
+   "assunto": "Proposta de instrução normativa para alterar a IN 103/2021 (relação de monografias de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira); itens 2.12 a 2.16 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.12 a 2.16)",
+   "unanime": true,
+   "resumo_voto": "Voto 239/2026/DIRE3, único para os cinco itens: atualização de monografias de 69 ingredientes ativos, alteração de outras duas e inclusão da monografia de um bioinsumo inseticida; consultas públicas de 60 dias com sete contribuições; minutas não passaram pela Procuradoria por serem técnicas. O presidente fala em 71 atualizações e uma inclusão.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "9:27:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:31:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:31:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:31:16",
+     "justificativa": "avaliação científica dos riscos à saúde precede as autorizações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.16",
+   "ts": "9:27:28",
+   "processo": "25351.919886/2026-55 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTOX/DIRE3)",
+   "assunto": "Proposta de instrução normativa para alterar a IN 103/2021 (relação de monografias de ingredientes ativos de agrotóxicos, saneantes desinfestantes e preservativos de madeira); itens 2.12 a 2.16 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "agrotóxicos",
+    "monografias de ingredientes ativos",
+    "atualização periódica"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.12 a 2.16)",
+   "unanime": true,
+   "resumo_voto": "Voto 239/2026/DIRE3, único para os cinco itens: atualização de monografias de 69 ingredientes ativos, alteração de outras duas e inclusão da monografia de um bioinsumo inseticida; consultas públicas de 60 dias com sete contribuições; minutas não passaram pela Procuradoria por serem técnicas. O presidente fala em 71 atualizações e uma inclusão.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova",
+     "ts": "9:27:56",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:31:05",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:31:08",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:31:16",
+     "justificativa": "avaliação científica dos riscos à saúde precede as autorizações",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.17",
+   "ts": "9:32:23",
+   "processo": "25351.925151/2019-31 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTPS/DIRE3); Ministério da Saúde (Secretaria Executiva)",
+   "assunto": "Abertura de processo administrativo de regulação para alterar a RDC 830/2023 (dispositivos para diagnóstico in vitro); itens 2.17 e 2.18 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "dispositivos médicos",
+    "instruções de uso",
+    "compras públicas",
+    "abertura de processo regulatório"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.17 e 2.18); relatoria sorteada para «diretor Daniel» (provável Daniel Meirelles)",
+   "unanime": true,
+   "resumo_voto": "Voto 245/2026: abre os processos com dispensa de AIR e CP para a Anvisa reassumir a gestão da divulgação das instruções de uso no repositório eletrônico (ofício do Ministério da Saúde de maio/2026 relatou entraves em licitações por documentos carregados pelas empresas sem validação) e, na RDC 830/2023, tratar do reenquadramento de produtos de diagnóstico in vitro notificados que passam a registro pela regra 8, sem exigir cancelamento e novo pedido.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova a abertura dos processos",
+     "ts": "9:32:23",
+     "justificativa": "confiabilidade da informação usada em compras públicas; redução de ônus no reenquadramento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:43:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:43:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:44:10",
+     "justificativa": "evitar alterações indevidas de instruções de uso por empresas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "2.18",
+   "ts": "9:32:23",
+   "processo": "25351.925149/2019-62 (número pela pauta oficial)",
+   "interessado": "Anvisa (GGTPS/DIRE3); Ministério da Saúde (Secretaria Executiva)",
+   "assunto": "Abertura de processo administrativo de regulação para alterar a RDC 751/2022 (dispositivos médicos); itens 2.17 e 2.18 deliberados em conjunto",
+   "tema": [
+    "regulação normativa",
+    "dispositivos médicos",
+    "instruções de uso",
+    "compras públicas",
+    "abertura de processo regulatório"
+   ],
+   "relator": "Marcelo Moreira",
+   "resultado": "aprovado por unanimidade (bloco 2.17 e 2.18); relatoria sorteada para «diretor Daniel» (provável Daniel Meirelles)",
+   "unanime": true,
+   "resumo_voto": "Voto 245/2026: abre os processos com dispensa de AIR e CP para a Anvisa reassumir a gestão da divulgação das instruções de uso no repositório eletrônico (ofício do Ministério da Saúde de maio/2026 relatou entraves em licitações por documentos carregados pelas empresas sem validação) e, na RDC 830/2023, tratar do reenquadramento de produtos de diagnóstico in vitro notificados que passam a registro pela regra 8, sem exigir cancelamento e novo pedido.",
+   "votos": [
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "relator, aprova a abertura dos processos",
+     "ts": "9:32:23",
+     "justificativa": "confiabilidade da informação usada em compras públicas; redução de ônus no reenquadramento",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "acompanha o relator",
+     "ts": "9:43:53",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "acompanha o relator",
+     "ts": "9:43:55",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "acompanha o relator",
+     "ts": "9:44:10",
+     "justificativa": "evitar alterações indevidas de instruções de uso por empresas",
+     "confianca": "alta"
+    }
+   ]
+  },
+  {
+   "id": "6.1.1",
+   "ts": "9:45:43",
+   "processo": "25351.939953/2026-58",
+   "interessado": "Anvisa (SGCOL)",
+   "assunto": "Proposta de calendário das Reuniões Ordinárias Públicas da Diretoria Colegiada para 2027",
+   "tema": [
+    "institucional",
+    "calendário de reuniões"
+   ],
+   "relator": "Leandro Safatle",
+   "resultado": "aprovado por unanimidade",
+   "unanime": true,
+   "resumo_voto": "O presidente apresenta o calendário sem leitura de voto (reuniões a partir de fevereiro; a última em 15 de dezembro de 2027, após correção de fala). Todos concordam.",
+   "votos": [
+    {
+     "diretor": "Leandro Safatle",
+     "voto": "relator, aprova",
+     "ts": "9:45:58",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Thiago Campos",
+     "voto": "de acordo",
+     "ts": "9:46:52",
+     "justificativa": "agradece a consideração de seus eventos de caráter religioso",
+     "confianca": "alta"
+    },
+    {
+     "diretor": "Marcelo Moreira",
+     "voto": "de acordo, aprova",
+     "ts": "9:47:06",
+     "confianca": "media"
+    },
+    {
+     "diretor": "Daniela Marreco",
+     "voto": "de acordo",
+     "ts": "9:47:13",
+     "confianca": "alta"
+    }
+   ]
+  }
+ ],
+ "retirados": [
+  {
+   "id": "4.1.2.1",
+   "motivo": "retirado de pauta pelo relator Leandro Safatle na abertura (0:17:04), sem motivo dito; efeito suspensivo, recorrente Mundial Comércio de Encapsulados Ltda., processos 25351.921674/2026-38 (SEI) e 25351.105657/2026-51 (Datavisa), dados da pauta oficial"
+  },
+  {
+   "id": "4.1.2.2",
+   "motivo": "retirado de pauta pelo relator Leandro Safatle na abertura (0:17:04), sem motivo dito; efeito suspensivo, recorrente Formédica Farmácia de Manipulação Ltda., processos 25351.912852/2026-30 (SEI) e 25351.191142/2026-65 (Datavisa), dados da pauta oficial; havia manifestação oral inscrita"
+  },
+  {
+   "id": "3.5.5.1",
+   "motivo": "retirado de pauta pelo relator Marcelo Moreira (0:40:09), sem motivo dito; recurso, recorrente Vida Forte Nutrientes Indústria e Comércio de Produtos Naturais Ltda., processos 25351.086738/2025-63 e 25351.087949/2025-13, dados da pauta oficial"
+  }
+ ],
+ "limites_da_analise": [
+  "Legenda automática: nomes, números de votos, de processos e de normas podem estar errados. A legenda chama o relator do item 2.1 de «Daniel Pereira» e «Daniel Meiredes»; a pauta oficial traz Daniel Meirelles Fernandes Pereira, registrado como Daniel Meirelles.",
+  "Os rótulos de falante do .md são inferidos e frequentemente trocados; a atribuição dos votos seguiu a chamada nominal do presidente («consulto o diretor X, como vota») e a ordem das falas.",
+  "O presidente é nomeado na abertura (Dr. Leandro Safatle), então seus votos não dependem de inferência por mandatos.json; nos itens sigilo 3.3.2.1, 2.4 e 6.1.1 o minuto do voto dele ou de Marcelo Moreira é aproximado.",
+  "Nomes de recorrentes e números de processo dos itens de sigilo, dos retirados e dos itens 2.12 a 2.18 NÃO foram ditos na sessão: vêm da pauta oficial republicada da ROP 23/2026 (gov.br/anvisa, SEI 4656073).",
+  "Item 2.1: o voto do relator Daniel Meirelles foi proferido na ROP 7/2026 e só é referido aqui; foi registrado como vencido com confiança média. O presidente proclamou «rejeitado por maioria o item 2.1», sem dizer o placar; a contagem 4 x 1 é inferência (três votos presentes acompanharam o voto-vista).",
+  "Item 2.2: o presidente votou pela aprovação mas não proclamou o resultado em voz alta; resultado registrado como aprovado por quatro votos favoráveis.",
+  "Item 6.1.1: a fala «presidente, também concordo e aprovo o calendário» (9:47:06) foi atribuída a Marcelo Moreira por exclusão (confiança média).",
+  "Sorteio dos itens 2.17 e 2.18: a secretária diz apenas «diretor Daniel»; provável Daniel Meirelles, mas não se descarta erro de legenda para Daniela.",
+  "mandatos.json lista Marcelo Moreira como substituto da 4ª Diretoria e Daniel Meirelles na 4ª; na sessão, Marcelo Moreira fala pela Terceira Diretoria e Daniela Marreco pela Segunda. Não foi alterado nada na base.",
+  "Itens 2.12 a 2.16 e 2.17/2.18 foram votados em bloco; os votos foram replicados em cada item, o que infla a contagem de votos (7 itens, 28 votos, para 2 votações).",
+  "Itens 1.1 e 1.2 são informes, sem voto. Resultados dos recursos em circuito deliberativo e em sessão reservada não constam da transmissão.",
+  "Trechos de vídeo institucional (0:30 a 0:38) e o intervalo de almoço não têm conteúdo deliberativo."
+ ]
+}
