@@ -424,11 +424,11 @@
   "_nota": "fim = data usada na conta; txt = o que aparece no cartão; est = término estimado pelo limite de 180 dias (Lei 9.986, art. 10), não entra na conta",
   "Fábio Borges": {
    "fim": "2027-05-28",
-   "txt": "até 180 dias, até 28/05/2027"
+   "txt": "até 180 dias; término estimado em 28/05/2027"
   },
   "Luiz Paniago": {
    "fim": "2027-05-28",
-   "txt": "até 180 dias, até 28/05/2027"
+   "txt": "até 180 dias; término estimado em 28/05/2027"
   },
   "Leandro de Sousa Mendes": {
    "txt": "prazo a confirmar (portaria de convocação não localizada)",
@@ -467,6 +467,9 @@
   "Fernanda Galantine": {
    "txt": "prazo a confirmar",
    "conf": true
+  },
+  "Nilo Pasquali": {
+   "txt": "convocado a partir de 05/11/2026 (Portaria 1.048/2026); prazo a confirmar"
   }
  }
 }
